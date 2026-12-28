@@ -92,7 +92,7 @@ export const scoreOf = (lv, mod, secs, ans) => {
 };
 function work(box, e, mod, secs) {
   document.body.classList.add('focus'); const run = S.run, lv = e.level, isExam = run.mode === 'exam', listen = mod === 'hoeren'; let iv = 0;
-  const bar_ = html`<div class="exbar l6"><span lang="de">${MN[mod]}<span class="hide-s">, ${e.title}</span></span>${isExam ? html`<span class="clock" role="timer">${mmss(run.left)}</span>` : html`<span style="margin-left:auto">Practice</span>`}<button class="btn" data-end>Hand in</button></div>`;
+  const bar_ = html`<div class="exbar l6"><h1 lang="de">${MN[mod]}<span class="hide-s">, ${e.title}</span></h1>${isExam ? html`<span class="clock" role="timer">${mmss(run.left)}</span>` : html`<span style="margin-left:auto">Practice</span>`}<button class="btn" data-end>Hand in</button></div>`;
   if (mod === 'schreiben') return writing(box, e, secs, bar_, run);
   put(box, html`${bar_}<p class="sr"><a href="#mock-${e.id}">Exam</a></p><form autocomplete="off">${secs.map((s, i) => section(s, i, run.ans, false, listen)[0])}</form>${mod === 'lesen' && lv === 'B2' ? keysRow() : ''}<div class="row"><button class="btn pri" data-end>Hand in</button><button class="btn plain" data-quit>Stop without a result</button></div>`);
   const form = $('form', box); form.onsubmit = x => x.preventDefault();
@@ -108,7 +108,7 @@ function work(box, e, mod, secs) {
 function clock(box, run, on_, up) { if (!on_) return 0; let last = Date.now(); return setInterval(() => { const n = Date.now(); run.left -= (n - last) / 1000; last = n; const c = $('.clock', box); if (c) c.textContent = mmss(run.left); if (Math.round(run.left) % 10 === 0) save(); if (run.left <= 0) up(); }, 1000); }
 function review(box, e, mod, secs, ans, r) {
   const lv = e.level, max = MAX[lv][mod], min = MIN[lv][mod], ok = min ? r.pts >= min : r.pts / max >= .5; scrollTo(0, 0);
-  put(box, html`${head(`${MN[mod]}: ${f1(r.pts)} of ${max} points`, `${ok ? 'Enough to pass this part.' : 'Below the minimum for this part.'} ${r.R} of ${r.N} answers right.`, ['mock-' + e.id, e.title])}<table class="num" style="max-width:520px;width:100%"><tbody>${r.parts.map((p, i) => html`<tr><td lang="de">Aufgabe ${i + 1}</td><td style="width:50%">${bar(p.r / p.n)}</td><td class="r">${p.r} / ${p.n}</td></tr>`)}</tbody></table>
+  put(box, html`${head(`${MN[mod]}: ${f1(r.pts)} of ${max} points`, `${ok ? 'Enough to pass this part.' : 'Below the minimum for this part.'} ${r.R} of ${r.N} answers right.`, ['mock-' + e.id, e.title])}<div class="scroll"><table class="num" style="width:100%"><tbody>${r.parts.map((p, i) => html`<tr><td lang="de">Aufgabe ${i + 1}</td><td style="width:50%">${bar(p.r / p.n)}</td><td class="r">${p.r} / ${p.n}</td></tr>`)}</tbody></table></div>
   ${lv === 'B2' && mod === 'lesen' && (r.parts[2].r + r.parts[3].r) / 20 < .7 ? html`<div class="note warn"><p><b>Tasks 3 and 4 are half of the reading score.</b> Train them daily: <a href="#drill-cut">cut-off text</a> and <a href="#drill-gaps">missing words</a>.</p></div>` : ''}
   <h2>Review</h2><p>For every mistake, find the sentence in the text${mod === 'hoeren' ? ' or recording' : ''} that proves the right answer.</p><form>${secs.map((s, i) => section(s, i, ans, true, mod === 'hoeren')[0])}</form><div class="row"><a class="btn pri" href="#mock-${e.id}">Back to the paper</a></div>`);
   if (mod === 'hoeren') secs.forEach((s, i) => wireAudio(box, e, s, i, true, {}, () => { }));

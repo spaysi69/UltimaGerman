@@ -41,14 +41,15 @@ Regulations change. Check [osd.at](https://osd.at/) before you register. How the
 | [ipa-dict](https://github.com/open-dict-data/ipa-dict) | IPA | MIT |
 | [LanguageTool](https://languagetool.org) through [nlprule](https://github.com/bminixhofer/nlprule) | offline checker, word tags | LGPL-2.1; MIT or Apache-2.0 |
 | [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) | review schedule | MIT |
-| [Open Images](https://storage.googleapis.com/openimages/web/index.html) | pictures, authors in `img/credits.json` | CC BY 2.0 |
-| [Barlow](https://github.com/jpt/barlow) | typeface | OFL 1.1 |
+| [Open Images](https://storage.googleapis.com/openimages/web/index.html) | photos, authors in `img/credits.json` | CC BY 2.0 |
+| [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) | pictures for 703 words | MIT |
+| [Barlow](https://github.com/jpt/barlow), [Gabarito](https://github.com/naipefoundry/gabarito) | typefaces | OFL 1.1 |
 | [Supertonic](https://github.com/supertone-inc/supertonic) | voices for the recordings | MIT code, OpenRAIL-M model |
 
 Reading texts from Klexikon and everything derived from them stay under CC BY-SA 4.0.
 
 ## Checks
 
-- **Verb forms.** The verb dictionary had wrong forms for 117 of the 1,028 course verbs: old spelling (*muß*), split prefixes (*holt über*), wrong strong forms (*geloschen*). `tools/verbforms.py` now makes every form from a hand-checked table. 19,532 forms were compared with LanguageTool's dictionary. The remaining differences were gaps in that dictionary or accepted variants.
+- **Verb forms.** The verb dictionary had wrong forms for 117 of the first 1,028 course verbs: old spelling (*muß*), split prefixes (*holt über*), wrong strong forms (*geloschen*). `tools/verbforms.py` now makes every form from a hand-checked table. 19,532 forms were compared with LanguageTool's dictionary. The remaining differences were gaps in that dictionary or accepted variants.
 - **German texts.** Lessons, exams and model answers were proofread with LanguageTool.
 - **Offline checker.** It finds 29 of 30 planted learner mistakes and raises 13 false alarms in 22,440 words of correct German. It still misses many mistakes in real texts.

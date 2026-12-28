@@ -25,7 +25,7 @@ Staat|Stadt|state|city
 Miete|Mitte|rent|middle
 Ofen|offen|oven|open
 Bett|Beet|bed|flower bed
-Beeren|Bären|berries|bears
+Stahl|Stall|steel|barn
 ihn|in|him|in
 wen|wenn|whom|if
 Hüte|Hütte|hats|hut
@@ -54,7 +54,7 @@ zehn|sehen|ten|to see
 reisen|reißen|to travel|to tear
 Zeile|Seile|line|ropes
 heizen|heißen|to heat|to be called
-Sätze|setze|sentences|(I) put
+Zeh|See|toe|lake
 Kasse|Katze|checkout|cat
 Wiese|Wiesel|meadow|weasel
 @r|r at the end|*-er* at the end is a short, dark *a*: *Mutter, Lehrer, aber*. *r* after a long vowel almost disappears: *Uhr, vier, mehr*.
@@ -88,11 +88,11 @@ Wahl|fahl|choice|pale
 Wasser|Fässer|water|barrels
 @end|Final consonants|*b, d, g* at the end of a syllable become *p, t, k*: *gelb* = gelp, *Rad* = Rat, *Tag* = Tak. *-ig* = *-ich* in Germany, often *-ik* in Austria.
 Rad|Rand|wheel|edge
-Bund|bunt|federation|colourful
+Kind|Kinder|child|children
 Tag|Dach|day|roof
 seid|Seite|are|page
 Hund|Hände|dog|hands
-Leib|Laib|body|loaf
+lieb|Liebe|dear|love
 @h|h and the glottal stop|*h* at the start is breathed out clearly. Words beginning with a vowel start with a small catch in the throat: *be·achten, das ·Ende*. Don't glue words together.
 Haus|aus|house|out
 hier|ihr|here|you (pl.)

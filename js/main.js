@@ -27,7 +27,7 @@ export async function route() {
   try {
     const mod = await import(`./${MOD[name]}.js`); if (me !== run) return;
     const box = document.createElement('div'); await mod.render(box, name, rest); if (me !== run) return;
-    m.replaceChildren(box); mod.after?.(box); scrollTo(0, 0); if (S.set.ready) m.focus({ preventScroll: true });
+    m.replaceChildren(box); mod.after?.(box); scrollTo(0, 0); for (const x of box.querySelectorAll('.scroll')) if (x.scrollWidth > x.clientWidth) x.tabIndex = 0; if (S.set.ready) m.focus({ preventScroll: true });
     document.title = (name === 'today' ? 'Today' : $('h1', box)?.textContent || 'Course') + ' | UltimaGerman';
   } catch (e) { console.error(e); if (me === run) put(m, html`<h1>This page didn’t load</h1><p class="lead">Part of the course couldn’t be fetched. Your progress is safe.</p><p class="small mute">${esc(e.message || e)}</p><div class="row"><button class="btn pri" data-retry>Try again</button><a class="btn" href="#today">Go to Today</a></div>`); $('[data-retry]', m)?.addEventListener('click', route); }
 }

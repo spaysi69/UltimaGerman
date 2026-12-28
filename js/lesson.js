@@ -39,7 +39,7 @@ export async function render(box, name, [num, part]) {
     $('[data-qs]', box).onclick = start;
   } else if (part === 'words') {
     await loadPics(); const w = (await vocab()).unit[n], s = await unitWords(n);
-    put(box, html`${head('Words', `${s.all} words. ${s.seen === s.all ? 'You’ve started all of them.' : `${s.all - s.seen} still to learn.`}`, back)}<div class="row">${s.seen < s.all ? html`<a class="btn pri" href="#words-unit-${n}">Learn the next ${Math.min(12, s.all - s.seen)}</a>` : ''}<a class="btn" href="#words-sort-${n}">Mark words I know</a></div>
+    put(box, html`${head('Words', s.seen === s.all ? `You’ve started all ${s.all} words.` : s.seen ? `${s.all - s.seen} of ${s.all} words still to learn.` : `${s.all} words to learn.`, back)}<div class="row">${s.seen < s.all ? html`<a class="btn pri" href="#words-unit-${n}">Learn the next ${Math.min(12, s.all - s.seen)}</a>` : ''}<a class="btn" href="#words-sort-${n}">Mark words I know</a></div>
     <ul class="list">${w.map(x => html`<li class="wrow">${spk(wordPack(x), x.id, shown(x))}<span class="grow"><b lang="de" class="g-${genderOf(x)}">${shown(x)}</b><span>${x.en}</span></span>${picOf(x.id)}<span class="small mute hide-s" lang="de">${pluralOf(x) || (x.f ? `${x.f[3]} ${x.f[2]}` : '')}</span>${known('r:' + x.id) ? html`<span class="done-i">${icon('check')}<span class="sr">known</span></span>` : has('r:' + x.id) ? html`<span class="tag">learning</span>` : ''}</li>`)}</ul>${foot}`);
     if (s.seen === s.all) setPart(n, 'words');
   } else if (part === 'grammar') {

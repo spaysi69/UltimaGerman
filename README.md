@@ -10,20 +10,26 @@ python3 -m http.server 8000
 
 Then open <http://localhost:8000>. Any static web host works too. On `https://` or `localhost` the course can be installed as an app, and everything you have opened once also works offline.
 
-Your progress stays in your browser. Use **Set-up → Export** to back it up or move it to another device. When the course runs as a claude.ai artifact, progress syncs to your account.
+Your progress stays in your browser. Use **Settings → Download backup** to back it up or move it to another device. When the course runs as a claude.ai artifact, progress syncs to your account.
+
+## How a day works
+
+The first visit asks four questions: which exam, how much German you know, how much time you have, and your exam date. After that the start page shows today's ride: three to seven short stops such as reviews, new words, a dialogue, grammar and speaking. Press **Start**. When a stop is done, the course takes you straight to the next one.
+
+The look comes from the Vienna underground. Each level is a line, each lesson is a station with its own photo, and blue always means "do something".
 
 ## What is in it
 
 | Part | Content |
 |---|---|
 | Course map | 42 stations: 1–30 follow DaF kompakt neu, 31–42 are the B2 track |
-| Words | 4,260 entries with gender, plural, principal parts, IPA, example and audio; FSRS spaced repetition |
+| Words | 4,577 entries with gender, plural, principal parts, IPA, example and audio, 703 of them with a picture; FSRS spaced repetition |
 | Grammar | 66 topics, 485 exercises |
-| Drills | 19 generators: articles, endings, cases, verb forms, fixed prepositions, B2 cut-off text, B2 gap letter, dictation and more |
+| Quick practice | 19 generators: articles, endings, cases, verb forms, fixed prepositions, B2 cut-off text, B2 gap letter, dictation and more |
 | Exams | 8 mock papers in the ÖSD format (A1, A2, three B1, three B2) with timer, audio, and the official pass rules |
 | Reading | 135 texts with a tap-a-word dictionary |
 | Writing | Exam tasks, offline checker, model answers, criteria, examiner feedback from Claude |
-| Speaking | Shadowing, minimal pairs, timed speaking, role plays |
+| Speaking | Echo (shadowing) with recording, minimal pairs, timed speaking, role plays |
 | Reference | Verbs, adjectives and nouns with prepositions, connectors, phrases, Austrian German, idioms, verb tables |
 
 ## Limits
@@ -43,6 +49,7 @@ All content is in `content/` as plain text. The scripts in `tools/` turn it into
 | `build_vocab.py`, `verbforms.py` | word lists, verb tables, sentence bank |
 | `build_reading.py` | reading library |
 | `build_numbers.py`, `audio_jobs.py`, `encode_audio.py` | number items, list of clips to record, packed MP3 files |
+| `build_pics.py` | pictures for words and menus, from `content/vocab/pics.txt` |
 | `check_vocab.py` | checks the word lists |
 
 If you change files in `audio/`, `img/`, `fonts/` or `vendor/`, raise the version in `sw.js`.
