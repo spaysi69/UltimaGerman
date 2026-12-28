@@ -1,0 +1,163 @@
+id: a1-1
+level: A1
+title: Checkpoint A1
+lesen:
+- type: match
+  pts: 10
+  intro: Lesen Sie die Situationen und die Anzeigen. Welche Anzeige passt? Eine Anzeige bleibt übrig.
+  ads: |
+    a) Zimmer frei! :: Helles Zimmer in Studenten-WG, 18 m², 390 € mit Heizung. Ab 1. Oktober. Tel. 0664 / 12 34 56
+    b) Bäckerei Huber :: Frische Semmeln auch am Sonntag! Geöffnet So 7–11 Uhr.
+    c) Deutsch A1 :: Abendkurs, Mo und Mi 18–20 Uhr. Start: 9. Jänner. Info: kurs@lernen.example
+    d) Flohmarkt :: Möbel, Bücher, Kleider. Jeden Samstag 6–14 Uhr am Naschmarkt.
+    e) Dr. Eva Klein, Zahnärztin :: Ordination Di–Fr 8–13 Uhr, Termine nach Vereinbarung.
+    f) Babysitterin gesucht :: Für unsere Kinder (3 und 5), Freitagabend, 12 € pro Stunde.
+  items: |
+    Sie arbeiten am Tag und möchten am Abend Deutsch lernen. || c
+    Es ist Sonntag, neun Uhr. Sie haben kein Brot zu Hause. || b
+    Sie studieren und suchen eine Wohnmöglichkeit. || a
+    Sie haben Zahnschmerzen. || e
+    Sie brauchen einen billigen Tisch für Ihre Wohnung. || d
+- type: rf
+  pts: 10
+  rflabels: [Ja, Nein]
+  title: Schwimmbad Alpenwelle
+  text: |
+    **Öffnungszeiten:** Montag geschlossen. Dienstag bis Freitag 10–21 Uhr, Samstag und Sonntag 9–19 Uhr.
+    **Preise:** Erwachsene 9 €, Kinder (6–15 Jahre) 5 €, Kinder unter 6 Jahren gratis. Ab 18 Uhr zahlen alle nur 5 €.
+    **Schwimmkurs für Kinder:** jeden Mittwoch um 15 Uhr. Bitte vorher anmelden!
+    **Restaurant:** täglich bis 18 Uhr geöffnet. Bitte kein Essen mitbringen.
+  items: |
+    Am Montag kann man nicht schwimmen gehen. || R
+    Am Samstag hat das Bad bis 21 Uhr offen. || F
+    Ein Kind mit vier Jahren bezahlt nichts. || R
+    Am Abend ist es billiger. || R
+    Man darf eigenes Essen mitnehmen. || F
+- type: mc
+  pts: 10
+  intro: Lesen Sie die kurzen Texte. Wo lesen Sie das?
+  parts:
+  - text: |
+      1) „Bitte klingeln Sie zweimal. Der Lift ist kaputt. Wir wohnen im 3. Stock."
+      2) „Bitte nicht füttern! Die Tiere werden krank."
+      3) „Heute: Gulaschsuppe 4,90 €, Schnitzel mit Salat 12,50 €"
+      4) „Gleis 7: Zug nach Villach, 10 Minuten Verspätung"
+      5) „Nehmen Sie dreimal täglich eine Tablette nach dem Essen."
+    items: |
+      Text 1 || An einem Wohnhaus || Im Hotelprospekt || In einem Geschäft
+      Text 2 || Im Zoo || Im Restaurant || In der Schule
+      Text 3 || In einem Gasthaus || Auf einem Rezept || Im Supermarkt
+      Text 4 || Am Bahnhof || Am Flughafen || An der Bushaltestelle
+      Text 5 || Auf einem Medikament || Auf einer Speisekarte || In einem Kochbuch
+hoeren:
+- type: mc
+  plays: 1
+  pts: 10
+  intro: Sie hören fünf kurze Texte. Sie hören jeden Text einmal. Wo sind die Personen?
+  audio: |
+    Text eins@n: Text eins.
+    Frau@f1: Guten Tag, was darf es sein?
+    Mann@m1: Zehn Semmeln und ein Schwarzbrot, bitte.
+    Text zwei@n: Text zwei.
+    Durchsage@m2: Achtung auf Gleis drei. Der Regionalzug nach Wiener Neustadt fährt ein.
+    Text drei@n: Text drei.
+    Frau@f2: Machen Sie bitte den Mund auf und sagen Sie „Aaah". Haben Sie auch Fieber?
+    Text vier@n: Text vier.
+    Mann@m1: Entschuldigung, haben Sie diese Hose auch in Größe achtunddreißig?
+    Frau@f3: Ja, einen Moment. Die Kabine ist dort hinten.
+    Text fünf@n: Text fünf.
+    Frau@f1: So, schlagen Sie bitte das Buch auf Seite zwölf auf. Wer möchte lesen?
+  items: |
+    Text 1 || In der Bäckerei || Im Restaurant || Zu Hause
+    Text 2 || Am Bahnhof || Im Auto || Am Flughafen
+    Text 3 || Bei der Ärztin || Beim Friseur || Im Supermarkt
+    Text 4 || Im Kleidergeschäft || Im Schuhgeschäft || Im Sportverein
+    Text 5 || Im Deutschkurs || In der Bibliothek || Im Theater
+- type: notes
+  plays: 2
+  pts: 10
+  intro: Sie hören eine Nachricht am Telefon. Sie hören den Text zweimal. Ergänzen Sie die Notizen.
+  audio: |
+    Frau Maier@f1: Guten Tag, Frau Santos, hier spricht Maier von der Sprachschule Linz. Ihr Deutschkurs beginnt am Dienstag, um achtzehn Uhr dreißig. Der Kurs ist im Raum zwölf, im zweiten Stock. Bitte bringen Sie das Buch und einen Bleistift mit. Das Buch kostet neunundzwanzig Euro. Haben Sie Fragen? Dann rufen Sie mich an: null sieben drei zwei, vierundfünfzig, achtzehn, neunzig.
+  items: |
+    Kursbeginn: Tag || Dienstag / am Dienstag
+    Uhrzeit || 18.30 / 18:30 / 18.30 Uhr / 18:30 Uhr / halb sieben / 18 Uhr 30
+    Raum || 12 / zwölf / Raum 12
+    Preis für das Buch (€) || 29 / 29 € / neunundzwanzig / 29 Euro
+    Telefon: 0732 / 54 18 ... || 90 / neunzig
+- type: mc
+  plays: 2
+  pts: 10
+  intro: Fünf Personen erzählen. Sie hören jeden Text zweimal. Wählen Sie die richtige Antwort.
+  audio: |
+    Pawel@m1: Hallo, ich bin Pawel. Ich komme aus Polen und arbeite als Koch in Innsbruck. Am Wochenende gehe ich gern Ski fahren.
+    Mira@f2: Ich heiße Mira. Ich habe zwei Kinder, sie gehen schon in die Schule. Ich lerne jeden Vormittag Deutsch, am Nachmittag bin ich bei den Kindern.
+    Herr Ali@m3: Guten Tag, mein Name ist Ali. Ich fahre seit zwanzig Jahren Taxi in Wien. Mein Deutsch ist gut, aber ich möchte besser schreiben.
+    Sophie@f3: Ich bin Sophie und studiere Musik. Ich spiele Geige und wohne in einer WG mit drei anderen Studentinnen.
+    Leo@m2: Ich heiße Leo und bin siebzig. Ich arbeite nicht mehr. Im Sommer bin ich immer in meinem Garten, im Winter fahre ich zu meiner Tochter nach Spanien.
+  items: |
+    Pawel || arbeitet in einer Küche. || kommt aus Innsbruck. || spielt am Wochenende Fußball.
+    Mira || hat am Vormittag Unterricht. || arbeitet in einer Schule. || hat zwei Geschwister.
+    Herr Ali || ist Taxifahrer. || ist zwanzig Jahre alt. || spricht kein Deutsch.
+    Sophie || wohnt mit anderen zusammen. || ist Lehrerin. || spielt Klavier.
+    Leo || ist im Winter nicht in Österreich. || hat keine Kinder. || arbeitet im Garten eines Hotels.
+schreiben:
+- title: Aufgabe 1 – Formular
+  time: 5
+  pts: 5
+  form: |
+    Ihre Freundin Elena Popova möchte sich in der Bibliothek anmelden. Sie kommt aus Bulgarien, ist am 4. Mai 1998 geboren und Krankenschwester von Beruf. Sie wohnt in 8010 Graz, Annenstraße 15. Füllen Sie das Formular aus.
+  items: |
+    Familienname || Popova
+    Geburtsdatum || 04.05.1998 / 4.5.1998 / 4. Mai 1998 / 4.5.98 / 04.05.98
+    Heimatland || Bulgarien
+    Beruf || Krankenschwester
+    Postleitzahl, Ort || 8010 Graz / 8010, Graz / 8010
+- title: Aufgabe 2 – E-Mail
+  time: 15
+  pts: 10
+  words: 30
+  kind: persönliche E-Mail
+  prompt: |
+    Sie haben diese E-Mail bekommen:
+    „Hallo! Am Samstag habe ich Geburtstag und mache eine Party. Hast du Zeit? Was isst du gern? Und wie kommst du zu mir? Liebe Grüße, Anna"
+    Antworten Sie auf die drei Fragen (circa 30 Wörter).
+  points: |
+    Hast du Zeit?
+    Was isst du gern?
+    Wie kommst du zu mir?
+  model: |
+    Liebe Anna,
+
+    danke für die Einladung! Ja, am Samstag habe ich Zeit und komme gern. Ich esse gern Pizza und Salat, aber kein Fleisch. Ich fahre mit dem Bus zu dir.
+
+    Bis Samstag!
+    Liebe Grüße
+    David
+sprechen:
+- title: Aufgabe 1 – Sich vorstellen
+  pts: 12
+  time: 4
+  prompt: |
+    Stellen Sie sich vor. Wählen Sie vier Themen und sprechen Sie frei.
+  points: |
+    Name und Herkunft
+    Familie
+    Wohnen
+    Beruf oder Ausbildung
+    Sprachen
+    Hobbys
+  model: |
+    Guten Tag! Ich heiße David Costa und komme aus Portugal. Ich bin 27 Jahre alt. Ich habe eine Schwester, sie heißt Inês und wohnt in Lissabon. Seit einem Jahr wohne ich in Graz. Meine Wohnung ist klein, aber sehr schön. Ich arbeite als Kellner in einem Café. Ich spreche Portugiesisch, Englisch und ein bisschen Deutsch. In meiner Freizeit spiele ich gern Fußball und koche für meine Freunde.
+- title: Aufgabe 2 – Ein Bild beschreiben
+  pts: 13
+  time: 4
+  images: [fruit, cafe, station]
+  prompt: |
+    Wählen Sie ein Bild. Was sehen Sie? Erzählen Sie.
+  points: |
+    Was ist das? Wo ist das?
+    Was sehen Sie? Welche Farben?
+    Gehen / fahren Sie auch gern dorthin?
+  model: |
+    Ich nehme das erste Bild. Das ist ein Markt. Ich sehe viel Obst und Gemüse: Tomaten, Orangen, Zwiebeln und Salat. Das Gemüse ist rot, gelb und grün. Es ist sehr frisch. Ich gehe auch gern auf den Markt. Am Samstag kaufe ich dort Obst. Das kostet nicht viel.

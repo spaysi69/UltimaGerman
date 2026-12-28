@@ -1,0 +1,146 @@
+{
+ "meeting": {
+  "author": "college.library",
+  "title": "College WisCEL: evening small group",
+  "src": "https://www.flickr.com/photos/collegelibrary/8595433397",
+  "lic": "CC BY 2.0",
+  "w": 960,
+  "h": 638
+ },
+ "bookshelves": {
+  "author": "Abi Porter",
+  "title": "tuesday",
+  "src": "https://www.flickr.com/photos/vanillaandlaceblog/5761127340",
+  "lic": "CC BY 2.0",
+  "w": 960,
+  "h": 640
+ },
+ "lecture": {
+  "author": "FH JOANNEUM Journalismus und PR",
+  "title": "Karl H. Müller (WISDOM): Visuelle Datenanalyse als sozialwissenschaftliche Methode",
+  "src": "https://www.flickr.com/photos/jourpr/11236076824",
+  "lic": "CC BY 2.0",
+  "w": 960,
+  "h": 589
+ },
+ "marketstall": {
+  "author": "Giorgio Minguzzi",
+  "title": "Bozen FeB. 2007",
+  "src": "https://www.flickr.com/photos/iz4aks/408904853",
+  "lic": "CC BY 2.0",
+  "w": 960,
+  "h": 720
+ },
+ "buffet": {
+  "author": "André Natta",
+  "title": "Breakfast at CityCamp",
+  "src": "https://www.flickr.com/photos/acnatta/4676271040/",
+  "lic": "CC BY 2.0",
+  "w": 960,
+  "h": 718
+ },
+ "field": {
+  "author": "Laura",
+  "title": "Vinales working the fields by hand",
+  "src": "https://www.flickr.com/photos/luckylaura/82158539/",
+  "lic": "CC BY 2.0",
+  "w": 960,
+  "h": 720
+ },
+ "cyclist": {
+  "author": "Connie",
+  "title": "IMG_4228.JPG",
+  "src": "https://www.flickr.com/photos/conbon/2258982401",
+  "lic": "CC BY 2.0",
+  "w": 960,
+  "h": 720
+ },
+ "platform": {
+  "author": "Alex Liivet",
+  "title": "Glasgow Subway",
+  "src": "https://www.flickr.com/photos/alexmartin81/3769493157",
+  "lic": "CC BY 2.0",
+  "w": 720,
+  "h": 960
+ },
+ "runners": {
+  "author": "David",
+  "title": "IMG_1411",
+  "src": "https://www.flickr.com/photos/bootbearwdc/5562315478",
+  "lic": "CC BY 2.0",
+  "w": 960,
+  "h": 817
+ },
+ "libraryreader": {
+  "author": "Norton Library",
+  "title": "Shelving",
+  "src": "https://www.flickr.com/photos/nortonlibrary/7074344669",
+  "lic": "CC BY 2.0",
+  "w": 720,
+  "h": 960
+ },
+ "violin": {
+  "author": "Brian Ruppert",
+  "title": "Middleton Community Orchestra",
+  "src": "https://www.flickr.com/photos/7308654@N02/12827872513",
+  "lic": "CC BY 2.0",
+  "w": 960,
+  "h": 948
+ },
+ "bookshop": {
+  "author": "Guillermo Tomoyose",
+  "title": "Librerías de Buenos Aires",
+  "src": "https://www.flickr.com/photos/tomyto/2933025116",
+  "lic": "CC BY 2.0",
+  "w": 960,
+  "h": 720
+ },
+ "fruit": {
+  "author": "PrsnSogol",
+  "title": "Tehran - Bazaarche Ghaaem - Grocery Shop",
+  "src": "https://www.flickr.com/photos/36342538@N08/3348874862",
+  "lic": "CC BY 2.0",
+  "w": 960,
+  "h": 720
+ },
+ "cafe": {
+  "author": "macinate",
+  "title": "The guys at Liar Liar",
+  "src": "https://www.flickr.com/photos/macinate/2061049887",
+  "lic": "CC BY 2.0",
+  "w": 960,
+  "h": 679
+ },
+ "station": {
+  "author": "Andy Roberts",
+  "title": "Eurostar Breaks Lille",
+  "src": "https://www.flickr.com/photos/aroberts/4948193287",
+  "lic": "CC BY 2.0",
+  "w": 960,
+  "h": 720
+ },
+ "hiking": {
+  "author": "Derek Keats",
+  "title": "Guide with bamboo",
+  "src": "https://www.flickr.com/photos/dkeats/290814204",
+  "lic": "CC BY 2.0",
+  "w": 960,
+  "h": 720
+ },
+ "weaver": {
+  "author": "Phillip Capper",
+  "title": "Traditional Lithuanian weaving, Rumsiskes, 2008",
+  "src": "https://www.flickr.com/photos/flissphil/4840757821",
+  "lic": "CC BY 2.0",
+  "w": 960,
+  "h": 720
+ },
+ "gym": {
+  "author": "Yusuke Kawasaki",
+  "title": "Fitness jim in the Lemon Tree Hotel, Aurangabad",
+  "src": "https://www.flickr.com/photos/u-suke/3143652644",
+  "lic": "CC BY 2.0",
+  "w": 960,
+  "h": 720
+ }
+}

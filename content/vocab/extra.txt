@@ -58,7 +58,7 @@ der Honig|-|honey
 die Marmelade|Marmeladen|jam
 das Müsli|Müslis|muesli
 die Pizza|Pizzen|pizza
-die Pommes frites (n)|chips, French fries
+die Pommes frites|pl|chips, French fries
 der Pfeffer|-|pepper
 das Öl|Öle|oil
 der Essig|-|vinegar

@@ -1,0 +1,242 @@
+# konnektoren-b2|B2|31|Connectors for argumentation
+> The backbone of the B2 opinion text. Know word order as well as meaning.
+| Function | Verb last | Position 1 | Noun |
+| reason | da, zumal | nämlich*, daher | aufgrund, wegen + G |
+| concession | obwohl, obgleich, wenngleich | dennoch, allerdings, gleichwohl | trotz, ungeachtet + G |
+| contrast | während, wohingegen | dagegen, hingegen, jedoch | im Gegensatz zu + D |
+| consequence | sodass | folglich, infolgedessen, somit | infolge + G |
+| condition | falls, sofern, vorausgesetzt, dass | andernfalls, sonst | bei + D, im Falle + G |
+| purpose | damit, um … zu | dazu, dafür | zwecks + G, zu + D |
+| means | indem, dadurch, dass | dadurch, so | durch + A, mithilfe + G |
+*\*nämlich* never comes first: Ich komme nicht. Ich bin **nämlich** krank.
+= {Da/Weil} die Mieten steigen, ziehen viele Menschen aufs Land.
+= Die Idee ist gut. {Allerdings/Jedoch} ist sie sehr teuer.
+= {Während} die einen Homeoffice schätzen, fühlen sich die anderen einsam.
+= Er kam zu spät. Der Zug hatte {nämlich} Verspätung.
+= {Aufgrund/Wegen} der hohen Kosten wurde das Projekt gestoppt.
+= Sie dürfen teilnehmen, {sofern/falls/wenn} Sie über 18 sind.
+? Viele Jugendliche lesen kaum noch. ___ verbringen sie Stunden am Handy. | Hingegen | Obwohl | Sofern
+? ___ der Kritik wurde das Gesetz beschlossen. | Trotz | Obwohl | Dennoch
+# nominalisierung|B2|33|Nominal style and verbal style
+> Turn clauses into noun phrases and back. Core skill for reading B2 texts.
+| Clause | Noun phrase |
+| **weil** die Preise steigen | **wegen** des Anstiegs der Preise |
+| **obwohl** es stark regnete | **trotz** starken Regens |
+| **wenn** man zu viel arbeitet | **bei** zu viel Arbeit |
+| **bevor** er abreiste | **vor** seiner Abreise |
+| **nachdem** sie angekommen war | **nach** ihrer Ankunft |
+| **während** sie studierte | **während** ihres Studiums |
+| **um** das Problem **zu** lösen | **zur** Lösung des Problems |
+| **indem** man Energie spart | **durch** das Sparen von Energie |
+The subject or object of the clause becomes a genitive: *die Preise steigen → der Anstieg **der Preise***.
+In the exam: nominal style in the formal letter, verbal style when you speak.
+> bevor er abreiste (vor) => vor seiner Abreise
+> nachdem sie angekommen war (nach) => nach ihrer Ankunft
+> um die Situation zu verbessern (zu) => zur Verbesserung der Situation
+> weil das Wetter schlecht war (wegen) => wegen des schlechten Wetters
+> während wir aßen (während) => während des Essens
+> trotz seiner Krankheit (obwohl) => obwohl er krank war || obwohl er krank ist
+= die Entwicklung → sich {entwickeln}
+= beschließen → der {Beschluss}
+# partizipialattribut|B2|33|Extended participle phrases
+> die in Wien lebende Autorin = the author who lives in Vienna
+Article + [everything else + participle] + noun. Read the noun first, then unpack:
+die [im letzten Jahr **veröffentlichte**] Studie → die Studie, **die** im letzten Jahr veröffentlicht **wurde**
+die [ständig **steigenden**] Preise → die Preise, die ständig **steigen**
+*zu* + Partizip I = must/can be done: die **zu lösenden** Aufgaben
+> die Studie, die gestern veröffentlicht wurde (Partizip) => die gestern veröffentlichte Studie
+> die Preise, die ständig steigen (Partizip) => die ständig steigenden Preise
+> das vor 100 Jahren gebaute Haus (Relativsatz) => das Haus, das vor 100 Jahren gebaut wurde
+> der in Graz lebende Künstler (Relativsatz) => der Künstler, der in Graz lebt
+= die von der Regierung {beschlossenen} Maßnahmen (beschließen)
+? die zu bezahlende Rechnung = | die Rechnung, die bezahlt werden muss | die Rechnung, die bezahlt wurde | die Rechnung, die bezahlt
+# konj1|B2|34|Reported speech: Konjunktiv I
+> The language of news: he says it, I don't vouch for it.
+| | sein | haben | werden | können | gehen |
+| er/sie/es | **sei** | **habe** | **werde** | **könne** | **gehe** |
+| sie (pl.) | **seien** | hätten* | würden* | könnten* | gingen/würden gehen* |
+*\*If Konjunktiv I looks like the indicative, use Konjunktiv II.*
+- Present: Er sagt, er **sei** krank.
+- Past: Er sagt, er **habe** nichts **gewusst** / er **sei** nach Wien **gefahren**.
+- Question: Sie fragt, ob er Zeit **habe**. · Command: …, er **solle** warten.
+In speech, *dass* + indicative is fine. For B2 you must **recognise** Konjunktiv I in newspaper texts.
+= Der Minister sagte, die Lage {sei} ernst. (sein)
+= Sie behauptet, sie {habe} nichts gewusst. (haben)
+= Er erklärte, er {werde} zurücktreten. (werden)
+= Die Experten meinen, die Kosten {seien} zu hoch. (sein)
+> „Ich bin krank." Er sagt, … => Er sagt, er sei krank.
+> „Ich habe angerufen." Sie sagt, … => Sie sagt, sie habe angerufen.
+? Der Sprecher sagte, man ___ das prüfen. | werde | wird werden | werdet
+# modal-subjektiv|B2|34|Modal verbs for assumptions and rumours
+> Er muss krank sein. Er soll reich sein. Er will nichts gesehen haben.
+| muss | almost certain (~95%) | Er **muss** zu Hause sein, das Licht brennt. |
+| kann nicht | impossible | Das **kann nicht** stimmen. |
+| dürfte | probable (~75%) | Das **dürfte** stimmen. |
+| könnte / kann | possible (~50%) | Er **könnte** krank sein. |
+| soll | people say | Sie **soll** sehr reich sein. |
+| will | he claims (doubtful) | Er **will** nichts gewusst haben. |
+About the past: modal + participle + *haben/sein*: Er **muss** den Zug **verpasst haben**.
+*dürfte* and *könnte* are ideal for the picture task in the B2 oral exam: *Die Frau dürfte …*
+= Er {muss} zu Hause sein. Sein Auto steht vor der Tür. (sehr sicher)
+= Das Bild {dürfte} in Wien aufgenommen worden sein. (wahrscheinlich)
+= Sie {soll} früher Tänzerin gewesen sein. (Man sagt das.)
+= Er {will} den Unfall nicht gesehen haben. (Er behauptet das.)
+? Der Schlüssel ist weg. Ich muss ihn ___. | verloren haben | verlieren haben | verloren sein
+> Vielleicht ist sie krank. (könnte) => Sie könnte krank sein.
+# nvv|B2|35|Noun-verb phrases
+> eine Entscheidung treffen instead of entscheiden: formal, and tested in the gap text.
+| eine Entscheidung **treffen** | decide |
+| Kritik **üben** an + D | criticise |
+| eine Rolle **spielen** | matter |
+| zur Verfügung **stehen / stellen** | be / make available |
+| in Frage **kommen / stellen** | be an option / question |
+| Rücksicht **nehmen** auf + A | be considerate |
+| einen Beitrag **leisten** zu + D | contribute |
+| Maßnahmen **ergreifen** | take measures |
+| Bezug **nehmen** auf + A | refer to |
+| in Anspruch **nehmen** | make use of |
+| Einfluss **haben / ausüben** auf + A | influence |
+| zum Ausdruck **bringen** | express |
+| Stellung **nehmen** zu + D | take a position |
+| eine Frage **stellen** | ask |
+| in Kauf **nehmen** | accept (a disadvantage) |
+| Wert **legen** auf + A | attach importance to |
+= Wir müssen eine Entscheidung {treffen}.
+= Sport spielt in meinem Leben eine große {Rolle}.
+= Jeder kann einen Beitrag zum Umweltschutz {leisten}.
+= Nehmen Sie bitte zu diesem Thema {Stellung}.
+= Ich nehme {Bezug} auf Ihre Anzeige vom 3. Mai.
+= Ich lege großen {Wert} auf Pünktlichkeit.
+= Das Zimmer steht Ihnen ab sofort zur {Verfügung}.
+? Die Regierung muss dringend Maßnahmen ___. | ergreifen | treffen auf | spielen
+# passiv-b2|B2|35|Passive in every tense and in subordinate clauses
+> Three verbs at the end: …, dass das Haus renoviert werden muss.
+| Futur | wird renoviert **werden** |
+| Plusquamperfekt | war renoviert **worden** |
+| Konjunktiv II present | **würde** renoviert (werden) |
+| Konjunktiv II past | **wäre** renoviert **worden** |
+| modal + Perfekt | hat renoviert werden **müssen** |
+| subordinate + modal | …, weil es renoviert werden **muss** |
+Passive without a subject: **Es** wird hier nicht geraucht. → Hier wird nicht geraucht.
+> Man hätte das Problem lösen können. (Passiv) => Das Problem hätte gelöst werden können.
+> Man wird die Straße sperren. (Passiv) => Die Straße wird gesperrt werden.
+> Ich weiß, dass man das ändern muss. (Passiv) => Ich weiß, dass das geändert werden muss.
+= Nachdem das Gesetz beschlossen {worden} war, gab es Proteste.
+= Wenn man früher reagiert hätte, wäre der Schaden verhindert {worden}.
+? Hier ___ nicht geraucht werden. | darf | muss sein | hat
+# adj-praep|B2|36|Adjectives and nouns with prepositions
+> abhängig von, zufrieden mit, stolz auf
+| abhängig **von** + D | interessiert **an** + D |
+| zufrieden **mit** + D | stolz **auf** + A |
+| zuständig **für** + A | verantwortlich **für** + A |
+| überzeugt **von** + D | reich / arm **an** + D |
+| fähig **zu** + D | begeistert **von** + D |
+| angewiesen **auf** + A | neugierig **auf** + A |
+| verheiratet **mit** + D | einverstanden **mit** + D |
+Nouns: *das Interesse **an**, der Bedarf **an**, der Einfluss **auf**, die Nachfrage **nach**, der Grund **für**, die Folge **von**, der Mangel **an**, das Recht **auf**, die Suche **nach***.
+= Ich bin mit dem Ergebnis {zufrieden}. (zufrieden/stolz)
+= Sie ist stolz {auf} ihren Sohn.
+= Viele sind {auf} das Auto angewiesen.
+= Die Nachfrage {nach} Wohnungen steigt.
+= Es besteht ein Mangel {an} Fachkräften.
+= Das hat großen Einfluss {auf} die Gesundheit.
+? Wer ist ___ diesen Fehler verantwortlich? | für | an | von
+# genitiv-praep|B2|37|Prepositions of formal German
+> angesichts, hinsichtlich, mithilfe, infolge
+With genitive: *aufgrund, angesichts, infolge, hinsichtlich, bezüglich, mithilfe, anhand, innerhalb, außerhalb, zugunsten, anlässlich, laut (also dative), mangels, ungeachtet*
+With dative: *gemäß, entsprechend, zufolge (after the noun), gegenüber, entgegen, zuliebe (after the noun)*
+*Einer Studie **zufolge** …* = ***Laut** einer Studie …* (according to a study)
+= {Angesichts} der hohen Preise sparen viele Menschen. (in view of)
+= {Mithilfe} eines Wörterbuchs verstand sie den Text. (with the help of)
+= Einer Umfrage {zufolge} sind 60 Prozent dagegen. (according to)
+= {Anlässlich} des Jubiläums gibt es ein Fest. (on the occasion of)
+= {Innerhalb} eines Monats muss man sich anmelden. (within)
+? ___ Ihrer Anfrage teile ich Ihnen Folgendes mit: | Bezüglich | Zufolge | Zuliebe
+# konj2-vergangenheit|B2|38|Regrets and missed chances
+> Ich hätte früher anfangen sollen.
+- Wenn ich früher **angefangen hätte**, **hätte** ich die Prüfung **bestanden**.
+- With modal: *hätte* + infinitive + modal infinitive: Du **hättest** mir das **sagen müssen**.
+- In a subordinate clause *hätte* stands before the two infinitives: …, dass du mir das **hättest sagen müssen**.
+- Unreal comparison: Er tut so, **als ob** er alles **wüsste** / **als wüsste** er alles.
+- Wish: **Wenn** ich **doch nur** mehr Zeit **gehabt hätte**! / **Hätte** ich **doch nur** …!
+- *beinahe/fast*: Ich **hätte** fast den Zug **verpasst**.
+= Ich hätte dir helfen {können}. (können)
+= Er tut so, als ob er krank {wäre}. (sein)
+= Du hättest mich anrufen {sollen}. (sollen)
+= {Hätte} ich doch nur auf dich gehört! (haben)
+> Ich habe nicht gelernt. Das war falsch. (hätte … sollen) => Ich hätte lernen sollen.
+> Er redet wie ein Chef, aber er ist keiner. (als ob) => Er redet, als ob er ein Chef wäre. || Er redet, als ob er der Chef wäre.
+# satzstellung-b2|B2|39|Word order in the middle field
+> Te-Ka-Mo-Lo: when, why, how, where. Known before new.
+Ich fahre [**temporal** morgen] [**kausal** wegen der Prüfung] [**modal** mit dem Zug] [**lokal** nach Wien].
+- Pronouns come straight after the verb: Gestern hat **ihn mir** Peter gezeigt.
+- New or important information moves to the right.
+- *nicht* stands before the part it negates: Ich komme **nicht** morgen, sondern übermorgen.
+- For emphasis put something in position 1: **Diesen Vorschlag** halte ich für gut.
+~ Ich fahre morgen mit dem Zug nach Wien.
+~ Er hat gestern wegen der Kälte zu Hause gearbeitet.
+~ Diesen Vorschlag finde ich nicht überzeugend.
+~ Wir treffen uns am Freitag um acht vor dem Kino.
+? Welcher Satz ist richtig? | Sie hat es mir gestern erklärt. | Sie hat mir es gestern erklärt. | Sie hat gestern es mir erklärt.
+# relativ3|B2|39|Relative clauses 3: dessen, deren, wer, was, wofür
+> The boss, whose decision …
+- **dessen** (m/n), **deren** (f/pl): ein Autor, **dessen** Bücher ich liebe; eine Stadt, **deren** Zentrum …
+- The adjective after dessen/deren acts as if there were no article: mit **dessen** neu**em** Buch
+- **wer** … (der): **Wer** viel liest, (der) schreibt besser.
+- **was / wo(r)-** for whole clauses: Er hat gekündigt, **womit** niemand gerechnet hatte.
+= Der Autor, {dessen} Roman verfilmt wurde, lebt in Wien.
+= Die Firma, {deren} Chef zurücktrat, hat Probleme.
+= {Wer} zu spät kommt, muss warten.
+= Er hat geholfen, {worüber} ich mich sehr gefreut habe. (sich freuen über)
+= Die Kinder, {deren} Eltern arbeiten, bleiben bis 17 Uhr.
+> Das ist der Mann. Seine Frau arbeitet hier. => Das ist der Mann, dessen Frau hier arbeitet.
+# partikeln|B2|40|Modal particles: doch, ja, mal, eben, halt
+> The little words that make you sound natural.
+| doch | reminder, encouragement, contradiction | Komm **doch** mit! Das ist **doch** klar! |
+| ja | we both know / surprise | Du weißt **ja**, wie er ist. Das ist **ja** toll! |
+| mal | casual, softens | Schau **mal**! |
+| eben / halt | that's how it is (*halt* in the south) | Das ist **halt** so. |
+| denn | friendly interest in questions | Was machst du **denn** da? |
+| eigentlich | changes the topic | Wie heißt du **eigentlich**? |
+| wohl | probably | Er ist **wohl** krank. |
+| schon | reassurance | Das wird **schon**! |
+| bloß / nur | strong wish or warning | Was soll ich **bloß** tun? |
+Use two or three in the oral exam. Don't use them in a formal letter.
+= Was machst du {denn} hier? (friendly question)
+= Das ist {ja} eine Überraschung! (surprise)
+= Schau {mal}, dort ist der Dom! (casual)
+? „Es regnet." – „Da kann man nichts machen. Das ist ___ so." | halt | denn | doch mal
+? Du hast ___ gesagt, dass du kommst! | doch | denn | wohl nicht
+# funktionsverben-stil|B2|41|Register: formal or informal?
+> Same content, different level. The B2 examiners grade this under appropriateness.
+| Informal (friend) | Formal (office, letter) |
+| Hallo Eva, / Lieber Max, | Sehr geehrte Frau Berger, / Sehr geehrte Damen und Herren, |
+| Ich hab ein Problem mit … | Ich wende mich an Sie, da … |
+| Ich will mein Geld zurück. | Ich ersuche um Rückerstattung des Betrags. |
+| Sag mir Bescheid! | Ich ersuche Sie um baldige Rückmeldung. |
+| kriegen | erhalten, bekommen |
+| Kannst du …? | Wären Sie so freundlich, …? |
+| Liebe Grüße / LG | Mit freundlichen Grüßen |
+After the greeting comes a comma and you continue in **lower case** (unless it's a noun or *Sie/Ihr*).
+*ersuchen um* and *retournieren* are typically Austrian and sound perfectly formal there.
+? Formal: Ich möchte mich über den Service ___. | beschweren | aufregen | meckern
+? Which ending fits a complaint letter? | Mit freundlichen Grüßen | Bis bald | Alles Liebe
+= Sehr {geehrte} Damen und Herren, (ehren)
+= Ich wende mich {an} Sie, weil ich ein Problem habe.
+= Ich freue mich auf Ihre baldige {Antwort}. (antworten)
+> Ich will mein Geld zurück. (Ich ersuche Sie, …) => Ich ersuche Sie, mir das Geld zurückzuerstatten. || Ich ersuche Sie, mir den Betrag zurückzuerstatten. || Ich ersuche Sie, mir mein Geld zurückzuerstatten.
+# rechtschreibung|B2|42|Spelling and commas that cost points
+> das or dass, capital letters, and where the comma goes.
+- **das/dass**: if you can replace it with *dieses, jenes, welches*, it's **das**. Otherwise **dass**.
+- **Capitals**: nouns, *das Lesen*, *etwas Neues*, *am Montag*, *heute Abend*, *Sie/Ihnen/Ihr* (formal). *auf Deutsch* is capital too. Lower case: *montags, abends, deutsch sprechen*.
+- **ss/ß**: ß after a long vowel or diphthong (Straße, heiß), ss after a short one (müssen, dass).
+- **Comma** before every subordinate clause, before *aber/sondern/denn*, and before *um/ohne/statt … zu*. No comma before *und/oder* between main clauses.
+- **seit/seid**: *seit* = since, *seid* = you are.
+- Together or apart: *kennenlernen, stattfinden* together. *Rad fahren, zu Hause* apart (Austria also *zuhause*).
+= Ich weiß, {dass} du recht hast. (das/dass)
+= {Das} Buch, {das} ich lese, ist gut. (das/dass, twice)
+= {Seit} drei Jahren lebe ich hier. (seit/seid)
+= {Seid} ihr fertig? (seit/seid)
+= Ich habe heute {Abend} keine Zeit. (abend/Abend)
+? Welcher Satz ist richtig? | Ich hoffe, dass es dir gut geht. | Ich hoffe das es dir gut geht. | Ich hoffe dass, es dir gut geht.
+? Welche Schreibung gilt in Österreich und Deutschland? | die Straße | die Strasse | die Strase

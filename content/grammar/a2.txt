@@ -1,0 +1,228 @@
+# praeteritum-aux|A2|9|war, hatte and the modals in the past
+> With sein, haben and modal verbs, even spoken German prefers the Präteritum.
+| | sein | haben | müssen | können | wollen | dürfen |
+| ich/er | war | hatte | musste | konnte | wollte | durfte |
+| du | warst | hattest | musstest | konntest | wolltest | durftest |
+| wir/sie | waren | hatten | mussten | konnten | wollten | durften |
+| ihr | wart | hattet | musstet | konntet | wolltet | durftet |
+The umlaut disappears: können → k**o**nnte, müssen → m**u**sste. *möchte* becomes *wollte*.
+= Gestern {war} ich krank. (sein)
+= Wir {hatten} keine Zeit. (haben)
+= Als Kind {konnte} ich nicht schwimmen. (können)
+= Er {musste} gestern arbeiten. (müssen)
+= {Wart} ihr schon in Wien? (sein)
+= Ich {wollte} dich anrufen. (wollen)
+= Wir {durften} nicht fernsehen. (dürfen)
+? Ich ___ gestern einen Kaffee, aber es gab keinen. | wollte | möchte | will
+# weil-dass|A2|9|Subordinate clauses: weil, dass, wenn, ob
+> The conjunction sends the verb to the end.
+Main clause: Ich lerne Deutsch. Subordinate: …, weil ich Deutsch **lerne**.
+| weil | because | Ich bleibe da, weil ich krank **bin**. |
+| dass | that | Ich glaube, dass er morgen **kommt**. |
+| wenn | if / whenever | Wenn es **regnet**, bleibe ich zu Hause. |
+| ob | whether | Weißt du, ob er **kommt**? |
+- Modal verb last: …, weil ich arbeiten **muss**. Perfekt: …, weil er angerufen **hat**. Separable verbs join up: …, dass sie **aufsteht**.
+- If the subordinate clause comes first, the main clause starts with the verb: Wenn es regnet, **bleibe** ich hier.
+! *denn* also means because, but keeps normal word order: …, denn ich **bin** krank.
+! Always put a comma before the conjunction. Missing commas count as spelling mistakes in the exam.
+~ Ich komme nicht, weil ich krank bin.
+~ Wenn ich Zeit habe, besuche ich dich.
+~ Ich glaube, dass er recht hat.
+~ Weißt du, ob das Geschäft offen ist?
+> Ich bleibe zu Hause. Ich muss lernen. (weil) => Ich bleibe zu Hause, weil ich lernen muss.
+> Ich hoffe. Du kommst bald. (dass) => Ich hoffe, dass du bald kommst.
+> Es ist schön. Wir gehen spazieren. (wenn, first) => Wenn es schön ist, gehen wir spazieren.
+? Ich lerne Deutsch, ___ ich will in Wien arbeiten. | denn | weil | dass
+# wechselpraep|A2|10|Two-way prepositions: wohin or wo?
+> Movement to a place: accusative. Being there: dative.
+*in, an, auf, unter, über, vor, hinter, neben, zwischen*
+| wohin? + accusative | wo? + dative |
+| Ich **stelle** die Vase auf **den** Tisch. | Die Vase **steht** auf **dem** Tisch. |
+| Ich **lege** das Buch auf **das** Regal. | Das Buch **liegt** auf **dem** Regal. |
+| Ich **hänge** das Bild an **die** Wand. | Das Bild **hängt** an **der** Wand. |
+| Ich **setze** mich auf **den** Stuhl. | Ich **sitze** auf **dem** Stuhl. |
+*stellen, legen, setzen, hängen* are regular: gestellt, gelegt. *stehen, liegen, sitzen, hängen* are irregular: gestanden, gelegen.
+! What matters is crossing into a new place, not movement as such: Ich jogge **im** Park (inside it all the time).
+= Ich gehe {in den} Park. (in)
+= Wir sitzen {im} Garten. (in)
+= Stell die Flasche auf {den} Tisch!
+= Die Flasche steht auf {dem} Tisch.
+= Häng die Jacke an {die} Tür!
+= Er legt sich {ins} Bett. (in)
+= Der Teppich liegt vor {dem} Sofa.
+? Wo ist mein Handy? – Du hast es auf ___ Bett gelegt. | das | dem | den
+# dat-akk|A2|10|Two objects: dative and accusative
+> Person in the dative, thing in the accusative.
+*geben, schenken, zeigen, schicken, bringen, kaufen, erklären, empfehlen, leihen, sagen*
+- Two nouns: dative first: Ich gebe **dem Kind** den Ball.
+- One pronoun: pronoun first: Ich gebe **ihn** dem Kind.
+- Two pronouns: accusative first: Ich gebe **ihn ihm**.
+= Ich schenke {meiner} Mutter Blumen. (mein)
+= Zeigen Sie {mir} bitte den Weg! (ich)
+= Er bringt {seinem} Chef den Bericht. (sein)
+= Kannst du {uns} das Buch leihen? (wir)
+~ Ich schicke dir das Foto.
+~ Kannst du es mir erklären?
+? Ich habe das Geld. Ich gebe ___ morgen. | es dir | dir es | dich es
+# reflexiv|A2|11|Reflexive verbs
+> sich freuen: the pronoun matches the subject.
+| ich | du | er/sie/es | wir | ihr | sie/Sie |
+| mich | dich | sich | uns | euch | sich |
+Common: *sich freuen, sich treffen, sich fühlen, sich beeilen, sich interessieren, sich ärgern, sich erinnern, sich entschuldigen, sich anmelden, sich bewerben*.
+If there is another accusative object, the pronoun is dative: Ich wasche **mir** die Hände. Ich kaufe **mir** ein Buch.
+= Ich freue {mich} auf das Wochenende.
+= Wo treffen wir {uns}?
+= Interessierst du {dich} für Sport?
+= Er fühlt {sich} nicht wohl.
+= Beeilt {euch}!
+= Ich putze {mir} die Zähne.
+~ Ich habe mich sehr gefreut.
+? Ich wasche ___ die Hände. | mir | mich | sich
+# komparativ|A2|12|Comparing: -er, am -sten
+> schnell – schneller – am schnellsten
+| | comparative | superlative |
+| klein | kleiner | am kleinsten |
+| alt | **ä**lter | am **ä**ltesten |
+| gut | **besser** | am **besten** |
+| viel | **mehr** | am **meisten** |
+| gern | **lieber** | am **liebsten** |
+| hoch | **höher** | am **höchsten** |
+| nah | näher | am **nächsten** |
+- equal: **so** groß **wie** · unequal: größer **als**
+- Before a noun it needs an adjective ending: der billig**ste** Flug, ein größer**es** Zimmer.
+! Never *größer wie* in the exam (you'll hear it in the street). Never *mehr billig*.
+= Wien ist {größer} als Graz. (groß)
+= Mein Bruder ist {älter} als ich. (alt)
+= Dieses Handy ist am {billigsten}. (billig)
+= Ich trinke {lieber} Tee als Kaffee. (gern)
+= Das schmeckt {besser}! (gut)
+= Sie ist so groß {wie} ich.
+= Der Großglockner ist der {höchste} Berg Österreichs. (hoch)
+? Ich habe ___ Zeit als du. | mehr | vieler | meiste
+# konj2-hoeflich|A2|13|Polite requests and advice: könnte, würde, sollte
+> könnten Sie …? sounds far better than können Sie …?
+| | ich/er | du | wir/sie/Sie |
+| würde + infinitive | würde | würdest | würden |
+| können | könnte | könntest | könnten |
+| haben | hätte | hättest | hätten |
+| sein | wäre | wärst | wären |
+| sollen | sollte | solltest | sollten |
+- Polite request: **Könnten** Sie mir helfen? **Würden** Sie bitte …? Ich **hätte** gern …
+- Advice: Du **solltest** zum Arzt gehen. An deiner Stelle **würde** ich …
+= {Könnten} Sie das bitte wiederholen? (können)
+= Ich {hätte} gern einen Termin. (haben)
+= Du {solltest} mehr schlafen. (sollen)
+= {Würdest} du bitte das Fenster schließen? (würde, du)
+= Das {wäre} sehr nett. (sein)
+= An deiner Stelle {würde} ich den Arzt anrufen.
+? Ich ___ gern nach Japan reisen. | würde | hätte | wäre
+# adjektiv|A2|14|Adjective endings
+> If the article shows the case, the adjective relaxes (-e/-en). If not, the adjective shows it.
+**After der/die/das, dieser, jeder**
+| | m | f | n | pl |
+| Nom. | der alt**e** Mann | die alt**e** Frau | das alt**e** Haus | die alt**en** Leute |
+| Acc. | den alt**en** Mann | die alt**e** Frau | das alt**e** Haus | die alt**en** Leute |
+| Dat. | dem alt**en** Mann | der alt**en** Frau | dem alt**en** Haus | den alt**en** Leuten |
+**After ein, kein, mein**
+| Nom. | ein alt**er** Mann | eine alt**e** Frau | ein alt**es** Haus | keine alt**en** Leute |
+| Acc. | einen alt**en** Mann | eine alt**e** Frau | ein alt**es** Haus | keine alt**en** Leute |
+| Dat. | einem alt**en** Mann | einer alt**en** Frau | einem alt**en** Haus | keinen alt**en** Leuten |
+**Without article**: the ending of der/die/das: kalt**er** Kaffee, frisch**e** Milch, kalt**es** Wasser, mit kalt**em** Wasser.
+Shortcut: in the dative after any article it's always *-en*.
+! Adjectives after *sein* have no ending: Das Haus ist alt.
+= Das ist ein {schöner} Tag. (schön)
+= Ich habe einen {neuen} Computer. (neu)
+= Sie wohnt in einer {kleinen} Wohnung. (klein)
+= Der {rote} Pullover gefällt mir. (rot)
+= Er hat {blaue} Augen. (blau)
+= Wir suchen ein {ruhiges} Zimmer. (ruhig)
+= Mit {freundlichen} Grüßen (freundlich)
+= Ich trinke gern {kalten} Kaffee. (kalt)
+? Das ist die Jacke von meinem ___ Bruder. | kleinen | kleiner | klein
+? Kennst du ___ Restaurants hier? | gute | guten | guter
+# praep-ort|A2|15|nach, zu, in, an, auf: going places
+> nach for cities and countries without article, in for countries with article, zu for people and goals.
+| nach | Wien, Österreich, Hause, links |
+| in + acc. | die Schweiz, die Türkei, die USA, das Kino, die Stadt, die Berge |
+| zu + dat. | dem Arzt, der Post, Maria, dem Bahnhof |
+| an + acc. | das Meer, den Strand, den See |
+| auf + acc. | die Bank/Post (Austria), den Berg, eine Party |
+Coming back: *aus* Wien (city), *vom* Arzt, *aus* der Schweiz.
+! *Ich gehe in die Schule* (as a pupil). *Ich gehe zur Schule* means the same but sounds German rather than Austrian.
+= Wir fahren {nach} Italien.
+= Im Sommer fliegen wir {in} die Türkei.
+= Ich gehe {zum} Zahnarzt.
+= Am Wochenende fahren wir {ans} Meer.
+= Kommst du mit {ins} Kino?
+= Ich komme gerade {vom} Arzt.
+? Wir fahren ___ Schweiz. | in die | nach | in der
+? Er fährt ___ Hause. | nach | zu | in
+# konjunktiv-wunsch|A2|16|Wishes: hätte gern, würde gern, wäre gern
+> Dreams and wishes use the Konjunktiv II.
+Ich **würde** gern in Wien **studieren**. Ich **hätte** gern mehr Zeit. Ich **wäre** gern Ärztin.
+*Wenn ich Geld hätte, würde ich reisen.* (more in B1)
+= Ich {würde} gern ein Jahr im Ausland arbeiten.
+= Wir {hätten} gern einen Garten. (haben)
+= Sie {wäre} gern Schauspielerin. (sein)
+= {Würdest} du gern in den Bergen wohnen? (du)
+~ Ich hätte gern mehr Freizeit.
+> Ich möchte eine Weltreise machen. (würde gern) => Ich würde gern eine Weltreise machen.
+# praeteritum|A2|17|The Präteritum of all verbs
+> The past tense of newspapers, stories and reports.
+| | regular: machen | irregular: gehen | mixed: denken |
+| ich/er | mach**te** | **ging** | d**ach**te |
+| du | machtest | gingst | dachtest |
+| wir/sie | machten | gingen | dachten |
+| ihr | machtet | gingt | dachtet |
+ich and er/sie/es are always identical and irregular verbs have no ending there.
+Frequent: *kommen – kam, geben – gab, finden – fand, sprechen – sprach, fahren – fuhr, bleiben – blieb, schreiben – schrieb, lesen – las, nehmen – nahm, sehen – sah, stehen – stand, wissen – wusste, bringen – brachte, werden – wurde*.
+! *er gingt, er kamt* do not exist. No -t in the er-form.
+= Er {kam} zu spät. (kommen)
+= Sie {arbeitete} drei Jahre in Linz. (arbeiten)
+= Wir {fuhren} mit dem Zug. (fahren)
+= Es {gab} keine Karten mehr. (geben)
+= Ich {wusste} das nicht. (wissen)
+= 2015 {wurde} sie Lehrerin. (werden)
+= Die Kinder {spielten} im Garten. (spielen)
+? Er ___ mir einen Brief. | schrieb | schriebt | schreibte
+# als-wenn|A2|17|als or wenn?
+> One event in the past: als. Repeated, present or future: wenn.
+- **Als** ich klein war, wohnten wir in Graz. (one period in the past)
+- **Wenn** ich nach Graz fuhr, besuchte ich immer meine Oma. (every time)
+- **Wenn** ich morgen Zeit habe, komme ich. (future)
+= {Als} ich fünf Jahre alt war, lernte ich schwimmen.
+= {Wenn} es regnet, nehme ich den Bus.
+= Immer {wenn} wir nach Wien fuhren, gingen wir ins Museum.
+= {Als} der Film zu Ende war, gingen wir nach Hause.
+? ___ ich gestern nach Hause kam, war niemand da. | Als | Wenn | Wann
+? ___ du kommst, essen wir. | Wenn | Als | Wann
+# relativ1|A2|18|Relative clauses 1: nominative and accusative
+> Gender from the noun, case from the clause, verb at the end.
+Das ist der Mann. **Er** wohnt nebenan. → Das ist der Mann, **der** nebenan wohnt.
+Das ist der Mann. Ich kenne **ihn**. → Das ist der Mann, **den** ich kenne.
+| | m | f | n | pl |
+| Nom. | der | die | das | die |
+| Acc. | den | die | das | die |
+= Das ist die Frau, {die} in meinem Büro arbeitet.
+= Der Film, {den} ich gestern gesehen habe, war toll.
+= Ich suche ein Hotel, {das} am Meer liegt.
+= Kennst du die Leute, {die} dort wohnen?
+= Das ist der Kollege, {der} mir geholfen hat.
+> Das ist das Buch. Ich habe es gelesen. => Das ist das Buch, das ich gelesen habe.
+? Der Mann, ___ du suchst, ist nicht da. | den | der | dem
+# verb-praep1|A2|18|Verbs with prepositions 1
+> Learn the preposition with the verb. It is almost never the English one.
+| warten **auf** + A | sich freuen **auf** (future) / **über** (now) + A |
+| denken **an** + A | sich interessieren **für** + A |
+| sprechen **mit** + D **über** + A | teilnehmen **an** + D |
+| sich kümmern **um** + A | träumen **von** + D |
+| Angst haben **vor** + D | fragen **nach** + D |
+Questions: thing → **wo(r)** + preposition: **Worauf** wartest du? Person → preposition + wen/wem: **Auf wen** wartest du?
+= Ich warte {auf} den Bus.
+= Sie interessiert sich {für} Musik.
+= Wir freuen uns {auf} den Urlaub.
+= Denkst du oft {an} deine Heimat?
+= Er träumt {von} einer Reise nach Brasilien.
+= {Worauf} wartest du? – Auf den Zug.
+= {Mit} wem sprichst du?
+? ___ interessierst du dich? – Für Kunst. | Wofür | Für was | Worüber
