@@ -4,10 +4,15 @@ import json, re, sys, yaml, pathlib
 R = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else '.').resolve()
 C, D = R/'content', R/'data'
 errs = []
+def quotes(o):
+    """German texts are typed with a straight closing quote. Make it the right one."""
+    if isinstance(o, str): return re.sub(r'„([^"“”„]*)"', r'„\1“', o)
+    if isinstance(o, list): return [quotes(x) for x in o]
+    return {k: quotes(v) for k, v in o.items()} if isinstance(o, dict) else o
 def bad(*a): errs.append(' '.join(map(str, a)))
 def dump(name, o):
     p = D/name; p.parent.mkdir(exist_ok=True, parents=True)
-    p.write_text(json.dumps(o, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    p.write_text(json.dumps(quotes(o), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 def rows(path, n=None):
     out = []
     for i, l in enumerate((C/path).read_text(encoding='utf-8').splitlines(), 1):

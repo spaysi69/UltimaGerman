@@ -1,0 +1,469 @@
+# picture: German words it illustrates. Pictures: Microsoft Fluent Emoji, MIT.
+mobile-phone: Handy, Smartphone
+man: Mann, Herr
+woman: Frau, Dame
+child: Kind
+baby: Baby
+boy: Junge, Bub
+girl: Mädchen
+old-woman: Großmutter, Oma
+old-man: Großvater, Opa
+student: Student, Studentin, Schüler
+teacher: Lehrer, Lehrerin
+health-worker: Arzt, Ärztin, Krankenschwester, Krankenpfleger
+cook: Koch
+police-officer: Polizist
+farmer: Bauer
+judge: Richter
+mechanic: Mechaniker, Handwerker
+scientist: Wissenschaftler, Forscher
+technologist: Informatiker
+singer: Sänger
+firefighter: Feuerwehr
+detective: Detektiv
+office-worker: Chef
+prince: Prinz
+princess: Prinzessin
+person-getting-haircut: Friseur
+person-swimming: Schwimmbad, schwimmen, Schwimmbecken
+person-running: laufen, joggen
+person-walking: Spaziergang, spazieren gehen, Fußgänger
+person-biking: Rad fahren, Radfahrer
+person-in-bed: schlafen, Schlaf
+person-taking-bath: baden
+person-shrugging: keine Ahnung
+person-raising-hand: sich melden
+person-climbing: klettern
+skier: Ski fahren
+waving-hand: Hallo!, Tschüss!, Servus!, winken
+handshake: vereinbaren, Vereinbarung, sich einigen, Kompromiss
+folded-hands: bitte, danke
+clapping-hands: klatschen, Applaus
+thumbs-up: zustimmen, empfehlen
+thumbs-down: ablehnen
+house: Haus
+house-with-garden: Garten
+houses: Dorf, Vorort
+derelict-house: Ruine
+office-building: Büro, Firma
+hospital: Krankenhaus, Spital, Klinik
+school: Schule, Volksschule, Grundschule
+bank: Bank
+post-office: Post
+hotel: Hotel, Unterkunft
+factory: Fabrik
+department-store: Kaufhaus, Einkaufszentrum
+convenience-store: Geschäft, Supermarkt, Laden
+church: Kirche, Dom
+castle: Burg, Schloss
+classical-building: Museum, Parlament
+stadium: Stadion
+cinema: Kino
+circus-tent: Zirkus
+performing-arts: Theater, Schauspieler
+hut: Hütte
+tent: Zelt
+camping: zelten
+cityscape: Stadt, Stadtviertel, Innenstadt, Großstadt
+ferris-wheel: Riesenrad
+fountain: Brunnen
+bridge-at-night: Brücke
+graduation-cap: Universität, Studium, Abschluss
+books: Bibliothek, Bücherei, Buchhandlung, Literatur
+closed-book: Buch, Roman
+open-book: lesen
+blue-book: Wörterbuch
+notebook: Heft
+newspaper: Zeitung
+rolled-up-newspaper: Zeitschrift
+memo: Test, Prüfung, Aufsatz, Notiz
+writing-hand: schreiben, unterschreiben, Unterschrift
+pen: Kugelschreiber, Stift
+pencil: Bleistift
+envelope: Brief, Umschlag
+e-mail: E-Mail
+love-letter: Einladung
+closed-mailbox-with-raised-flag: Briefkasten
+package: Paket
+calendar: Kalender, Datum
+spiral-calendar: Termin, Terminkalender
+alarm-clock: Wecker, aufwachen
+watch: Uhr
+hourglass-not-done: Zeit, warten, Dauer
+stopwatch: Minute
+telephone: Telefon
+telephone-receiver: Anruf, telefonieren, anrufen
+laptop: Computer, Laptop
+keyboard: Tastatur
+computer-mouse: Maus
+printer: Drucker, drucken
+camera: Kamera, Foto, fotografieren
+video-camera: Video
+clapper-board: Film, Regisseur
+television: Fernseher, fernsehen
+radio: Radio
+studio-microphone: Mikrofon, Interview
+loudspeaker: Durchsage, Ansage, Lautsprecher
+headphone: Kopfhörer, Musik hören
+robot: Roboter, künstliche Intelligenz
+battery: Batterie, Akku
+electric-plug: Stecker, Steckdose, Strom
+light-bulb: Lampe, Idee, Glühbirne
+flashlight: Taschenlampe
+candle: Kerze
+magnifying-glass-tilted-left: suchen
+key: Schlüssel
+locked: abschließen
+door: Tür
+window: Fenster
+bed: Bett, Schlafzimmer, Doppelzimmer, Einzelzimmer
+couch-and-lamp: Sofa, Couch, Wohnzimmer, Möbel
+chair: Stuhl
+bathtub: Badewanne, Bad
+shower: Dusche, duschen
+toilet: Toilette, WC
+mirror: Spiegel
+soap: Seife
+toothbrush: Zahnbürste
+sponge: Schwamm
+broom: Besen, putzen
+bucket: Eimer
+wastebasket: Mülltonne, Müll, Mist
+recycling-symbol: Recycling, Mülltrennung
+teddy-bear: Spielzeug
+picture: Rahmen
+framed-picture: Bild, Gemälde, Ausstellung
+artist-palette: Kunst, malen, Farbe
+artist: Künstler
+scissors: Schere
+hammer: Hammer
+wrench: reparieren, Reparatur
+toolbox: Werkzeug
+nut-and-bolt: Schraube
+ladder: Leiter
+fork-and-knife: Gabel, Besteck
+fork-and-knife-with-plate: Teller, Mittagessen, Restaurant, essen
+spoon: Löffel
+kitchen-knife: Messer
+cooking: Pfanne, kochen, braten
+pot-of-food: Topf, Eintopf
+bowl-with-spoon: Schüssel, Müsli
+steaming-bowl: Suppe
+hot-beverage: Kaffee, Tasse, Melange, Kaffeehaus, Café
+teapot: Tee, Kanne
+glass-of-milk: Milch
+tumbler-glass: Glas
+beverage-box: Saft
+cup-with-straw: Limonade, Getränk
+beer-mug: Bier, Kneipe
+clinking-beer-mugs: Biergarten, Beisl
+clinking-glasses: anstoßen
+wine-glass: Wein, Heurige
+bottle-with-popping-cork: Sekt
+droplet: Wasser, Tropfen
+bread: Brot
+croissant: Croissant, Bäckerei
+bagel: Semmel, Brötchen
+baguette-bread: Baguette
+pretzel: Breze, Brezel
+cheese-wedge: Käse
+butter: Butter
+egg: Ei
+honey-pot: Honig
+jar: Marmelade
+bacon: Speck, Schinken
+hot-dog: Wurst, Würstel
+cut-of-meat: Fleisch, Metzgerei, Fleischhauerei
+poultry-leg: Hähnchen, Hendl
+chicken: Huhn
+fish: Fisch
+cooked-rice: Reis
+spaghetti: Nudel
+pizza: Pizza
+french-fries: Pommes frites
+green-salad: Salat
+dumpling: Knödel
+red-apple: Apfel, Obst
+pear: Birne
+banana: Banane
+tangerine: Orange
+lemon: Zitrone
+strawberry: Erdbeere
+cherries: Kirsche
+grapes: Traube, Weintraube
+peach: Marille, Aprikose, Pfirsich
+watermelon: Melone
+carrot: Karotte
+potato: Kartoffel, Erdapfel
+tomato: Tomate, Paradeiser
+onion: Zwiebel
+cucumber: Gurke
+bell-pepper: Paprika
+beans: Bohne
+mushroom: Schwammerl, Pilz
+garlic: Knoblauch
+broccoli: Gemüse
+salt: Salz
+nuts: Nuss
+peanuts: Nuss
+shortcake: Kuchen
+birthday-cake: Torte, Geburtstag
+cookie: Keks
+chocolate-bar: Schokolade
+candy: Süßigkeit, Bonbon
+ice-cream: Eis
+custard: Nachspeise, Dessert
+shopping-cart: Einkauf, einkaufen
+shopping-bags: Tüte, Sackerl, Shopping
+receipt: Rechnung, Kassenzettel, Quittung, Beleg
+credit-card: Kreditkarte, Bankomatkarte
+euro-banknote: Geld, Euro, Schein, Bargeld
+coin: Münze, Cent
+money-bag: Vermögen
+money-with-wings: ausgeben, Ausgabe
+atm-sign: Bankomat, Geldautomat
+purse: Geldbörse
+balance-scale: Gerechtigkeit, abwägen
+t-shirt: T-Shirt
+necktie: Krawatte
+jeans: Jeans, Hose
+dress: Kleid
+womans-clothes: Bluse
+coat: Mantel, Jacke
+scarf: Schal
+gloves: Handschuh
+socks: Socke, Strumpf
+billed-cap: Mütze, Kappe
+womans-hat: Hut
+running-shoe: Turnschuh
+mans-shoe: Schuh
+hiking-boot: Stiefel, Wanderung, wandern
+glasses: Brille
+sunglasses: Sonnenbrille
+umbrella: Regenschirm
+handbag: Handtasche, Tasche
+backpack: Rucksack
+luggage: Koffer, Gepäck, packen
+ring: Ring, heiraten
+gem-stone: Schmuck
+lipstick: Lippenstift
+yarn: Wolle
+sun: Sonne, Sommer
+cloud: Wolke
+cloud-with-rain: Regen, regnen
+cloud-with-snow: schneien
+snowflake: Schnee, Winter
+high-voltage: Blitz
+cloud-with-lightning-and-rain: Gewitter
+wind-face: Wind
+fog: Nebel
+thermometer: Temperatur, Fieber
+rainbow: Regenbogen
+fallen-leaf: Herbst
+tulip: Frühling
+crescent-moon: Nacht, Mond
+star: Stern
+globe-showing-europe-africa: Welt, Erde
+snow-capped-mountain: Berg, Gebirge, Gipfel
+national-park: Landschaft
+evergreen-tree: Wald
+deciduous-tree: Baum
+bouquet: Blume, Blumenstrauß
+rose: Rose
+herb: Kraut, Kräuter
+potted-plant: Pflanze
+seedling: wachsen
+beach-with-umbrella: Strand, Urlaub
+water-wave: Meer, Welle
+desert-island: Insel
+fire: Feuer, brennen
+wood: Holz
+rock: Stein, Felsen
+dog: Hund
+cat: Katze
+horse: Pferd
+cow: Kuh
+pig: Schwein
+mouse: Mäuse
+bird: Vogel
+bear: Bär
+rabbit: Hase, Kaninchen
+fox: Fuchs
+wolf: Wolf
+sheep: Schaf
+ewe: Schaf
+honeybee: Biene
+lady-beetle: Käfer
+butterfly: Schmetterling
+snake: Schlange
+lion: Löwe
+elephant: Elefant
+monkey: Affe
+paw-prints: Tier
+automobile: Auto, Autofahrer
+taxi: Taxi
+bus: Bus
+bus-stop: Haltestelle
+tram: Straßenbahn
+metro: U-Bahn
+light-rail: S-Bahn
+locomotive: Lokomotive
+high-speed-train: Zug, Bahn
+station: Bahnhof, Bahnsteig, Hauptbahnhof
+railway-track: Gleis, Schiene
+bicycle: Fahrrad
+motorcycle: Motorrad
+delivery-truck: Lieferung, Lastwagen
+airplane: Flugzeug, fliegen
+airplane-departure: Abflug, Flughafen
+airplane-arrival: Landung, landen
+passenger-ship: Schiff
+ferry: Fähre
+sailboat: Boot, segeln
+rocket: Rakete
+ambulance: Krankenwagen, Rettung
+police-car: Polizei
+fire-engine: Feuerwehrauto
+fuel-pump: Tankstelle, tanken, Benzin
+motorway: Autobahn
+vertical-traffic-light: Ampel
+stop-sign: anhalten
+construction: Baustelle
+building-construction: bauen
+collision: Unfall, Zusammenstoß
+world-map: Landkarte, Reise, reisen
+ticket: Fahrkarte, Ticket, Karte
+admission-tickets: Eintrittskarte
+passport-control: Pass, Reisepass
+identification-card: Ausweis
+customs: Zoll
+bellhop-bell: Rezeption
+compass: Richtung
+round-pushpin: Ort, Treffpunkt
+eye: Auge
+ear: Ohr
+nose: Nase
+mouth: Mund, Lippe
+tooth: Zahn, Zahnarzt
+tongue: Zunge
+hand-with-fingers-splayed: Hand
+foot: Fuß
+leg: Bein
+flexed-biceps: Kraft, Muskel, Arm
+red-heart: Liebe, lieben, Herz
+anatomical-heart: Kreislauf
+brain: Gehirn
+bone: Knochen
+lungs: Lunge
+drop-of-blood: Blut
+person-beard: Bart
+face-with-thermometer: krank, Krankheit, Grippe
+sneezing-face: Schnupfen, Erkältung, niesen
+face-with-head-bandage: Kopfschmerzen, Verletzung
+crutch: Krücke
+stethoscope: Untersuchung, untersuchen
+pill: Tablette, Medikament, Pille, Medizin
+syringe: Spritze, Impfung, impfen
+adhesive-bandage: Pflaster
+microbe: Virus
+no-smoking: Nichtraucher
+cigarette: Zigarette, rauchen
+weary-face: müde
+tired-face: müde
+grinning-face-with-big-eyes: froh, fröhlich
+grinning-face-with-smiling-eyes: lachen
+smiling-face-with-smiling-eyes: glücklich, lächeln
+crying-face: traurig, weinen
+angry-face: wütend, böse, sich ärgern
+astonished-face: überrascht, Überraschung
+fearful-face: Angst
+thinking-face: nachdenken, überlegen
+sleeping-face: einschlafen
+hot-face: Hitze
+cold-face: Kälte, frieren
+yawning-face: langweilig
+wrapped-gift: Geschenk, schenken
+balloon: Party, Feier
+party-popper: feiern, Fest, Glückwunsch
+fireworks: Feuerwerk, Silvester
+christmas-tree: Weihnachten
+jack-o-lantern: Kürbis
+wedding: Hochzeit
+bride: Braut
+person-with-veil: Braut
+person-in-tuxedo: Bräutigam
+baby-bottle: Geburt
+people-hugging: umarmen, Freundschaft
+speech-balloon: Gespräch, sprechen, reden
+thought-balloon: Gedanke, Traum, träumen
+question-mark: Frage
+red-question-mark: Frage, fragen
+warning: Warnung, Gefahr, gefährlich
+no-entry: Verbot, verboten
+check-mark-button: richtig
+cross-mark: falsch
+hundred-points: perfekt
+trophy: Sieger, gewinnen, Preis
+sports-medal: Medaille
+chart-increasing: steigen, zunehmen, Wachstum
+chart-decreasing: sinken, abnehmen
+bar-chart: Statistik, Grafik
+clipboard: Liste, Formular
+page-facing-up: Dokument, Vertrag
+file-folder: Ordner
+paperclip: Anhang, Anlage
+bookmark-tabs: Unterlage
+briefcase: Beruf, Arbeit, Job
+name-badge: Name
+ballot-box-with-ballot: Wahl, wählen
+megaphone: Demonstration, Werbung
+soccer-ball: Fußball
+basketball: Basketball
+volleyball: Volleyball
+tennis: Tennis
+ping-pong: Tischtennis
+skis: Ski
+person-lifting-weights: Training, trainieren
+person-in-lotus-position: Yoga, sich entspannen
+video-game: Spiel
+chess-pawn: Schach
+game-die: würfeln
+puzzle-piece: Rätsel, Lösung
+guitar: Gitarre, Instrument
+musical-keyboard: Klavier
+violin: Geige
+trumpet: Trompete
+flute: Flöte
+drum: Trommel
+musical-notes: Musik, Lied, singen
+microphone: Konzert
+woman-dancing: tanzen, Tanz
+crown: Krone, Kaiser, König
+scroll: Geschichte
+globe-with-meridians: Internet, Webseite
+satellite-antenna: Sender
+link: Link
+magnet: anziehen
+microscope: Forschung, Labor
+test-tube: Experiment
+dna: Gen
+telescope: Teleskop
+factory-worker: Arbeiter, Industrie
+solar-panel: Solarenergie
+bomb: Bombe
+crossed-swords: Krieg
+dove: Frieden
+four-leaf-clover: Glück
+sparkles: sauber
+ship: Kreuzfahrt
+oil-drum: Erdöl
+sunrise: Morgen
+sunset: Abend
+bookmark: Lesezeichen
+label: Preisschild, Etikett
+abacus: rechnen
+straight-ruler: Lineal
+crayon: Buntstift
+input-latin-letters: Alphabet, Buchstabe
+input-numbers: Zahl, Nummer
+family: Familie

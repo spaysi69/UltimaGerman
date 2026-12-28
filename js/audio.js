@@ -17,16 +17,19 @@ export async function hasClip(pack, id) { return !!(await getIndex())[pack]?.[id
 const el = new Audio(); el.preload = 'auto'; let unlocked = false, seq = 0, endCb = null;
 const SIL = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
 addEventListener('pointerdown', () => { if (unlocked) return; unlocked = true; el.src = SIL; el.play().catch(() => { }); }, { once: true, capture: true });
-let voice;
+const cap = {}; let voice;
 const pickVoice = () => { const v = speechSynthesis.getVoices().filter(x => /^de/i.test(x.lang)); return v.find(x => /de.AT/i.test(x.lang)) || v.find(x => /natural|premium|enhanced|google/i.test(x.name)) || v[0]; };
 export function tts(text, rate = 1) {
+  if ('speechSynthesis' in window) voice ??= pickVoice();
+  // Without a German voice on the device, a claude.ai page can use a Claude voice.
+  if (!voice && cap.tts) return cap.tts.speak(text.slice(0, 2000), { rate: clamp(rate, .7, 1.5), language: 'de-DE' }).then(() => true, () => false);
   return new Promise(res => {
     if (!('speechSynthesis' in window)) return res(false);
-    const u = new SpeechSynthesisUtterance(text); u.lang = 'de-DE'; u.rate = rate * .95; voice ??= pickVoice(); if (voice) u.voice = voice;
+    const u = new SpeechSynthesisUtterance(text); u.lang = 'de-DE'; u.rate = rate * .95; if (voice) u.voice = voice;
     u.onend = () => res(true); u.onerror = () => res(false); speechSynthesis.cancel(); speechSynthesis.speak(u);
   });
 }
-export function stop() { seq++; el.pause(); if ('speechSynthesis' in window) speechSynthesis.cancel(); endCb?.(); endCb = null; }
+export function stop() { seq++; el.pause(); if ('speechSynthesis' in window) speechSynthesis.cancel(); cap.tts?.stop?.(); endCb?.(); endCb = null; }
 export async function play(pack, id, { text, rate, from = 0, to } = {}) {
   stop(); const me = ++seq, c = await clip(pack, id); if (me !== seq) return false;
   if (!c) return text ? tts(text, rate || S.set.rate) : false;
@@ -49,7 +52,7 @@ export function player(host, { pack, id, lines, listEl, plays, onEnd, onPlay, la
   let used = 0, c = null, me = 0, rate = S.set.rate, playing = false; const exam = plays > 0;
   const draw = () => {
     put(host, html`<div class="player"><button class="pbtn" type="button" aria-label="${playing ? 'Pause' : label}" ${exam && (playing || used >= plays) ? 'disabled' : ''}>${icon(playing ? 'stop' : 'play')}</button>
-      ${exam ? html`<div style="flex:1"><b>${playing ? 'Playing' : used >= plays ? 'Finished' : used ? 'Play the second time' : 'Start the recording'}</b><div class="small mute num"><span data-t>${mmss(c?.dur || 0)}</span> · ${plays - used} of ${plays} left</div></div>`
+      ${exam ? html`<div style="flex:1"><b>${playing ? 'Playing' : used >= plays ? 'Finished' : used ? 'Play the second time' : 'Start the recording'}</b><div class="small mute num"><span data-t>${mmss(c?.dur || 0)}</span>, ${plays - used} of ${plays} left</div></div>`
         : html`<input type="range" min="0" max="${c?.dur || 1}" step="0.1" value="0" aria-label="Position"><span class="small num mute" data-t>0:00</span><select aria-label="Speed">${[.6, .75, .9, 1, 1.15, 1.3].map(r => html`<option ${r === rate ? 'selected' : ''} value="${r}">${r}×</option>`)}</select>`}</div>`);
     const b = host.querySelector('.pbtn'); b.onclick = toggle; if (exam && (playing || used >= plays)) b.disabled = true;
     const r = host.querySelector('input'), s = host.querySelector('select');
@@ -74,8 +77,7 @@ export function player(host, { pack, id, lines, listEl, plays, onEnd, onPlay, la
 }
 
 // Recording the learner. The claude.ai page functions are fetched early, because they must be called directly from a tap.
-const cap = {};
-export const warm = () => { if (window.claude?.use) for (const k of ['microphone', 'dictation']) window.claude.use(k).then(x => cap[k] = x).catch(() => { }); };
+export const warm = () => { if (window.claude?.use) for (const k of ['microphone', 'dictation', 'tts']) window.claude.use(k).then(x => cap[k] = x).catch(() => { }); };
 export async function recorder() {
   let stream; try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch { return null; }
   const type = ['audio/webm;codecs=opus', 'audio/mp4', 'audio/webm'].find(t => MediaRecorder.isTypeSupported(t)), r = new MediaRecorder(stream, type ? { mimeType: type } : {}), parts = [];

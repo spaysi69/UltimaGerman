@@ -1,5 +1,6 @@
 // One runner for every kind of exercise: choice, gaps, word order, transformation, typed answers.
 import { $, html, raw, put, inline, esc, shuffle, icon, bar } from './ui.js';
+import { go } from './main.js';
 export const norm = s => String(s).toLowerCase().replace(/[’'`]/g, "'").replace(/[.,;:!?„“”"»«()–—-]/g, ' ').replace(/\s+/g, ' ').trim();
 export const loose = s => norm(s).replace(/ß/g, 'ss');
 export const fold = s => loose(s).replace(/ä/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u').replace(/(a|o|u)e/g, '$1');
@@ -27,14 +28,14 @@ export function mount(host, ex, done) {
   let over = false;
   const finish = (ok, given, note) => {
     if (over) return; over = true;
-    const sol = ex.t === 'm' ? ex.a : ex.t === 'g' ? ex.q.replace(/\{\}/g, (() => { let i = 0; return () => `**${ex.a[i++][0]}**`; })()) : ex.t === 'o' ? ex.q[0] : ex.a[0];
+    const sol = ex.sol ? ex.sol : ex.t === 'm' ? ex.a : ex.t === 'g' ? ex.q.replace(/\{\}/g, (() => { let i = 0; return () => `**${ex.a[i++][0]}**`; })()) : ex.t === 'o' ? ex.q[0] : ex.a[0];
     const alt = ex.t === 'x' || ex.t === 't' ? ex.a.slice(1) : ex.t === 'o' ? ex.q.slice(1) : [];
-    put($('[data-fb]', host), html`<div class="fb ${ok ? 'ok' : 'no'}" role="status"><b>${ok ? 'Richtig' : 'Not quite'}</b>${note ? html` <span>${note}</span>` : ''}${!ok || ex.t !== 'm' ? html`<p lang="de">${inline(sol)}</p>` : ''}${alt.length ? html`<p class="small">Also correct: <span lang="de">${alt.slice(0, 3).join(' / ')}</span></p>` : ''}${ex.e ? html`<p class="small">${inline(ex.e)}</p>` : ''}</div>`);
+    put($('[data-fb]', host), html`<div class="fb ${ok ? 'ok' : 'no'}" role="status">${icon(ok ? 'check' : 'cross')}<strong lang="${ok ? 'de' : 'en'}">${ok ? 'Richtig!' : 'Not quite'}</strong>${note ? html`<span>${note}</span>` : ''}${!ok || ex.sol || ex.t !== 'm' ? html`<p lang="de">${inline(sol)}</p>` : ''}${alt.length ? html`<p class="small">Also correct: <span lang="de">${alt.slice(0, 3).join(' / ')}</span></p>` : ''}${ex.e ? html`<p class="small">${inline(ex.e)}</p>` : ''}</div>`);
     done(ok, given);
   };
   if (ex.t === 'm') {
     const o = ex.keep ? [ex.a, ...ex.w].sort((a, b) => ex.keep.indexOf(a) - ex.keep.indexOf(b)) : shuffle([ex.a, ...ex.w]);
-    put(host, html`<p class="q ${ex.big ? 'big' : ''}" lang="de">${ex.html ? raw(ex.html) : inline(ex.q)}</p><div class="opts ${o.every(x => x.length < 16) ? 'two' : ''}" lang="de">${o.map((x, i) => html`<button type="button" class="opt" data-i="${i}"><kbd>${i + 1}</kbd><span>${x}</span></button>`)}</div><div data-fb></div>`);
+    put(host, html`<p class="q ${ex.big ? 'big' : ''}" lang="de">${ex.html ? raw(ex.html) : inline(ex.q)}</p><div class="opts ${o.length === 3 && o.every(x => x.length < 8) ? 'three' : o.every(x => x.length < 16) ? 'two' : ''}" lang="de">${o.map((x, i) => html`<button type="button" class="opt" data-i="${i}"><kbd>${i + 1}</kbd><span>${x}</span></button>`)}</div><div data-fb></div>`);
     const bs = [...host.querySelectorAll('.opt')], go = i => { if (over || !bs[i]) return; bs.forEach((b, j) => { b.disabled = true; if (o[j] === ex.a) b.classList.add('right'); else if (j === i) b.classList.add('wrong'); }); finish(o[i] === ex.a, o[i]); };
     bs.forEach((b, i) => b.onclick = () => go(i)); return { key: k => { if (/^[1-9]$/.test(k)) go(+k - 1); }, check: null };
   }
@@ -56,14 +57,16 @@ export function mount(host, ex, done) {
 }
 const inline0 = s => s.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(?!\s)(.+?)\*/g, '<i lang="de">$1</i>');
 
-// Runs a list. onItem(ex, ok, given, index); onDone({right,total,wrong[]})
-export function run(host, list, { onItem, onDone, onFix, retry = true, before } = {}) {
+// Runs a list. onItem(ex, ok, given, index); onDone({right,total,wrong[]}). With `quit` (an address) it takes the whole screen.
+export function run(host, list, { onItem, onDone, onFix, retry = true, before, quit, title } = {}) {
   let i = 0, right = 0, wrong = [], q = list.map((ex, k) => [ex, k]), first = q.length, cur, answered = false, dead = false;
-  const finishAll = () => { dead = true; removeEventListener('keydown', key); onDone?.({ right, total: first, wrong }); };
+  const focus = on => { if (!quit) return; document.body.classList.toggle('focus', on); document.body.classList.toggle('narrow', on); for (const c of host.parentElement?.children || []) if (c !== host) c.hidden = on; }; focus(true); scrollTo(0, 0);
+  const finishAll = () => { dead = true; focus(false); removeEventListener('keydown', key); onDone?.({ right, total: first, wrong }); };
   function show() {
     if (i >= q.length) return finishAll();
     answered = false; const [ex, k] = q[i];
-    put(host, html`<div class="top">${bar(i / q.length)}<span class="num small mute">${i + 1} / ${q.length}</span></div><div data-ex></div><div class="row"><button class="btn pri" type="button" data-go>Check answer</button></div>`);
+    put(host, html`<div class="stage"><div class="top">${quit ? html`<button class="btn plain sq" type="button" data-quit aria-label="Stop">${icon('cross')}</button>` : ''}${bar(i / q.length)}<span class="num small mute">${i + 1} of ${q.length}</span></div>${title ? html`<h1 class="fh">${title}</h1>` : ''}<div data-ex></div><div class="row act"><button class="btn pri" type="button" data-go>Check answer</button></div></div>`);
+    if (quit) $('[data-quit]', host).onclick = () => go(quit);
     const b = $('[data-go]', host), slot = $('[data-ex]', host);
     before?.(ex, slot);
     cur = mount(slot, ex, (ok, given) => { answered = true; if (i < first) { ok ? right++ : wrong.push(k); } if (!ok && retry && q.length < first * 2) q.push([ex, k]); onItem?.(ex, ok, given, k, i < first); b.hidden = false;
@@ -77,4 +80,4 @@ export function run(host, list, { onItem, onDone, onFix, retry = true, before } 
   }
   addEventListener('keydown', key); show(); return { stop: () => { dead = true; removeEventListener('keydown', key); } };
 }
-export const result = (r, again, nextHref, nextLabel) => html`<p class="big num">${r.right} / ${r.total}</p><p class="lead">${r.right === r.total ? 'All correct.' : r.right / r.total >= .8 ? 'Solid. The ones you missed come back in your reviews.' : 'Read the explanation again, then repeat. The ones you missed come back in your reviews.'}</p><div class="row">${nextHref ? html`<a class="btn pri" href="${nextHref}">${nextLabel}</a>` : ''}<button class="btn" type="button" data-again>${again}</button></div>`;
+export const result = (r, again, nextHref, nextLabel) => html`<p class="score">${r.right} of ${r.total}</p><p class="lead">${r.right === r.total ? 'Everything right. Perfekt!' : r.right / r.total >= .8 ? 'Well done. The ones you missed come back in your reviews.' : 'Read the explanation again, then repeat. The ones you missed come back in your reviews.'}</p><div class="row">${nextHref ? html`<a class="btn pri" href="${nextHref}">${nextLabel}</a>` : ''}<button class="btn" type="button" data-again>${again}</button></div>`;

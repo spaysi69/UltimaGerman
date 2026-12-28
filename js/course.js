@@ -28,7 +28,7 @@ export async function unitWords(n) { const w = (await vocab()).unit[n] || []; re
 export function producible(limit = 10) { // recognition is stable, so ask for active recall
   const o = []; for (const id in C) if (id.startsWith('r:') && C[id][7] === 2 && C[id][1] >= 5 && C[id][5] > 1 && !has('p:' + id.slice(2))) { o.push(id.slice(2)); if (o.length >= limit) break; } return o;
 }
-export function mark(k) { plan0(); if (!S.plan.did[k]) { S.plan.did[k] = 1; save(); } }
+export function mark(k) { plan0(); if (!S.plan.did[k]) { S.plan.did[k] = 1; save(); if (S.plan.items?.some(i => i.k === k)) dispatchEvent(new Event('ug:arrive')); } }
 const plan0 = () => { const d = dayKey(); if (S.plan?.day !== d) S.plan = { day: d, items: null, did: {} }; return S.plan; };
 export const replan = () => { if (S.plan) S.plan.items = null; };
 
@@ -42,16 +42,16 @@ export async function plan() {
   const left = S.set.date ? daysTo(S.set.date) : 999, exam = finished() || (left <= 42 && left >= 0), dayNo = Math.floor(Date.now() / 864e5);
   const add = (k, line, t, s, min, href) => items.push({ k, line, t, s, min, href });
   const revMin = Math.max(3, Math.min(Math.round(M * .4), Math.round(d * .16)));
-  if (d) add('rev', lv, 'Review', `${d} due from earlier days`, revMin, 'words-review');
+  if (d) add('rev', lv, 'Review', `${d} ${d === 1 ? 'card' : 'cards'} from earlier days`, revMin, 'words-review');
   if (fresh && !exam) add('new', lv, 'New words', `${Math.min(S.set.newWords, fresh)} from station ${n}`, Math.round(Math.min(S.set.newWords, fresh) * .6) + 1, 'words-new');
-  if (!exam) { const np = PARTS.find(([k]) => !S.st[n]?.[k] && k !== 'words') || PARTS.find(([k]) => !S.st[n]?.[k]) || PARTS[0]; add('st', lv, `${np[1]}: ${L.title}`, { talk: 'Listen, read, answer four questions', words: 'Learn the rest of the word list', grammar: 'Explanation and exercises', write: 'Write a short text and get feedback', speak: 'Record yourself for one or two minutes' }[np[0]], Math.max(10, Math.round(M * .28)), `station-${n}-${np[0]}`); }
+  if (!exam) { const np = PARTS.find(([k]) => !S.st[n]?.[k] && k !== 'words') || PARTS.find(([k]) => !S.st[n]?.[k]) || PARTS[0]; add('st', lv, np[1], { talk: 'Listen, read and answer four questions', words: 'Learn the rest of the word list', grammar: 'Read the explanation, then try it out', write: 'Write a short text and get feedback', speak: 'Record yourself for one or two minutes' }[np[0]], Math.max(10, Math.round(M * .28)), `station-${n}-${np[0]}`); }
   const X = S.set.target.toLowerCase(), mods = ['lesen', 'hoeren', 'schreiben', 'sprechen'], MN = { lesen: 'Lesen', hoeren: 'Hören', schreiben: 'Schreiben', sprechen: 'Sprechen' };
   if (exam || (M >= 60 && dayNo % 7 === 6 && n >= 24)) {
     const cnt = m => S.ex.filter(e => e.exam.startsWith(X) && e.mod === m).length, m = [...mods].sort((a, b) => cnt(a) - cnt(b) || mods.indexOf(a) - mods.indexOf(b))[0], e = Math.min(3, cnt(m) + 1);
     add('exam', 'X', `Mock exam: ${MN[m]}`, `${S.set.target}, paper ${e}, under exam conditions`, { lesen: X === 'b2' ? 90 : 65, hoeren: 40, schreiben: X === 'b2' ? 90 : 60, sprechen: 30 }[m], `mock-${X}-${e}-${m}`);
   }
-  if (M >= 25) { const k = weakestDrill(exam ? S.set.target : lv); add('drill', lv, DRILL_NAME[k], 'Your weakest drill right now', Math.max(4, Math.round(M * .1)), `drill-${k}`); }
-  if (M >= 45) { dayNo % 2 ? add('input', lv, 'Read an article', 'Real text at your level, tap any word', Math.round(M * .16), 'input-next') : add('input', lv, 'Shadow a dialogue', 'Listen, repeat aloud, record', Math.round(M * .16), `speak-shadow-${Math.max(1, n - (dayNo % 5))}`); }
+  if (M >= 25) { const k = weakestDrill(exam ? S.set.target : lv); add('drill', lv, DRILL_NAME[k], S.dr[k] ? 'Quick practice on your weak spot' : 'Quick practice until it’s automatic', Math.max(4, Math.round(M * .1)), `drill-${k}`); }
+  if (M >= 45) { dayNo % 2 ? add('input', lv, 'Read an article', 'Real text at your level, tap any word', Math.round(M * .16), 'input-next') : add('input', lv, 'Echo a dialogue', 'Listen, repeat aloud, compare your voice', Math.round(M * .16), `speak-shadow-${Math.max(1, n - (dayNo % 5))}`); }
   if (M >= 75) dayNo % 2 ? add('out', lv, 'Speak freely', 'Two minutes on a topic, then again in 90 seconds', Math.round(M * .14), 'speak-free') : add('out', lv, 'Write', 'One exam-type text with correction', Math.round(M * .18), 'write-next');
   p.items = items; save(); return p;
 }

@@ -6,6 +6,7 @@ import { available, askAI, errText, copy } from './ai.js';
 import { SPEAK, rubric, FB } from './rubric.js';
 import { current, mark } from './course.js';
 import { showFeedback } from './write.js';
+import { loadPics, pic } from './pics.js';
 import { onLeave, go } from './main.js';
 import { loose } from './exercise.js';
 const speakPrompt = (t, text) => `You are an examiner for the ÖSD Zertifikat ${t.level} speaking exam. Below is an automatic transcript of what the learner said, so ignore punctuation, capital letters and obvious recognition slips, and don't judge pronunciation.
@@ -60,19 +61,19 @@ export const SCEN = [
 export async function render(box, name, [k, ...a]) {
   if (k === 'shadow') return shadow(box, clamp(+a[0] || current(), 1, 42)); if (k === 'sounds') return sounds(box, a[0]); if (k === 'free') return free(box); if (k === 'chat') return chat(box, a[0]);
   if (k === 'task') { const e = await load('exam-' + a.slice(0, 2).join('-')), t = e.sprechen[+a[2]]; put(box, html`${head(t.title, e.title, ['speak', 'Speak'])}<div data-w></div>`); return talkBox($('[data-w]', box), { ...t, id: `ex-${a.join('-')}`, level: e.level, seconds: t.time * 60 }); }
-  const ix = (await load('exams')).filter(e => e.level <= S.set.target), X = await Promise.all(ix.map(e => load('exam-' + e.id))), cur = current();
-  put(box, html`${head('Speak', 'Speaking is the part people avoid and then fail. Fifteen minutes a day, aloud, is enough.')}<ul class="list">
-  ${[[`speak-shadow-${cur}`, 'Shadowing', 'Repeat a dialogue line by line and compare your voice'], ['speak-sounds', 'Sounds', 'ü, ö, ch, r and the other sounds learners struggle with'], ['speak-free', 'Speak freely in three rounds', 'Same topic, less time each round. The best-tested fluency exercise'], ['speak-chat', 'Conversation partner', 'Role plays and exam partners with Claude']].map(([h, t, s]) => html`<li><a href="#${h}"><span class="grow"><b>${t}</b><span>${s}</span></span>${icon('next')}</a></li>`)}</ul>
+  await loadPics(); const ix = (await load('exams')).filter(e => e.level <= S.set.target), X = await Promise.all(ix.map(e => load('exam-' + e.id))), cur = current();
+  put(box, html`${head('Speak', 'Fifteen minutes a day out loud, and the oral exam feels like one more practice round.')}<ul class="tilesc four">
+  ${[[`speak-shadow-${cur}`, 'parrot', 'Echo', 'Repeat a dialogue line by line and compare your voice'], ['speak-sounds', 'ear', 'Sounds', 'ü, ö, ch, r and the others that give you away'], ['speak-free', 'stopwatch', 'Three rounds', 'One topic, three times, a little faster each time'], ['speak-chat', 'handshake', 'Conversation', 'Role plays and exam partners with Claude']].map(([h, p, t, s]) => html`<li><a class="tilec" href="#${h}">${pic(p)}<span style="color:inherit"><b>${t}</b><span>${s}</span></span></a></li>`)}</ul><h2>Exam tasks</h2>
   ${[...X].reverse().map(e => html`<div class="linehead ${LV[e.level]}">${badge(e.level)}<h2 style="font-size:20px" lang="de">${e.title}</h2></div><ul class="list">${e.sprechen.map((t, i) => html`<li><a href="#speak-task-${e.id}-${i}"><span class="grow"><b lang="de">${t.title}</b></span>${icon('next')}</a></li>`)}</ul>`)}`);
 }
 async function shadow(box, n) {
   const L = await load('lessons'), l = L[n - 1], p = 'l-' + (((n - 1) / 6 | 0) + 1); let i = 0, rec = null; setStrand('out'); preload(p); onLeave(() => rec?.stop());
-  put(box, html`${head('Shadowing', 'Play a line, repeat it straight away with the same melody, then record and compare.', ['speak', 'Speak'])}<label class="f">Dialogue<select>${L.map(x => html`<option value="${x.n}" ${x.n === n ? 'selected' : ''}>${x.n}: ${x.title}</option>`)}</select></label><div hidden data-pl></div><div data-s></div>`);
+  put(box, html`${head('Echo', 'Play a line, repeat it straight away with the same melody, then record and compare.', ['speak', 'Speak'])}<label class="f">Dialogue<select>${L.map(x => html`<option value="${x.n}" ${x.n === n ? 'selected' : ''}>${x.n}: ${x.title}</option>`)}</select></label><div hidden data-pl></div><div data-s></div>`);
   $('select', box).onchange = e => go('speak-shadow-' + e.target.value);
   const pl = player($('[data-pl]', box), { pack: p, id: 'l' + n, lines: l.talk.map(x => x[2]) }), s = $('[data-s]', box);
   const draw = () => {
     if (i >= l.talk.length) { mark('input'); mark('out'); put(s, html`<h2>Dialogue done</h2><p>Now play the whole dialogue and speak along with it.</p><div class="row"><button class="btn pri" data-all>Play it all</button><button class="btn" data-re>Start over</button></div>`); $('[data-all]', s).onclick = () => { $('[data-pl]', box).hidden = false; pl.start(0); }; $('[data-re]', s).onclick = () => { i = 0; draw(); }; return; }
-    const [w, , t] = l.talk[i]; put(s, html`<p class="mute num">${i + 1} of ${l.talk.length} · ${w}</p><p class="q big" lang="de">${t}</p><div class="row"><button class="btn pri" data-p>${icon('play')}Play the line</button><button class="btn" data-r>${icon('mic')}<span>Record me</span></button></div><div data-o></div><div class="row"><button class="btn quiet" data-b ${i ? '' : 'disabled'}>Previous</button><button class="btn quiet" data-n>Next line</button></div>`);
+    const [w, , t] = l.talk[i]; put(s, html`<p class="mute num">Line ${i + 1} of ${l.talk.length}, ${w}</p><p class="q big" lang="de">${t}</p><div class="row"><button class="btn pri" data-p>${icon('play')}Play the line</button><button class="btn" data-r>${icon('mic')}<span>Record me</span></button></div><div data-o></div><div class="row"><button class="btn quiet" data-b ${i ? '' : 'disabled'}>Previous</button><button class="btn quiet" data-n>Next line</button></div>`);
     if (!i) $('[data-b]', s).disabled = true;
     $('[data-p]', s).onclick = () => pl.line(i) ?? tts(t); $('[data-n]', s).onclick = () => { i++; draw(); setTimeout(() => i < l.talk.length && pl.line(i), 80); }; $('[data-b]', s).onclick = () => { i--; draw(); };
     $('[data-r]', s).onclick = async e => { const b = e.currentTarget; if (rec) { const r = rec; rec = null; b.lastElementChild.textContent = 'Record again'; const u = await r.stop(), o = $('[data-o]', s); put(o, html`<audio controls src="${u}" style="width:100%;max-width:480px"></audio>`); $('audio', o).play().catch(() => { }); return; } stop(); rec = await recorder(); if (!rec) return toast('The microphone isn’t available. Repeat aloud without recording.'); b.lastElementChild.textContent = 'Stop'; };

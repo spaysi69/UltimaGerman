@@ -1,0 +1,370 @@
+@1
+da|there, here; then||Meine Schwester ist schon da.||My sister is already here.
+normal|normal||Das ist ganz normal.||That's completely normal.
+@2
+p Keine Ahnung!|No idea!||Wo ist Paul? – Keine Ahnung!||Where is Paul? – No idea!
+dieser, diese, dieses|this, these||Dieser Kurs ist sehr gut.||This course is very good.
+jeder, jede, jedes|every, each||Ich lerne jeden Tag eine Stunde.||I study one hour every day.
+das Lineal|Lineale|ruler||Ich brauche einen Bleistift und ein Lineal.||I need a pencil and a ruler.
+die Schülerin|Schülerinnen|pupil (f)||Die Schülerin macht ihre Hausaufgaben.||The pupil is doing her homework.
+die Köchin|Köchinnen|cook, chef (f)||Meine Mutter ist Köchin in einem Hotel.||My mother is a cook in a hotel.
+die Kellnerin|Kellnerinnen|waitress||Die Kellnerin bringt den Kaffee.||The waitress brings the coffee.
+die Polizistin|Polizistinnen|police officer (f)||Die Polizistin hilft uns.||The police officer is helping us.
+die Journalistin|Journalistinnen|journalist (f)||Anna ist Journalistin und schreibt viel.||Anna is a journalist and writes a lot.
+@3
+der Appetit|-|appetite||Ich habe heute keinen Appetit.||I have no appetite today.
+die Gurke|Gurken|cucumber||Für den Salat brauchen wir eine Gurke.||We need a cucumber for the salad.
+der Paprika|Paprika|pepper (vegetable)||Der Paprika ist rot und süß.||The pepper is red and sweet.
+der Knoblauch|-|garlic||Ich koche gern mit Knoblauch.||I like cooking with garlic.
+die Erdbeere|Erdbeeren|strawberry||Im Juni sind die Erdbeeren am besten.||Strawberries are at their best in June.
+die Kirsche|Kirschen|cherry||Die Kirschen sind süß.||The cherries are sweet.
+die Traube|Trauben|grape||Ein Kilo Trauben, bitte.||A kilo of grapes, please.
+die Nuss|Nüsse|nut||Ich esse keine Nüsse.||I don't eat nuts.
+die Pflaume|Pflaumen|plum||Meine Oma macht Kuchen mit Pflaumen.||My grandma makes cake with plums.
+die Melone|Melonen|melon||Im Sommer essen wir oft Melone.||In summer we often eat melon.
+der Pfirsich|Pfirsiche|peach||Der Pfirsich ist noch hart.||The peach is still hard.
+der Speck|-|bacon||Ich möchte ein Brot mit Speck.||I'd like bread with bacon.
+das Würstel|Würstel|sausage (Austria)|A||Zwei Würstel mit Senf, bitte!||Two sausages with mustard, please!
+der Senf|-|mustard||Möchten Sie Senf zur Wurst?||Would you like mustard with the sausage?
+das Croissant|Croissants|croissant||Zum Frühstück esse ich ein Croissant.||I eat a croissant for breakfast.
+das Zuckerl|Zuckerl|sweet, candy (Austria)|A||Das Kind bekommt ein Zuckerl.||The child gets a sweet.
+das Hackfleisch|-|minced meat||Für die Soße brauche ich Hackfleisch.||I need minced meat for the sauce.
+der Hamburger|Hamburger|hamburger||Einen Hamburger und eine Cola, bitte.||A hamburger and a cola, please.
+die Cafeteria|Cafeterias|cafeteria||In der Pause gehen wir in die Cafeteria.||In the break we go to the cafeteria.
+die Liste|Listen|list||Ich schreibe eine Liste für den Supermarkt.||I'm writing a list for the supermarket.
+die Kiste|Kisten|crate, box||Er kauft eine Kiste Mineralwasser.||He buys a crate of mineral water.
+vegetarisch|vegetarian||Haben Sie auch vegetarische Gerichte?||Do you also have vegetarian dishes?
+@4
+der Moment|Momente|moment||Einen Moment, bitte!||One moment, please!
+heutig-|today's||Das heutige Programm ist sehr interessant.||Today's programme is very interesting.
+die Chefin|Chefinnen|boss (f)||Meine Chefin ist nett.||My boss is nice.
+der Tagesablauf|Tagesabläufe|daily routine||Beschreiben Sie Ihren Tagesablauf.||Describe your daily routine.
+@5
+der Volleyball|-|volleyball||Am Freitag spielen wir Volleyball.||We play volleyball on Friday.
+das Tischtennis|-|table tennis||Tischtennis ist mein Lieblingssport.||Table tennis is my favourite sport.
+das Schach|-|chess||Mein Opa spielt gern Schach.||My grandpa likes playing chess.
+das Yoga|-|yoga||Am Morgen mache ich Yoga.||I do yoga in the morning.
+das Training|Trainings|training||Das Training beginnt um sechs.||Training starts at six.
+der Sportplatz|Sportplätze|sports field||Die Kinder sind auf dem Sportplatz.||The children are on the sports field.
+der Spielplatz|Spielplätze|playground||Neben dem Haus ist ein Spielplatz.||There is a playground next to the house.
+die Geige|Geigen|violin||Sie spielt sehr gut Geige.||She plays the violin very well.
+der Comic|Comics|comic||Mein Bruder liest gern Comics.||My brother likes reading comics.
+die Disco|Discos|disco, club||Am Samstag gehen wir in die Disco.||We're going to the disco on Saturday.
+Lieblings-|favourite||Pizza ist mein Lieblingsessen.||Pizza is my favourite food.
+die Partnerin|Partnerinnen|partner (f)||Er wohnt mit seiner Partnerin in Linz.||He lives in Linz with his partner.
+@6
+das Besteck|-|cutlery||Das Besteck ist in der Schublade.||The cutlery is in the drawer.
+die Schublade|Schubladen|drawer||Der Schlüssel liegt in der Schublade.||The key is in the drawer.
+das WC|WCs|toilet||Das WC ist neben dem Bad.||The toilet is next to the bathroom.
+der Korridor|Korridore|corridor||Der Korridor ist lang und dunkel.||The corridor is long and dark.
+das Zuhause|-|home||Wien ist jetzt mein Zuhause.||Vienna is my home now.
+nebenan|next door||Nebenan wohnt eine Familie mit drei Kindern.||A family with three children lives next door.
+daneben|next to it||Hier ist das Bett und daneben steht eine Lampe.||Here is the bed, and next to it there's a lamp.
+@7
+die Krawatte|Krawatten|tie||Im Büro trägt er eine Krawatte.||He wears a tie at the office.
+die Sonnenbrille|Sonnenbrillen|sunglasses||Wo ist meine Sonnenbrille?||Where are my sunglasses?
+die Kappe|Kappen|cap||Setz deine Kappe auf, die Sonne ist stark!||Put your cap on, the sun is strong!
+der Turnschuh|Turnschuhe|trainer, sneaker||Diese Turnschuhe sind sehr bequem.||These trainers are very comfortable.
+der Schirm|Schirme|umbrella||Es regnet. Nimm einen Schirm mit!||It's raining. Take an umbrella!
+das Tuch|Tücher|cloth, scarf||Sie trägt ein rotes Tuch.||She's wearing a red scarf.
+der Lippenstift|Lippenstifte|lipstick||Der Lippenstift ist zu dunkel.||The lipstick is too dark.
+das Parfüm|Parfüms|perfume||Dieses Parfüm riecht gut.||This perfume smells good.
+die Kosmetik|-|cosmetics||Kosmetik finden Sie im ersten Stock.||You'll find cosmetics on the first floor.
+@8
+das Velo|Velos|bicycle (Switzerland)||In Basel fahren viele Leute Velo.||In Basel many people ride a bicycle.
+parkieren|to park (Switzerland)||Hier darf man nicht parkieren.||You mustn't park here.
+der Perron|Perrons|platform (Switzerland)||Der Zug steht schon am Perron.||The train is already at the platform.
+das Trottoir|Trottoirs|pavement (Switzerland)||Bitte bleiben Sie auf dem Trottoir.||Please stay on the pavement.
+das Poulet|Poulets|chicken (food, Switzerland)||Ich nehme Poulet mit Reis.||I'll have chicken with rice.
+die Glace|Glaces|ice cream (Switzerland)||Möchtest du eine Glace?||Would you like an ice cream?
+das Eck|Ecken|corner (Austria, S. Germany)||Die Trafik ist gleich ums Eck.||The tobacconist is just round the corner.
+der Wagen|Wagen|car||Mein Wagen steht vor dem Haus.||My car is in front of the house.
+dorthin|there (direction)||Wie komme ich dorthin?||How do I get there?
+hierher|here (direction)||Kommen Sie bitte hierher!||Please come here!
+@9
+v anstoßen (auf)|to clink glasses, to toast||Wir stoßen auf deinen Geburtstag an!||Let's drink to your birthday!
+der Sekt|-|sparkling wine||Zu Silvester trinken wir Sekt.||We drink sparkling wine on New Year's Eve.
+der Blumenstrauß|Blumensträuße|bunch of flowers||Er bringt der Gastgeberin einen Blumenstrauß mit.||He brings the host a bunch of flowers.
+das Feuerwerk|Feuerwerke|fireworks||Um Mitternacht beginnt das Feuerwerk.||The fireworks start at midnight.
+v grillen|to barbecue, to grill||Am Sonntag grillen wir im Garten.||On Sunday we're having a barbecue in the garden.
+der Grill|Grills|barbecue, grill||Der Grill ist schon heiß.||The barbecue is already hot.
+die Vase|Vasen|vase||Stell die Blumen bitte in die Vase.||Please put the flowers in the vase.
+der Karneval|-|carnival||In Köln feiert man Karneval.||In Cologne people celebrate carnival.
+die Gratulation|Gratulationen|congratulations||Gratulation zur bestandenen Prüfung!||Congratulations on passing the exam!
+das Geburtsjahr|Geburtsjahre|year of birth||Schreiben Sie Ihr Geburtsjahr auf das Formular.||Write your year of birth on the form.
+lieb|dear, kind||Das ist sehr lieb von dir!||That's very kind of you!
+@10
+v lassen|to let, to leave, to have done||Ich lasse mein Fahrrad reparieren.||I'm having my bicycle repaired.
+die Leiter|Leitern|ladder||Ich brauche eine Leiter für die Lampe.||I need a ladder for the lamp.
+der Besen|Besen|broom||Der Besen steht hinter der Tür.||The broom is behind the door.
+die Schraube|Schrauben|screw||Für das Regal fehlt eine Schraube.||There's a screw missing for the shelf.
+der Schwamm|Schwämme|sponge||Mit dem Schwamm putzt er das Waschbecken.||He cleans the washbasin with the sponge.
+die Bürste|Bürsten|brush||Hast du eine Bürste für die Schuhe?||Do you have a brush for the shoes?
+das Feuerzeug|Feuerzeuge|lighter||Hast du ein Feuerzeug für die Kerzen?||Do you have a lighter for the candles?
+das Streichholz|Streichhölzer|match (fire)||Die Streichhölzer liegen in der Küche.||The matches are in the kitchen.
+der Dreck|-|dirt||Woher kommt der ganze Dreck?||Where does all this dirt come from?
+der Fleck|Flecken|stain||Auf dem Teppich ist ein Fleck.||There's a stain on the carpet.
+die Wäsche|-|laundry||Heute wasche ich die Wäsche.||I'm doing the laundry today.
+das Waschmittel|Waschmittel|washing powder||Das Waschmittel ist leer.||We're out of washing powder.
+die Reinigung|Reinigungen|cleaning; dry cleaner's||Ich bringe den Anzug in die Reinigung.||I'm taking the suit to the dry cleaner's.
+v abwaschen|to do the washing-up||Du kochst und ich wasche ab.||You cook and I'll do the washing-up.
+v trocknen|to dry||Die Wäsche trocknet auf dem Balkon.||The laundry is drying on the balcony.
+v heizen|to heat||Im Winter heizen wir mit Gas.||In winter we heat with gas.
+das Gas|Gase|gas||Der Herd funktioniert mit Gas.||The stove runs on gas.
+der Sack|Säcke|sack, bag||Der Sack mit den Kartoffeln ist schwer.||The sack of potatoes is heavy.
+die Garderobe|Garderoben|cloakroom, coat rack||Hängen Sie den Mantel bitte an die Garderobe.||Please hang your coat on the coat rack.
+die Vermieterin|Vermieterinnen|landlady||Die Vermieterin wohnt im Erdgeschoss.||The landlady lives on the ground floor.
+die Großstadt|Großstädte|big city||Das Leben in der Großstadt ist teuer.||Life in the big city is expensive.
+der Wohnsitz|Wohnsitze|(official) residence||Ihr Wohnsitz ist in Graz.||Her official residence is in Graz.
+die Mitarbeiterin|Mitarbeiterinnen|employee (f)||Eine Mitarbeiterin zeigt ihm das Büro.||An employee shows him the office.
+die Sekretärin|Sekretärinnen|secretary (f)||Die Sekretärin schreibt die Einladung.||The secretary is writing the invitation.
+@11
+das Smartphone|Smartphones|smartphone||Ohne mein Smartphone gehe ich nie aus dem Haus.||I never leave the house without my smartphone.
+der Laptop|Laptops|laptop||Der Laptop ist neu und sehr leicht.||The laptop is new and very light.
+das Tablet|Tablets|tablet (computer)||Auf dem Tablet lese ich Zeitung.||I read the newspaper on the tablet.
+der Akku|Akkus|rechargeable battery||Mein Akku ist leer.||My battery is flat.
+der Monitor|Monitore|monitor||Zwei Monitore sind praktisch.||Two monitors are practical.
+das Mikrofon|Mikrofone|microphone||Bitte schalten Sie Ihr Mikrofon ein.||Please switch on your microphone.
+die CD|CDs|CD||Diese CD habe ich schon lange.||I've had this CD for a long time.
+der Blog|Blogs|blog||Sie schreibt einen Blog über Reisen.||She writes a blog about travel.
+das E-Book|E-Books|e-book||Im Urlaub lese ich E-Books.||On holiday I read e-books.
+die Homepage|Homepages|home page||Die Öffnungszeiten stehen auf der Homepage.||The opening hours are on the home page.
+die Mailbox|Mailboxen|voicemail||Sprich mir einfach auf die Mailbox.||Just leave me a voicemail.
+der Klick|Klicks|click||Ein Klick, und das Programm startet.||One click and the program starts.
+v herunterfahren|to shut down (computer)||Fahr bitte den Computer herunter.||Please shut down the computer.
+v tippen|to type; to tap||Ich tippe die Nachricht schnell ins Handy.||I quickly type the message on my phone.
+online|online||Die Karten kann man online kaufen.||You can buy the tickets online.
+virtuell|virtual||Das Museum bietet eine virtuelle Führung an.||The museum offers a virtual tour.
+das Magazin|Magazine|magazine||Das Magazin erscheint jeden Monat.||The magazine comes out every month.
+das Poster|Poster|poster||An der Wand hängt ein Poster.||There's a poster on the wall.
+der Hörer|Hörer|listener; receiver||Viele Hörer haben beim Radio angerufen.||Many listeners called the radio station.
+@12
+der Laden|Läden|shop||Der Laden macht um acht Uhr auf.||The shop opens at eight.
+der Automat|Automaten|machine (vending, ticket)||Die Fahrkarten bekommen Sie am Automaten.||You can get the tickets from the machine.
+die Brieftasche|Brieftaschen|wallet||Meine Brieftasche ist weg!||My wallet is gone!
+das Portemonnaie|Portemonnaies|purse||Im Portemonnaie sind nur zehn Euro.||There are only ten euros in the purse.
+der Kunde|Kunden|customer (m)||Der Kunde möchte die Jacke umtauschen.||The customer would like to exchange the jacket.
+die Mahnung|Mahnungen|payment reminder||Ich habe eine Mahnung bekommen, weil die Rechnung noch offen ist.||I got a reminder because the bill is still unpaid.
+die Einzahlung|Einzahlungen|deposit, paying in||Die Einzahlung machen Sie am Schalter.||You make the deposit at the counter.
+die Reklame|Reklamen|advertising||Im Briefkasten ist nur Reklame.||There's nothing but advertising in the letterbox.
+die Creme|Cremes|cream (skin)||Diese Creme ist gut für trockene Haut.||This cream is good for dry skin.
+die Zahncreme|Zahncremes|toothpaste||Wir brauchen neue Zahncreme.||We need new toothpaste.
+der Service|-|service||Der Service in diesem Geschäft ist ausgezeichnet.||The service in this shop is excellent.
+doppelt|double, twice||Das kostet doppelt so viel.||That costs twice as much.
+@13
+die Zunge|Zungen|tongue||Zeigen Sie mir bitte Ihre Zunge.||Please show me your tongue.
+die Lunge|Lungen|lung||Rauchen ist schlecht für die Lunge.||Smoking is bad for the lungs.
+der Kreislauf|Kreisläufe|circulation; cycle||Bewegung ist gut für den Kreislauf.||Exercise is good for the circulation.
+v niesen|to sneeze||Ich muss die ganze Zeit niesen.||I keep having to sneeze.
+das Taschentuch|Taschentücher|tissue, handkerchief||Hast du ein Taschentuch für mich?||Do you have a tissue for me?
+die Krücke|Krücken|crutch||Nach dem Unfall ging sie sechs Wochen auf Krücken.||After the accident she was on crutches for six weeks.
+die Infektion|Infektionen|infection||Gegen die Infektion bekommt er Antibiotika.||He's getting antibiotics for the infection.
+die Patientin|Patientinnen|patient (f)||Die Patientin hat seit gestern Fieber.||The patient has had a fever since yesterday.
+der Raucher|Raucher|smoker||Raucher müssen nach draußen gehen.||Smokers have to go outside.
+der Nichtraucher|Nichtraucher|non-smoker||Ich bin seit einem Jahr Nichtraucher.||I've been a non-smoker for a year.
+die Droge|Drogen|drug||Drogen machen abhängig.||Drugs are addictive.
+das Gift|Gifte|poison||Vorsicht, das ist Gift!||Careful, that's poison!
+v wehtun|to hurt||Mir tut der Rücken weh.||My back hurts.
+v leidtun|to be sorry||Es tut mir leid, dass ich zu spät komme.||I'm sorry I'm late.
+wach|awake||Ich bin schon seit fünf Uhr wach.||I've been awake since five.
+@14
+v Ski fahren|to ski||Im Winter fahren wir in Tirol Ski.||In winter we ski in Tyrol.
+die Medaille|Medaillen|medal||Sie hat bei der Olympiade eine Medaille gewonnen.||She won a medal at the Olympics.
+der Rekord|Rekorde|record (sport)||Er hat seinen eigenen Rekord verbessert.||He improved on his own record.
+die Sportart|Sportarten|type of sport||Welche Sportart gefällt dir am besten?||Which sport do you like best?
+der Profi|Profis|professional||Im Verein trainieren auch zwei Profis.||Two professionals also train at the club.
+v sich rasieren|to shave||Er rasiert sich jeden Morgen.||He shaves every morning.
+überrascht|surprised||Ich war von dem Geschenk sehr überrascht.||I was very surprised by the present.
+perfekt|perfect||Das Wetter war perfekt.||The weather was perfect.
+prima|great||Das hast du prima gemacht!||You did that really well!
+wahnsinnig|incredibly; crazy||Das Konzert war wahnsinnig gut.||The concert was incredibly good.
+aufregend|exciting||Die erste Woche in der neuen Stadt war aufregend.||The first week in the new city was exciting.
+mager|lean, thin||Die Katze ist sehr mager.||The cat is very thin.
+spitz|pointed, sharp||Vorsicht, das Messer ist spitz!||Careful, the knife is sharp!
+@15
+der Reisepass|Reisepässe|passport||Mein Reisepass ist noch zwei Jahre gültig.||My passport is valid for two more years.
+die Landkarte|Landkarten|map||Auf der Landkarte sieht man alle Flüsse.||You can see all the rivers on the map.
+das Riesenrad|Riesenräder|big wheel, Ferris wheel||Vom Riesenrad sieht man ganz Wien.||You can see the whole of Vienna from the Ferris wheel.
+der Brunnen|Brunnen|fountain, well||Wir treffen uns beim Brunnen.||Let's meet at the fountain.
+der Eintopf|Eintöpfe|stew||Im Winter esse ich gern Eintopf.||I like eating stew in winter.
+der Flug|Flüge|flight||Der Flug dauert zwei Stunden.||The flight takes two hours.
+der Fotoapparat|Fotoapparate|camera||Vergiss den Fotoapparat nicht!||Don't forget the camera!
+das Quartier|Quartiere|accommodation; district (Switzerland)||Für die Reise suchen wir noch ein günstiges Quartier.||We're still looking for cheap accommodation for the trip.
+die Kabine|Kabinen|cabin, cubicle||Unsere Kabine auf dem Schiff war klein.||Our cabin on the ship was small.
+der Steward|Stewards|flight attendant (m)||Der Steward bringt die Getränke.||The flight attendant brings the drinks.
+die Stewardess|Stewardessen|flight attendant (f)||Die Stewardess spricht vier Sprachen.||The flight attendant speaks four languages.
+die Touristin|Touristinnen|tourist (f)||Eine Touristin fragt nach dem Weg.||A tourist is asking the way.
+der Wirt|Wirte|landlord (pub), innkeeper||Der Wirt kennt alle Gäste.||The innkeeper knows all the guests.
+die Wirtin|Wirtinnen|landlady (pub), innkeeper||Die Wirtin empfiehlt das Gulasch.||The innkeeper recommends the goulash.
+@16
+der Aufsatz|Aufsätze|essay||Wir schreiben einen Aufsatz über unsere Ferien.||We're writing an essay about our holidays.
+das Couvert|Couverts|envelope||Der Brief liegt in einem weißen Couvert.||The letter is in a white envelope.
+der Studierende|Studierenden|student||Viele Studierende arbeiten neben dem Studium.||Many students work alongside their studies.
+v abschreiben|to copy (out)||Bitte schreiben Sie den Text von der Tafel ab.||Please copy the text from the board.
+@17
+der Direktor|Direktoren|director, headteacher||Der Direktor begrüßt die neuen Mitarbeiter.||The director welcomes the new staff.
+der Meister|Meister|master craftsman; champion||Nach der Lehre wurde sie Meisterin und er Meister.||After the apprenticeship they both became master craftspeople.
+die Fachfrau|Fachfrauen|expert, skilled worker (f)||Fragen Sie am besten eine Fachfrau.||It's best to ask an expert.
+die Beamtin|Beamtinnen|civil servant (f)||Die Beamtin prüft das Formular.||The official checks the form.
+die Visitenkarte|Visitenkarten|business card||Darf ich Ihnen meine Visitenkarte geben?||May I give you my business card?
+der Stempel|Stempel|stamp (rubber)||Auf dem Dokument fehlt der Stempel.||The stamp is missing on the document.
+der Apparat|Apparate|device; phone||Frau Berger ist gerade nicht am Apparat.||Ms Berger isn't on the line at the moment.
+die Uniform|Uniformen|uniform||Bei der Arbeit trägt sie eine Uniform.||She wears a uniform at work.
+der Babysitter|Babysitter|babysitter||Für heute Abend suchen wir einen Babysitter.||We're looking for a babysitter for tonight.
+@18
+die Welle|Wellen|wave||Die Wellen sind heute sehr hoch.||The waves are very high today.
+der Felsen|Felsen|rock, cliff||Er sitzt auf einem Felsen und schaut aufs Meer.||He's sitting on a rock looking at the sea.
+der Regenbogen|Regenbogen|rainbow||Nach dem Regen sieht man einen Regenbogen.||After the rain you can see a rainbow.
+der Fuchs|Füchse|fox||Am Abend kommt ein Fuchs in den Garten.||In the evening a fox comes into the garden.
+der Wolf|Wölfe|wolf||In den Alpen gibt es wieder Wölfe.||There are wolves in the Alps again.
+das Kaninchen|Kaninchen|rabbit||Das Kaninchen frisst eine Karotte.||The rabbit is eating a carrot.
+die Schlange|Schlangen|snake; queue||An der Kasse ist eine lange Schlange.||There's a long queue at the checkout.
+der Löwe|Löwen|lion||Der Löwe schläft fast den ganzen Tag.||The lion sleeps almost all day.
+der Affe|Affen|monkey||Die Affen im Zoo sind immer lustig.||The monkeys at the zoo are always funny.
+der Elefant|Elefanten|elephant||In Schönbrunn ist ein kleiner Elefant geboren.||A baby elephant has been born in Schönbrunn.
+der Schmetterling|Schmetterlinge|butterfly||Der Schmetterling sitzt auf der Blume.||The butterfly is sitting on the flower.
+das Kraut|Kräuter|herb; cabbage (Austria)||Diese Kräuter wachsen in unserem Garten.||These herbs grow in our garden.
+der Kürbis|Kürbisse|pumpkin||Im Herbst kochen wir Suppe aus Kürbis.||In autumn we make soup from pumpkin.
+v donnern|to thunder||Es blitzt und donnert.||There's thunder and lightning.
+v blitzen|to flash (lightning)||Hast du gesehen, wie es geblitzt hat?||Did you see the lightning?
+v hageln|to hail||Gestern hat es stark gehagelt.||It hailed heavily yesterday.
+die Wettervorhersage|Wettervorhersagen|weather forecast||Laut Wettervorhersage wird es morgen warm.||According to the forecast it will be warm tomorrow.
+v faulenzen|to laze about||In den Ferien will ich nur faulenzen.||In the holidays I just want to laze about.
+v sich amüsieren|to enjoy oneself||Auf dem Fest haben wir uns gut amüsiert.||We had a good time at the party.
+entspannend|relaxing||Ein Spaziergang am See ist sehr entspannend.||A walk by the lake is very relaxing.
+@19
+der Autofahrer|Autofahrer|driver||Der Autofahrer hat die Ampel nicht gesehen.||The driver didn't see the traffic light.
+der Motorroller|Motorroller|scooter||Mit dem Motorroller findet man leicht einen Parkplatz.||With a scooter it's easy to find a parking space.
+die Taschenlampe|Taschenlampen|torch||Im Auto liegt eine Taschenlampe.||There's a torch in the car.
+v hupen|to beep the horn||Hinter mir hat jemand laut gehupt.||Somebody behind me honked loudly.
+der Führerausweis|Führerausweise|driving licence (Switzerland)||In der Schweiz heißt der Führerschein Führerausweis.||In Switzerland the driving licence is called Führerausweis.
+der Alarm|Alarme|alarm||Plötzlich ging der Alarm los.||Suddenly the alarm went off.
+v bremsen|to brake||Sie musste stark bremsen.||She had to brake hard.
+v schalten|to change gear; to switch||Am Berg musst du in den zweiten Gang schalten.||On the hill you have to change to second gear.
+der Gang|Gänge|corridor; gear; course||Das Zimmer ist am Ende des Ganges.||The room is at the end of the corridor.
+die Distanz|Distanzen|distance||Für kurze Distanzen nehme ich das Rad.||For short distances I take the bike.
+@20
+die Eisenbahn|Eisenbahnen|railway||Die Eisenbahn war im 19. Jahrhundert eine Revolution.||The railway was a revolution in the 19th century.
+die Lokomotive|Lokomotiven|locomotive||Die Lokomotive zieht zwölf Wagen.||The locomotive pulls twelve carriages.
+die Schiene|Schienen|rail, track||Auf den Schienen liegt ein Baum.||There's a tree on the tracks.
+die Eile|-|hurry||Ich bin in Eile, mein Zug fährt gleich.||I'm in a hurry, my train is about to leave.
+v eilen|to hurry; to be urgent||Sie eilt zum Bahnhof.||She hurries to the station.
+nirgendwo|nowhere||Ich kann meine Fahrkarte nirgendwo finden.||I can't find my ticket anywhere.
+diesmal|this time||Diesmal war der Zug pünktlich.||This time the train was on time.
+übrig|left over, remaining||Ist noch Kuchen übrig?||Is there any cake left?
+@21
+der Applaus|-|applause||Nach dem Konzert gab es langen Applaus.||There was long applause after the concert.
+v klatschen|to clap||Das Publikum klatscht begeistert.||The audience claps enthusiastically.
+die Trompete|Trompeten|trumpet||In der Band spielt er Trompete.||He plays the trumpet in the band.
+die Künstlerin|Künstlerinnen|artist (f)||Die Künstlerin arbeitet mit alten Fotos.||The artist works with old photos.
+die Sängerin|Sängerinnen|singer (f)||Die Sängerin hat eine wunderbare Stimme.||The singer has a wonderful voice.
+die Schauspielerin|Schauspielerinnen|actress||Die Schauspielerin spielt die Hauptrolle.||The actress plays the leading role.
+die Abbildung|Abbildungen|illustration, figure||Die Abbildung auf Seite zehn zeigt das Gebäude.||The illustration on page ten shows the building.
+die Fotografie|Fotografien|photography; photograph||Die Fotografie ist ihr größtes Hobby.||Photography is her biggest hobby.
+der Bogen|Bögen|arch; sheet; bow||Zeichnen Sie einen Bogen auf das Papier.||Draw an arch on the paper.
+@22
+die Vereinbarung|Vereinbarungen|agreement||Wir haben eine klare Vereinbarung getroffen.||We've made a clear agreement.
+der Briefumschlag|Briefumschläge|envelope||Schreib die Adresse auf den Briefumschlag.||Write the address on the envelope.
+v spüren|to feel, to sense||Man spürt, dass sie sich lange kennen.||You can feel that they've known each other for a long time.
+v festhalten|to hold on; to record||Er hält ihre Hand fest.||He holds her hand tight.
+v sich befinden|to be located||Das Büro befindet sich im dritten Stock.||The office is located on the third floor.
+derselbe, dieselbe, dasselbe|the same||Wir hatten an der Schule dieselbe Lehrerin.||We had the same teacher at school.
+mancher, manche, manches|some, many a||Manche Freunde sieht man nur einmal im Jahr.||Some friends you see only once a year.
+solcher, solche, solches|such||Solche Nachrichten bekomme ich gern.||I like getting messages like that.
+beide|both||Beide Freundinnen wohnen in Salzburg.||Both friends live in Salzburg.
+@23
+v versäumen|to miss, to neglect||Versäumen Sie nicht die Frist für die Anmeldung!||Don't miss the registration deadline!
+v nützen|to be of use; to use||Das Stipendium nützt vielen Studierenden.||The scholarship helps many students.
+zugänglich|accessible||Die Bibliothek ist für alle zugänglich.||The library is accessible to everyone.
+gesamt|whole, total||Das gesamte Studium dauert drei Jahre.||The whole degree takes three years.
+die Teilnehmerin|Teilnehmerinnen|participant (f)||Jede Teilnehmerin bekommt ein Zertifikat.||Every participant gets a certificate.
+der Betreuer|Betreuer|supervisor, carer||Mein Betreuer liest die Arbeit bis Freitag.||My supervisor will read the paper by Friday.
+@24
+das Heim|Heime|home, hostel||Sie arbeitet freiwillig in einem Heim für alte Menschen.||She volunteers in a home for old people.
+das Altenheim|Altenheime|old people's home||Im Altenheim liest er den Bewohnern vor.||He reads to the residents in the old people's home.
+der Pfleger|Pfleger|carer, nurse (m)||Der Pfleger bringt das Frühstück.||The carer brings breakfast.
+die Pflegerin|Pflegerinnen|carer, nurse (f)||Die Pflegerin nimmt sich viel Zeit.||The carer takes a lot of time.
+die Bewohnerin|Bewohnerinnen|resident (f)||Eine Bewohnerin erzählt aus ihrem Leben.||A resident talks about her life.
+die Decke|Decken|blanket; ceiling||Wir sammeln warme Decken für Menschen ohne Wohnung.||We collect warm blankets for people without a home.
+@25
+meinetwegen|I don't mind; for my sake||Meinetwegen können wir sofort gehen.||As far as I'm concerned we can go right away.
+völlig|completely||Ich habe dich völlig falsch verstanden.||I completely misunderstood you.
+bloß|only, just||Was hast du bloß gemeint?||What on earth did you mean?
+genauso|just as||Bei uns ist das genauso wie bei euch.||With us it's just the same as with you.
+worum|what ... about||Worum geht es in dem Gespräch?||What is the conversation about?
+durcheinander|confused; in a mess||Nach dem Gespräch war ich ganz durcheinander.||After the conversation I was quite confused.
+v aufhören|to stop||Hör bitte auf, mich zu unterbrechen!||Please stop interrupting me!
+@26
+die Ruine|Ruinen|ruin||Nach dem Krieg war die Kirche eine Ruine.||After the war the church was a ruin.
+senkrecht|vertical||Die Linie ist senkrecht.||The line is vertical.
+waagerecht|horizontal||Zeichnen Sie eine waagerechte Linie.||Draw a horizontal line.
+der Kanal|Kanäle|canal; channel||Der Kanal verbindet zwei Flüsse.||The canal connects two rivers.
+@27
+die Heldin|Heldinnen|hero (f)||Für viele war sie eine Heldin.||To many she was a hero.
+v befreien|to free, to liberate||Die Stadt wurde 1945 befreit.||The city was liberated in 1945.
+die Politikerin|Politikerinnen|politician (f)||Die Politikerin wuchs in Berlin auf.||The politician grew up in Berlin.
+die Wissenschaftlerin|Wissenschaftlerinnen|scientist (f)||Die Wissenschaftlerin bekam den Nobelpreis.||The scientist received the Nobel Prize.
+@28
+der Angehörige|Angehörigen|relative, family member||Viele Angehörige leben noch in der alten Heimat.||Many relatives still live in the old home country.
+der Personenstand|-|marital status (official)||Geben Sie bitte Ihren Personenstand an.||Please state your marital status.
+heraus|out||Aus dem kleinen Dorf wollte er unbedingt heraus.||He was desperate to get out of the small village.
+herein|in||Kommen Sie doch herein!||Do come in!
+rein|in (informal); pure||Komm rein, es ist kalt draußen!||Come in, it's cold outside!
+raus|out (informal)||Ich muss heute noch raus an die Luft.||I need to get out in the fresh air today.
+@29
+die Bürgerin|Bürgerinnen|citizen (f)||Jede Bürgerin und jeder Bürger darf wählen.||Every citizen may vote.
+die Warnung|Warnungen|warning||Trotz der Warnung ging er weiter.||Despite the warning he went on.
+v untersagen|to prohibit||Das Rauchen ist hier untersagt.||Smoking is prohibited here.
+v unterlassen|to refrain from||Bitte unterlassen Sie laute Gespräche.||Please refrain from loud conversations.
+der Friede|-|peace||Der Friede ist nie selbstverständlich.||Peace can never be taken for granted.
+@30
+die Übersetzerin|Übersetzerinnen|translator (f)||Die Übersetzerin arbeitet für einen Verlag.||The translator works for a publisher.
+der Spezialist|Spezialisten|specialist||Er ist Spezialist für alte Sprachen.||He's a specialist in ancient languages.
+pro|per; for||Wir lernen zehn Wörter pro Tag.||We learn ten words per day.
+das Zeug|-|stuff||Was ist das für ein Zeug?||What kind of stuff is that?
+v greifen|to reach, to grasp||Sie greift nach dem Wörterbuch.||She reaches for the dictionary.
+v stinken|to stink||Der Müll stinkt.||The rubbish stinks.
+v stechen|to sting, to prick||Eine Biene hat mich gestochen.||A bee stung me.
+v treiben|to drive; to do (sport)||Wie oft treibst du Sport?||How often do you do sport?
+v scheiden|to divorce, to separate||Seine Eltern sind geschieden.||His parents are divorced.
+@31
+die Runde|Runden|round; group||In der Runde waren alle für den Vorschlag.||Everyone in the group was in favour of the suggestion.
+@33
+das Gen|Gene|gene||Ein einziges Gen kann die Augenfarbe beeinflussen.||A single gene can influence eye colour.
+die Rakete|Raketen|rocket||Die Rakete brachte einen Satelliten ins All.||The rocket carried a satellite into space.
+die Flüssigkeit|Flüssigkeiten|liquid||Die Flüssigkeit wird bei null Grad fest.||The liquid turns solid at zero degrees.
+der Gegenstand|Gegenstände|object, item||Der Gegenstand wurde im Labor untersucht.||The object was examined in the laboratory.
+@34
+automatisch|automatic||Die Daten werden automatisch gespeichert.||The data are saved automatically.
+elektronisch|electronic||Die Rechnung kommt elektronisch.||The invoice arrives electronically.
+@35
+das Recycling|-|recycling||Recycling spart Rohstoffe.||Recycling saves raw materials.
+die Büchse|Büchsen|tin, can||Leere Büchsen gehören in den gelben Container.||Empty tins belong in the yellow container.
+der Abfalleimer|Abfalleimer|waste bin||Werfen Sie das bitte in den Abfalleimer.||Please throw that in the waste bin.
+v verpacken|to package, to wrap||Obst wird oft unnötig verpackt.||Fruit is often packaged unnecessarily.
+das Nahrungsmittel|Nahrungsmittel|food product||Viele Nahrungsmittel landen im Müll.||Many food products end up in the rubbish.
+@36
+die Schwangerschaft|Schwangerschaften|pregnancy||In der Schwangerschaft sollte man nicht rauchen.||You shouldn't smoke during pregnancy.
+das Suchtmittel|Suchtmittel|addictive substance||Alkohol ist ein Suchtmittel.||Alcohol is an addictive substance.
+@37
+die Religion|Religionen|religion||In der Stadt leben Menschen vieler Religionen.||People of many religions live in the city.
+die Sozialarbeiterin|Sozialarbeiterinnen|social worker (f)||Die Sozialarbeiterin berät junge Familien.||The social worker advises young families.
+die Pensionistin|Pensionistinnen|pensioner (f, Austria)|A||Die Pensionistin betreut ihre Enkelkinder.||The pensioner looks after her grandchildren.
+@38
+der Anbieter|Anbieter|provider||Ich habe den Anbieter gewechselt.||I changed provider.
+die Annonce|Annoncen|advertisement||Auf die Annonce haben sich zwanzig Leute gemeldet.||Twenty people replied to the advertisement.
+@40
+die Meldung|Meldungen|report, registration||Die Meldung muss innerhalb von drei Tagen erfolgen.||The registration must be made within three days.
+der Zivilstand|-|marital status (Switzerland)||In der Schweiz sagt man Zivilstand statt Familienstand.||In Switzerland people say Zivilstand instead of Familienstand.
+die Entlassung|Entlassungen|dismissal; discharge||Gegen die Entlassung kann man klagen.||You can take legal action against the dismissal.
+die Zeugin|Zeuginnen|witness (f)||Die Zeugin hat vor Gericht ausgesagt.||The witness testified in court.
+der Einbrecher|Einbrecher|burglar||Der Einbrecher kam durch das Fenster.||The burglar came in through the window.
+die Spur|Spuren|trace, track, lane||Die Polizei hat keine Spur gefunden.||The police found no trace.
+@41
+die Förderung|Förderungen|support, funding||Für den Kurs gibt es eine Förderung.||There is funding for the course.
+die Kursleiterin|Kursleiterinnen|course instructor (f)||Die Kursleiterin erklärt alles sehr geduldig.||The instructor explains everything very patiently.
+@42
+die Situation|Situationen|situation||In einer solchen Situation hilft es, ruhig zu bleiben.||In a situation like that it helps to stay calm.
+unentschieden|undecided; drawn||Ich bin noch unentschieden.||I'm still undecided.
+wenigstens|at least||Schreiben Sie wenigstens zwei Sätze zu jedem Punkt.||Write at least two sentences on each point.
+total|totally||Nach der Prüfung war ich total erleichtert.||After the exam I was totally relieved.

@@ -4,30 +4,30 @@ a1:
   who: From 14 years. About 1 hour written, 10 minutes speaking plus 10 minutes of preparation.
   dict: No dictionary.
   rows:
-  - [Lesen, "3 tasks, 25 min", 30, "Match situations to ads · yes/no on ads · match short texts"]
-  - [Hören, "3 tasks, about 10 min", 30, "Where is it? (once) · notes from a message (twice) · five people"]
-  - [Schreiben, "2 tasks, 20 min", 15, "Fill in a form · reply to an email, about 30 words"]
-  - [Sprechen, "2 tasks, about 10 min", 25, "Introduce yourself · describe one of three pictures"]
+  - [Lesen, "3 tasks, 25 min", 30, "Match situations to ads; yes/no on ads; match short texts"]
+  - [Hören, "3 tasks, about 10 min", 30, "Where is it? (once); notes from a message (twice); five people"]
+  - [Schreiben, "2 tasks, 20 min", 15, "Fill in a form; reply to an email, about 30 words"]
+  - [Sprechen, "2 tasks, about 10 min", 25, "Introduce yourself; describe one of three pictures"]
 a2:
   name: ÖSD Zertifikat A2 (ZA2)
   pass: At least 45 of 90. Written at least 35 of 70, speaking at least 10 of 20, plus small minimums in each part (Lesen 5, Hören 6, Schreiben 3).
   who: From 14 years. About 75 minutes written, 10 minutes speaking.
   dict: No dictionary.
   rows:
-  - [Lesen, "2 tasks, 30 min", 25, "5 short texts ↔ 10 headings · newspaper text with 5 questions"]
-  - [Hören, "3 tasks, about 15 min", 30, "Two texts on one topic · notes from a message · interview with five people"]
+  - [Lesen, "2 tasks, 30 min", 25, "5 short texts ↔ 10 headings; newspaper text with 5 questions"]
+  - [Hören, "3 tasks, about 15 min", 30, "Two texts on one topic; notes from a message; interview with five people"]
   - [Schreiben, "1 task, 30 min", 15, "Reply to a personal email, about 50 words"]
-  - [Sprechen, "2 tasks, about 10 min", 20, "Introduce yourself (5 of 6 topics) · plan something together"]
+  - [Sprechen, "2 tasks, about 10 min", 20, "Introduce yourself (5 of 6 topics); plan something together"]
 b1:
   name: ÖSD Zertifikat B1 (ZB1)
   pass: Four separate modules. Each needs 60 of 100. You can take and repeat modules individually.
   who: Developed with the Goethe-Institut and the University of Fribourg, so Goethe B1 material fits exactly.
   dict: No dictionary.
   rows:
-  - [Lesen, "5 parts, 65 min", 100, "30 items: blog (6) · press texts (6) · situations ↔ ads (7) · opinions (7) · rules (4)"]
-  - [Hören, "4 parts, about 40 min", 100, "30 items: 5 short texts, twice (10) · a tour, once (5) · a conversation, once (7) · a discussion, twice (8)"]
-  - [Schreiben, "3 tasks, 60 min", 100, "Informal email, 80 words (40) · forum post, 80 words (40) · formal message, 40 words (20)"]
-  - [Sprechen, "3 parts, about 15 min + 15 prep", 100, "Plan together (28) · presentation (40) · feedback and questions (16) · pronunciation (16)"]
+  - [Lesen, "5 parts, 65 min", 100, "30 items: blog (6); press texts (6); situations ↔ ads (7); opinions (7); rules (4)"]
+  - [Hören, "4 parts, about 40 min", 100, "30 items: 5 short texts, twice (10); a tour, once (5); a conversation, once (7); a discussion, twice (8)"]
+  - [Schreiben, "3 tasks, 60 min", 100, "Informal email, 80 words (40); forum post, 80 words (40); formal message, 40 words (20)"]
+  - [Sprechen, "3 parts, about 15 min + 15 prep", 100, "Plan together (28); presentation (40); feedback and questions (16); pronunciation (16)"]
   tips:
     Lesen: |
       **Timing:** part 1 10 min, part 2 20, part 3 10, part 4 15, part 5 10. Move on when time is up. A blank answer never scores, so always guess.
@@ -58,10 +58,10 @@ b2:
   who: About 210 minutes written, about 15 minutes speaking plus 15 minutes of preparation.
   dict: "**A paper dictionary is allowed**, monolingual or bilingual. Practise with yours."
   rows:
-  - [Lesen, "4 tasks, 90 min", 20, "Long article, 5 questions (5) · 5 texts ↔ 10 headings (5) · missing right margin (5) · letter with 10 gaps (5)"]
-  - [Hören, "2 tasks, about 30 min", 20, "Radio programme, 10 true/false, twice (10) · conversation comparing three offers, table, once (10)"]
-  - [Schreiben, "2 tasks, 90 min", 30, "Formal email or complaint, 120 words (15) · opinion text, 120 words (15)"]
-  - [Sprechen, "3 tasks, about 15 min + 15 prep", 30, "Get to know and advise someone (10) · describe a picture (10) · exchange opinions (10)"]
+  - [Lesen, "4 tasks, 90 min", 20, "Long article, 5 questions (5); 5 texts ↔ 10 headings (5); missing right margin (5); letter with 10 gaps (5)"]
+  - [Hören, "2 tasks, about 30 min", 20, "Radio programme, 10 true/false, twice (10); conversation comparing three offers, table, once (10)"]
+  - [Schreiben, "2 tasks, 90 min", 30, "Formal email or complaint, 120 words (15); opinion text, 120 words (15)"]
+  - [Sprechen, "3 tasks, about 15 min + 15 prep", 30, "Get to know and advise someone (10); describe a picture (10); exchange opinions (10)"]
   tips:
     Lesen: |
       **Timing:** task 1 30 min, task 2 15, task 3 20, task 4 15, transfer 10.

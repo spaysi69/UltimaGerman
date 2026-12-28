@@ -293,7 +293,7 @@ Umgangssprache|In der Umgangssprache sagt man das oft.|People often say that in 
 Hochsprache|Im Unterricht wird die Hochsprache verwendet.|The standard language is used in class.
 Mundart|Meine Großeltern sprechen nur Mundart.|My grandparents only speak dialect.
 Sprachfamilie|Deutsch und Englisch gehören zur selben Sprachfamilie.|German and English belong to the same language family.
-Fremdwort|„Computer" ist ein Fremdwort aus dem Englischen.|"Computer" is a foreign word from English.
+Fremdwort|„Computer“ ist ein Fremdwort aus dem Englischen.|"Computer" is a foreign word from English.
 Variante|Das ist die österreichische Variante des Wortes.|That is the Austrian variant of the word.
 Endung|Achten Sie auf die Endung des Adjektivs.|Pay attention to the adjective ending.
 Hochdeutsch|Mit mir spricht sie Hochdeutsch.|She speaks standard German with me.
