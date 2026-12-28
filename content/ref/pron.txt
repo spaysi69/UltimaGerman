@@ -1,4 +1,4 @@
-@ü|ü and u|Say *ee* (as in "see") and round your lips tightly. The tongue does not move. Long: *Tür, fühlen*. Short: *fünf, Küche*.
+@ue|ü and u|Say *ee* (as in "see") and round your lips tightly. The tongue does not move. Long: *Tür, fühlen*. Short: *fünf, Küche*.
 fühlen|füllen|to feel|to fill
 Tür|Tier|door|animal
 spülen|spielen|to wash up|to play
@@ -9,7 +9,7 @@ Mütter|Mutter|mothers|mother
 drücken|drucken|to press|to print
 vier|für|four|for
 Kissen|küssen|cushion|to kiss
-@ö|ö, o and e|Say a long *eh* and round your lips. Long: *schön, hören*. Short: *zwölf, können*.
+@oe|ö, o and e|Say a long *eh* and round your lips. Long: *schön, hören*. Short: *zwölf, können*.
 schön|schon|beautiful|already
 lösen|lesen|to solve|to read
 Söhne|Sehne|sons|tendon

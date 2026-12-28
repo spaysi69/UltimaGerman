@@ -51,6 +51,7 @@ All content is in `content/` as plain text. The scripts in `tools/` turn it into
 | `build_numbers.py`, `audio_jobs.py`, `encode_audio.py` | number items, list of clips to record, packed MP3 files |
 | `build_pics.py` | pictures for words and menus, from `content/vocab/pics.txt` |
 | `check_vocab.py` | checks the word lists |
+| `checker/` | the offline grammar checker (Rust): `cargo build --release --target wasm32-unknown-unknown`, then `wasm-bindgen --target web` into `vendor/nlprule/` |
 
 If you change files in `audio/`, `img/`, `fonts/` or `vendor/`, raise the version in `sw.js`.
 

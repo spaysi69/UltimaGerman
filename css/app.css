@@ -199,7 +199,7 @@ input.right{background:var(--okbg);border-color:var(--ok)}input.wrong{background
 .ob>img{width:100%;height:100%;max-height:100vh;object-fit:cover;object-position:62% 50%;position:sticky;top:0}
 .ob>div{align-self:center;padding:40px clamp(20px,5vw,72px);max-width:640px}.ob h1{font-size:clamp(33px,4.4vw,50px)}
 .ob .opts{margin-top:24px}.ob .opt:not(.sel,:hover){background:var(--bg);box-shadow:none}.ob .opt{padding:16px 20px;min-height:76px}.ob .opt b{font:600 20px/1.25 var(--sign);display:block}.ob .opt small{color:var(--mute);font-weight:400;font-size:16px}
-@media (max-width:860px){.ob{grid-template-columns:1fr;grid-template-rows:auto 1fr}.ob>img{position:static;height:32vh;min-height:170px}.ob.q>img{height:15vh;min-height:100px;object-position:50% 34%}.btn.xl{width:100%}.ob>div{align-self:start;padding:28px 20px 40px}}
+@media (max-width:860px){.ob{grid-template-columns:1fr;grid-template-rows:auto 1fr}.ob>img{position:static;height:32vh;min-height:170px}.ob.ask>img{height:15vh;min-height:100px;object-position:50% 34%}.btn.xl{width:100%}.ob>div{align-self:start;padding:28px 20px 40px}}
 .obtop{display:flex;align-items:center;gap:14px;margin:0 0 24px -14px}.obtop .backlink{margin:0;padding:0 10px}.dots{display:flex;align-items:center;margin:0;padding:0;list-style:none}.dots li{margin:0;width:20px;height:20px;border-radius:50%;border:5px solid var(--go);background:var(--card);position:relative}.dots li+li{margin-left:34px}.dots li+li::before{content:"";position:absolute;right:15px;top:2px;width:34px;height:6px;background:var(--go)}.dots li.ok{background:var(--go)}
 
 /* texts and players */

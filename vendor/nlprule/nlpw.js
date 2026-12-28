@@ -1,5 +1,3 @@
-/* @ts-self-types="./nlpw.d.ts" */
-
 export class Checker {
     __destroy_into_raw() {
         const ptr = this.__wbg_ptr;
@@ -47,23 +45,8 @@ export class Checker {
             wasm.__wbindgen_free(deferred2_0, deferred2_1, 1);
         }
     }
-    /**
-     * @param {Uint8Array | number[]} t
-     * @param {Uint8Array | number[]} r
-     */
-    constructor(t, r) {
-        let ptr0, len0, ptr1, len1;
-        try {
-            ptr0 = passArray8ToWasm0(t, wasm.__wbindgen_malloc);
-            len0 = WASM_VECTOR_LEN;
-            ptr1 = passArray8ToWasm0(r, wasm.__wbindgen_malloc);
-            len1 = WASM_VECTOR_LEN;
-        } catch (e) {
-            if (ptr1) { wasm.__wbindgen_free(ptr1, len1 * 1, 1); }
-            if (ptr0) { wasm.__wbindgen_free(ptr0, len0 * 1, 1); }
-            throw e;
-        }
-        const ret = wasm.checker_new(ptr0, len0, ptr1, len1);
+    constructor() {
+        const ret = wasm.checker_new();
         this.__wbg_ptr = ret;
         CheckerFinalization.register(this, this.__wbg_ptr, this);
         return this;
@@ -140,13 +123,6 @@ function getUint8ArrayMemory0() {
         cachedUint8ArrayMemory0 = new Uint8Array(wasm.memory.buffer);
     }
     return cachedUint8ArrayMemory0;
-}
-
-function passArray8ToWasm0(arg, malloc) {
-    const ptr = malloc(arg.length * 1, 1) >>> 0;
-    getUint8ArrayMemory0().set(arg, ptr / 1);
-    WASM_VECTOR_LEN = arg.length;
-    return ptr;
 }
 
 function passStringToWasm0(arg, malloc, realloc) {
