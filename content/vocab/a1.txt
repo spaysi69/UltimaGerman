@@ -1,0 +1,703 @@
+@1 Greetings and personal details
+p Guten Morgen!|Good morning!
+p Guten Tag!|Hello! / Good day!
+p Guten Abend!|Good evening!
+p Gute Nacht!|Good night!
+p Auf Wiedersehen!|Goodbye!
+p Tschüs!|Bye!
+p Grüß Gott!|Hello! (Austria, southern Germany)|A
+p Servus!|Hi! / Bye! (Austria, Bavaria)|A
+p Wie geht es Ihnen?|How are you? (formal)
+p Wie geht's?|How's it going?
+p Freut mich.|Pleased to meet you.
+p Entschuldigung!|Excuse me! / Sorry!
+p Vielen Dank!|Thank you very much!
+p Bis bald!|See you soon!
+v heißen|to be called
+v kommen|to come
+v wohnen|to live, to reside
+v sein|to be
+v haben|to have
+v buchstabieren|to spell
+v fragen|to ask
+v antworten|to answer
+v sagen|to say
+v begrüßen|to greet
+der Name|Namen|name
+der Vorname|Vornamen|first name
+der Familienname|Familiennamen|surname
+die Adresse|Adressen|address
+die Straße|Straßen|street
+die Hausnummer|Hausnummern|house number
+die Postleitzahl|Postleitzahlen|postcode
+die Telefonnummer|Telefonnummern|phone number
+das Handy|Handys|mobile phone
+die E-Mail|E-Mails|email
+das Land|Länder|country
+die Stadt|Städte|city, town
+der Ort|Orte|place
+der Mann|Männer|man, husband
+die Frau|Frauen|woman, wife
+das Kind|Kinder|child
+der Herr|Herren|gentleman, Mr
+die Person|Personen|person
+die Leute|pl|people
+der Freund|Freunde|friend (m), boyfriend
+die Freundin|Freundinnen|friend (f), girlfriend
+der Student|Studenten|student (m)
+die Studentin|Studentinnen|student (f)
+der Geburtstag|Geburtstage|birthday
+das Alter|-|age
+die Zahl|Zahlen|number
+der Buchstabe|Buchstaben|letter (alphabet)
+wer|who
+wie|how
+was|what
+wo|where
+woher|where from
+wohin|where to
+ja|yes
+nein|no
+und|and
+aber|but
+oder|or
+auch|also, too
+aus|from, out of
+in|in
+bitte|please; you're welcome
+danke|thanks
+neu|new
+alt|old
+jung|young
+ledig|single, unmarried
+verheiratet|married
+geschieden|divorced
+@2 Languages, study and jobs
+v sprechen|to speak
+v lernen|to learn
+v studieren|to study (at university)
+v arbeiten|to work
+v verstehen|to understand
+v lesen|to read
+v schreiben|to write
+v hören|to hear, to listen
+v wiederholen|to repeat
+v erklären|to explain
+v übersetzen|to translate
+v markieren|to mark
+v ergänzen|to complete, to add
+v machen|to do, to make
+v unterrichten|to teach
+die Sprache|Sprachen|language
+die Muttersprache|Muttersprachen|mother tongue
+die Fremdsprache|Fremdsprachen|foreign language
+das Deutsch|-|German (language)
+das Englisch|-|English (language)
+das Wort|Wörter|word
+der Satz|Sätze|sentence
+der Text|Texte|text
+die Frage|Fragen|question
+die Antwort|Antworten|answer
+der Fehler|Fehler|mistake
+das Beispiel|Beispiele|example
+die Übung|Übungen|exercise
+die Aufgabe|Aufgaben|task
+die Lösung|Lösungen|solution
+die Hausaufgabe|Hausaufgaben|homework
+der Kurs|Kurse|course
+der Unterricht|-|lessons, teaching
+die Schule|Schulen|school
+die Universität|Universitäten|university
+der Lehrer|Lehrer|teacher (m)
+die Lehrerin|Lehrerinnen|teacher (f)
+der Schüler|Schüler|pupil
+der Beruf|Berufe|profession, occupation
+die Arbeit|Arbeiten|work, job
+der Arzt|Ärzte|doctor (m)
+die Ärztin|Ärztinnen|doctor (f)
+der Ingenieur|Ingenieure|engineer
+der Verkäufer|Verkäufer|salesperson
+der Kellner|Kellner|waiter
+der Koch|Köche|cook, chef
+der Journalist|Journalisten|journalist
+der Informatiker|Informatiker|computer scientist
+die Krankenschwester|Krankenschwestern|nurse (f)
+der Polizist|Polizisten|police officer
+das Buch|Bücher|book
+das Heft|Hefte|exercise book
+der Stift|Stifte|pen, pencil
+der Kugelschreiber|Kugelschreiber|ballpoint pen
+das Papier|Papiere|paper
+das Wörterbuch|Wörterbücher|dictionary
+die Tafel|Tafeln|board; bar (of chocolate)
+der Computer|Computer|computer
+die Tasche|Taschen|bag, pocket
+der Rucksack|Rucksäcke|rucksack
+gut|good, well
+schlecht|bad
+richtig|right, correct
+falsch|wrong
+leicht|easy; light
+schwer|difficult; heavy
+schwierig|difficult
+interessant|interesting
+langsam|slow
+schnell|fast
+noch einmal|once more
+ein bisschen|a little
+viel|much, a lot
+wenig|little, few
+nicht|not
+kein|no, not a
+mit|with
+für|for
+@3 Student life, food and shopping
+v essen|to eat
+v trinken|to drink
+v kaufen|to buy
+v einkaufen|to go shopping
+v kochen|to cook
+v frühstücken|to have breakfast
+v brauchen|to need
+v kosten|to cost
+v bezahlen|to pay
+v nehmen|to take
+v möchten|would like
+v finden|to find; to think (opinion)
+v schmecken|to taste (good)
+v suchen|to look for
+die Lebensmittel|pl|groceries
+das Frühstück|Frühstücke|breakfast
+das Mittagessen|Mittagessen|lunch
+das Abendessen|Abendessen|dinner
+das Brot|Brote|bread
+das Brötchen|Brötchen|bread roll (Germany)
+die Semmel|Semmeln|bread roll (Austria, Bavaria)|A
+die Butter|-|butter
+der Käse|-|cheese
+die Wurst|Würste|sausage, cold cuts
+das Fleisch|-|meat
+das Huhn|Hühner|chicken
+der Fisch|Fische|fish
+das Ei|Eier|egg
+die Milch|-|milk
+der Joghurt|Joghurts|yoghurt
+das Obst|-|fruit
+der Apfel|Äpfel|apple
+die Banane|Bananen|banana
+die Orange|Orangen|orange
+das Gemüse|-|vegetables
+die Tomate|Tomaten|tomato
+der Paradeiser|Paradeiser|tomato (Austria)|A
+die Kartoffel|Kartoffeln|potato
+der Erdapfel|Erdäpfel|potato (Austria)|A
+der Salat|Salate|salad, lettuce
+der Reis|-|rice
+die Nudel|Nudeln|noodle, pasta
+die Suppe|Suppen|soup
+der Kuchen|Kuchen|cake
+die Schokolade|Schokoladen|chocolate
+der Zucker|-|sugar
+das Salz|-|salt
+das Wasser|-|water
+der Kaffee|Kaffees|coffee
+der Tee|Tees|tea
+der Saft|Säfte|juice
+das Bier|Biere|beer
+der Wein|Weine|wine
+die Flasche|Flaschen|bottle
+das Glas|Gläser|glass
+die Dose|Dosen|can, tin
+die Packung|Packungen|packet
+das Kilo|Kilos|kilo
+der Liter|Liter|litre
+das Stück|Stücke|piece
+der Supermarkt|Supermärkte|supermarket
+der Markt|Märkte|market
+die Bäckerei|Bäckereien|bakery
+das Geschäft|Geschäfte|shop; business
+die Kasse|Kassen|checkout, till
+der Preis|Preise|price; prize
+das Geld|-|money
+der Euro|Euros|euro
+der Cent|Cents|cent
+die Mensa|Mensen|university canteen
+der Hunger|-|hunger
+der Durst|-|thirst
+billig|cheap
+teuer|expensive
+frisch|fresh
+lecker|tasty
+süß|sweet; cute
+gern|gladly, like doing
+lieber|rather, preferably
+zusammen|together
+getrennt|separately (bill)
+wie viel|how much
+etwas|something
+nichts|nothing
+@4 Working day, time and appointments
+v beginnen|to begin
+v anfangen|to start
+v aufhören|to stop, to finish
+v aufstehen|to get up
+v schlafen|to sleep
+v fahren|to go (by vehicle), to drive
+v gehen|to go, to walk
+v treffen|to meet
+v anrufen|to phone
+v telefonieren|to talk on the phone
+v besuchen|to visit
+v einladen|to invite
+v planen|to plan
+v dauern|to last, to take (time)
+v warten|to wait
+v öffnen|to open
+v schließen|to close
+v müssen|must, to have to
+v können|can, to be able to
+v wollen|to want to
+v dürfen|may, to be allowed to
+v sollen|should, to be supposed to
+die Uhr|Uhren|clock, watch; o'clock
+die Stunde|Stunden|hour
+die Minute|Minuten|minute
+die Zeit|Zeiten|time
+der Tag|Tage|day
+die Woche|Wochen|week
+das Wochenende|Wochenenden|weekend
+der Monat|Monate|month
+das Jahr|Jahre|year
+der Morgen|Morgen|morning
+der Vormittag|Vormittage|late morning
+der Mittag|Mittage|midday
+der Nachmittag|Nachmittage|afternoon
+der Abend|Abende|evening
+die Nacht|Nächte|night
+der Montag|Montage|Monday
+der Dienstag|Dienstage|Tuesday
+der Mittwoch|Mittwoche|Wednesday
+der Donnerstag|Donnerstage|Thursday
+der Freitag|Freitage|Friday
+der Samstag|Samstage|Saturday
+der Sonntag|Sonntage|Sunday
+der Jänner|Jänner|January (Austria)|A
+der Januar|Januare|January
+der Februar|Februare|February
+der März|Märze|March
+der April|Aprile|April
+der Mai|Maie|May
+der Juni|Junis|June
+der Juli|Julis|July
+der August|Auguste|August
+der September|September|September
+der Oktober|Oktober|October
+der November|November|November
+der Dezember|Dezember|December
+der Termin|Termine|appointment
+der Kalender|Kalender|calendar
+die Pause|Pausen|break
+der Kollege|Kollegen|colleague (m)
+die Kollegin|Kolleginnen|colleague (f)
+der Chef|Chefs|boss
+das Büro|Büros|office
+die Firma|Firmen|company
+die Besprechung|Besprechungen|meeting
+das Museum|Museen|museum
+das Theater|Theater|theatre
+das Konzert|Konzerte|concert
+die Ausstellung|Ausstellungen|exhibition
+die Karte|Karten|ticket; card; map
+die Kultur|Kulturen|culture
+heute|today
+morgen|tomorrow
+gestern|yesterday
+jetzt|now
+später|later
+früh|early
+spät|late
+immer|always
+oft|often
+manchmal|sometimes
+selten|rarely
+nie|never
+pünktlich|punctual, on time
+wann|when
+um|at (clock time); around
+von|from, of
+bis|until
+frei|free, available
+@5 Free time, family and daily life
+v spielen|to play
+v tanzen|to dance
+v singen|to sing
+v schwimmen|to swim
+v laufen|to run, to walk
+v wandern|to hike
+v reisen|to travel
+v fotografieren|to take photos
+v malen|to paint
+v feiern|to celebrate
+v lieben|to love
+v mögen|to like
+v lachen|to laugh
+v sehen|to see
+v fernsehen|to watch TV
+v schauen|to look, to watch
+v ausgehen|to go out
+v mitkommen|to come along
+v kennen|to know (be familiar with)
+v wissen|to know (a fact)
+v bleiben|to stay
+die Familie|Familien|family
+die Eltern|pl|parents
+die Mutter|Mütter|mother
+der Vater|Väter|father
+der Sohn|Söhne|son
+die Tochter|Töchter|daughter
+der Bruder|Brüder|brother
+die Schwester|Schwestern|sister
+die Geschwister|pl|siblings
+die Großeltern|pl|grandparents
+die Großmutter|Großmütter|grandmother
+der Großvater|Großväter|grandfather
+die Oma|Omas|grandma
+der Opa|Opas|grandpa
+die Tante|Tanten|aunt
+der Onkel|Onkel|uncle
+der Cousin|Cousins|cousin (m)
+das Baby|Babys|baby
+der Junge|Jungen|boy
+das Mädchen|Mädchen|girl
+das Hobby|Hobbys|hobby
+die Freizeit|-|free time
+der Sport|-|sport
+der Fußball|Fußbälle|football
+das Tennis|-|tennis
+das Spiel|Spiele|game
+die Musik|-|music
+das Lied|Lieder|song
+das Instrument|Instrumente|instrument
+die Gitarre|Gitarren|guitar
+das Klavier|Klaviere|piano
+der Film|Filme|film
+das Kino|Kinos|cinema
+der Park|Parks|park
+das Schwimmbad|Schwimmbäder|swimming pool
+die Zeitung|Zeitungen|newspaper
+die Zeitschrift|Zeitschriften|magazine
+das Radio|Radios|radio
+das Foto|Fotos|photo
+die Party|Partys|party
+der Hund|Hunde|dog
+die Katze|Katzen|cat
+das Tier|Tiere|animal
+der Spaß|Späße|fun
+die Lust|Lüste|desire, feeling like
+schön|beautiful, nice
+nett|nice, kind
+lustig|funny
+langweilig|boring
+müde|tired
+glücklich|happy
+traurig|sad
+allein|alone
+groß|big, tall
+klein|small, short
+lang|long
+kurz|short
+toll|great
+super|super
+leider|unfortunately
+natürlich|of course; natural
+vielleicht|maybe
+warum|why
+denn|because; (particle)
+mein|my
+dein|your (informal)
+Ihr|your (formal)
+@6 Home and housing
+v mieten|to rent (as tenant)
+v vermieten|to rent out
+v liegen|to lie, to be located
+v stehen|to stand
+v hängen|to hang
+v stellen|to put (upright)
+v legen|to lay, to put down
+v sitzen|to sit
+v umziehen|to move house
+v putzen|to clean
+v aufräumen|to tidy up
+v waschen|to wash
+v duschen|to shower
+v benutzen|to use
+die Wohnung|Wohnungen|flat, apartment
+das Haus|Häuser|house
+das Zimmer|Zimmer|room
+das Wohnzimmer|Wohnzimmer|living room
+das Schlafzimmer|Schlafzimmer|bedroom
+die Küche|Küchen|kitchen
+das Bad|Bäder|bathroom
+die Toilette|Toiletten|toilet
+der Balkon|Balkone|balcony
+der Garten|Gärten|garden
+der Keller|Keller|cellar, basement
+der Flur|Flure|hallway
+die Treppe|Treppen|stairs
+der Stock|Stöcke|floor, storey
+das Erdgeschoss|Erdgeschosse|ground floor
+der Lift|Lifte|lift
+die Miete|Mieten|rent
+die Nebenkosten|pl|additional costs (utilities)
+der Vermieter|Vermieter|landlord
+der Nachbar|Nachbarn|neighbour
+die Wohngemeinschaft|Wohngemeinschaften|shared flat
+die Anzeige|Anzeigen|advert
+der Quadratmeter|Quadratmeter|square metre
+die Möbel|pl|furniture
+der Tisch|Tische|table
+der Stuhl|Stühle|chair
+der Sessel|Sessel|armchair (Austria also: chair)|A
+das Bett|Betten|bed
+der Schrank|Schränke|cupboard, wardrobe
+der Kasten|Kästen|wardrobe (Austria); box|A
+das Regal|Regale|shelf
+das Sofa|Sofas|sofa
+die Lampe|Lampen|lamp
+das Licht|Lichter|light
+der Teppich|Teppiche|carpet
+das Bild|Bilder|picture
+der Spiegel|Spiegel|mirror
+der Kühlschrank|Kühlschränke|fridge
+der Herd|Herde|stove
+die Waschmaschine|Waschmaschinen|washing machine
+der Fernseher|Fernseher|television
+der Schreibtisch|Schreibtische|desk
+die Tür|Türen|door
+das Fenster|Fenster|window
+die Wand|Wände|wall
+der Boden|Böden|floor, ground
+der Schlüssel|Schlüssel|key
+die Heizung|Heizungen|heating
+hell|bright, light
+dunkel|dark
+ruhig|quiet, calm
+laut|loud
+gemütlich|cosy
+modern|modern
+möbliert|furnished
+praktisch|practical
+bequem|comfortable
+sauber|clean
+schmutzig|dirty
+warm|warm
+kalt|cold
+auf|on
+unter|under
+über|over, above; about
+neben|next to
+zwischen|between
+vor|in front of; before; ago
+hinter|behind
+an|at, on (vertical)
+links|on the left
+rechts|on the right
+hier|here
+dort|there
+oben|above, upstairs
+unten|below, downstairs
+@7 Clothes, colours and people
+v tragen|to wear; to carry
+v anziehen|to put on, to dress
+v ausziehen|to take off, to undress
+v anprobieren|to try on
+v passen|to fit, to suit
+v gefallen|to please, to like
+v stehen (jemandem)|to suit (someone)
+v gehören|to belong to
+v helfen|to help
+v danken|to thank
+v schenken|to give (as a present)
+v geben|to give
+v zeigen|to show
+v bringen|to bring
+v probieren|to try
+v wechseln|to change, to exchange
+die Kleidung|-|clothing
+das Hemd|Hemden|shirt
+die Bluse|Blusen|blouse
+das T-Shirt|T-Shirts|T-shirt
+der Pullover|Pullover|pullover
+die Jacke|Jacken|jacket
+der Mantel|Mäntel|coat
+die Hose|Hosen|trousers
+die Jeans|Jeans|jeans
+der Rock|Röcke|skirt
+das Kleid|Kleider|dress
+der Anzug|Anzüge|suit
+der Schuh|Schuhe|shoe
+der Stiefel|Stiefel|boot
+die Socke|Socken|sock
+der Hut|Hüte|hat
+die Mütze|Mützen|cap, woolly hat
+der Schal|Schals|scarf
+der Handschuh|Handschuhe|glove
+der Gürtel|Gürtel|belt
+die Brille|Brillen|glasses
+die Größe|Größen|size
+die Farbe|Farben|colour
+das Kaufhaus|Kaufhäuser|department store
+der Kunde|Kunden|customer (m)
+die Kundin|Kundinnen|customer (f)
+die Umkleidekabine|Umkleidekabinen|changing room
+das Sonderangebot|Sonderangebote|special offer
+der Sommer|Sommer|summer
+der Winter|Winter|winter
+der Frühling|Frühlinge|spring
+der Herbst|Herbste|autumn
+das Wetter|-|weather
+die Sonne|Sonnen|sun
+der Regen|-|rain
+der Schnee|-|snow
+der Wind|Winde|wind
+das Geschenk|Geschenke|present
+das Haar|Haare|hair
+das Auge|Augen|eye
+das Gesicht|Gesichter|face
+v regnen|to rain
+v schneien|to snow
+v scheinen|to shine; to seem
+rot|red
+blau|blue
+grün|green
+gelb|yellow
+schwarz|black
+weiß|white
+grau|grey
+braun|brown
+rosa|pink
+orange|orange
+bunt|colourful
+hübsch|pretty
+hässlich|ugly
+schlank|slim
+dick|thick; fat
+dünn|thin
+blond|blond
+eng|tight, narrow
+weit|wide; far
+elegant|elegant
+sportlich|sporty
+günstig|good value
+welcher|which
+dieser|this
+mir|(to) me
+dir|(to) you
+@8 Travel, transport and eating out
+v ankommen|to arrive
+v abfahren|to depart
+v einsteigen|to get on
+v aussteigen|to get off
+v umsteigen|to change (trains)
+v fliegen|to fly
+v reservieren|to reserve
+v bestellen|to order
+v buchen|to book
+v übernachten|to stay overnight
+v besichtigen|to visit (sights)
+v abholen|to pick up
+v mitnehmen|to take along
+v ausfüllen|to fill in
+v unterschreiben|to sign
+v verlieren|to lose
+v vergessen|to forget
+der Bahnhof|Bahnhöfe|railway station
+der Zug|Züge|train
+die Bahn|Bahnen|railway, train
+der Bus|Busse|bus
+die Straßenbahn|Straßenbahnen|tram
+die U-Bahn|U-Bahnen|underground
+das Auto|Autos|car
+das Fahrrad|Fahrräder|bicycle
+das Taxi|Taxis|taxi
+das Flugzeug|Flugzeuge|aeroplane
+der Flughafen|Flughäfen|airport
+das Schiff|Schiffe|ship
+die Haltestelle|Haltestellen|(bus/tram) stop
+das Gleis|Gleise|platform, track
+die Fahrkarte|Fahrkarten|ticket (travel)
+der Fahrplan|Fahrpläne|timetable
+die Abfahrt|Abfahrten|departure
+die Ankunft|Ankünfte|arrival
+die Verspätung|Verspätungen|delay
+die Reise|Reisen|journey, trip
+der Urlaub|Urlaube|holiday, leave
+die Ferien|pl|(school) holidays
+das Hotel|Hotels|hotel
+das Einzelzimmer|Einzelzimmer|single room
+das Doppelzimmer|Doppelzimmer|double room
+die Rezeption|Rezeptionen|reception
+der Koffer|Koffer|suitcase
+das Gepäck|-|luggage
+der Pass|Pässe|passport
+der Ausweis|Ausweise|ID card
+das Formular|Formulare|form
+der Berg|Berge|mountain
+der See|Seen|lake
+das Meer|Meere|sea
+der Fluss|Flüsse|river
+der Wald|Wälder|forest
+die Brücke|Brücken|bridge
+die Kirche|Kirchen|church
+der Platz|Plätze|square; seat; space
+das Zentrum|Zentren|centre
+die Sehenswürdigkeit|Sehenswürdigkeiten|sight, attraction
+der Tourist|Touristen|tourist
+der Weg|Wege|way, path
+die Ampel|Ampeln|traffic light
+die Kreuzung|Kreuzungen|crossroads
+die Ecke|Ecken|corner
+der Stadtplan|Stadtpläne|city map
+die Post|-|post office, mail
+der Brief|Briefe|letter
+die Bank|Banken|bank
+die Polizei|-|police
+die Apotheke|Apotheken|pharmacy
+das Krankenhaus|Krankenhäuser|hospital
+das Spital|Spitäler|hospital (Austria, Switzerland)|A
+das Restaurant|Restaurants|restaurant
+das Café|Cafés|café
+das Gasthaus|Gasthäuser|inn, tavern
+die Speisekarte|Speisekarten|menu
+die Vorspeise|Vorspeisen|starter
+die Hauptspeise|Hauptspeisen|main course
+die Nachspeise|Nachspeisen|dessert
+das Getränk|Getränke|drink
+die Rechnung|Rechnungen|bill, invoice
+das Trinkgeld|Trinkgelder|tip
+der Löffel|Löffel|spoon
+die Gabel|Gabeln|fork
+das Messer|Messer|knife
+der Teller|Teller|plate
+die Tasse|Tassen|cup
+geradeaus|straight ahead
+nah|near
+weit weg|far away
+zu Fuß|on foot
+nach|to (cities, countries); after
+zu|to; too
+bei|at, near, with
+gegenüber|opposite
+durch|through
+ohne|without
+gegen|against; around (time)
+hin und zurück|return (there and back)
+besetzt|occupied, taken
+geöffnet|open
+geschlossen|closed
+kaputt|broken
+wichtig|important
+zuerst|first
+dann|then
+danach|afterwards
+zuletzt|last, finally

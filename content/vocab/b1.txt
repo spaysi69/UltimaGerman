@@ -1,0 +1,935 @@
+@19 On the road: cars and mobility
+v bremsen|to brake
+v überholen|to overtake; to overhaul
+v parken|to park
+v tanken|to refuel
+v abschleppen|to tow away
+v beschädigen|to damage
+v zusammenstoßen|to collide
+v anhalten|to stop; to continue, to last
+v sich verfahren|to lose one's way (driving)
+v lenken|to steer
+v ausweichen|to swerve, to avoid
+v pendeln|to commute
+v transportieren|to transport
+v verursachen|to cause
+v melden|to report
+v bestrafen|to punish
+v abstellen|to park, to put down; to switch off
+der Führerschein|Führerscheine|driving licence
+der Fahrer|Fahrer|driver
+das Fahrzeug|Fahrzeuge|vehicle
+der Lkw|Lkws|lorry
+das Motorrad|Motorräder|motorcycle
+der Motor|Motoren|engine
+die Bremse|Bremsen|brake
+der Reifen|Reifen|tyre
+das Rad|Räder|wheel; bicycle
+der Kofferraum|Kofferräume|car boot
+das Benzin|-|petrol
+die Tankstelle|Tankstellen|petrol station
+die Werkstatt|Werkstätten|garage, workshop
+die Panne|Pannen|breakdown
+der Stau|Staus|traffic jam
+die Autobahn|Autobahnen|motorway
+die Vignette|Vignetten|motorway toll sticker (Austria)|A
+die Ausfahrt|Ausfahrten|exit
+die Einbahnstraße|Einbahnstraßen|one-way street
+die Umleitung|Umleitungen|diversion
+die Baustelle|Baustellen|roadworks, building site
+die Geschwindigkeit|Geschwindigkeiten|speed
+die Strafe|Strafen|penalty, fine
+der Strafzettel|Strafzettel|parking/speeding ticket
+der Parkplatz|Parkplätze|parking space, car park
+der Fußgänger|Fußgänger|pedestrian
+der Radweg|Radwege|cycle path
+der Zeuge|Zeugen|witness
+der Verkehrsunfall|Verkehrsunfälle|traffic accident
+das Verkehrsmittel|Verkehrsmittel|means of transport
+die Mobilität|-|mobility
+die Strecke|Strecken|route, distance
+das Navigationsgerät|Navigationsgeräte|satnav
+die Fahrgemeinschaft|Fahrgemeinschaften|car pool
+vorsichtig|careful
+unvorsichtig|careless
+schuld|to blame
+umweltfreundlich|environmentally friendly
+öffentlich|public
+elektrisch|electric
+gesperrt|closed (road), blocked
+abwärts|downwards
+aufwärts|upwards
+rückwärts|backwards
+vorwärts|forwards
+sobald|as soon as
+nachdem|after (conjunction)
+@20 Commuting between countries
+v ausüben|to practise (a profession), to exert
+v sich lohnen|to be worthwhile
+v beantragen|to apply for (official)
+v genehmigen|to approve
+v ausstellen|to issue; to exhibit
+v verlängern|to extend
+v gelten|to be valid, to apply
+v betragen|to amount to
+v beschäftigen|to employ, to occupy
+v beitragen|to contribute
+v versichern|to insure; to assure
+v einwandern|to immigrate
+v auswandern|to emigrate
+v zurückkehren|to return
+v sich anpassen|to adapt
+v zurechtkommen|to cope, to get by
+v vermissen|to miss (someone, something)
+v sich unterscheiden|to differ
+v profitieren|to benefit
+v nutzen|to use, to make use of
+der Pendler|Pendler|commuter
+die Arbeitserlaubnis|Arbeitserlaubnisse|work permit
+die Aufenthaltserlaubnis|Aufenthaltserlaubnisse|residence permit
+die Staatsangehörigkeit|Staatsangehörigkeiten|nationality
+die Behörde|Behörden|authority, office
+der Antrag|Anträge|application (official)
+der Zoll|Zölle|customs; duty
+die Europäische Union|-|European Union
+der Lebensstandard|Lebensstandards|standard of living
+die Lebenshaltungskosten|pl|cost of living
+die Heimat|-|home country, homeland
+das Heimweh|-|homesickness
+die Mentalität|Mentalitäten|mentality
+die Gewohnheit|Gewohnheiten|habit
+der Alltag|-|everyday life
+die Gewerkschaft|Gewerkschaften|trade union
+die Branche|Branchen|industry, sector
+der Fachmann|Fachleute|expert, specialist
+die Fachkraft|Fachkräfte|skilled worker
+die Bezahlung|Bezahlungen|pay
+der Zuschlag|Zuschläge|supplement, surcharge
+der Urlaubsanspruch|Urlaubsansprüche|holiday entitlement
+die Rente|Renten|pension (Germany)
+die Sozialversicherung|Sozialversicherungen|social insurance
+die Arbeitslosigkeit|-|unemployment
+die Kündigung|Kündigungen|notice, dismissal
+die Kündigungsfrist|Kündigungsfristen|notice period
+die Bedingung|Bedingungen|condition
+die Bescheinigung|Bescheinigungen|certificate, confirmation
+die Bestätigung|Bestätigungen|confirmation
+das Bundesland|Bundesländer|federal state
+der Staat|Staaten|state, country
+der Bürger|Bürger|citizen
+die Hauptstadt|Hauptstädte|capital
+brutto|gross (before tax)
+netto|net (after tax)
+staatlich|state, governmental
+international|international
+fremd|foreign, strange
+einheimisch|local, native
+selbstverständlich|natural, of course
+offiziell|official
+wöchentlich|weekly
+monatlich|monthly
+jährlich|annual
+durchschnittlich|average, on average
+einerseits ... andererseits|on the one hand ... on the other hand
+zwar ... aber|admittedly ... but
+je ... desto|the ... the ...
+entweder ... oder|either ... or
+weder ... noch|neither ... nor
+sowohl ... als auch|both ... and
+nicht nur ... sondern auch|not only ... but also
+@21 Creative in Hamburg
+v gestalten|to design, to shape
+v entwerfen|to design, to draft
+v zeichnen|to draw
+v aufführen|to perform, to stage
+v veröffentlichen|to publish
+v erfinden|to invent
+v erschaffen|to create
+v bewundern|to admire
+v kritisieren|to criticise
+v loben|to praise
+v auftreten|to perform; to occur
+v beeinflussen|to influence
+v basieren|to be based
+v handeln von|to be about
+v begeistern|to enthuse, to inspire
+v fördern|to promote, to support
+v spenden|to donate
+v unterbrechen|to interrupt
+die Kreativität|-|creativity
+der Entwurf|Entwürfe|draft, design
+die Zeichnung|Zeichnungen|drawing
+die Skulptur|Skulpturen|sculpture
+das Atelier|Ateliers|studio (artist's)
+die Galerie|Galerien|gallery
+der Maler|Maler|painter
+der Musiker|Musiker|musician
+der Autor|Autoren|author
+der Schriftsteller|Schriftsteller|writer
+der Dichter|Dichter|poet
+das Gedicht|Gedichte|poem
+das Werk|Werke|work (of art); plant
+das Publikum|-|audience
+die Bühne|Bühnen|stage
+die Rolle|Rollen|role
+die Handlung|Handlungen|plot; act
+der Stil|Stile|style
+die Mode|Moden|fashion
+das Design|Designs|design
+der Hafen|Häfen|harbour
+der Stadtteil|Stadtteile|part of town
+die Veranstaltung|Veranstaltungen|event
+der Veranstalter|Veranstalter|organiser
+der Eintrittspreis|Eintrittspreise|admission price
+die Ermäßigung|Ermäßigungen|reduction (price)
+die Kritik|Kritiken|criticism; review
+der Kritiker|Kritiker|critic
+das Talent|Talente|talent
+der Preisträger|Preisträger|prizewinner
+der Ruf|Rufe|reputation; call
+das Thema|Themen|topic
+der Titel|Titel|title
+der Inhalt|Inhalte|content
+das Ereignis|Ereignisse|event, occurrence
+originell|original, inventive
+spannend|exciting, gripping
+einzigartig|unique
+abstrakt|abstract
+klassisch|classical
+zeitgenössisch|contemporary
+künstlerisch|artistic
+beliebt|popular
+begabt|gifted
+begeistert|enthusiastic
+enttäuscht|disappointed
+enttäuschend|disappointing
+ausgezeichnet|excellent
+hervorragend|outstanding
+furchtbar|terrible
+schrecklich|awful
+wunderbar|wonderful
+seltsam|strange
+merkwürdig|odd
+meiner Meinung nach|in my opinion
+im Vergleich zu|compared with
+anstatt|instead of
+@22 Staying in touch
+v sich melden|to get in touch
+v mitteilen|to inform, to notify
+v austauschen|to exchange
+v kommunizieren|to communicate
+v erwähnen|to mention
+v betonen|to emphasise
+v verzichten|to do without
+v ablenken|to distract
+v posten|to post (online)
+v teilen|to share; to divide
+v missverstehen|to misunderstand
+v sich streiten|to quarrel
+v sich versöhnen|to make up, to reconcile
+v vertrauen|to trust
+v lügen|to lie (tell a lie)
+v zuhören|to listen (attentively)
+v schweigen|to be silent
+v flüstern|to whisper
+v schreien|to shout
+v sich verlassen|to rely (on)
+v verlassen|to leave
+v enttäuschen|to disappoint
+v verzeihen|to forgive
+v zugeben|to admit
+v behaupten|to claim
+v überzeugen|to convince
+v überreden|to persuade
+v reagieren|to react
+v erwarten|to expect
+v hoffen|to hope
+v fürchten|to fear
+v vermuten|to suspect, to assume
+die Kommunikation|-|communication
+der Kontakt|Kontakte|contact
+die Beziehung|Beziehungen|relationship
+die Freundschaft|Freundschaften|friendship
+die Liebe|-|love
+die Trennung|Trennungen|separation
+die Scheidung|Scheidungen|divorce
+der Streit|Streite|argument, quarrel
+der Konflikt|Konflikte|conflict
+das Missverständnis|Missverständnisse|misunderstanding
+das Vertrauen|-|trust
+die Lüge|Lügen|lie
+die Wahrheit|Wahrheiten|truth
+das Geheimnis|Geheimnisse|secret
+das Gefühl|Gefühle|feeling
+die Angst|Ängste|fear
+die Freude|Freuden|joy
+die Wut|-|rage
+die Laune|Launen|mood
+die Geduld|-|patience
+das Verständnis|-|understanding
+der Rat|-|advice
+der Ratschlag|Ratschläge|piece of advice
+der Tipp|Tipps|tip, hint
+die Bitte|Bitten|request
+der Empfänger|Empfänger|recipient
+der Absender|Absender|sender
+der Umschlag|Umschläge|envelope
+die Briefmarke|Briefmarken|stamp
+das Netzwerk|Netzwerke|network
+die Daten|pl|data
+der Datenschutz|-|data protection
+das Profil|Profile|profile
+der Kommentar|Kommentare|comment
+der Beitrag|Beiträge|contribution; post
+das Forum|Foren|forum
+die Erreichbarkeit|-|availability (to be reached)
+erreichbar|reachable
+ständig|constantly
+gleichzeitig|simultaneous(ly)
+wütend|furious
+böse|angry; evil
+eifersüchtig|jealous
+einsam|lonely
+verliebt|in love
+treu|faithful
+peinlich|embarrassing
+vorwurfsvoll|reproachful
+respektvoll|respectful
+gegenseitig|mutual, each other
+einander|each other
+miteinander|with one another
+@23 Studying in Germany and Austria
+v sich einschreiben|to enrol
+v sich immatrikulieren|to matriculate
+v nachweisen|to prove, to provide evidence
+v anerkennen|to recognise
+v erfüllen|to fulfil
+v zulassen|to admit, to allow
+v ablehnen|to reject, to decline
+v belegen|to take (a course); to prove
+v nachdenken|to reflect, to think
+v diskutieren|to discuss
+v zusammenfassen|to summarise
+v begründen|to give reasons for
+v bedeuten|to mean
+v definieren|to define
+v analysieren|to analyse
+v forschen|to do research
+v verfassen|to write, to compose
+v zitieren|to quote
+v betreuen|to supervise, to look after
+v finanzieren|to finance
+v nachholen|to catch up on
+v sich vorbereiten|to prepare oneself
+v gelingen|to succeed
+v scheitern|to fail
+v sich bemühen|to make an effort
+die Hochschule|Hochschulen|higher education institution
+die Fachhochschule|Fachhochschulen|university of applied sciences
+der Studiengang|Studiengänge|degree programme
+der Studienplatz|Studienplätze|university place
+die Zulassung|Zulassungen|admission
+die Bewerbungsfrist|Bewerbungsfristen|application deadline
+die Frist|Fristen|deadline
+die Einschreibung|Einschreibungen|enrolment
+das Sekretariat|Sekretariate|office (university/school)
+der Professor|Professoren|professor
+der Dozent|Dozenten|lecturer
+der Kommilitone|Kommilitonen|fellow student
+die Fakultät|Fakultäten|faculty
+der Hörsaal|Hörsäle|lecture hall
+die Seminararbeit|Seminararbeiten|term paper
+die Abschlussarbeit|Abschlussarbeiten|thesis
+die Klausur|Klausuren|written exam
+der Prüfer|Prüfer|examiner
+der Bachelor|Bachelors|bachelor's degree
+der Master|Master|master's degree
+die Studiengebühr|Studiengebühren|tuition fee
+der Nebenjob|Nebenjobs|part-time job
+das Studentenwohnheim|Studentenwohnheime|student residence
+der Nachweis|Nachweise|proof, evidence
+der Sprachkurs|Sprachkurse|language course
+die Sprachkenntnisse|pl|language skills
+das Niveau|Niveaus|level
+der Fortschritt|Fortschritte|progress
+das Wissen|-|knowledge
+die Forschung|Forschungen|research
+das Labor|Labore|laboratory
+das Experiment|Experimente|experiment
+das Ergebnis|Ergebnisse|result
+die Statistik|Statistiken|statistics
+die Grafik|Grafiken|chart, graphic
+die Tabelle|Tabellen|table (data)
+das Diagramm|Diagramme|diagram
+die Gliederung|Gliederungen|outline, structure
+der Abschnitt|Abschnitte|section
+die Zusammenfassung|Zusammenfassungen|summary
+der Vortrag|Vorträge|talk, lecture
+die Bedeutung|Bedeutungen|meaning; importance
+der Begriff|Begriffe|term, concept
+die Methode|Methoden|method
+die Konzentration|-|concentration
+akademisch|academic
+erforderlich|required
+ausreichend|sufficient
+entscheidend|decisive
+hilfreich|helpful
+sinnvoll|sensible, meaningful
+verständlich|comprehensible
+gründlich|thorough
+fachlich|subject-specific, professional
+an deiner Stelle|in your place, if I were you
+falls|in case, if
+@24 Volunteering
+v sich engagieren|to be committed, to get involved
+v pflegen|to nurse, to look after
+v sich einsetzen|to stand up (for)
+v versorgen|to supply, to care for
+v verteilen|to distribute
+v sammeln|to collect
+v vermitteln|to arrange, to convey
+v ermöglichen|to make possible
+v verbessern|to improve
+v verschlechtern|to make worse
+v motivieren|to motivate
+v verändern|to change
+v bewirken|to bring about
+v leisten|to achieve, to perform
+v entstehen|to come into being
+v sich beteiligen|to participate
+v aufnehmen|to take in, to record
+v integrieren|to integrate
+v ehren|to honour
+das Ehrenamt|Ehrenämter|voluntary work, honorary post
+der Freiwillige|Freiwilligen|volunteer
+das Engagement|-|commitment
+die Organisation|Organisationen|organisation
+die Einrichtung|Einrichtungen|institution, facility
+die Hilfsorganisation|Hilfsorganisationen|aid organisation
+das Altersheim|Altersheime|old people's home
+das Pflegeheim|Pflegeheime|nursing home
+der Senior|Senioren|senior citizen
+der Jugendliche|Jugendlichen|young person
+der Erwachsene|Erwachsenen|adult
+der Obdachlose|Obdachlosen|homeless person
+der Flüchtling|Flüchtlinge|refugee
+der Behinderte|Behinderten|person with a disability
+die Behinderung|Behinderungen|disability
+die Feuerwehr|Feuerwehren|fire brigade
+die Rettung|Rettungen|rescue; ambulance (Austria)
+das Rote Kreuz|-|Red Cross
+die Spende|Spenden|donation
+die Gesellschaft|Gesellschaften|society; company
+die Gemeinschaft|Gemeinschaften|community
+die Gemeinde|Gemeinden|municipality, parish
+die Unterstützung|Unterstützungen|support
+die Betreuung|-|care, supervision
+die Pflege|-|care, nursing
+der Einsatz|Einsätze|commitment; deployment
+die Tätigkeit|Tätigkeiten|activity, occupation
+die Leistung|Leistungen|performance, achievement
+der Wert|Werte|value
+der Sinn|Sinne|sense, meaning
+die Anerkennung|Anerkennungen|recognition
+die Motivation|Motivationen|motivation
+die Not|Nöte|need, hardship
+die Armut|-|poverty
+die Gerechtigkeit|-|justice
+der Zivildienst|-|civilian service (Austria)|A
+freiwillig|voluntary
+ehrenamtlich|voluntary, unpaid
+unbezahlt|unpaid
+sozial|social
+gemeinnützig|charitable, non-profit
+bedürftig|needy
+behindert|disabled
+engagiert|committed
+gerecht|fair, just
+ungerecht|unfair
+solidarisch|showing solidarity
+dankbar|grateful
+nützlich|useful
+nutzlos|useless
+stolz|proud
+trotz|in spite of
+wegen|because of
+statt|instead of
+@25 Understanding each other
+v sich ausdrücken|to express oneself
+v beherrschen|to master, to control
+v verwechseln|to confuse, to mix up
+v verwenden|to use
+v aussprechen|to pronounce
+v nachfragen|to enquire, to ask again
+v unterscheiden|to distinguish
+v deuten|to interpret
+v wahrnehmen|to perceive
+v berücksichtigen|to take into account
+v akzeptieren|to accept
+v respektieren|to respect
+v tolerieren|to tolerate
+v vorwerfen|to reproach
+v verhalten|to behave (sich)
+v lächeln|to smile
+v nicken|to nod
+v winken|to wave
+v umarmen|to hug
+v berühren|to touch
+v sich wundern|to be surprised
+v sich irren|to be mistaken
+v klären|to clarify
+v klappen|to work out
+v auskommen|to get along; to manage
+das Verhalten|-|behaviour
+die Körpersprache|-|body language
+die Geste|Gesten|gesture
+der Blick|Blicke|look, glance
+der Gesichtsausdruck|Gesichtsausdrücke|facial expression
+der Abstand|Abstände|distance
+die Höflichkeit|Höflichkeiten|politeness
+das Vorurteil|Vorurteile|prejudice
+das Klischee|Klischees|cliché
+der Ausdruck|Ausdrücke|expression
+die Aussprache|Aussprachen|pronunciation
+der Akzent|Akzente|accent
+die Bemerkung|Bemerkungen|remark
+die Aussage|Aussagen|statement
+die Behauptung|Behauptungen|claim
+die Erklärung|Erklärungen|explanation
+die Lebensweise|Lebensweisen|way of life
+die Erziehung|-|upbringing
+die Generation|Generationen|generation
+das Verhältnis|Verhältnisse|relationship; ratio
+die Reaktion|Reaktionen|reaction
+der Respekt|-|respect
+die Toleranz|-|tolerance
+die Ursache|Ursachen|cause
+die Folge|Folgen|consequence; episode
+der Zusammenhang|Zusammenhänge|connection, context
+das Gegenteil|Gegenteile|opposite
+die Ausnahme|Ausnahmen|exception
+die Ähnlichkeit|Ähnlichkeiten|similarity
+der Humor|-|humour
+der Witz|Witze|joke
+interkulturell|intercultural
+typisch|typical
+üblich|usual, customary
+ungewöhnlich|unusual
+fremdartig|strange, exotic
+deutlich|clear, distinct
+eindeutig|unambiguous
+missverständlich|ambiguous, misleading
+zurückhaltend|reserved
+vorsichtshalber|as a precaution
+offensichtlich|obvious
+allgemein|general
+unterschiedlich|different
+gleich|same; immediately
+egal|all the same, doesn't matter
+angeblich|supposedly
+tatsächlich|actual(ly), indeed
+wirklich|really
+beziehungsweise|or rather, respectively
+nämlich|namely; you see
+irgendwie|somehow
+dagegen|against it; in contrast
+dafür|for it; in return
+@26 Off to Dresden
+v zerstören|to destroy
+v wiederaufbauen|to rebuild
+v errichten|to erect
+v restaurieren|to restore
+v besiegen|to defeat
+v regieren|to govern
+v erobern|to conquer
+v sich ereignen|to occur
+v stammen|to come from, to originate
+v erhalten|to receive; to preserve
+v erweitern|to extend, to widen
+v umgeben|to surround
+v anreisen|to travel there, to arrive
+v aufbrechen|to set off; to break open
+v stornieren|to cancel (booking)
+v sich erkundigen|to enquire
+v unternehmen|to undertake, to do
+v lohnen|to be worth
+der Krieg|Kriege|war
+der Weltkrieg|Weltkriege|world war
+der Frieden|-|peace
+die Zerstörung|Zerstörungen|destruction
+der Wiederaufbau|-|reconstruction
+das Jahrhundert|Jahrhunderte|century
+das Mittelalter|-|Middle Ages
+der König|Könige|king
+die Königin|Königinnen|queen
+der Fürst|Fürsten|prince (ruler)
+die Residenz|Residenzen|residence (royal)
+die Festung|Festungen|fortress
+die Burg|Burgen|castle (medieval)
+der Palast|Paläste|palace
+das Kunstwerk|Kunstwerke|work of art
+die Sammlung|Sammlungen|collection
+der Schatz|Schätze|treasure; darling
+die Architektur|Architekturen|architecture
+der Architekt|Architekten|architect
+der Barock|-|baroque
+die Epoche|Epochen|era
+die Rundfahrt|Rundfahrten|sightseeing tour
+der Rundgang|Rundgänge|walking tour
+die Besichtigung|Besichtigungen|viewing, tour
+der Besucher|Besucher|visitor
+die Öffnungszeit|Öffnungszeiten|opening hours
+das Reisebüro|Reisebüros|travel agency
+die Buchung|Buchungen|booking
+der Reisende|Reisenden|traveller
+das Reiseziel|Reiseziele|destination
+der Tourismus|-|tourism
+die Attraktion|Attraktionen|attraction
+das Hochwasser|-|flood
+die Wende|-|the turnaround (1989/90)
+die Mauer|Mauern|wall (outside)
+die Wiedervereinigung|-|reunification
+der Eingang|Eingänge|entrance
+der Ausgang|Ausgänge|exit
+das Dach|Dächer|roof
+die Decke|Decken|ceiling; blanket
+der Stein|Steine|stone
+das Holz|Hölzer|wood
+das Metall|Metalle|metal
+das Porzellan|-|porcelain
+prächtig|magnificent
+königlich|royal
+mittelalterlich|medieval
+barock|baroque
+zerstört|destroyed
+wertlos|worthless
+riesig|huge
+winzig|tiny
+eindrucksvoll|impressive
+sehenswert|worth seeing
+malerisch|picturesque
+abgelegen|remote
+barrierefrei|accessible, barrier-free
+bisher|until now
+mittlerweile|meanwhile, by now
+inzwischen|meanwhile
+schließlich|finally, after all
+ursprünglich|original(ly)
+innerhalb|within
+außerhalb|outside of
+einst|once, formerly
+@27 Stories and faces of Berlin
+v flüchten|to flee
+v fliehen|to flee, to escape
+v überwachen|to monitor, to supervise
+v verhaften|to arrest
+v demonstrieren|to demonstrate
+v protestieren|to protest
+v fordern|to demand
+v sich erinnern|to remember
+v aufwachsen|to grow up
+v verfolgen|to pursue, to persecute
+v befreien|to free, to liberate
+v ermorden|to murder
+v gehorchen|to obey
+v leiden|to suffer
+v überleben|to survive
+v begegnen|to meet, to encounter
+v verschwinden|to disappear
+v auftauchen|to appear, to turn up
+v prägen|to shape, to characterise
+der Zeitzeuge|Zeitzeugen|contemporary witness
+die Biografie|Biografien|biography
+das Schicksal|Schicksale|fate
+die Vergangenheit|-|past
+die Gegenwart|-|present
+die Freiheit|Freiheiten|freedom
+die Flucht|Fluchten|flight, escape
+die Diktatur|Diktaturen|dictatorship
+die Demokratie|Demokratien|democracy
+das Opfer|Opfer|victim; sacrifice
+der Täter|Täter|perpetrator
+das Verbrechen|Verbrechen|crime
+die Gewalt|-|violence
+der Widerstand|Widerstände|resistance
+die Demonstration|Demonstrationen|demonstration
+der Protest|Proteste|protest
+der Soldat|Soldaten|soldier
+der Feind|Feinde|enemy
+der Held|Helden|hero
+die Minderheit|Minderheiten|minority
+die Mehrheit|Mehrheiten|majority
+die Bevölkerung|Bevölkerungen|population
+das Gebiet|Gebiete|area, region
+die Teilung|Teilungen|division
+die Gedenkstätte|Gedenkstätten|memorial site
+der Bewohner|Bewohner|resident
+der Zuzug|-|influx
+die Vielfalt|-|diversity
+die Szene|Szenen|scene
+der Kiez|Kieze|neighbourhood (Berlin)
+das Grab|Gräber|grave
+der Tod|Tode|death
+die Geburt|Geburten|birth
+das Leben|Leben|life
+die Jugend|-|youth
+der Wandel|-|change, transformation
+die Veränderung|Veränderungen|change
+die Entwicklung|Entwicklungen|development
+geteilt|divided
+vereint|united
+ehemalig|former
+politisch|political
+jüdisch|Jewish
+evangelisch|Protestant
+katholisch|Catholic
+muslimisch|Muslim
+gläubig|devout, religious
+gewaltsam|violent, by force
+friedlich|peaceful
+lebendig|lively, alive
+tot|dead
+vielfältig|diverse, varied
+multikulturell|multicultural
+unvergesslich|unforgettable
+damalig|then, of that time
+jahrelang|for years
+seitdem|since then
+allmählich|gradual(ly)
+nach und nach|little by little
+@28 From here to there: migration
+v ansiedeln|to settle
+v sich niederlassen|to settle down
+v sich einleben|to settle in
+v sich zurechtfinden|to find one's way around
+v benachteiligen|to discriminate against
+v diskriminieren|to discriminate
+v ausgrenzen|to exclude
+v stoßen|to push; to bump
+v aufgeben|to give up
+v verfügen|to have at one's disposal
+v erleichtern|to make easier
+v erschweren|to make more difficult
+v zuwandern|to immigrate
+v abwandern|to migrate away
+v ansteigen|to rise
+v sinken|to sink, to fall
+v betreffen|to concern
+v abhängen|to depend
+v bestehen aus|to consist of
+v bestehen auf|to insist on
+die Migration|-|migration
+der Migrant|Migranten|migrant
+die Einwanderung|-|immigration
+die Auswanderung|-|emigration
+der Einwanderer|Einwanderer|immigrant
+die Integration|-|integration
+die Herkunft|Herkünfte|origin
+das Asyl|-|asylum
+der Asylwerber|Asylwerber|asylum seeker (Austria)|A
+der Asylbewerber|Asylbewerber|asylum seeker (Germany)
+die Staatsbürgerschaft|Staatsbürgerschaften|citizenship
+das Visum|Visa|visa
+die Verfolgung|Verfolgungen|persecution
+der Arbeitsmarkt|Arbeitsmärkte|labour market
+der Fachkräftemangel|-|shortage of skilled workers
+der Mangel|Mängel|lack; defect
+die Zuwanderung|-|immigration
+die Rückkehr|-|return
+die Fremde|-|foreign parts
+die Identität|Identitäten|identity
+die Zweisprachigkeit|-|bilingualism
+das Bedürfnis|Bedürfnisse|need
+der Neuanfang|Neuanfänge|fresh start
+die Hoffnung|Hoffnungen|hope
+die Sehnsucht|Sehnsüchte|longing
+die Perspektive|Perspektiven|perspective, prospects
+die Herausforderung|Herausforderungen|challenge
+die Schwierigkeit|Schwierigkeiten|difficulty
+das Hindernis|Hindernisse|obstacle
+die Umfrage|Umfragen|survey
+der Anteil|Anteile|share, proportion
+das Prozent|Prozente|per cent
+die Anzahl|-|number, quantity
+der Durchschnitt|Durchschnitte|average
+die Hälfte|Hälften|half
+das Drittel|Drittel|third
+das Viertel|Viertel|quarter
+die Steigerung|Steigerungen|increase
+der Rückgang|Rückgänge|decline
+bilingual|bilingual
+mehrsprachig|multilingual
+kulturell|cultural
+gesellschaftlich|social, societal
+wirtschaftlich|economic
+willkommen|welcome
+abhängig|dependent
+unabhängig|independent
+gebildet|educated
+qualifiziert|qualified
+rechtlich|legal
+illegal|illegal
+legal|legal
+gleichberechtigt|having equal rights
+aufgrund|due to
+laut (+ Dat./Gen.)|according to
+zahlreich|numerous
+immer mehr|more and more
+@29 Interested in politics?
+v wählen|to choose; to vote
+v abstimmen|to vote (on something)
+v kandidieren|to stand for election
+v verabschieden|to pass (a law); to say goodbye to
+v beschließen|to decide, to resolve
+v einführen|to introduce
+v abschaffen|to abolish
+v vertreten|to represent; to stand in for
+v verhandeln|to negotiate
+v kämpfen|to fight
+v versprechen|to promise
+v erhöhen|to increase, to raise
+v senken|to lower
+v zustimmen|to agree
+v widersprechen|to contradict
+v verlangen|to demand
+v entlasten|to relieve
+v bekämpfen|to combat
+v verhindern|to prevent
+v sorgen|to ensure; to care
+die Politik|-|politics, policy
+der Politiker|Politiker|politician
+die Partei|Parteien|party (political)
+die Wahl|Wahlen|election; choice
+der Wähler|Wähler|voter
+das Wahlrecht|-|right to vote
+die Stimme|Stimmen|voice; vote
+das Parlament|Parlamente|parliament
+der Nationalrat|-|National Council (Austrian parliament)|A
+der Bundestag|-|German parliament
+die Regierung|Regierungen|government
+die Opposition|Oppositionen|opposition
+der Bundeskanzler|Bundeskanzler|chancellor
+der Bundespräsident|Bundespräsidenten|federal president
+der Minister|Minister|minister
+das Ministerium|Ministerien|ministry
+der Abgeordnete|Abgeordneten|member of parliament
+der Bürgermeister|Bürgermeister|mayor
+das Gesetz|Gesetze|law
+das Recht|Rechte|right; law
+die Pflicht|Pflichten|duty
+die Verfassung|Verfassungen|constitution
+die Republik|Republiken|republic
+die Neutralität|-|neutrality
+das Gericht|Gerichte|court; dish
+der Richter|Richter|judge
+der Rechtsanwalt|Rechtsanwälte|lawyer
+die Reform|Reformen|reform
+die Maßnahme|Maßnahmen|measure
+die Wirtschaft|-|economy
+die Bildung|-|education
+der Umweltschutz|-|environmental protection
+die Sicherheit|Sicherheiten|security, safety
+die Macht|Mächte|power
+der Einfluss|Einflüsse|influence
+die Diskussion|Diskussionen|discussion
+die Debatte|Debatten|debate
+das Argument|Argumente|argument
+der Kompromiss|Kompromisse|compromise
+das Interesse|Interessen|interest
+der Vertreter|Vertreter|representative
+die Koalition|Koalitionen|coalition
+demokratisch|democratic
+konservativ|conservative
+liberal|liberal
+sozialdemokratisch|social democratic
+umstritten|controversial
+gesetzlich|statutory, legal
+verpflichtet|obliged
+gegenwärtig|current, present
+zukünftig|future
+wesentlich|essential, considerable
+gewiss|certain
+einverstanden|in agreement
+was ... betrifft|as far as ... is concerned
+@30 German and other languages
+v sich entwickeln|to develop
+v zählen|to count
+v entsprechen|to correspond to
+v ableiten|to derive
+v verdrängen|to displace, to suppress
+v bewahren|to preserve
+v aussterben|to die out
+v übertragen|to transfer; to broadcast
+v sich verbreiten|to spread
+v sich beziehen|to refer (to)
+v vorkommen|to occur
+v hinweisen|to point out
+v bezeichnen|to describe, to call
+v nennen|to name
+v erwerben|to acquire
+v vertiefen|to deepen
+v anwenden|to apply
+v prüfen|to check, to examine
+v beurteilen|to assess
+v bewerten|to rate, to assess
+die Amtssprache|Amtssprachen|official language
+die Weltsprache|Weltsprachen|world language
+die Umgangssprache|Umgangssprachen|colloquial language
+die Hochsprache|-|standard language
+die Mundart|Mundarten|dialect
+die Sprachfamilie|Sprachfamilien|language family
+der Wortschatz|Wortschätze|vocabulary
+die Grammatik|Grammatiken|grammar
+die Rechtschreibung|-|spelling
+das Fremdwort|Fremdwörter|foreign word
+der Dolmetscher|Dolmetscher|interpreter
+der Übersetzer|Übersetzer|translator
+die Übersetzung|Übersetzungen|translation
+der Ursprung|Ursprünge|origin
+das Sprichwort|Sprichwörter|proverb
+die Redewendung|Redewendungen|idiom
+die Variante|Varianten|variant
+der Laut|Laute|sound
+die Silbe|Silben|syllable
+die Endung|Endungen|ending
+das Hochdeutsch|-|Standard German
+das Kriterium|Kriterien|criterion
+die Bewertung|Bewertungen|assessment
+das Zertifikat|Zertifikate|certificate
+die Strategie|Strategien|strategy
+die Wiederholung|Wiederholungen|repetition
+der Ablauf|Abläufe|procedure, course
+die Vorbereitung|Vorbereitungen|preparation
+die Teilnahme|Teilnahmen|participation
+der Teilnehmer|Teilnehmer|participant
+die Anmeldung|Anmeldungen|registration
+der Hinweis|Hinweise|hint, note
+die Anweisung|Anweisungen|instruction
+sprachlich|linguistic
+fließend|fluent
+regional|regional
+verwandt|related
+weltweit|worldwide
+verbreitet|widespread
+gebräuchlich|in common use
+veraltet|outdated
+umgangssprachlich|colloquial
+wörtlich|literal
+sinngemäß|analogous, in essence
+ausführlich|detailed
+knapp|scarce; concise; just under
+genau|exact
+ungenau|inexact
+zusätzlich|additional
+gesamt|entire
+einzeln|individual, single
+folgend|following
+vorhanden|available, existing
+beispielsweise|for example
+hauptsächlich|mainly
+teilweise|partly
+insbesondere|in particular
+sodass|so that (result)
+indem|by (doing)
+mithilfe|with the help of
+bezüglich|regarding

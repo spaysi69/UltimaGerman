@@ -1,0 +1,1054 @@
+@1
+p Hallo!|Hello!
+p Auf Wiederhören!|Goodbye! (on the phone)
+p Gern geschehen!|You're welcome!
+p Es tut mir leid.|I'm sorry.
+p Wie bitte?|Pardon?
+ich|I
+er|he
+es|it
+wir|we
+sie|she; they; her; them
+Sie|you (formal)
+die Dame|Damen|lady
+die Nummer|Nummern|number
+das Geschlecht|Geschlechter|sex, gender
+der Familienstand|-|marital status
+der Geburtsort|Geburtsorte|place of birth
+das Datum|Daten|date
+geboren|born
+männlich|male
+weiblich|female
+halb|half
+ganz|whole, entire; quite
+sehr|very
+so|so, like this
+@2
+das Alphabet|Alphabete|alphabet
+die Klasse|Klassen|class
+der Test|Tests|test
+der Punkt|Punkte|point; full stop
+die Zeile|Zeilen|line
+der Bleistift|Bleistifte|pencil
+der Job|Jobs|job
+der Hausmann|Hausmänner|househusband
+die Hausfrau|Hausfrauen|housewife
+der Fotograf|Fotografen|photographer
+der Friseur|Friseure|hairdresser
+der Mechaniker|Mechaniker|mechanic
+v meinen|to mean, to think
+v glauben|to believe
+v denken|to think
+v rechnen|to calculate
+v holen|to fetch
+v tun|to do
+einfach|simple; one-way
+@3
+die Zitrone|Zitronen|lemon
+die Birne|Birnen|pear; light bulb
+die Karotte|Karotten|carrot
+die Zwiebel|Zwiebeln|onion
+die Bohne|Bohnen|bean
+der Pilz|Pilze|mushroom
+das Schwammerl|Schwammerl|mushroom (Austria)|A
+das Hähnchen|Hähnchen|chicken (food, Germany)
+das Hendl|Hendl|chicken (food, Austria)|A
+der Schinken|Schinken|ham
+der Honig|-|honey
+die Marmelade|Marmeladen|jam
+das Müsli|Müslis|muesli
+die Pizza|Pizzen|pizza
+die Pommes frites (n)|chips, French fries
+der Pfeffer|-|pepper
+das Öl|Öle|oil
+der Essig|-|vinegar
+das Mehl|-|flour
+der Kakao|Kakaos|cocoa
+die Limonade|Limonaden|lemonade
+das Mineralwasser|-|mineral water
+das Eis|-|ice cream; ice
+das Obers|-|cream (Austria)|A
+die Sahne|-|cream (Germany)
+die Süßigkeit|Süßigkeiten|sweet
+das Plastiksackerl|Plastiksackerl|plastic bag (Austria)|A
+die Tüte|Tüten|bag (Germany)
+hungrig|hungry
+durstig|thirsty
+salzig|salty
+sauer|sour; angry
+bitter|bitter
+scharf|spicy; sharp
+fett|fatty; bold
+satt|full (after eating)
+@4
+der Wecker|Wecker|alarm clock
+das Telefon|Telefone|telephone
+der Terminkalender|Terminkalender|appointments diary
+v enden|to end
+v beenden|to finish
+v kennenlernen|to get to know
+v zumachen|to close
+v aufmachen|to open
+gerade|just now; straight
+wieder|again
+bereits|already
+übernächste Woche|the week after next
+nächste Woche|next week
+letzte Woche|last week
+einmal|once
+zweimal|twice
+fertig|ready, finished
+@5
+der Ball|Bälle|ball
+das Basketball|-|basketball
+die Gymnastik|-|gymnastics
+der Tanz|Tänze|dance
+der Ski|Skier|ski
+der Zoo|Zoos|zoo
+der Club|Clubs|club
+der Enkel|Enkel|grandson
+die Enkelin|Enkelinnen|granddaughter
+der Neffe|Neffen|nephew
+die Nichte|Nichten|niece
+die Cousine|Cousinen|cousin (f)
+der Ehemann|Ehemänner|husband
+die Ehefrau|Ehefrauen|wife
+das Ehepaar|Ehepaare|married couple
+der Partner|Partner|partner
+der Verwandte|Verwandten|relative
+der Bub|Buben|boy (Austria, S. Germany)|A
+v küssen|to kiss
+v weinen|to cry
+v lieb haben|to be fond of
+v hassen|to hate
+v spazieren gehen|to go for a walk
+lieb|dear, kind
+fröhlich|cheerful
+beide|both
+unser|our
+euer|your (plural, informal)
+jeder|every, each
+alle|all, everyone
+man|one, people
+jemand|someone
+niemand|no one
+@6
+der Ofen|Öfen|oven
+die Dusche|Duschen|shower
+die Badewanne|Badewannen|bathtub
+das Waschbecken|Waschbecken|washbasin
+der Aufzug|Aufzüge|lift (Germany)
+das Kissen|Kissen|cushion, pillow (Germany)
+die Pfanne|Pfannen|frying pan
+der Topf|Töpfe|pot
+die Schüssel|Schüsseln|bowl
+die Kanne|Kannen|pot, jug
+das Geschirr|-|crockery, dishes
+das Handtuch|Handtücher|towel
+die Seife|Seifen|soap
+die Zahnbürste|Zahnbürsten|toothbrush
+die Klingel|Klingeln|doorbell
+die Garage|Garagen|garage
+die Terrasse|Terrassen|terrace
+das Apartment|Apartments|studio flat
+der Raum|Räume|room, space
+die Couch|Couchs|couch
+das Kabel|Kabel|cable
+die Batterie|Batterien|battery
+v klingeln|to ring (the bell)
+v klopfen|to knock
+v spülen|to wash up; to rinse
+v bügeln|to iron
+v baden|to have a bath, to bathe
+v setzen|to set, to put (sitting)
+v stecken|to put (into), to stick
+leer|empty
+voll|full
+innen|inside
+außen|outside
+vorn|at the front
+hinten|at the back
+in der Mitte|in the middle
+drüben|over there
+@7
+das Kostüm|Kostüme|costume; ladies' suit
+der Strumpf|Strümpfe|stocking, sock
+der Ring|Ringe|ring
+die Kette|Ketten|necklace; chain
+der Schmuck|-|jewellery
+der Regenschirm|Regenschirme|umbrella
+die Handtasche|Handtaschen|handbag
+die Geldbörse|Geldbörsen|purse, wallet
+die Frisur|Frisuren|hairstyle
+das Leder|-|leather
+die Wolle|-|wool
+die Baumwolle|-|cotton
+der Stoff|Stoffe|fabric; substance
+das Muster|Muster|pattern
+das Paar Schuhe|Paar Schuhe|pair of shoes
+v anhaben|to have on, to wear
+v aussuchen|to choose, to pick out
+v nähen|to sew
+lila|purple
+golden|golden
+silbern|silver
+gestreift|striped
+kariert|checked
+weich|soft
+hart|hard
+chic|stylish
+romantisch|romantic
+@8
+die S-Bahn|S-Bahnen|suburban train
+das Ticket|Tickets|ticket
+der Hauptbahnhof|Hauptbahnhöfe|main station
+das Billett|Billetts|ticket (Switzerland); greeting card (Austria)|A
+die Fähre|Fähren|ferry
+die Station|Stationen|station
+der Kiosk|Kioske|kiosk
+die Drogerie|Drogerien|chemist's (non-prescription)
+die Buchhandlung|Buchhandlungen|bookshop
+die Metzgerei|Metzgereien|butcher's (Germany)
+die Fleischhauerei|Fleischhauereien|butcher's (Austria)|A
+das Einkaufszentrum|Einkaufszentren|shopping centre
+der Imbiss|Imbisse|snack bar
+die Kneipe|Kneipen|pub (Germany)
+das Beisl|Beisln|pub, bistro (Austria)|A
+die Portion|Portionen|portion
+das Menü|Menüs|set meal
+das Dessert|Desserts|dessert
+die Serviette|Servietten|napkin
+der Schalter|Schalter|counter; switch
+die Information|Informationen|information
+die Auskunft|Auskünfte|information, directory enquiries
+die Richtung|Richtungen|direction
+der Hügel|Hügel|hill
+v rufen|to call
+v springen|to jump
+v wiederkommen|to come back
+gratis|free of charge
+zurück|back
+weiter|further
+dahin|(to) there
+@9
+die Verabredung|Verabredungen|date, appointment
+der Besuch|Besuche|visit
+der Anfang|Anfänge|beginning
+das Ende|Enden|end
+der Fasching|-|carnival season (Austria, S. Germany)|A
+das Buffet|Buffets|buffet
+die Ansage|Ansagen|announcement
+die Speise|Speisen|dish
+das Gewürz|Gewürze|spice
+die Soße|Soßen|sauce
+das Gebäck|-|pastries, biscuits
+die Schachtel|Schachteln|box
+das Spielzeug|Spielzeuge|toy
+die Puppe|Puppen|doll
+der Gott|Götter|god
+das Glück|-|luck; happiness
+die Mühe|Mühen|effort, trouble
+v zubereiten|to prepare (food)
+v schneiden|to cut
+v braten|to fry, to roast
+v mischen|to mix
+v gießen|to pour; to water
+v schälen|to peel
+v begleiten|to accompany
+v einfallen|to occur (to someone)
+v basteln|to do crafts
+v empfangen|to receive
+v sich langweilen|to be bored
+v Spaß machen|to be fun
+hoffentlich|hopefully
+wunderschön|gorgeous
+gleichfalls|likewise
+eher|rather; sooner
+@10
+der Wohnort|Wohnorte|place of residence
+die Unterlage|Unterlagen|document; pad
+der Ordner|Ordner|folder
+die Kopie|Kopien|copy
+der Kopierer|Kopierer|photocopier
+der Sekretär|Sekretäre|secretary
+die Konferenz|Konferenzen|conference
+die Anlage|Anlagen|enclosure; system
+die Kantine|Kantinen|(staff) canteen
+der Stecker|Stecker|plug
+der Hammer|Hämmer|hammer
+der Nagel|Nägel|nail
+die Zange|Zangen|pliers
+die Tapete|Tapeten|wallpaper
+v einschlagen|to hammer in; to smash
+v ausfallen|to be cancelled; to fail
+v anschließen|to connect
+v montieren|to assemble, to install
+v beantworten|to answer
+v sich setzen|to sit down
+v ziehen|to pull; to move
+v heben|to lift
+v schieben|to push
+v drücken|to press
+städtisch|municipal, urban
+geeignet|suitable
+nötig|necessary
+bereit|ready
+eilig|urgent, in a hurry
+@11
+der Lautsprecher|Lautsprecher|loudspeaker
+die Fernbedienung|Fernbedienungen|remote control
+die Festplatte|Festplatten|hard drive
+der Link|Links|link
+die Webseite|Webseiten|website
+die Taste|Tasten|key (keyboard)
+das Video|Videos|video
+das Interview|Interviews|interview
+die Kamera|Kameras|camera
+der Reporter|Reporter|reporter
+das Plakat|Plakate|poster
+das Rätsel|Rätsel|puzzle, riddle
+das Quiz|Quiz|quiz
+der Zettel|Zettel|note, slip of paper
+der Briefkasten|Briefkästen|letterbox
+der Briefträger|Briefträger|postman
+die Müllabfuhr|-|refuse collection
+der Eimer|Eimer|bucket
+der Staub|-|dust
+v klicken|to click
+v staubsaugen|to vacuum
+v anmachen|to switch on
+v ausmachen|to switch off; to arrange
+v zuschauen|to watch
+v aufhängen|to hang up
+v aufwecken|to wake (someone)
+v bekommen|to get, to receive
+v schimpfen|to scold, to grumble
+leise|quiet
+still|silent
+blöd|stupid
+komisch|strange, funny
+irgendwann|at some point
+eben|just; flat
+@12
+die Mehrwertsteuer|Mehrwertsteuern|value added tax
+der Betrag|Beträge|amount
+die Summe|Summen|sum
+die Rate|Raten|instalment; rate
+die Bankleitzahl|Bankleitzahlen|bank sort code
+das Girokonto|Girokonten|current account
+die Zahlung|Zahlungen|payment
+der Kauf|Käufe|purchase
+der Käufer|Käufer|buyer
+der Einkauf|Einkäufe|shopping, purchase
+der Katalog|Kataloge|catalogue
+das Modell|Modelle|model
+die Auswahl|-|selection
+der Kassierer|Kassierer|cashier
+das Inserat|Inserate|classified ad
+der Umtausch|-|exchange (goods)
+die Gebrauchsanweisung|Gebrauchsanweisungen|instructions for use
+die Reparatur|Reparaturen|repair
+v zahlen|to pay
+v tauschen|to swap
+v auswählen|to select
+v stehlen|to steal
+v packen|to pack
+v wiegen|to weigh
+v fehlen|to be missing
+v stimmen|to be correct
+v gebrauchen|to use
+v besorgen|to get, to procure
+v ausreichen|to be sufficient
+v kriegen|to get (colloquial)
+umsonst|for nothing; in vain
+extra|extra
+mehrere|several
+einige|some, a few
+ein paar|a few
+kaum|hardly
+@13
+die Brust|Brüste|chest; breast
+das Blut|-|blood
+der Knochen|Knochen|bone
+die Lippe|Lippen|lip
+der Fingernagel|Fingernägel|fingernail
+die Wunde|Wunden|wound
+das Pflaster|Pflaster|plaster
+die Pille|Pillen|pill
+die Spritze|Spritzen|injection
+die Medizin|-|medicine
+der Zahnarzt|Zahnärzte|dentist
+der Krankenpfleger|Krankenpfleger|nurse (m)
+der Krankenwagen|Krankenwagen|ambulance (Germany)
+die Klinik|Kliniken|clinic
+der Durchfall|-|diarrhoea
+der Alkohol|-|alcohol
+die Zigarette|Zigaretten|cigarette
+das Vitamin|Vitamine|vitamin
+die Diät|Diäten|diet
+der Schlaf|-|sleep
+der Notruf|Notrufe|emergency call
+v frieren|to be cold, to freeze
+v schwitzen|to sweat
+v stürzen|to fall, to plunge
+v riechen|to smell
+v fassen|to grasp
+v verbrennen|to burn
+v schlucken|to swallow
+v zittern|to tremble
+schlimm|bad, serious
+blass|pale
+blind|blind
+taub|deaf; numb
+fit|fit
+schwindlig|dizzy
+@14
+der Mond|Monde|moon
+der Stern|Sterne|star
+die Erde|-|earth
+der Blitz|Blitze|lightning
+der Donner|-|thunder
+der Sturm|Stürme|storm
+der Hagel|-|hail
+die Hitze|-|heat
+die Kälte|-|cold
+die Wärme|-|warmth
+der Schatten|Schatten|shade, shadow
+der Wetterbericht|Wetterberichte|weather report
+das Gebirge|Gebirge|mountains
+das Picknick|Picknicks|picnic
+der Trainer|Trainer|coach
+der Spieler|Spieler|player
+der Sportler|Sportler|sportsperson
+das Tor|Tore|goal; gate
+das Schwimmbecken|Schwimmbecken|swimming pool (basin)
+die Halle|Hallen|hall
+der Sieger|Sieger|winner
+der Verlierer|Verlierer|loser
+der Schritt|Schritte|step
+der Typ|Typen|type; guy
+v rennen|to run
+v werfen|to throw
+v mitmachen|to join in
+v anfeuern|to cheer on
+v reiten|to ride (a horse)
+v aufpassen|to pay attention, to look after
+heiter|bright (weather); cheerful
+mild|mild
+neblig|foggy
+feucht|damp
+locker|relaxed, loose
+frech|cheeky
+streng|strict
+optimistisch|optimistic
+pessimistisch|pessimistic
+gespannt|curious, excited
+witzig|funny
+@15
+die Broschüre|Broschüren|brochure
+der Passagier|Passagiere|passenger (air, ship)
+das Konsulat|Konsulate|consulate
+die Botschaft|Botschaften|embassy; message
+die Übernachtung|Übernachtungen|overnight stay
+die Abreise|Abreisen|departure
+der Abflug|Abflüge|departure (plane)
+die Landung|Landungen|landing
+der Speisewagen|Speisewagen|dining car
+die Postkarte|Postkarten|postcard
+der Zirkus|Zirkusse|circus
+der Saal|Säle|hall
+der Sänger|Sänger|singer
+die Saison|Saisonen|season
+der Abschied|Abschiede|farewell
+der Beginn|-|start
+die Dauer|-|duration
+der Treffpunkt|Treffpunkte|meeting point
+das Fundbüro|Fundbüros|lost property office
+v landen|to land
+v abfliegen|to take off
+v starten|to start
+v verreisen|to go away on a trip
+v mitfahren|to travel along with
+v sich umsehen|to look around
+v ansagen|to announce
+nächster|next
+letzter|last
+rechtzeitig|in time
+spätestens|at the latest
+frühestens|at the earliest
+pauschal|all-inclusive, flat-rate
+umgekehrt|vice versa
+außer|except
+@16
+das Diplom|Diplome|diploma
+der Intensivkurs|Intensivkurse|intensive course
+der Kursleiter|Kursleiter|course instructor
+das Kapitel|Kapitel|chapter
+das Lexikon|Lexika|encyclopaedia
+die Literatur|Literaturen|literature
+die Biologie|-|biology
+die Seite|Seiten|page; side
+die Wissenslücke|Wissenslücken|gap in knowledge
+der Kandidat|Kandidaten|candidate
+der Experte|Experten|expert
+das Institut|Institute|institute
+der Workshop|Workshops|workshop
+v aufschreiben|to write down
+v abgeben|to hand in
+v unterstreichen|to underline
+v vorlesen|to read aloud
+v raten|to advise; to guess
+v überlegen|to think over
+v sich eignen|to be suitable
+v leid tun|to be sorry
+v erkennen|to recognise
+v halten für|to consider to be
+klar|clear
+kompliziert|complicated
+komplett|complete
+intensiv|intensive
+eventuell|possibly
+bestimmt|certainly; certain
+unbedingt|absolutely, at all costs
+normalerweise|normally
+@17
+der Dienst|Dienste|service, duty
+der Beamte|Beamten|civil servant, official
+der Sozialarbeiter|Sozialarbeiter|social worker
+der Fachbegriff|Fachbegriffe|technical term
+der Bescheid|Bescheide|information; official decision
+die Vertretung|Vertretungen|substitute, cover
+die Teamsitzung|Teamsitzungen|team meeting
+die Industrie|Industrien|industry
+die Produktion|Produktionen|production
+die Zusage|Zusagen|acceptance
+die Absage|Absagen|rejection, cancellation
+der Rechner|Rechner|computer, calculator
+v Bescheid sagen|to let (someone) know
+v Bescheid geben|to inform
+v anstellen|to employ; to turn on
+v bedienen|to serve; to operate
+v ordnen|to put in order
+v reinigen|to clean
+v aufladen|to charge (battery)
+v installieren|to install
+v vorhaben|to intend, to have plans
+v zurückkommen|to come back
+v ausdrucken|to print out
+v garantieren|to guarantee
+v entgegenkommen|to accommodate, to come towards
+gewohnt|accustomed, usual
+gewöhnlich|ordinary, usually
+bestens|very well
+ebenfalls|likewise
+ebenso|just as
+nachher|afterwards
+vorher|beforehand
+zunächst|at first
+selbst|self; even
+selber|oneself
+@18
+der Sand|-|sand
+die Rose|Rosen|rose
+die Biene|Bienen|bee
+der Käfer|Käfer|beetle
+das Rind|Rinder|cattle
+der Ozean|Ozeane|ocean
+das Feuer|Feuer|fire
+das Loch|Löcher|hole
+das Ding|Dinge|thing
+die Sache|Sachen|thing, matter
+die Höhe|Höhen|height
+die Länge|Längen|length
+der Zentimeter|Zentimeter|centimetre
+die Fläche|Flächen|area, surface
+die Gruppe|Gruppen|group
+das Tierheim|Tierheime|animal shelter
+der Tierpark|Tierparks|zoo
+v beißen|to bite
+v fressen|to eat (animals)
+v bellen|to bark
+v fließen|to flow
+v blühen|to bloom
+v brennen|to burn
+v spazieren|to stroll
+v ausruhen|to rest
+v behalten|to keep
+v schießen|to shoot
+v sich verstecken|to hide
+reif|ripe; mature
+steil|steep
+rund|round; about
+schief|crooked
+glatt|smooth; slippery
+mitten|in the middle
+beinahe|nearly
+gar nicht|not at all
+überhaupt|at all; generally
+@19
+die Kontrolle|Kontrollen|check, control
+das Kennzeichen|Kennzeichen|number plate
+die Kurve|Kurven|bend
+die Fahrbahn|Fahrbahnen|carriageway
+die Einfahrt|Einfahrten|entrance (vehicles)
+die Vorfahrt|-|right of way (Germany)
+der Vorrang|-|right of way (Austria); priority|A
+das Verkehrszeichen|Verkehrszeichen|traffic sign
+die Geschwindigkeitsbeschränkung|Geschwindigkeitsbeschränkungen|speed limit
+das Tempo|Tempos|pace, speed
+der Lastwagen|Lastwagen|lorry
+der Anhänger|Anhänger|trailer; supporter; pendant
+der Roller|Roller|scooter
+der Radfahrer|Radfahrer|cyclist
+der Helm|Helme|helmet
+der Transport|Transporte|transport
+die Störung|Störungen|disruption, malfunction
+die Reparaturwerkstatt|Reparaturwerkstätten|repair garage
+der Zusammenstoß|Zusammenstöße|collision
+die Gegend|Gegenden|area, region
+die Entfernung|Entfernungen|distance
+das Zeichen|Zeichen|sign
+der Augenblick|Augenblicke|moment
+die Vorsicht|-|caution
+das Unglück|Unglücke|accident, misfortune
+v überfahren|to run over
+v wenden|to turn round
+v geschehen|to happen
+v sich anschnallen|to fasten one's seat belt
+v stoppen|to stop
+v gucken|to look (colloquial)
+v abbremsen|to slow down
+v umdrehen|to turn round
+v drehen|to turn
+v rasen|to speed, to race
+v warnen|to warn
+v betrügen|to cheat, to deceive
+v kaputtgehen|to break (get broken)
+v kaputtmachen|to break (something)
+mobil|mobile
+betrunken|drunk
+quer|across, diagonal
+schuldig|guilty
+endgültig|final, definitive
+@20
+die Personalien|pl|personal details
+die Lehrstelle|Lehrstellen|apprenticeship place
+der Anspruch|Ansprüche|claim, entitlement
+das Grundstück|Grundstücke|plot of land
+die Regelung|Regelungen|regulation, arrangement
+die Einnahme|Einnahmen|income, takings
+die Metropole|Metropolen|metropolis
+die Stufe|Stufen|step; level
+der Zeitpunkt|Zeitpunkte|point in time
+die Nähe|-|proximity
+der Lebensmittelpunkt|Lebensmittelpunkte|centre of one's life
+v besitzen|to own
+v eintragen|to enter, to register
+v bestätigen|to confirm
+v benötigen|to need
+v festlegen|to lay down, to fix
+v eintreten|to enter; to join
+v zwingen|to force
+v erfordern|to require
+v enthalten|to contain
+v beschränken|to limit
+v begrenzen|to limit
+v reichen|to be enough; to pass
+v sich aufhalten|to stay
+anwesend|present
+abwesend|absent
+einschließlich|including
+ausschließlich|exclusively
+einheitlich|uniform
+fällig|due
+national|national
+vorläufig|provisional
+zurzeit|at the moment
+jederzeit|at any time
+halbtags|half-days
+momentan|at the moment
+sowieso|anyway
+jeweils|each, in each case
+ewig|eternal, forever
+längst|long since
+dauernd|constantly
+@21
+die Kreation|Kreationen|creation
+das Material|Materialien|material
+das Original|Originale|original
+die Form|Formen|form, shape
+der Kreis|Kreise|circle
+die Linie|Linien|line
+der Rand|Ränder|edge
+das Ballett|Ballette|ballet
+der Tänzer|Tänzer|dancer
+die Band|Bands|band
+die Flöte|Flöten|flute
+die Rockmusik|-|rock music
+die Reportage|Reportagen|report, reportage
+der Fan|Fans|fan
+der Star|Stars|star
+der Vorhang|Vorhänge|curtain
+das Vergnügen|Vergnügen|pleasure
+das Erlebnis|Erlebnisse|experience
+der Einfall|Einfälle|idea, brainwave
+das Handwerk|Handwerke|craft, trade
+v herausgeben|to publish; to give change
+v klingen|to sound
+v kleben|to stick, to glue
+v realisieren|to realise, to implement
+v anfertigen|to make, to produce
+fantastisch|fantastic
+individuell|individual
+eckig|angular
+echt|genuine; really
+stilistisch|stylistic
+ideal|ideal
+speziell|special
+besonderer|special, particular
+negativ|negative
+positiv|positive
+hinreißend|enchanting
+@22
+der Nachwuchs|-|offspring; new talent
+die Neuigkeit|Neuigkeiten|news
+die Kurznachricht|Kurznachrichten|text message
+die Rufnummer|Rufnummern|telephone number
+die Vorwahl|Vorwahlen|dialling code
+die Mobilbox|Mobilboxen|voicemail
+der Dialog|Dialoge|dialogue
+der Gedanke|Gedanken|thought
+die Sorge|Sorgen|worry
+die Träne|Tränen|tear
+der Kuss|Küsse|kiss
+die Enttäuschung|Enttäuschungen|disappointment
+die Langeweile|-|boredom
+die Verzeihung|-|forgiveness
+der Vorwurf|Vorwürfe|reproach
+die Rede|Reden|speech
+der Bekannte|Bekannten|acquaintance
+v reden|to talk
+v raten (jemandem)|to advise (someone)
+v sich entschließen|to decide, to make up one's mind
+v abmachen|to agree on
+v sich einigen|to agree, to come to an agreement
+v bemerken|to notice; to remark
+v ankündigen|to announce
+v anlügen|to lie to
+v verraten|to betray, to give away
+v sich anhören|to listen to; to sound
+v zurückschreiben|to write back
+v wecken|to wake
+v sich weigern|to refuse
+v folgen|to follow
+heimlich|secret(ly)
+beleidigt|offended
+ängstlich|anxious
+verrückt|crazy
+wahr|true
+begeistert von|enthusiastic about
+interessiert an|interested in
+voneinander|from each other
+neulich|recently
+kürzlich|recently
+übrigens|by the way
+wohl|probably; well
+irgendetwas|something, anything
+@23
+die Recherche|Recherchen|research
+der Notendurchschnitt|Notendurchschnitte|grade average
+die Schularbeit|Schularbeiten|class test (Austria); homework|A
+das Studio|Studios|studio
+das System|Systeme|system
+das Detail|Details|detail
+die Einzelheit|Einzelheiten|detail
+die Übersicht|Übersichten|overview
+die Literaturliste|Literaturlisten|reading list
+der Kopfhörer|Kopfhörer|headphones
+das Netzteil|Netzteile|power supply
+v beachten|to observe, to take note of
+v annehmen|to accept; to assume
+v erfahren|to find out; to experience
+v entfernen|to remove
+v fortführen|to continue
+v vorgehen|to proceed; to go first
+v auffordern|to request, to call upon
+v weitermachen|to carry on
+v einfügen|to insert
+v genügen|to suffice
+aufmerksam|attentive
+korrekt|correct
+kritisch|critical
+statistisch|statistical
+optimal|optimal
+konkret|concrete
+parallel|parallel
+mittlerer|medium, middle
+eigener|own
+nochmals|once again
+umso besser|all the better
+@24
+die Aktion|Aktionen|campaign; special offer
+die Aktivität|Aktivitäten|activity
+die Aushilfe|Aushilfen|temporary help
+der Betreuer|Betreuer|carer, supervisor
+der Rollstuhl|Rollstühle|wheelchair
+der Verband|Verbände|association; bandage
+die Kraft|Kräfte|strength, power
+der Mut|-|courage
+die Gelegenheit|Gelegenheiten|opportunity
+der Dank|-|thanks
+der Ausbau|-|extension, expansion
+das Lager|Lager|camp; storeroom
+der Notstand|Notstände|state of emergency
+der Schutz|-|protection
+v sich anschließen|to join
+v löschen (Feuer)|to put out (a fire)
+v beschützen|to protect
+v aufheben|to pick up; to keep
+v aufbauen|to build up
+v abbauen|to dismantle; to reduce
+v anschaffen|to acquire, to buy
+v sich trauen|to dare
+v beistehen|to stand by
+v sich Zeit nehmen|to take time
+v angehören|to belong to
+v senden|to send; to broadcast
+aktiv|active
+passiv|passive
+menschlich|human, humane
+mitfühlend|compassionate
+kräftig|strong, powerful
+psychologisch|psychological
+hilflos|helpless
+sinnlos|pointless
+populär|popular
+@25
+der Umgang|-|dealings, handling
+die Wirklichkeit|-|reality
+die Realität|Realitäten|reality
+der Zufall|Zufälle|coincidence
+das Wunder|Wunder|miracle
+die Einbildung|Einbildungen|imagination, conceit
+das Tabu|Tabus|taboo
+v beabsichtigen|to intend
+v übertreiben|to exaggerate
+v zweifeln|to doubt
+v sich schämen|to be ashamed
+v erraten|to guess correctly
+v ignorieren|to ignore
+v schütteln|to shake
+v anstarren|to stare at
+v erröten|to blush
+v grüßen|to greet
+v dolmetschen|to interpret
+v umgehen|to deal with; to avoid
+v sich gewöhnen|to get used to
+unsichtbar|invisible
+sichtbar|visible
+unglaublich|unbelievable
+unheimlich|eerie; incredibly
+geheim|secret
+absichtlich|intentional
+versehentlich|by mistake
+zufällig|by chance
+angenehm|pleasant
+unangenehm|unpleasant
+stumm|mute, silent
+anders|different(ly)
+alltäglich|everyday
+äußerlich|external
+innerlich|internal
+möglichst|as ... as possible
+sozusagen|so to speak
+@26
+der Zustand|Zustände|condition, state
+die Tour|Touren|tour
+der Kern|Kerne|core
+die Renovierung|Renovierungen|renovation
+das Stockwerk|Stockwerke|storey
+die Mitte|-|middle
+der Anblick|Anblicke|sight, view
+der Beton|-|concrete
+der Marmor|-|marble
+das Gold|-|gold
+das Silber|-|silver
+die Krone|Kronen|crown
+der Prinz|Prinzen|prince
+die Prinzessin|Prinzessinnen|princess
+der Ritter|Ritter|knight
+die Vermietung|Vermietungen|renting out
+die Reservierung|Reservierungen|reservation
+der Tagesausflug|Tagesausflüge|day trip
+v besetzen|to occupy
+v schmücken|to decorate
+v vergrößern|to enlarge
+v verkleinern|to reduce in size
+v feststehen|to be certain, to be fixed
+v dazukommen|to be added; to join
+städtebaulich|in terms of urban planning
+original|original
+reichlich|ample, plenty
+häufig|frequent
+erstmals|for the first time
+jemals|ever
+niemals|never
+voraus|ahead
+@27
+der Kampf|Kämpfe|fight
+der Gegner|Gegner|opponent
+der Verbrecher|Verbrecher|criminal
+der Dieb|Diebe|thief
+der Einbruch|Einbrüche|burglary
+der Einbrecher|Einbrecher|burglar
+das Gefängnis|Gefängnisse|prison
+der Mörder|Mörder|murderer
+der Verdacht|Verdachte|suspicion
+der Sieg|Siege|victory
+die Niederlage|Niederlagen|defeat
+die Waffe|Waffen|weapon
+die Bombe|Bomben|bomb
+die Katastrophe|Katastrophen|disaster
+der Schreck|Schrecke|fright
+die Ehe|Ehen|marriage
+v schlagen|to hit; to beat
+v töten|to kill
+v festnehmen|to arrest
+v einbrechen|to break in; to collapse
+v siegen|to win, to be victorious
+v erschrecken|to be startled; to frighten
+v sich nähern|to approach
+v fortgehen|to go away
+v aushalten|to endure
+v verdächtigen|to suspect (someone)
+verdächtig|suspicious
+tödlich|fatal
+grausam|cruel
+gestorben|deceased
+im Lauf der Zeit|in the course of time
+eines Tages|one day
+@28
+die Vermittlung|Vermittlungen|placement, mediation
+die Verpflegung|-|food, catering
+die Sammelunterkunft|Sammelunterkünfte|shared accommodation
+die Unterbringung|Unterbringungen|accommodation, housing
+das Vorhaben|Vorhaben|plan, project
+die Zone|Zonen|zone
+die Absicht|Absichten|intention
+der Fall|Fälle|case; fall
+der Vergleich|Vergleiche|comparison
+der Wechsel|Wechsel|change
+die Abwechslung|Abwechslungen|variety, change
+v erschließen|to infer; to open up
+v aufhalten (Entwicklung)|to stop (a development)
+v behindern|to hinder
+v sich verstärken|to intensify
+v sich eingewöhnen|to settle in
+v zurechtkommen mit|to cope with
+v zustande kommen|to come about
+v halbieren|to halve
+v verdoppeln|to double
+fremdsprachig|foreign-language
+begehrt|sought-after
+maximal|maximum
+minimal|minimal
+relativ|relative(ly)
+sämtlich|all, entire
+niedrig|low
+rund um|around
+etwa|about, approximately
+circa|approximately
+@29
+der Bund|-|federation, federal government
+die Kommission|Kommissionen|commission
+das Konzept|Konzepte|concept
+der Plan|Pläne|plan
+die Planung|Planungen|planning
+die Einführung|Einführungen|introduction
+die Erhöhung|Erhöhungen|increase
+die Versammlung|Versammlungen|assembly, meeting
+die Verwaltung|Verwaltungen|administration
+der Streik|Streiks|strike
+das Flugblatt|Flugblätter|leaflet
+der Bau|Bauten|construction, building
+die Ordnung|Ordnungen|order
+die Panik|Paniken|panic
+das Ausmaß|Ausmaße|extent
+die Ehrlichkeit|-|honesty
+v ankämpfen|to fight against
+v durchsetzen|to push through, to enforce
+v eingreifen|to intervene
+v zurücktreten|to resign; to step back
+v festsetzen|to set, to stipulate
+v beschuldigen|to accuse
+v erschüttern|to shake, to shock
+v regeln|to regulate, to settle
+v untersagen|to prohibit
+gegensätzlich|opposing
+absolut|absolute
+fair|fair
+neutral|neutral
+bürgernah|close to the citizens
+öffentlich-rechtlich|under public law
+vergeblich|in vain
+mehrheitlich|by a majority
+einstimmig|unanimous
+@30
+die Zweitsprache|Zweitsprachen|second language
+der Lerner|Lerner|learner
+der Zuhörer|Zuhörer|listener
+die Angabe|Angaben|detail, information
+die Verbesserung|Verbesserungen|improvement
+die Anleitung|Anleitungen|instructions
+die Fortsetzung|Fortsetzungen|continuation
+die Schrift|Schriften|writing, script
+das Zitat|Zitate|quotation
+v sich verbessern|to improve
+v angeben|to state; to show off
+v aufnehmen (Audio)|to record (audio)
+v eintauchen|to immerse
+v vorbeigehen|to pass by
+v ausprobieren|to try out
+v sich merken|to memorise
+v ablegen (Prüfung)|to take (an exam)
+v überspringen|to skip
+sorgfältig|careful, thorough
+fehlerfrei|error-free
+mehrmals|several times
+kurz gesagt|in short
+und zwar|namely
+also|so, therefore
+doch|but; yes (after negative)
+mal|times; (particle)
+sondern|but rather
+solcher|such
+derselbe|the same
+wodurch|by what means; through which
+worüber|about what
+womit|with what
+woran|at/of what
+wofür|for what
+darum|therefore; around it
+deswegen|because of that
+weshalb|why
+wieso|why
+dabei|at the same time; in doing so
+daher|therefore; from there
+dadurch|through that, thereby
+@32
+das Gewissen|-|conscience
+die Wette|Wetten|bet
+die Überlastung|Überlastungen|overload
+der Berater|Berater|consultant
+das Praktikumszeugnis|Praktikumszeugnisse|internship reference
+v überarbeiten (sich)|to overwork (oneself)
+professionell|professional
+profitabel|profitable
+@35
+die Umweltverschmutzung|-|environmental pollution
+die Abgase|pl|exhaust fumes
+das Plastik|-|plastic
+das Ökosystem|Ökosysteme|ecosystem
+der Fußabdruck|Fußabdrücke|footprint
+v aufforsten|to reforest
+ökologisch|ecological
