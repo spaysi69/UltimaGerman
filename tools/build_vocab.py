@@ -153,6 +153,11 @@ def pick(e,k=3):
         if not m: continue
         n,mx,unk,prop=m
         s=abs(n-(6 if e['u']<=8 else 8 if e['u']<=18 else 10))*0.5+max(0,mx-e['u'])*0.25+unk*2.5+prop*1.2+used[i]*4+(0 if n>3 else 3)
+        T4=tat[i][1];tg={t[3] for t in T4};mo=' '.join(t[4] for t in T4);nv=sum(1 for t in T4 if t[3] in('VVFIN','VAFIN','VMFIN'))
+        if e['u']<=8: s+=5*bool(tg&{'KOUS','KOUI','PRELS','PRELAT','VVIZU','PTKZU'} or 'Mood=Sub' in mo or nv>1)+2*('Tense=Past' in mo.replace('VerbForm=Part',''))
+        elif e['u']<=18: s+=4*bool(tg&{'PRELAT','KOUI'} or 'Mood=Sub' in mo)
+        d0=tat[i][0][0]
+        if not re.match(r'^[A-ZÄÖÜ].*[.!?]$',d0) or '"' in d0 or '„' in d0: s+=6
         sc.append((s,i))
     sc.sort();res=[]
     for s,i in sc:
@@ -164,8 +169,14 @@ def pick(e,k=3):
         if len(res)==k:break
     return [[a,b,c] for a,b,c,_ in res]
 no=collections.Counter();tot=collections.Counter()
+own={}
+for f in ('examples1.txt','examples2.txt'):
+    for l in open(R+'/content/vocab/'+f,encoding='utf8'):
+        if l.strip(): a=l.rstrip('\n').split('|');assert len(a)==3,l;own[a[0]]=a[1:]
+miss_own=set(own)
 for e in out:
     x=pick(e);tot[level(e['u'])]+=1
+    if e['de'] in own: miss_own.discard(e['de']);x=[[*own[e['de']],'']]+(x[:2] if x else [])
     if x:e['ex']=x
     else:no[level(e['u'])]+=1
 os.makedirs(R+'/data',exist_ok=True)
@@ -194,4 +205,4 @@ for i in order:
 json.dump(bank,open(R+'/data/sentences.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 miss=[e['de'] for e in out if e['k']=='v' and 'f' not in e]
 print('entries',len(out),dict(tot),'no example',dict(no),'verbs',len(verbs),'ipa',sum('ipa' in e for e in out),'bank',dict(qs))
-print('verbs without forms',miss);print('no ex:',[e['de'] for e in out if 'ex' not in e][:400])
+print('unused own examples',sorted(miss_own));print('verbs without forms',miss);print('no ex:',[e['de'] for e in out if 'ex' not in e][:400])

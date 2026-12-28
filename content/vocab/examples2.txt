@@ -1,0 +1,264 @@
+widerlegen|Die neue Studie widerlegt diese Behauptung.|The new study refutes this claim.
+veranschaulichen|Ein Beispiel soll das Problem veranschaulichen.|An example is meant to illustrate the problem.
+schlussfolgern|Daraus kann man schlussfolgern, dass der Plan funktioniert.|From this one can conclude that the plan works.
+folgern|Was folgern Sie aus diesen Zahlen?|What do you conclude from these figures?
+verallgemeinern|Man sollte solche Erfahrungen nicht verallgemeinern.|One shouldn't generalise from such experiences.
+Haltung|Seine Haltung zu diesem Thema ist klar.|His stance on this topic is clear.
+These|Die Autorin vertritt eine gewagte These.|The author puts forward a daring thesis.
+Gegenargument|Auf dieses Gegenargument war er nicht vorbereitet.|He wasn't prepared for this counter-argument.
+Begründung|Der Antrag wurde ohne Begründung abgelehnt.|The application was rejected without explanation.
+nachvollziehbar|Ihre Entscheidung ist gut nachvollziehbar.|Her decision is easy to understand.
+sachlich|Bleiben Sie in der Diskussion bitte sachlich.|Please stay objective in the discussion.
+einseitig|Der Artikel ist mir zu einseitig.|The article is too one-sided for me.
+widersprüchlich|Die Angaben der Zeugen sind widersprüchlich.|The witnesses' statements are contradictory.
+unbestritten|Es ist unbestritten, dass Bewegung gesund ist.|It is undisputed that exercise is healthy.
+folglich|Die Kosten sind gestiegen, folglich steigen auch die Preise.|Costs have risen; consequently prices are rising too.
+infolgedessen|Es schneite stark, infolgedessen fielen viele Züge aus.|It snowed heavily; as a result many trains were cancelled.
+demnach|Demnach hätten wir gestern liefern müssen.|According to that, we should have delivered yesterday.
+wohingegen|Er lebt gern auf dem Land, wohingegen sie die Stadt liebt.|He likes living in the country, whereas she loves the city.
+abschließend|Abschließend möchte ich mich bei allen bedanken.|In conclusion I'd like to thank everyone.
+sich qualifizieren|Sie hat sich für eine leitende Stelle qualifiziert.|She has qualified for a management position.
+sich weiterbilden|Wer Karriere machen will, muss sich ständig weiterbilden.|Anyone who wants a career has to keep learning.
+koordinieren|Frau Demir koordiniert alle Termine.|Ms Demir coordinates all the appointments.
+delegieren|Gute Chefs können Aufgaben delegieren.|Good bosses can delegate tasks.
+unterfordern|In seinem Job fühlt er sich unterfordert.|He feels under-challenged in his job.
+ausbeuten|Die Firma beutet ihre Praktikanten aus.|The company exploits its interns.
+abwickeln|Der Auftrag wurde schnell abgewickelt.|The order was processed quickly.
+einarbeiten|Die neue Kollegin muss erst eingearbeitet werden.|The new colleague has to be trained first.
+Bewerbungsschreiben|Das Bewerbungsschreiben sollte nicht länger als eine Seite sein.|The cover letter shouldn't be longer than one page.
+Anschreiben|Im Anschreiben erklären Sie, warum Sie sich bewerben.|In the cover letter you explain why you are applying.
+Stellenanzeige|Ich beziehe mich auf Ihre Stellenanzeige vom Montag.|I refer to your job advertisement of Monday.
+Arbeitszeugnis|Bei der Kündigung bekam er ein gutes Arbeitszeugnis.|When he left he was given a good reference.
+Qualifikation|Für diese Stelle fehlt mir die Qualifikation.|I lack the qualifications for this job.
+Weiterbildung|Die Firma bezahlt die Weiterbildung.|The company pays for further training.
+Personalabteilung|Wenden Sie sich bitte an die Personalabteilung.|Please contact the human resources department.
+Aufstiegschance|In großen Betrieben gibt es mehr Aufstiegschancen.|There are more chances of promotion in large companies.
+Betriebsklima|Das Betriebsklima ist hier ausgezeichnet.|The working atmosphere here is excellent.
+Betriebsrat|Der Betriebsrat vertritt die Interessen der Beschäftigten.|The works council represents the employees' interests.
+Probezeit|Die Probezeit dauert einen Monat.|The probation period lasts one month.
+Homeoffice|Zwei Tage pro Woche arbeite ich im Homeoffice.|I work from home two days a week.
+Vereinbarkeit|Die Vereinbarkeit von Beruf und Familie bleibt schwierig.|Reconciling work and family remains difficult.
+Karenz|Nach der Geburt ging er drei Monate in Karenz.|After the birth he took three months' parental leave.
+Elternzeit|In Deutschland heißt die Karenz Elternzeit.|In Germany parental leave is called "Elternzeit".
+Kollektivvertrag|Das Gehalt richtet sich nach dem Kollektivvertrag.|The salary is based on the collective agreement.
+Arbeitsmarktservice|Beim Arbeitsmarktservice kann man sich beraten lassen.|You can get advice at the public employment service.
+Selbstständige|Selbstständige müssen sich selbst versichern.|Self-employed people have to insure themselves.
+Belastbarkeit|In der Pflege wird hohe Belastbarkeit erwartet.|A high level of resilience is expected in nursing.
+Eigeninitiative|Wir schätzen Eigeninitiative und Kreativität.|We value initiative and creativity.
+Zuverlässigkeit|Seine Zuverlässigkeit ist allen bekannt.|Everyone knows how reliable he is.
+Arbeitsablauf|Die Software hat den Arbeitsablauf verbessert.|The software has improved the workflow.
+leistungsfähig|Der neue Computer ist sehr leistungsfähig.|The new computer is very powerful.
+branchenüblich|Das Gehalt ist branchenüblich.|The salary is standard for the industry.
+unbefristet|Sie hat einen unbefristeten Vertrag bekommen.|She was given a permanent contract.
+eigenverantwortlich|Er arbeitet weitgehend eigenverantwortlich.|He works largely on his own responsibility.
+hauptberuflich|Hauptberuflich ist sie Lehrerin.|She is a teacher by profession.
+Überlastung|Viele Pflegekräfte kündigen wegen Überlastung.|Many nurses resign because of overwork.
+Praktikumszeugnis|Legen Sie bitte Ihr Praktikumszeugnis bei.|Please enclose your internship reference.
+auswerten|Die Fragebögen werden anonym ausgewertet.|The questionnaires are evaluated anonymously.
+simulieren|Am Computer kann man einen Flug simulieren.|You can simulate a flight on the computer.
+abweichen|Das Ergebnis weicht stark von der Erwartung ab.|The result differs greatly from expectations.
+Schätzung|Nach ersten Schätzungen beträgt der Schaden zwei Millionen.|According to initial estimates the damage is two million.
+Prognose|Die Prognose für das nächste Jahr ist gut.|The forecast for next year is good.
+Fachbereich|Sie leitet den Fachbereich Biologie.|She heads the biology department.
+Künstliche Intelligenz|Künstliche Intelligenz verändert viele Berufe.|Artificial intelligence is changing many jobs.
+Automatisierung|Durch die Automatisierung fallen Arbeitsplätze weg.|Automation is causing job losses.
+Wirksamkeit|Die Wirksamkeit des Medikaments ist belegt.|The effectiveness of the drug is proven.
+Abnahme|Man beobachtet eine Abnahme der Unfälle.|A decrease in accidents is being observed.
+Geisteswissenschaft|Geschichte gehört zu den Geisteswissenschaften.|History is one of the humanities.
+repräsentativ|Die Umfrage ist nicht repräsentativ.|The survey isn't representative.
+herkömmlich|Das Gerät braucht weniger Strom als herkömmliche Modelle.|The device uses less electricity than conventional models.
+nachweislich|Lärm macht nachweislich krank.|It has been proven that noise makes you ill.
+recherchieren|Der Journalist hat monatelang recherchiert.|The journalist did research for months.
+vernetzen|Alle Geräte im Haus sind miteinander vernetzt.|All the devices in the house are networked.
+streamen|Die Konferenz wird live gestreamt.|The conference is being streamed live.
+verschlüsseln|Die Nachrichten werden verschlüsselt übertragen.|The messages are transmitted in encrypted form.
+verführen|Werbung verführt uns zum Kaufen.|Advertising tempts us to buy.
+Medienkompetenz|Medienkompetenz sollte ein Schulfach sein.|Media literacy should be a school subject.
+Pressefreiheit|Die Pressefreiheit ist ein Grundrecht.|Freedom of the press is a basic right.
+Berichterstattung|Die Berichterstattung über den Fall war einseitig.|Coverage of the case was one-sided.
+Redaktion|Die Redaktion freut sich über Leserbriefe.|The editorial team welcomes readers' letters.
+Falschmeldung|Die Falschmeldung verbreitete sich rasch.|The false report spread quickly.
+Digitalisierung|Die Digitalisierung der Schulen geht voran.|The digitalisation of schools is progressing.
+Algorithmus|Ein Algorithmus entscheidet, was wir sehen.|An algorithm decides what we see.
+Abhängigkeit|Die Abhängigkeit vom Handy nimmt zu.|Dependence on mobile phones is increasing.
+Nutzung|Die Nutzung des Parkplatzes ist kostenlos.|Use of the car park is free.
+Plattform|Auf dieser Plattform kann man Kleidung tauschen.|You can swap clothes on this platform.
+Zielgruppe|Die Zielgruppe sind Menschen über sechzig.|The target group is people over sixty.
+Datenmenge|Die Datenmenge wächst jedes Jahr.|The amount of data grows every year.
+interaktiv|Das Museum hat eine interaktive Ausstellung.|The museum has an interactive exhibition.
+benutzerfreundlich|Die neue Website ist benutzerfreundlicher.|The new website is more user-friendly.
+wiederverwerten|Altes Glas kann man wiederverwerten.|Old glass can be recycled.
+abholzen|Der Wald darf nicht abgeholzt werden.|The forest must not be cut down.
+Verschmutzung|Die Verschmutzung der Meere ist alarmierend.|The pollution of the oceans is alarming.
+Schadstoff|Autos geben Schadstoffe an die Luft ab.|Cars release pollutants into the air.
+Mülltrennung|Mülltrennung ist in Österreich selbstverständlich.|Separating waste is a matter of course in Austria.
+Energiewende|Die Energiewende kostet viel Geld.|The energy transition costs a lot of money.
+Energieverbrauch|Wir müssen den Energieverbrauch senken.|We have to reduce energy consumption.
+Atomkraftwerk|In Österreich ist kein Atomkraftwerk in Betrieb.|No nuclear power plant is in operation in Austria.
+Windkraft|Das Burgenland setzt auf Windkraft.|Burgenland relies on wind power.
+Solaranlage|Auf dem Dach ist eine Solaranlage montiert.|There is a solar installation on the roof.
+Artensterben|Das Artensterben schreitet schnell voran.|Species extinction is progressing rapidly.
+Artenvielfalt|Bunte Wiesen fördern die Artenvielfalt.|Wildflower meadows promote biodiversity.
+Nachhaltigkeit|Beim Einkauf achtet sie auf Nachhaltigkeit.|She pays attention to sustainability when shopping.
+Umweltschützer|Umweltschützer kritisieren das Projekt.|Environmentalists criticise the project.
+Verzicht|Klimaschutz bedeutet nicht nur Verzicht.|Climate protection doesn't only mean going without.
+nachhaltig|Die Möbel werden nachhaltig produziert.|The furniture is produced sustainably.
+umweltschädlich|Kurze Flüge sind besonders umweltschädlich.|Short flights are particularly harmful to the environment.
+klimaneutral|Die Stadt will bis 2040 klimaneutral werden.|The city wants to be climate-neutral by 2040.
+ressourcenschonend|Reparieren ist ressourcenschonender als neu kaufen.|Repairing uses fewer resources than buying new.
+aufforsten|Nach dem Sturm wurde das Gebiet aufgeforstet.|The area was reforested after the storm.
+ökologisch|Der Hof wird ökologisch bewirtschaftet.|The farm is run organically.
+sich zusammenreißen|Reiß dich zusammen, gleich ist es vorbei!|Pull yourself together, it's almost over!
+Vorsorgeuntersuchung|Die Vorsorgeuntersuchung ist einmal im Jahr gratis.|The preventive check-up is free once a year.
+Entzündung|Das Medikament hilft gegen die Entzündung.|The medicine helps against the inflammation.
+Eingriff|Der Eingriff dauert nur zwanzig Minuten.|The operation takes only twenty minutes.
+Burnout|Nach dem Burnout wechselte sie den Beruf.|After her burnout she changed careers.
+Entspannung|Musik trägt zur Entspannung bei.|Music helps you relax.
+Ausgleich|Sport ist ein guter Ausgleich zur Büroarbeit.|Sport is a good balance to office work.
+Pflegekraft|Die Pflegekräfte fordern bessere Bezahlung.|The nursing staff are demanding better pay.
+rezeptpflichtig|Dieses Medikament ist rezeptpflichtig.|This medicine is prescription-only.
+fettarm|Der Arzt empfiehlt fettarme Milch.|The doctor recommends low-fat milk.
+nachträglich|Ich gratuliere dir nachträglich zum Geburtstag.|Belated happy birthday.
+gleichstellen|Frauen und Männer sind gesetzlich gleichgestellt.|Women and men are legally equal.
+vereinsamen|Im Alter vereinsamen viele Menschen.|Many people become lonely in old age.
+Bevölkerungsentwicklung|Die Bevölkerungsentwicklung beeinflusst die Pensionen.|Population development affects pensions.
+Gleichstellung|Die Gleichstellung im Beruf ist noch nicht erreicht.|Equality at work hasn't been achieved yet.
+Emanzipation|Die Emanzipation der Frau hat vieles verändert.|Women's emancipation has changed many things.
+Frauenquote|Über die Frauenquote wird heftig diskutiert.|The women's quota is hotly debated.
+Lohnunterschied|Der Lohnunterschied zwischen Männern und Frauen ist groß.|The pay gap between men and women is large.
+Tagesmutter|Vormittags ist der Kleine bei der Tagesmutter.|The little one is with the childminder in the mornings.
+Alleinerziehende|Alleinerziehende haben oft wenig Zeit für sich.|Single parents often have little time for themselves.
+Patchworkfamilie|In einer Patchworkfamilie gibt es viel zu organisieren.|There's a lot to organise in a blended family.
+Zusammenleben|Regeln erleichtern das Zusammenleben.|Rules make living together easier.
+Zusammenhalt|Der Zusammenhalt im Dorf ist stark.|Solidarity in the village is strong.
+Lebensform|Heute gibt es viele verschiedene Lebensformen.|Today there are many different ways of living.
+Lebensabschnitt|Mit der Pension beginnt ein neuer Lebensabschnitt.|A new stage of life begins with retirement.
+Pensionist|Der Pensionist arbeitet noch zwei Tage pro Woche.|The pensioner still works two days a week.
+Ungleichheit|Die soziale Ungleichheit nimmt zu.|Social inequality is increasing.
+Zivilcourage|Die junge Frau hat Zivilcourage gezeigt.|The young woman showed moral courage.
+Norm|Das Verhalten entspricht nicht der Norm.|The behaviour doesn't conform to the norm.
+Chancengleichheit|Bildung soll Chancengleichheit schaffen.|Education is meant to create equal opportunities.
+Trend|Der Trend geht zu kleineren Wohnungen.|The trend is towards smaller flats.
+kinderlos|Das Paar ist kinderlos geblieben.|The couple remained childless.
+gleichgeschlechtlich|Auch gleichgeschlechtliche Paare dürfen heiraten.|Same-sex couples may marry too.
+benachteiligt|Kinder aus armen Familien sind oft benachteiligt.|Children from poor families are often disadvantaged.
+expandieren|Das Unternehmen expandiert nach Osteuropa.|The company is expanding into Eastern Europe.
+stagnieren|Die Löhne stagnieren seit Jahren.|Wages have been stagnating for years.
+Konsum|Unser Konsum belastet die Umwelt.|Our consumption is a burden on the environment.
+Konsument|Konsumenten achten stärker auf die Herkunft.|Consumers pay more attention to origin.
+Konjunktur|Die Konjunktur erholt sich langsam.|The economy is slowly recovering.
+Umsatz|Der Umsatz ist um acht Prozent gestiegen.|Turnover has risen by eight per cent.
+Aktionär|Die Aktionäre sind mit dem Gewinn zufrieden.|The shareholders are satisfied with the profit.
+Schadenersatz|Die Kundin verlangt Schadenersatz.|The customer is demanding compensation.
+Gewährleistung|Die Gewährleistung beträgt zwei Jahre.|The statutory warranty is two years.
+Finanzierung|Die Finanzierung des Projekts ist gesichert.|The project's funding is secured.
+Altersvorsorge|Für die Altersvorsorge legt er Geld zurück.|He puts money aside for his retirement.
+Standort|Die Firma sucht einen neuen Standort.|The company is looking for a new location.
+Globalisierung|Die Globalisierung hat Vor- und Nachteile.|Globalisation has advantages and disadvantages.
+Wegwerfgesellschaft|Wir leben in einer Wegwerfgesellschaft.|We live in a throwaway society.
+Tauschhandel|Früher war der Tauschhandel üblich.|Bartering used to be common.
+rentabel|Das Geschäft ist nicht mehr rentabel.|The business is no longer profitable.
+konkurrenzfähig|Nur mit neuen Ideen bleibt man konkurrenzfähig.|You only stay competitive with new ideas.
+kostendeckend|Das Schwimmbad arbeitet nicht kostendeckend.|The swimming pool doesn't cover its costs.
+fehlerhaft|Die Rechnung war fehlerhaft.|The invoice contained errors.
+verbindlich|Die Anmeldung ist verbindlich.|Registration is binding.
+unverbindlich|Lassen Sie sich unverbindlich beraten.|Get advice without obligation.
+zuzüglich|Das Zimmer kostet 80 Euro zuzüglich Frühstück.|The room costs 80 euros plus breakfast.
+abzüglich|Sie zahlen den Preis abzüglich zehn Prozent Rabatt.|You pay the price less a ten per cent discount.
+verkörpern|Der Schauspieler verkörpert einen alten König.|The actor plays an old king.
+bereichern|Neue Kulturen bereichern unsere Gesellschaft.|New cultures enrich our society.
+Vordergrund|Im Vordergrund sieht man zwei Kinder.|Two children can be seen in the foreground.
+Erzähler|Der Erzähler des Romans ist ein alter Mann.|The novel's narrator is an old man.
+Rezension|Die Rezension hat mich neugierig gemacht.|The review made me curious.
+Neuerscheinung|Die Buchhandlung stellt Neuerscheinungen vor.|The bookshop presents new releases.
+Premiere|Die Premiere war ausverkauft.|The premiere was sold out.
+Inszenierung|Die Inszenierung war modern und mutig.|The production was modern and bold.
+Kulturerbe|Die Altstadt gehört zum Kulturerbe der Menschheit.|The old town is part of the world's cultural heritage.
+Subvention|Ohne Subventionen müsste das Theater schließen.|Without subsidies the theatre would have to close.
+Kulturszene|Linz hat eine lebendige Kulturszene.|Linz has a lively cultural scene.
+bildend|Sie studiert bildende Kunst.|She is studying fine art.
+humoristisch|Der Autor schreibt humoristische Texte.|The author writes humorous texts.
+umjubelt|Die umjubelte Sängerin gab drei Zugaben.|The acclaimed singer gave three encores.
+fiktiv|Alle Personen im Roman sind fiktiv.|All the characters in the novel are fictitious.
+im Vordergrund|Für mich steht der Spaß im Vordergrund.|For me having fun comes first.
+beglaubigen|Die Übersetzung muss beglaubigt werden.|The translation has to be certified.
+bevollmächtigen|Ich bevollmächtige meinen Bruder, den Brief abzuholen.|I authorise my brother to collect the letter.
+übersiedeln|Die Familie ist nach Tirol übersiedelt.|The family has moved to Tyrol.
+Magistrat|Den Antrag gibt man beim Magistrat ab.|You hand in the application at the municipal office.
+Bezirkshauptmannschaft|Den Führerschein bekommt man bei der Bezirkshauptmannschaft.|You get the driving licence from the district authority.
+Hauptwohnsitz|Mein Hauptwohnsitz ist in Salzburg.|My main residence is in Salzburg.
+Parteienverkehr|Parteienverkehr ist nur von acht bis zwölf Uhr.|The office is open to the public only from eight to twelve.
+Aufenthaltstitel|Der Aufenthaltstitel muss verlängert werden.|The residence permit has to be renewed.
+Urkunde|Bringen Sie bitte alle Urkunden im Original mit.|Please bring all documents in the original.
+Vollmacht|Mit einer Vollmacht kann ich für dich unterschreiben.|With a power of attorney I can sign for you.
+Paragraf|Das steht in Paragraf fünf des Vertrags.|That is stated in section five of the contract.
+Verordnung|Die Verordnung tritt im Mai in Kraft.|The regulation comes into force in May.
+Verstoß|Ein Verstoß gegen das Gesetz wird bestraft.|A breach of the law is punished.
+Kläger|Der Kläger hat den Prozess gewonnen.|The plaintiff won the case.
+Hausverwaltung|Die Hausverwaltung kümmert sich um die Reparatur.|The property management takes care of the repair.
+Mietvertrag|Lesen Sie den Mietvertrag genau durch.|Read the tenancy agreement carefully.
+Betriebskosten|Die Betriebskosten sind schon wieder gestiegen.|The service charges have gone up again.
+Ablöse|Für die Küche verlangt er eine Ablöse von 2.000 Euro.|He wants a payment of 2,000 euros for the kitchen.
+Genossenschaft|Die Wohnung gehört einer Genossenschaft.|The flat belongs to a housing association.
+Gemeindebau|Sie ist in einem Wiener Gemeindebau aufgewachsen.|She grew up in council housing in Vienna.
+Kipferl|Zum Frühstück esse ich ein Kipferl.|I have a croissant for breakfast.
+Topfen|Für den Strudel brauchst du Topfen.|You need curd cheese for the strudel.
+Karfiol|Karfiol heißt in Deutschland Blumenkohl.|Cauliflower is called "Blumenkohl" in Germany.
+Fisole|Die Fisolen müssen zehn Minuten kochen.|The green beans have to boil for ten minutes.
+Faschierte|Aus dem Faschierten mache ich Laibchen.|I'm making patties out of the mince.
+Kren|Zum Rindfleisch passt frischer Kren.|Fresh horseradish goes well with beef.
+Ribisel|Aus den Ribiseln wird Marmelade gemacht.|Jam is made from the currants.
+Polster|Der Polster ist mir zu weich.|The pillow is too soft for me.
+Leintuch|Das Leintuch muss gewaschen werden.|The sheet needs washing.
+Jause|Um zehn Uhr machen wir eine kleine Jause.|We have a little snack at ten.
+Krügerl|Ein Krügerl Bier, bitte!|Half a litre of beer, please!
+Rettungsgasse|Im Stau muss man eine Rettungsgasse bilden.|In a traffic jam you must form an emergency corridor.
+Föderalismus|Der Föderalismus gibt den Ländern viele Rechte.|Federalism gives the states many rights.
+verpflichtend|Der Besuch des Kurses ist verpflichtend.|Attendance of the course is compulsory.
+strafbar|Das Fälschen von Dokumenten ist strafbar.|Forging documents is a criminal offence.
+amtlich|Sie brauchen einen amtlichen Ausweis.|You need official identification.
+bundesweit|Die Regel gilt bundesweit.|The rule applies nationwide.
+leiwand|Das Konzert war echt leiwand!|The concert was really great!
+seitens|Seitens der Schule gibt es keine Einwände.|There are no objections on the part of the school.
+absolvieren|Er hat ein Praktikum in Zürich absolviert.|He completed an internship in Zurich.
+fortbilden|Ärzte müssen sich regelmäßig fortbilden.|Doctors have to do regular further training.
+voranbringen|Dieses Projekt wird uns voranbringen.|This project will move us forward.
+Allgemeinbildung|Lesen verbessert die Allgemeinbildung.|Reading improves your general knowledge.
+Bildungssystem|Das Bildungssystem wird immer wieder reformiert.|The education system is reformed again and again.
+Schulpflicht|In Österreich dauert die Schulpflicht neun Jahre.|Compulsory schooling lasts nine years in Austria.
+Ganztagsschule|In der Ganztagsschule gibt es ein Mittagessen.|There is lunch at the all-day school.
+Gesamtschule|In der Gesamtschule lernen alle gemeinsam.|At a comprehensive school everyone learns together.
+Nachhilfe|Sie gibt zwei Schülern Nachhilfe in Mathematik.|She tutors two pupils in maths.
+Nachhilfelehrer|Der Nachhilfelehrer kommt einmal pro Woche.|The tutor comes once a week.
+Erwachsenenbildung|Sie arbeitet in der Erwachsenenbildung.|She works in adult education.
+Volkshochschule|An der Volkshochschule gibt es günstige Kurse.|There are affordable courses at the adult education centre.
+Fortbildung|Nächste Woche bin ich auf einer Fortbildung.|I'm on a training course next week.
+Lerntyp|Jeder glaubt, ein bestimmter Lerntyp zu sein.|Everyone thinks they are a particular type of learner.
+Leistungskontrolle|Am Ende des Kapitels gibt es eine Leistungskontrolle.|There is an assessment at the end of the chapter.
+Leistungsdruck|Viele Jugendliche leiden unter Leistungsdruck.|Many young people suffer from pressure to perform.
+Bildungsniveau|Das Bildungsniveau ist insgesamt gestiegen.|The level of education has risen overall.
+Akademiker|Ihre Eltern sind beide Akademiker.|Both her parents are university graduates.
+Promotion|Nach der Promotion ging er in die Forschung.|After his doctorate he went into research.
+Auslandssemester|Im Auslandssemester habe ich viel gelernt.|I learned a lot during my semester abroad.
+Lernziel|Setzen Sie sich realistische Lernziele.|Set yourself realistic learning goals.
+Selbstdisziplin|Onlinekurse verlangen Selbstdisziplin.|Online courses require self-discipline.
+Bildungsweg|Er hat das Abitur auf dem zweiten Bildungsweg gemacht.|He took his school-leaving exam as an adult.
+Vorwissen|Für den Kurs ist kein Vorwissen nötig.|No previous knowledge is needed for the course.
+Didaktik|In der Didaktik geht es um das Unterrichten.|Didactics is about teaching.
+lernfähig|Das menschliche Gehirn bleibt bis ins Alter lernfähig.|The human brain remains able to learn into old age.
+praxisnah|Der Unterricht ist sehr praxisnah.|The lessons are very practical.
+von klein auf|Er spielt von klein auf Klavier.|He has played the piano since he was little.
+rekonstruieren|Rekonstruieren Sie den fehlenden Text.|Reconstruct the missing text.
+verdeutlichen|Diese Zahlen verdeutlichen das Problem.|These figures make the problem clear.
+überwiegen|Für mich überwiegen die Vorteile.|For me the advantages outweigh the disadvantages.
+Leserbrief|Sie hat einen Leserbrief an die Zeitung geschrieben.|She wrote a letter to the editor.
+Hauptteil|Im Hauptteil nennen Sie Ihre Argumente.|You give your arguments in the main section.
+Textstelle|Unterstreichen Sie die passende Textstelle.|Underline the relevant passage.
+Auszug|Der Auszug stammt aus einem Roman.|The excerpt is from a novel.
+Ansichtssache|Ob das schön ist, ist Ansichtssache.|Whether that is beautiful is a matter of opinion.
+Tendenz|Die Tendenz ist steigend.|The tendency is upward.
+Stellenwert|Familie hat bei ihm einen hohen Stellenwert.|Family is very important to him.
+bekanntlich|Übung macht bekanntlich den Meister.|As is well known, practice makes perfect.
+zum einen ... zum anderen|Zum einen fehlt das Geld, zum anderen die Zeit.|For one thing there's no money, for another no time.
+im Großen und Ganzen|Im Großen und Ganzen bin ich zufrieden.|By and large I'm satisfied.
+im Hinblick auf|Im Hinblick auf die Prüfung lerne ich täglich.|With a view to the exam I study every day.

@@ -1,0 +1,309 @@
+Guten Tag!|Guten Tag! Mein Name ist Huber.|Hello! My name is Huber.
+Tschüs!|Tschüs, bis morgen!|Bye, see you tomorrow!
+Grüß Gott!|Grüß Gott, Frau Berger!|Hello, Mrs Berger!
+Servus!|Servus, wie geht's dir?|Hi, how are you?
+Bis bald!|Ich muss gehen. Bis bald!|I have to go. See you soon!
+Wie bitte?|Wie bitte? Können Sie das wiederholen?|Pardon? Can you repeat that?
+Informatiker|Mein Bruder ist Informatiker.|My brother is a computer scientist.
+Paradeiser|Die Paradeiser kosten drei Euro.|The tomatoes cost three euros.
+Erdapfel|Ich kaufe zwei Kilo Erdäpfel.|I'm buying two kilos of potatoes.
+Schwammerl|Im Herbst gibt es viele Schwammerl.|There are lots of mushrooms in autumn.
+Hendl|Heute gibt es Hendl mit Reis.|Today there's chicken with rice.
+Obers|Möchten Sie den Kaffee mit Obers?|Would you like your coffee with cream?
+Plastiksackerl|Ich brauche kein Plastiksackerl.|I don't need a plastic bag.
+Jänner|Im Jänner ist es sehr kalt.|It is very cold in January.
+Gymnastik|Meine Oma macht jeden Morgen Gymnastik.|My grandma does exercises every morning.
+Wohngemeinschaft|Ich wohne in einer Wohngemeinschaft.|I live in a shared flat.
+Kundin|Die Kundin möchte bezahlen.|The customer would like to pay.
+lila|Sie trägt eine lila Bluse.|She is wearing a purple blouse.
+gestreift|Das Hemd ist blau und weiß gestreift.|The shirt has blue and white stripes.
+kariert|Ich suche eine karierte Jacke.|I'm looking for a checked jacket.
+Hauptspeise|Als Hauptspeise nehme ich Fisch.|I'll have fish as a main course.
+S-Bahn|Die S-Bahn fährt zum Flughafen.|The suburban train goes to the airport.
+Billett|In der Schweiz kauft man ein Billett.|In Switzerland you buy a "Billett".
+Kiosk|Am Kiosk gibt es Zeitungen.|You can get newspapers at the kiosk.
+Fleischhauerei|Die Fleischhauerei ist neben der Bäckerei.|The butcher's is next to the bakery.
+Weihnachten (n)|Zu Weihnachten kommt die ganze Familie.|The whole family comes at Christmas.
+Ostern (n)|Zu Ostern suchen die Kinder Eier.|At Easter the children look for eggs.
+Silvester (n)|Silvester feiern wir mit Freunden.|We celebrate New Year's Eve with friends.
+Schlagobers|Einen Apfelstrudel mit Schlagobers, bitte!|An apple strudel with whipped cream, please!
+Marille|Die Marillen aus der Wachau sind berühmt.|The apricots from the Wachau are famous.
+Aprikose|In Deutschland sagt man Aprikose.|In Germany they say "Aprikose".
+Alles Gute zum Geburtstag!|Alles Gute zum Geburtstag, liebe Oma!|Happy birthday, dear Grandma!
+Prost!|Prost! Auf deine Gesundheit!|Cheers! To your health!
+feierlich|Die Musik war sehr feierlich.|The music was very solemn.
+Fasching|Im Fasching essen alle Krapfen.|At carnival time everyone eats doughnuts.
+Buffet|Das Frühstück holt man sich am Buffet.|You get your breakfast from the buffet.
+Gebäck|Zum Tee gibt es süßes Gebäck.|There are sweet pastries with the tea.
+Altstadt|Die Altstadt von Graz ist sehr schön.|The old town of Graz is very beautiful.
+Einkaufsmöglichkeit|In der Nähe gibt es viele Einkaufsmöglichkeiten.|There are many places to shop nearby.
+Meldeamt|Nach dem Umzug muss man zum Meldeamt.|After moving you have to go to the registration office.
+um ... herum|Wir sind um den See herum gelaufen.|We ran around the lake.
+an ... vorbei|Gehen Sie an der Kirche vorbei.|Walk past the church.
+Zange|Gib mir bitte die Zange!|Please hand me the pliers!
+chatten|Sie chattet jeden Abend mit Freunden.|She chats with friends every evening.
+Hausordnung|Die Hausordnung hängt im Stiegenhaus.|The house rules are posted in the stairwell.
+Stiegenhaus|Im Stiegenhaus darf man nicht rauchen.|You mustn't smoke in the stairwell.
+Verbot|Es gibt hier ein Verbot für Hunde.|Dogs are banned here.
+Nutzer|Die App hat eine Million Nutzer.|The app has a million users.
+soziale Netzwerk|Er ist in keinem sozialen Netzwerk.|He isn't on any social network.
+chaotisch|Mein Zimmer ist im Moment chaotisch.|My room is a mess at the moment.
+Quiz|Am Abend sehen wir ein Quiz im Fernsehen.|In the evening we watch a quiz on TV.
+reklamieren|Ich möchte dieses Gerät reklamieren.|I'd like to complain about this device.
+anklicken|Sie müssen nur das Bild anklicken.|You only have to click on the picture.
+Bankomatkarte|Kann ich mit der Bankomatkarte zahlen?|Can I pay by debit card?
+Überweisung|Die Überweisung dauert einen Tag.|The transfer takes one day.
+Kassenzettel|Ohne Kassenzettel kann man nichts umtauschen.|You can't exchange anything without a receipt.
+Prospekt|Im Prospekt steht ein anderer Preis.|The brochure shows a different price.
+um ... zu|Ich spare, um eine Reise zu machen.|I'm saving in order to go on a trip.
+Mehrwertsteuer|Der Preis ist inklusive Mehrwertsteuer.|The price includes VAT.
+Bankleitzahl|Früher brauchte man die Bankleitzahl.|You used to need the bank code.
+Zahlung|Die Zahlung ist noch nicht angekommen.|The payment hasn't arrived yet.
+Ordination|Die Ordination ist am Mittwoch geschlossen.|The doctor's surgery is closed on Wednesday.
+Krankenkasse|Die Krankenkasse bezahlt das Medikament.|The health insurance pays for the medicine.
+E-Card|Haben Sie Ihre E-Card dabei?|Do you have your insurance card with you?
+Krankmeldung|Die Firma braucht eine Krankmeldung.|The company needs a sick note.
+Gute Besserung!|Du bist krank? Gute Besserung!|You're ill? Get well soon!
+Klinik|Sie arbeitet in einer Klinik in Linz.|She works in a clinic in Linz.
+Locke|Das Mädchen hat blonde Locken.|The girl has blonde curls.
+Dirndl|Zur Hochzeit trägt sie ein Dirndl.|She is wearing a dirndl to the wedding.
+Biergarten|Im Sommer sitzen wir gern im Biergarten.|In summer we like sitting in the beer garden.
+Breze|In München isst man Brezen mit Butter.|In Munich people eat pretzels with butter.
+Volksfest|Auf dem Volksfest gibt es ein Riesenrad.|There is a big wheel at the fair.
+dumm|Das war ein dummer Fehler.|That was a silly mistake.
+Hagel|Der Hagel hat das Auto beschädigt.|The hail damaged the car.
+Reisegruppe|Die Reisegruppe kommt aus Japan.|The tour group comes from Japan.
+Halbpension|Wir haben ein Zimmer mit Halbpension gebucht.|We booked a room with half board.
+Anreise|Die Anreise ist ab 14 Uhr möglich.|Check-in is possible from 2 pm.
+Melange|Ich nehme eine Melange und ein Stück Torte.|I'll have a melange and a slice of cake.
+Schnitzel|Das Schnitzel ist größer als der Teller.|The schnitzel is bigger than the plate.
+Mehlspeise|Als Mehlspeise empfehle ich den Strudel.|For dessert I recommend the strudel.
+Heurige|Am Abend gehen wir zum Heurigen.|In the evening we're going to a wine tavern.
+Trafik|In der Trafik bekommt man auch Fahrscheine.|You can also get tickets at the tobacconist's.
+Konsulat|Das Visum bekommt man beim Konsulat.|You get the visa at the consulate.
+Übernachtung|Die Übernachtung kostet 70 Euro.|The overnight stay costs 70 euros.
+Treffpunkt|Unser Treffpunkt ist der Haupteingang.|Our meeting point is the main entrance.
+pauschal|Die Reise kostet pauschal 500 Euro.|The trip costs a flat 500 euros.
+Azubi|Der Azubi lernt drei Jahre in der Firma.|The apprentice trains at the company for three years.
+Matura|Nach der Matura möchte sie studieren.|After her school-leaving exam she wants to go to university.
+Volksschule|Mit sechs Jahren kommt man in die Volksschule.|Children start primary school at six.
+dual|Die duale Ausbildung findet im Betrieb und in der Schule statt.|Dual training takes place at a company and at school.
+Intensivkurs|Der Intensivkurs dauert vier Wochen.|The intensive course lasts four weeks.
+Kursleiter|Der Kursleiter erklärt die Grammatik gut.|The course instructor explains the grammar well.
+Wissenslücke|In Chemie habe ich große Wissenslücken.|I have big gaps in my knowledge of chemistry.
+Workshop|Am Samstag gibt es einen Workshop.|There's a workshop on Saturday.
+unterstreichen|Unterstreichen Sie bitte alle Verben.|Please underline all the verbs.
+siezen|Im Büro siezen wir uns.|In the office we use the formal "Sie".
+Arbeitnehmer|Jeder Arbeitnehmer hat fünf Wochen Urlaub.|Every employee has five weeks' holiday.
+Gleitzeit|Bei Gleitzeit kann man später anfangen.|With flexitime you can start later.
+Betreff|Schreiben Sie das Thema in den Betreff.|Write the topic in the subject line.
+Anrede|Nach der Anrede steht ein Komma.|There is a comma after the salutation.
+Anhang|Meinen Lebenslauf finden Sie im Anhang.|You will find my CV attached.
+teamfähig|Wir suchen teamfähige Mitarbeiter.|We are looking for team players.
+informell|Das ist eine informelle E-Mail.|This is an informal email.
+Fachbegriff|Diesen Fachbegriff kenne ich nicht.|I don't know this technical term.
+Vertretung|Frau Lang ist krank, wer macht die Vertretung?|Ms Lang is ill, who is standing in for her?
+Teamsitzung|Die Teamsitzung beginnt um neun.|The team meeting starts at nine.
+Absage|Leider habe ich eine Absage bekommen.|Unfortunately I got a rejection.
+Reisebericht|Er schreibt einen Reisebericht über Peru.|He is writing a travel report about Peru.
+Vignette|Auf der Autobahn braucht man eine Vignette.|You need a toll sticker on the motorway.
+Radweg|Der Radweg führt am Fluss entlang.|The cycle path runs along the river.
+Mobilität|Mobilität ist auf dem Land ein Problem.|Mobility is a problem in the countryside.
+Navigationsgerät|Das Navigationsgerät zeigt einen Stau an.|The satnav shows a traffic jam.
+Fahrgemeinschaft|Mit einer Fahrgemeinschaft spart man Benzin.|You save petrol by car-sharing.
+abwärts|Von hier geht der Weg abwärts.|From here the path goes downhill.
+aufwärts|Mit der Wirtschaft geht es wieder aufwärts.|The economy is on the up again.
+Kennzeichen|Haben Sie sich das Kennzeichen gemerkt?|Did you note the number plate?
+Fahrbahn|Auf der Fahrbahn liegt ein Ast.|There's a branch on the road.
+Vorfahrt|Wer von rechts kommt, hat Vorfahrt.|Whoever comes from the right has right of way.
+Vorrang|In Österreich sagt man: Sie haben Vorrang.|In Austria they say "Vorrang" for right of way.
+Verkehrszeichen|Dieses Verkehrszeichen bedeutet: Einbahnstraße.|This traffic sign means one-way street.
+Geschwindigkeitsbeschränkung|Vor der Schule gilt eine Geschwindigkeitsbeschränkung.|There is a speed limit in front of the school.
+Reparaturwerkstatt|Das Auto steht noch in der Reparaturwerkstatt.|The car is still at the garage.
+Zusammenstoß|Bei dem Zusammenstoß wurde niemand verletzt.|Nobody was injured in the collision.
+mobil|Ohne Auto ist man hier nicht sehr mobil.|Without a car you aren't very mobile here.
+betrunken|Betrunken darf man nicht Auto fahren.|You mustn't drive drunk.
+einwandern|Seine Großeltern sind aus Polen eingewandert.|His grandparents immigrated from Poland.
+Pendler|Viele Pendler fahren täglich nach Wien.|Many commuters travel to Vienna every day.
+Arbeitserlaubnis|Dafür braucht man eine Arbeitserlaubnis.|You need a work permit for that.
+Aufenthaltserlaubnis|Ihre Aufenthaltserlaubnis gilt zwei Jahre.|Her residence permit is valid for two years.
+Europäische Union|Österreich gehört seit 1995 zur Europäischen Union.|Austria has been part of the European Union since 1995.
+Mentalität|Die Mentalität der Menschen ist hier anders.|People's mentality is different here.
+Fachkraft|In der Pflege fehlen Fachkräfte.|There is a shortage of skilled workers in nursing.
+Urlaubsanspruch|Mein Urlaubsanspruch beträgt 25 Tage.|I'm entitled to 25 days' holiday.
+Sozialversicherung|Der Betrieb meldet Sie bei der Sozialversicherung an.|The company registers you for social insurance.
+Bescheinigung|Ich brauche eine Bescheinigung für das Amt.|I need a certificate for the authorities.
+Bundesland|Österreich hat neun Bundesländer.|Austria has nine federal states.
+brutto|Sie verdient 2.800 Euro brutto.|She earns 2,800 euros gross.
+netto|Netto bleiben ihr etwa 2.050 Euro.|She is left with about 2,050 euros net.
+einerseits ... andererseits|Einerseits mag ich die Stadt, andererseits fehlt mir die Natur.|On the one hand I like the city, on the other I miss nature.
+zwar ... aber|Die Arbeit ist zwar anstrengend, aber interessant.|The work is tiring but interesting.
+je ... desto|Je mehr man liest, desto leichter wird es.|The more you read, the easier it gets.
+entweder ... oder|Wir treffen uns entweder heute oder am Freitag.|We'll meet either today or on Friday.
+weder ... noch|Er hat weder angerufen noch geschrieben.|He has neither called nor written.
+sowohl ... als auch|Der Kurs ist sowohl günstig als auch gut.|The course is both cheap and good.
+nicht nur ... sondern auch|Sie spricht nicht nur Deutsch, sondern auch Türkisch.|She speaks not only German but also Turkish.
+Personalien|Die Polizistin notierte seine Personalien.|The policewoman took down his personal details.
+Lehrstelle|Er sucht eine Lehrstelle als Koch.|He is looking for an apprenticeship as a cook.
+Einnahme|Die Einnahmen des Vereins sind gestiegen.|The club's income has risen.
+Metropole|Berlin ist eine lebendige Metropole.|Berlin is a lively metropolis.
+Lebensmittelpunkt|Ihr Lebensmittelpunkt ist jetzt in Graz.|The centre of her life is now in Graz.
+Atelier|Die Malerin arbeitet in ihrem Atelier.|The painter works in her studio.
+Eintrittspreis|Der Eintrittspreis beträgt zwölf Euro.|The admission price is twelve euros.
+Ermäßigung|Studierende bekommen eine Ermäßigung.|Students get a reduction.
+Preisträger|Der Preisträger bedankte sich beim Publikum.|The prizewinner thanked the audience.
+Kreation|Die neueste Kreation des Designers ist ein Stuhl.|The designer's latest creation is a chair.
+Reportage|Gestern lief eine Reportage über Hebammen.|There was a report about midwives on yesterday.
+eckig|Der Tisch ist nicht rund, sondern eckig.|The table isn't round but square.
+stilistisch|Stilistisch ist der Text sehr gelungen.|Stylistically the text is very successful.
+Empfänger|Der Empfänger war nicht zu Hause.|The recipient wasn't at home.
+Absender|Auf dem Brief steht kein Absender.|There's no sender on the letter.
+Netzwerk|Ein berufliches Netzwerk ist wichtig.|A professional network is important.
+Datenschutz|Datenschutz wird in der Firma ernst genommen.|Data protection is taken seriously in the company.
+Erreichbarkeit|Ständige Erreichbarkeit macht müde.|Being constantly available is tiring.
+vorwurfsvoll|Sie sah ihn vorwurfsvoll an.|She looked at him reproachfully.
+Mobilbox|Er hat mir auf die Mobilbox gesprochen.|He left a message on my voicemail.
+Dialog|Lesen Sie den Dialog mit verteilten Rollen.|Read the dialogue in roles.
+interessiert an|Ich bin an der Stelle sehr interessiert.|I'm very interested in the job.
+sich immatrikulieren|Man muss sich bis Oktober immatrikulieren.|You have to enrol by October.
+forschen|Sie forscht seit Jahren über den Schlaf.|She has been doing research on sleep for years.
+Fachhochschule|Er studiert an der Fachhochschule Technik.|He is studying engineering at a university of applied sciences.
+Studiengang|Dieser Studiengang wird auf Englisch angeboten.|This degree programme is offered in English.
+Studienplatz|Sie hat einen Studienplatz in Medizin bekommen.|She got a place to study medicine.
+Bewerbungsfrist|Die Bewerbungsfrist endet am 15. Juli.|The application deadline is 15 July.
+Einschreibung|Zur Einschreibung braucht man das Zeugnis.|You need the certificate to enrol.
+Sekretariat|Das Sekretariat ist nur am Vormittag geöffnet.|The office is only open in the mornings.
+Dozent|Der Dozent beantwortet Fragen nach der Vorlesung.|The lecturer answers questions after the lecture.
+Fakultät|Die Fakultät hat ein neues Gebäude.|The faculty has a new building.
+Hörsaal|Der Hörsaal war bis auf den letzten Platz voll.|The lecture hall was full to the last seat.
+Abschlussarbeit|Sie schreibt gerade ihre Abschlussarbeit.|She is writing her final thesis.
+Prüfer|Der Prüfer stellte freundliche Fragen.|The examiner asked friendly questions.
+Bachelor|Der Bachelor dauert meistens drei Jahre.|A bachelor's degree usually takes three years.
+Nebenjob|Viele Studierende haben einen Nebenjob.|Many students have a part-time job.
+Nachweis|Sie brauchen einen Nachweis über Ihr Einkommen.|You need proof of your income.
+Sprachkurs|Im Sprachkurs habe ich viele Freunde gefunden.|I made many friends on the language course.
+Sprachkenntnisse|Gute Sprachkenntnisse sind Voraussetzung.|Good language skills are required.
+Grafik|Die Grafik zeigt die Entwicklung der Preise.|The chart shows how prices have developed.
+Tabelle|Tragen Sie die Zahlen in die Tabelle ein.|Enter the numbers in the table.
+Gliederung|Eine klare Gliederung hilft den Zuhörern.|A clear structure helps the listeners.
+Notendurchschnitt|Für diesen Kurs zählt der Notendurchschnitt.|The grade average counts for this course.
+Studio|Die Sendung wird live aus dem Studio übertragen.|The programme is broadcast live from the studio.
+Übersicht|Hier finden Sie eine Übersicht über alle Kurse.|Here you'll find an overview of all courses.
+Literaturliste|Am Ende der Arbeit steht die Literaturliste.|The bibliography is at the end of the paper.
+Netzteil|Ich habe das Netzteil für den Laptop vergessen.|I forgot the power adapter for the laptop.
+statistisch|Statistisch gesehen ist Fliegen sehr sicher.|Statistically speaking, flying is very safe.
+optimal|Die Lage der Wohnung ist optimal.|The flat's location is ideal.
+Ehrenamt|Neben dem Beruf hat sie noch ein Ehrenamt.|Besides her job she also does voluntary work.
+Hilfsorganisation|Die Hilfsorganisation verteilt Lebensmittel.|The aid organisation distributes food.
+Altersheim|Mein Großvater lebt im Altersheim.|My grandfather lives in a retirement home.
+Behinderte|Der Eingang ist auch für Behinderte geeignet.|The entrance is also suitable for disabled people.
+Betreuung|Die Betreuung der Kinder ist kostenlos.|Childcare is free.
+Zivildienst|Er leistet seinen Zivildienst bei der Rettung.|He is doing his civilian service with the ambulance.
+solidarisch|Die Kollegen zeigten sich solidarisch.|The colleagues showed solidarity.
+Betreuer|Mein Betreuer hat mir gute Tipps gegeben.|My supervisor gave me good tips.
+Ausbau|Der Ausbau der Bahnstrecke dauert drei Jahre.|Expanding the railway line will take three years.
+Notstand|In der Pflege herrscht ein Notstand.|There is a state of emergency in care.
+mitfühlend|Die Ärztin war sehr mitfühlend.|The doctor was very compassionate.
+psychologisch|Er bekam psychologische Hilfe.|He received psychological help.
+Körpersprache|Achten Sie auf Ihre Körpersprache.|Pay attention to your body language.
+interkulturell|Das interkulturelle Training war spannend.|The intercultural training was exciting.
+missverständlich|Der Satz ist missverständlich.|The sentence is misleading.
+äußerlich|Äußerlich blieb sie ganz ruhig.|Outwardly she stayed quite calm.
+innerlich|Innerlich war er sehr nervös.|Inside he was very nervous.
+wiederaufbauen|Nach dem Krieg musste man die Stadt wiederaufbauen.|After the war the city had to be rebuilt.
+restaurieren|Das Gemälde wird gerade restauriert.|The painting is being restored.
+Zerstörung|Die Fotos zeigen die Zerstörung der Stadt.|The photos show the destruction of the city.
+Residenz|Der Kaiser hatte hier seine Residenz.|The emperor had his residence here.
+Barock|Die Kirche stammt aus dem Barock.|The church dates from the baroque period.
+Rundfahrt|Wir haben eine Rundfahrt mit dem Schiff gemacht.|We took a round trip by boat.
+Rundgang|Der Rundgang beginnt beim Rathaus.|The tour starts at the town hall.
+Öffnungszeit|Die Öffnungszeiten stehen auf der Homepage.|The opening times are on the website.
+Buchung|Die Buchung kann man kostenlos stornieren.|You can cancel the booking free of charge.
+Reiseziel|Wien ist ein beliebtes Reiseziel.|Vienna is a popular destination.
+Tourismus|Viele Menschen hier leben vom Tourismus.|Many people here live off tourism.
+Attraktion|Das Riesenrad ist die größte Attraktion.|The Ferris wheel is the biggest attraction.
+Wende|Nach der Wende zog sie in den Westen.|After the fall of the Wall she moved to the West.
+Wiedervereinigung|Die Wiedervereinigung war im Oktober 1990.|Reunification was in October 1990.
+barock|In Salzburg gibt es viele barocke Gebäude.|There are many baroque buildings in Salzburg.
+barrierefrei|Der Bahnhof ist jetzt barrierefrei.|The station is now fully accessible.
+Renovierung|Die Renovierung hat drei Monate gedauert.|The renovation took three months.
+Beton|Das Gebäude ist aus Glas und Beton.|The building is made of glass and concrete.
+Marmor|Der Boden im Schloss ist aus Marmor.|The floor in the palace is marble.
+Vermietung|Die Vermietung an Touristen ist hier verboten.|Letting to tourists is forbidden here.
+verkleinern|Wir möchten uns verkleinern und suchen eine kleinere Wohnung.|We want to downsize and are looking for a smaller flat.
+feststehen|Der Termin steht noch nicht fest.|The date isn't fixed yet.
+städtebaulich|Das ist ein städtebauliches Projekt.|It is an urban development project.
+Zeitzeuge|Ein Zeitzeuge erzählte vom Mauerfall.|A contemporary witness talked about the fall of the Wall.
+Biografie|Ich lese gern Biografien.|I like reading biographies.
+Diktatur|Viele flohen vor der Diktatur.|Many fled from the dictatorship.
+Teilung|Die Teilung des Landes dauerte vierzig Jahre.|The division of the country lasted forty years.
+Gedenkstätte|Die Klasse besuchte eine Gedenkstätte.|The class visited a memorial site.
+Zuzug|Der Zuzug in die Städte nimmt zu.|The influx into the cities is increasing.
+Kiez|In Berlin nennt man das Viertel Kiez.|In Berlin the neighbourhood is called "Kiez".
+jüdisch|Wir besuchten das Jüdische Museum.|We visited the Jewish Museum.
+evangelisch|Sie ist evangelisch, er ist katholisch.|She is Protestant, he is Catholic.
+muslimisch|Die muslimische Gemeinde lud zum Fest ein.|The Muslim community invited people to the celebration.
+multikulturell|Unser Bezirk ist sehr multikulturell.|Our district is very multicultural.
+damalig|Der damalige Direktor lebt heute in Rom.|The director at that time now lives in Rome.
+im Lauf der Zeit|Im Lauf der Zeit wurden wir Freunde.|In the course of time we became friends.
+sich einleben|Sie hat sich schnell in Wien eingelebt.|She settled in quickly in Vienna.
+benachteiligen|Niemand darf wegen seiner Herkunft benachteiligt werden.|No one may be disadvantaged because of their origin.
+ausgrenzen|Neue Schüler darf man nicht ausgrenzen.|New pupils must not be excluded.
+abwandern|Viele junge Leute wandern in die Städte ab.|Many young people are moving away to the cities.
+Migration|Migration gab es zu allen Zeiten.|There has been migration at all times.
+Migrant|Viele Migranten gründen eigene Firmen.|Many migrants start their own companies.
+Auswanderung|Die Auswanderung nach Amerika war gefährlich.|Emigrating to America was dangerous.
+Integration|Arbeit ist wichtig für die Integration.|Work is important for integration.
+Asylwerber|Der Asylwerber wartet auf seinen Bescheid.|The asylum seeker is waiting for his decision.
+Asylbewerber|In Deutschland sagt man Asylbewerber.|In Germany they say "Asylbewerber".
+Verfolgung|Sie flohen vor politischer Verfolgung.|They fled from political persecution.
+Arbeitsmarkt|Die Lage auf dem Arbeitsmarkt ist gut.|The situation on the job market is good.
+Fachkräftemangel|Der Fachkräftemangel betrifft viele Betriebe.|The shortage of skilled workers affects many companies.
+Zuwanderung|Ohne Zuwanderung würde die Stadt schrumpfen.|Without immigration the city would shrink.
+Zweisprachigkeit|Zweisprachigkeit ist ein großer Vorteil.|Being bilingual is a great advantage.
+Sehnsucht|Er hat Sehnsucht nach seiner Familie.|He longs for his family.
+Perspektive|Aus dieser Perspektive sieht alles anders aus.|From this perspective everything looks different.
+Steigerung|Das ist eine Steigerung um zehn Prozent.|That is an increase of ten per cent.
+Rückgang|Der Rückgang der Geburten ist deutlich.|The decline in births is clear.
+mehrsprachig|Die Kinder wachsen mehrsprachig auf.|The children are growing up multilingual.
+Vermittlung|Das AMS hilft bei der Vermittlung von Stellen.|The job centre helps with finding jobs.
+Sammelunterkunft|Zuerst wohnten sie in einer Sammelunterkunft.|At first they lived in shared accommodation.
+Unterbringung|Die Unterbringung im Hotel wird bezahlt.|Accommodation in the hotel is paid for.
+Zone|In dieser Zone darf man nicht parken.|You can't park in this zone.
+sich eingewöhnen|Das Kind hat sich im Kindergarten gut eingewöhnt.|The child has settled in well at nursery.
+fremdsprachig|Die Bücherei hat viele fremdsprachige Bücher.|The library has many foreign-language books.
+begehrt|Wohnungen in dieser Lage sind sehr begehrt.|Flats in this location are in great demand.
+minimal|Der Unterschied ist minimal.|The difference is minimal.
+Nationalrat|Der Nationalrat wird alle fünf Jahre gewählt.|The National Council is elected every five years.
+Bundestag|Der Bundestag tagt in Berlin.|The Bundestag sits in Berlin.
+Bundeskanzler|Der Bundeskanzler leitet die Regierung.|The federal chancellor heads the government.
+Bundespräsident|In Österreich wählt das Volk den Bundespräsidenten.|In Austria the people elect the federal president.
+Ministerium|Das Ministerium plant ein neues Gesetz.|The ministry is planning a new law.
+Neutralität|Die Neutralität ist vielen Österreichern wichtig.|Neutrality is important to many Austrians.
+Koalition|Zwei Parteien bilden eine Koalition.|Two parties are forming a coalition.
+sozialdemokratisch|Sie wählt eine sozialdemokratische Partei.|She votes for a social democratic party.
+was ... betrifft|Was die Kosten betrifft, sind wir uns einig.|As far as the costs are concerned, we agree.
+Bund|Der Bund und die Länder teilen sich die Kosten.|The federal government and the states share the costs.
+Verwaltung|Die Verwaltung arbeitet jetzt digital.|The administration now works digitally.
+Flugblatt|Vor dem Rathaus verteilten sie Flugblätter.|They handed out leaflets in front of the town hall.
+bürgernah|Die Bürgermeisterin gilt als bürgernah.|The mayor is regarded as close to the people.
+öffentlich-rechtlich|Der ORF ist ein öffentlich-rechtlicher Sender.|ORF is a public broadcaster.
+mehrheitlich|Die Mitglieder stimmten mehrheitlich dafür.|The majority of members voted in favour.
+Umgangssprache|In der Umgangssprache sagt man das oft.|People often say that in colloquial speech.
+Hochsprache|Im Unterricht wird die Hochsprache verwendet.|The standard language is used in class.
+Mundart|Meine Großeltern sprechen nur Mundart.|My grandparents only speak dialect.
+Sprachfamilie|Deutsch und Englisch gehören zur selben Sprachfamilie.|German and English belong to the same language family.
+Fremdwort|„Computer" ist ein Fremdwort aus dem Englischen.|"Computer" is a foreign word from English.
+Variante|Das ist die österreichische Variante des Wortes.|That is the Austrian variant of the word.
+Endung|Achten Sie auf die Endung des Adjektivs.|Pay attention to the adjective ending.
+Hochdeutsch|Mit mir spricht sie Hochdeutsch.|She speaks standard German with me.
+Bewertung|Das Hotel hat sehr gute Bewertungen.|The hotel has very good reviews.
+Zertifikat|Das Zertifikat ist unbegrenzt gültig.|The certificate is valid indefinitely.
+Anmeldung|Die Anmeldung zur Prüfung ist online möglich.|You can register for the exam online.
+sprachlich|Sprachlich ist der Text sehr einfach.|Linguistically the text is very simple.
+sinngemäß|Er hat sinngemäß gesagt, dass er kündigt.|He said, in effect, that he was quitting.
+beispielsweise|Man könnte beispielsweise einen Kuchen verkaufen.|One could, for example, sell a cake.
+insbesondere|Das gilt insbesondere für ältere Menschen.|This applies in particular to older people.
+Lerner|Viele Lerner machen denselben Fehler.|Many learners make the same mistake.
+Fortsetzung|Die Fortsetzung lesen Sie nächste Woche.|You can read the next instalment next week.
+fehlerfrei|Niemand muss fehlerfrei sprechen.|Nobody has to speak without mistakes.
