@@ -1,0 +1,356 @@
+kommen|Ich komme aus Spanien.|I come from Spain.
+haben|Wir haben heute keine Zeit.|We don't have time today.
+heißen|Wie heißen Sie?|What is your name?
+wohnen|Ich wohne in Graz.|I live in Graz.
+sein|Ich bin Studentin.|I'm a student.
+antworten|Sie hat mir noch nicht geantwortet.|She hasn't answered me yet.
+sprechen|Sprechen Sie Deutsch?|Do you speak German?
+studieren|Er studiert Medizin in Wien.|He studies medicine in Vienna.
+schreiben|Ich schreibe meiner Mutter eine E-Mail.|I'm writing my mother an email.
+hören|Am Abend höre ich gern Musik.|I like to listen to music in the evening.
+meinen|Was meinen Sie?|What do you think?
+rechnen|Kannst du gut rechnen?|Are you good at arithmetic?
+holen|Ich hole schnell Brot vom Bäcker.|I'll quickly get some bread from the baker's.
+nehmen|Ich nehme den Salat und ein Wasser.|I'll have the salad and a water.
+finden|Ich finde den Film sehr gut.|I think the film is very good.
+schmecken|Die Suppe schmeckt sehr gut.|The soup tastes very good.
+fahren|Wir fahren mit dem Zug nach Salzburg.|We're going to Salzburg by train.
+gehen|Ich gehe jeden Tag zu Fuß zur Arbeit.|I walk to work every day.
+einladen|Ich möchte dich zum Essen einladen.|I'd like to invite you to dinner.
+kennenlernen|Ich habe im Kurs viele nette Leute kennengelernt.|I've met lots of nice people on the course.
+aufmachen|Machst du bitte das Fenster auf?|Can you open the window, please?
+sehen|Ich sehe dich morgen im Büro.|I'll see you at the office tomorrow.
+ausgehen|Am Samstag gehen wir zusammen aus.|We're going out together on Saturday.
+mitkommen|Wir gehen ins Kino. Kommst du mit?|We're going to the cinema. Are you coming along?
+lieb haben|Ich habe dich lieb.|I'm very fond of you.
+spazieren gehen|Am Sonntag gehen wir im Park spazieren.|On Sundays we go for a walk in the park.
+stehen|Das Auto steht vor dem Haus.|The car is in front of the house.
+stellen|Ich stelle die Vase auf den Tisch.|I put the vase on the table.
+legen|Leg das Buch bitte auf den Tisch.|Please put the book on the table.
+umziehen|Wir ziehen im Juni nach Linz um.|We're moving to Linz in June.
+putzen|Ich putze am Samstag die Wohnung.|I clean the flat on Saturdays.
+stecken|Ich stecke das Handy in die Tasche.|I put the phone in my bag.
+passen|Die Hose passt mir nicht, sie ist zu klein.|The trousers don't fit me, they're too small.
+stehen (jemandem)|Die blaue Jacke steht dir gut.|The blue jacket suits you.
+gehören|Das Buch gehört mir.|The book belongs to me.
+scheinen|Heute scheint die Sonne.|The sun is shining today.
+anhaben|Sie hat heute ein rotes Kleid an.|She's wearing a red dress today.
+aussuchen|Such dir ein Geschenk aus.|Choose a present for yourself.
+einsteigen|Bitte steigen Sie ein, der Zug fährt gleich ab.|Please get on, the train is about to leave.
+aussteigen|An der nächsten Station steigen wir aus.|We get off at the next stop.
+umsteigen|Sie müssen in Linz umsteigen.|You have to change in Linz.
+fliegen|Im Sommer fliegen wir nach Spanien.|We're flying to Spain in the summer.
+verlieren|Ich habe meinen Schlüssel verloren.|I've lost my key.
+rufen|Das Kind ruft seine Mutter.|The child is calling its mother.
+springen|Die Kinder springen ins Wasser.|The children jump into the water.
+zusagen|Ich habe für die Party am Samstag zugesagt.|I've accepted the invitation to Saturday's party.
+absagen|Leider muss ich den Termin morgen absagen.|Unfortunately I have to cancel tomorrow's appointment.
+erinnern|Kannst du mich morgen an den Termin erinnern?|Can you remind me about the appointment tomorrow?
+vorbereiten|Ich bereite das Abendessen vor.|I'm preparing dinner.
+vorschlagen|Ich schlage vor, dass wir uns um acht treffen.|I suggest that we meet at eight.
+mischen|Mischen Sie das Mehl mit der Milch.|Mix the flour with the milk.
+Spaß machen|Der Deutschkurs macht mir Spaß.|I enjoy the German course.
+sich vorstellen|Darf ich mich vorstellen? Mein Name ist Berger.|May I introduce myself? My name is Berger.
+einziehen|Nächste Woche ziehen wir in die neue Wohnung ein.|We're moving into the new flat next week.
+leiten|Frau Huber leitet die Abteilung seit drei Jahren.|Ms Huber has been running the department for three years.
+verbinden|Einen Moment bitte, ich verbinde Sie mit Herrn Maier.|One moment please, I'll put you through to Mr Maier.
+einrichten|Wir haben das Wohnzimmer neu eingerichtet.|We've refurnished the living room.
+einschlagen|Er schlägt einen Nagel in die Wand ein.|He's hammering a nail into the wall.
+ausfallen|Der Unterricht fällt heute aus.|Today's lesson is cancelled.
+anschließen|Kannst du mir helfen, die Waschmaschine anzuschließen?|Can you help me connect the washing machine?
+heben|Die Kiste ist so schwer, dass ich sie nicht heben kann.|The box is so heavy that I can't lift it.
+schieben|Er schiebt das Fahrrad den Berg hinauf.|He's pushing the bike up the hill.
+drücken|Drücken Sie bitte auf den roten Knopf.|Please press the red button.
+surfen|Ich surfe jeden Abend eine Stunde im Internet.|I surf the internet for an hour every evening.
+klicken|Klicken Sie hier, um die Datei zu öffnen.|Click here to open the file.
+anmachen|Kannst du bitte das Licht anmachen?|Can you switch the light on, please?
+ausmachen|Mach bitte den Fernseher aus.|Please switch the TV off.
+zuschauen|Ich spiele nicht mit, ich schaue nur zu.|I'm not playing, I'm just watching.
+aufhängen|Häng deine Jacke bitte an der Garderobe auf.|Please hang your jacket on the coat rack.
+aufwecken|Weck mich bitte um sieben auf.|Please wake me up at seven.
+bekommen|Zum Geburtstag habe ich ein Fahrrad bekommen.|I got a bicycle for my birthday.
+sparen|Sie spart jeden Monat hundert Euro.|She saves a hundred euros every month.
+verdienen|In diesem Beruf verdient man gut.|You earn good money in this job.
+überweisen|Ich überweise Ihnen das Geld noch heute.|I'll transfer the money to you today.
+abheben|Ich muss noch Geld vom Konto abheben.|I still have to withdraw money from my account.
+handeln|Auf dem Flohmarkt kann man über den Preis handeln.|At the flea market you can haggle over the price.
+kündigen|Ich habe meine Wohnung zum 31. März gekündigt.|I've given notice on my flat for 31 March.
+packen|Ich muss noch meinen Koffer packen.|I still have to pack my suitcase.
+auswählen|Wählen Sie bitte eine Antwort aus.|Please select an answer.
+stimmen|Das stimmt nicht.|That's not correct.
+gebrauchen|Das Wort wird vor allem in Österreich gebraucht.|The word is mainly used in Austria.
+kriegen|Hast du meine Nachricht gekriegt?|Did you get my message?
+untersuchen|Die Ärztin untersucht den Patienten.|The doctor is examining the patient.
+abnehmen|Er hat in drei Monaten fünf Kilo abgenommen.|He has lost five kilos in three months.
+vermeiden|Man sollte Stress vor der Prüfung vermeiden.|You should avoid stress before the exam.
+atmen|Atmen Sie bitte tief ein und aus.|Please breathe in and out deeply.
+stürzen|Sie ist auf der Treppe gestürzt.|She fell on the stairs.
+fassen|Fass den heißen Topf nicht mit der Hand!|Don't grab the hot pot with your hand!
+sich verstehen|Ich verstehe mich gut mit meinen Kollegen.|I get on well with my colleagues.
+Rad fahren|Am Wochenende fahren wir an der Donau Rad.|At the weekend we go cycling along the Danube.
+anfeuern|Die Fans feuern ihre Mannschaft an.|The fans are cheering on their team.
+aufpassen|Pass auf, da kommt ein Auto!|Watch out, there's a car coming!
+sich informieren|Informieren Sie sich im Internet über den Kurs.|Find out about the course on the internet.
+bummeln|Wir sind am Nachmittag durch die Altstadt gebummelt.|We strolled through the old town in the afternoon.
+erleben|Auf der Reise haben wir viel erlebt.|We experienced a lot on the trip.
+sich ansehen|Wir möchten uns die Wohnung gern ansehen.|We'd like to have a look at the flat.
+anschauen|Wir schauen uns die Fotos vom Urlaub an.|We're looking at the holiday photos.
+führen|Die Reiseleiterin führt die Gruppe durch das Schloss.|The tour guide leads the group through the palace.
+bauen|Sie bauen ein Haus am Stadtrand.|They're building a house on the edge of town.
+starten|Das Flugzeug startet um neun Uhr.|The plane takes off at nine o'clock.
+sich umsehen|Danke, ich möchte mich nur umsehen.|Thank you, I'm just looking around.
+ansagen|Im Zug wird die nächste Haltestelle angesagt.|The next stop is announced on the train.
+abschließen|Sie hat ihr Studium im Juni abgeschlossen.|She completed her degree in June.
+abbrechen|Er hat sein Studium nach einem Jahr abgebrochen.|He dropped out of university after a year.
+teilnehmen|Ich nehme an einem Deutschkurs teil.|I'm taking part in a German course.
+merken|Ich habe gar nicht gemerkt, dass es schon so spät ist.|I hadn't noticed that it was already so late.
+auswendig lernen|Wir müssen das Gedicht auswendig lernen.|We have to learn the poem by heart.
+beraten|Die Mitarbeiterin im Reisebüro hat uns gut beraten.|The travel agent gave us good advice.
+werden|Mein Sohn möchte Arzt werden.|My son wants to become a doctor.
+interessieren|Das Thema interessiert mich sehr.|The topic interests me a lot.
+abgeben|Sie müssen die Arbeit bis Freitag abgeben.|You have to hand in the paper by Friday.
+raten|Ich rate dir, mehr zu schlafen.|I advise you to sleep more.
+leid tun|Es tut mir leid, dass ich zu spät komme.|I'm sorry that I'm late.
+halten für|Ich halte ihn für einen guten Lehrer.|I consider him a good teacher.
+einstellen|Die Firma stellt zwei neue Mitarbeiter ein.|The company is hiring two new employees.
+sich verspäten|Der Zug hat sich um zehn Minuten verspätet.|The train was ten minutes late.
+bearbeiten|Ihr Antrag wird gerade bearbeitet.|Your application is being processed.
+weiterleiten|Ich habe Ihre E-Mail an die Kollegin weitergeleitet.|I've forwarded your email to my colleague.
+präsentieren|Morgen präsentiere ich unser Projekt.|I'm presenting our project tomorrow.
+verschieben|Können wir den Termin auf Montag verschieben?|Can we move the appointment to Monday?
+vereinbaren|Ich möchte einen Termin vereinbaren.|I'd like to make an appointment.
+ausrichten|Können Sie ihr etwas ausrichten?|Can you give her a message?
+Bescheid sagen|Sag mir bitte Bescheid, wenn du fertig bist.|Please let me know when you're finished.
+Bescheid geben|Ich gebe Ihnen bis morgen Bescheid.|I'll let you know by tomorrow.
+anstellen|Sie ist bei einer großen Firma angestellt.|She's employed by a large company.
+installieren|Ich habe das Programm schon installiert.|I've already installed the program.
+garantieren|Wir garantieren, dass das Paket pünktlich ankommt.|We guarantee that the parcel will arrive on time.
+tauchen|Im Urlaub habe ich gelernt zu tauchen.|I learnt to dive on holiday.
+wachsen|Die Pflanze wächst sehr schnell.|The plant is growing very fast.
+sterben|Mein Großvater ist vor zwei Jahren gestorben.|My grandfather died two years ago.
+leben|Meine Großeltern leben auf dem Land.|My grandparents live in the country.
+mitbringen|Kannst du Getränke zur Party mitbringen?|Can you bring drinks to the party?
+fallen|Das Glas ist vom Tisch gefallen.|The glass fell off the table.
+fangen|Die Katze hat eine Maus gefangen.|The cat has caught a mouse.
+brennen|Das Haus brennt! Rufen Sie die Feuerwehr!|The house is on fire! Call the fire brigade!
+behalten|Sie können den Stift behalten.|You can keep the pen.
+schießen|Er hat in der letzten Minute ein Tor geschossen.|He scored a goal in the last minute.
+bremsen|Der Fahrer musste plötzlich stark bremsen.|The driver suddenly had to brake hard.
+überholen|Auf dieser Straße darf man nicht überholen.|You're not allowed to overtake on this road.
+lenken|Mit einer Hand kann man das Auto nicht sicher lenken.|You can't steer the car safely with one hand.
+ausweichen|Das Auto konnte dem Radfahrer gerade noch ausweichen.|The car just managed to swerve around the cyclist.
+pendeln|Sie pendelt jeden Tag zwischen Wien und St. Pölten.|She commutes between Vienna and St. Pölten every day.
+melden|Sie müssen den Unfall der Versicherung melden.|You have to report the accident to the insurance company.
+wenden|An der Kreuzung können Sie wenden und zurückfahren.|You can turn round at the junction and drive back.
+kaputtgehen|Meine Waschmaschine ist gestern kaputtgegangen.|My washing machine broke yesterday.
+ausüben|Welchen Beruf üben Sie aus?|What is your profession?
+beantragen|Ich muss einen neuen Pass beantragen.|I have to apply for a new passport.
+genehmigen|Der Chef hat meinen Urlaub genehmigt.|The boss has approved my holiday.
+ausstellen|Der Arzt stellt Ihnen ein Rezept aus.|The doctor will issue you a prescription.
+verlängern|Ich möchte mein Visum verlängern.|I'd like to extend my visa.
+gelten|Die Fahrkarte gilt einen Monat.|The ticket is valid for a month.
+betragen|Die Miete beträgt 650 Euro im Monat.|The rent comes to 650 euros a month.
+beschäftigen|Die Firma beschäftigt 200 Mitarbeiter.|The company employs 200 people.
+versichern|Sind Sie gegen Unfälle versichert?|Are you insured against accidents?
+sich unterscheiden|Die beiden Angebote unterscheiden sich vor allem im Preis.|The two offers differ mainly in price.
+nutzen|Viele Menschen nutzen das Handy auch im Bett.|Many people use their phone even in bed.
+eintreten|Sie ist letztes Jahr in den Sportverein eingetreten.|She joined the sports club last year.
+zwingen|Niemand kann dich zwingen, das zu unterschreiben.|Nobody can force you to sign that.
+reichen|Reicht das Geld bis zum Monatsende?|Is the money enough to last until the end of the month?
+sich aufhalten|Er hält sich zurzeit in Deutschland auf.|He's currently staying in Germany.
+gestalten|Die Schüler haben das Plakat selbst gestaltet.|The pupils designed the poster themselves.
+aufführen|Die Gruppe führt ein Stück von Nestroy auf.|The group is staging a play by Nestroy.
+loben|Die Lehrerin hat ihn für seinen Text gelobt.|The teacher praised him for his text.
+basieren|Der Film basiert auf einem Roman.|The film is based on a novel.
+handeln von|Das Buch handelt von einer Familie in Wien.|The book is about a family in Vienna.
+fördern|Die Stadt fördert junge Künstler.|The city supports young artists.
+spenden|Wir haben hundert Euro für die Flutopfer gespendet.|We donated a hundred euros for the flood victims.
+herausgeben|Der Verlag gibt jedes Jahr zwanzig Bücher heraus.|The publisher brings out twenty books a year.
+klingen|Das klingt gut!|That sounds good!
+realisieren|Mit dem Geld konnten wir das Projekt realisieren.|With the money we were able to implement the project.
+anfertigen|Der Tischler fertigt Möbel nach Maß an.|The carpenter makes furniture to measure.
+kommunizieren|Wir kommunizieren im Team meistens per E-Mail.|In our team we mostly communicate by email.
+verlassen|Um acht Uhr verlässt sie das Haus.|She leaves the house at eight.
+schweigen|Alle schwiegen, niemand sagte ein Wort.|Everyone was silent, nobody said a word.
+behaupten|Er behauptet, dass er nichts gewusst hat.|He claims that he knew nothing.
+raten (jemandem)|Der Arzt hat mir geraten, weniger zu arbeiten.|The doctor advised me to work less.
+abmachen|Wir haben abgemacht, dass jeder etwas mitbringt.|We agreed that everyone would bring something.
+sich einigen|Wir haben uns auf einen Termin geeinigt.|We've agreed on a date.
+anlügen|Warum hast du mich angelogen?|Why did you lie to me?
+sich anhören|Hören Sie sich den Dialog zweimal an.|Listen to the dialogue twice.
+folgen|Bitte folgen Sie mir.|Please follow me.
+nachweisen|Sie müssen Deutschkenntnisse auf dem Niveau B2 nachweisen.|You have to provide evidence of German at level B2.
+anerkennen|Mein Diplom wurde in Österreich anerkannt.|My degree was recognised in Austria.
+erfüllen|Sie erfüllen alle Voraussetzungen für den Kurs.|You meet all the requirements for the course.
+zulassen|Sie wurde zum Studium zugelassen.|She was admitted to the degree programme.
+belegen|Ich belege in diesem Semester drei Kurse.|I'm taking three courses this semester.
+begründen|Begründen Sie bitte Ihre Meinung.|Please give reasons for your opinion.
+analysieren|Die Forscher analysieren die Daten.|The researchers are analysing the data.
+zitieren|In der Arbeit muss man alle Quellen richtig zitieren.|In the paper you have to cite all sources correctly.
+finanzieren|Sie finanziert ihr Studium mit einem Nebenjob.|She finances her studies with a part-time job.
+nachholen|Ich war krank und muss die Prüfung nachholen.|I was ill and have to take the exam at a later date.
+beachten|Bitte beachten Sie die neuen Öffnungszeiten.|Please note the new opening hours.
+annehmen|Sie hat das Angebot angenommen.|She accepted the offer.
+entfernen|Der Fleck lässt sich leicht entfernen.|The stain is easy to remove.
+fortführen|Die Tochter führt das Geschäft fort.|The daughter is continuing the business.
+vorgehen|Wie sollen wir bei diesem Problem vorgehen?|How should we proceed with this problem?
+einfügen|Fügen Sie hier bitte ein Foto ein.|Please insert a photo here.
+sich engagieren|Er engagiert sich in einem Sozialprojekt.|He's involved in a social project.
+pflegen|Sie pflegt ihre kranke Mutter.|She looks after her sick mother.
+sich einsetzen|Der Verein setzt sich für den Umweltschutz ein.|The association campaigns for environmental protection.
+vermitteln|Die Agentur vermittelt Au-pair-Stellen.|The agency arranges au pair placements.
+verbessern|Ich möchte meine Aussprache verbessern.|I'd like to improve my pronunciation.
+motivieren|Gute Noten motivieren die Schüler.|Good marks motivate the pupils.
+bewirken|Mit einer kleinen Spende kann man viel bewirken.|You can bring about a lot with a small donation.
+leisten|Die Helfer haben großartige Arbeit geleistet.|The helpers did a great job.
+entstehen|Durch das neue Werk entstehen 200 Arbeitsplätze.|The new plant is creating 200 jobs.
+aufnehmen|Das Land hat viele Flüchtlinge aufgenommen.|The country has taken in many refugees.
+integrieren|Der Verein hilft Zugewanderten, sich zu integrieren.|The association helps immigrants to integrate.
+löschen (Feuer)|Die Feuerwehr konnte den Brand schnell löschen.|The fire brigade was able to put out the fire quickly.
+sich trauen|Ich traue mich nicht, vor vielen Leuten zu sprechen.|I don't dare to speak in front of a lot of people.
+sich Zeit nehmen|Nimm dir Zeit für die Prüfung.|Take your time over the exam.
+angehören|Sie gehört keiner Partei an.|She doesn't belong to any party.
+wahrnehmen|Viele Menschen nehmen den Lärm gar nicht mehr wahr.|Many people no longer even notice the noise.
+akzeptieren|Ich kann diese Entscheidung nicht akzeptieren.|I can't accept this decision.
+übertreiben|Übertreib nicht, so schlimm war es nicht!|Don't exaggerate, it wasn't that bad!
+errichten|Die Kirche wurde im 14. Jahrhundert errichtet.|The church was built in the 14th century.
+erhalten|Sie erhalten die Unterlagen per Post.|You will receive the documents by post.
+aufbrechen|Wir müssen früh aufbrechen, sonst verpassen wir den Zug.|We have to set off early, otherwise we'll miss the train.
+unternehmen|Was habt ihr am Wochenende unternommen?|What did you do at the weekend?
+demonstrieren|Tausende demonstrierten gegen das neue Gesetz.|Thousands demonstrated against the new law.
+fordern|Die Gewerkschaft fordert höhere Löhne.|The trade union is demanding higher wages.
+befreien|Die Feuerwehr befreite den Fahrer aus dem Auto.|The fire brigade freed the driver from the car.
+leiden|Er leidet unter starken Kopfschmerzen.|He suffers from severe headaches.
+prägen|Die Kindheit prägt einen Menschen.|Childhood shapes a person.
+schlagen|Unsere Mannschaft hat den Favoriten geschlagen.|Our team beat the favourites.
+erschrecken|Ich bin erschrocken, als es plötzlich laut knallte.|I was startled when there was a sudden loud bang.
+sich nähern|Der Zug nähert sich dem Bahnhof.|The train is approaching the station.
+ansiedeln|In der Region haben sich viele Firmen angesiedelt.|Many companies have settled in the region.
+verfügen|Das Hotel verfügt über einen Pool.|The hotel has a pool.
+erleichtern|Die App erleichtert mir das Lernen.|The app makes learning easier for me.
+bestehen aus|Die Prüfung besteht aus vier Teilen.|The exam consists of four parts.
+bestehen auf|Ich bestehe auf einer schriftlichen Bestätigung.|I insist on written confirmation.
+laut (+ Dat./Gen.)|Laut einer Studie schlafen viele Menschen zu wenig.|According to a study, many people sleep too little.
+erschließen|Die Bedeutung kann man aus dem Kontext erschließen.|You can infer the meaning from the context.
+aufhalten (Entwicklung)|Diese Entwicklung lässt sich nicht mehr aufhalten.|This development can no longer be stopped.
+behindern|Parkende Autos behindern den Verkehr.|Parked cars are obstructing the traffic.
+sich verstärken|Der Trend hat sich in den letzten Jahren verstärkt.|The trend has intensified in recent years.
+zurechtkommen mit|Kommst du mit der neuen Software zurecht?|Are you coping with the new software?
+zustande kommen|Der Vertrag ist doch noch zustande gekommen.|The contract came about after all.
+verdoppeln|Die Zahl der Studierenden hat sich verdoppelt.|The number of students has doubled.
+wählen|In Österreich darf man ab 16 wählen.|In Austria you can vote from the age of 16.
+abstimmen|Das Parlament stimmt morgen über das Gesetz ab.|Parliament is voting on the law tomorrow.
+verabschieden|Das Parlament hat das Gesetz verabschiedet.|Parliament has passed the law.
+entlasten|Die Haushaltshilfe entlastet die Familie.|The home help takes some of the load off the family.
+bekämpfen|Die Regierung will die Armut bekämpfen.|The government wants to combat poverty.
+sorgen|Die neue Regel sorgt für Ärger.|The new rule is causing trouble.
+ankämpfen|Sie kämpft gegen die Müdigkeit an.|She's fighting against tiredness.
+durchsetzen|Die Gewerkschaft konnte ihre Forderungen durchsetzen.|The union was able to push through its demands.
+erschüttern|Die Nachricht hat das ganze Land erschüttert.|The news shocked the whole country.
+regeln|Das Gesetz regelt die Arbeitszeit.|The law regulates working hours.
+zählen|Wien zählt zu den schönsten Städten Europas.|Vienna is one of the most beautiful cities in Europe.
+entsprechen|Das Zimmer entspricht nicht der Beschreibung im Katalog.|The room doesn't match the description in the catalogue.
+bewahren|Man sollte alte Traditionen bewahren.|Old traditions should be preserved.
+nennen|Nennen Sie bitte drei Beispiele.|Please name three examples.
+erwerben|Im Praktikum hat sie wichtige Kenntnisse erworben.|She acquired important knowledge during the internship.
+vertiefen|In diesem Kurs vertiefen wir die Grammatik.|In this course we go deeper into the grammar.
+bewerten|Wie bewerten Sie diese Entwicklung?|How do you assess this development?
+angeben|Geben Sie bitte Ihre Telefonnummer an.|Please state your phone number.
+aufnehmen (Audio)|Nimm deine Antwort auf und hör sie dir an.|Record your answer and listen to it.
+eintauchen|In Wien kann man ganz in die Sprache eintauchen.|In Vienna you can immerse yourself fully in the language.
+argumentieren|In der Diskussion hat sie sehr sachlich argumentiert.|She argued very objectively in the discussion.
+erörtern|Im Aufsatz sollen Sie Vor- und Nachteile erörtern.|In the essay you should discuss advantages and disadvantages.
+infrage stellen|Kritiker stellen den Nutzen der Maßnahme infrage.|Critics question the usefulness of the measure.
+voraussetzen|Die Stelle setzt gute Deutschkenntnisse voraus.|The position requires good German.
+entgegnen|„Das sehe ich anders“, entgegnete sie.|"I see it differently," she replied.
+anführen|In der Stellungnahme sollte man Beispiele anführen.|You should cite examples in the statement.
+ansprechen|Ich möchte noch ein anderes Problem ansprechen.|I'd like to bring up another problem.
+ausschließen|Einen technischen Fehler kann man nicht ausschließen.|A technical fault can't be ruled out.
+befördern|Sie wurde zur Abteilungsleiterin befördert.|She was promoted to head of department.
+aufsteigen|Er ist in der Firma schnell aufgestiegen.|He quickly rose through the company.
+beauftragen|Wir haben eine Firma mit der Renovierung beauftragt.|We've commissioned a company to do the renovation.
+überarbeiten (sich)|Wer sich ständig überarbeitet, wird irgendwann krank.|Anyone who constantly overworks will get ill at some point.
+erforschen|Das Institut erforscht die Ursachen der Krankheit.|The institute is researching the causes of the illness.
+ermitteln|Die Umfrage soll die Wünsche der Kunden ermitteln.|The survey is meant to determine customers' wishes.
+schätzen|Experten schätzen die Kosten auf zwei Millionen Euro.|Experts estimate the costs at two million euros.
+bestimmen|Das Wetter bestimmt, wann geerntet wird.|The weather determines when the harvest takes place.
+übereinstimmen|Die Angaben stimmen nicht überein.|The details don't match.
+manipulieren|Mit solchen Bildern kann man Menschen manipulieren.|People can be manipulated with pictures like these.
+zensieren|In manchen Ländern werden Medien zensiert.|In some countries the media are censored.
+regulieren|Der Staat will soziale Netzwerke stärker regulieren.|The state wants to regulate social networks more strictly.
+aufklären|Die Kampagne klärt Jugendliche über die Gefahren auf.|The campaign informs young people about the dangers.
+enthüllen|Die Zeitung enthüllte einen Skandal.|The newspaper revealed a scandal.
+ausstoßen|Neue Autos stoßen weniger CO2 aus.|New cars emit less CO2.
+umstellen|Der Betrieb stellt auf erneuerbare Energie um.|The business is switching to renewable energy.
+überschwemmen|Nach dem starken Regen waren viele Keller überschwemmt.|After the heavy rain many cellars were flooded.
+verbrauchen|Der alte Kühlschrank verbraucht zu viel Strom.|The old fridge uses too much electricity.
+behandeln|Diese Krankheit lässt sich gut behandeln.|This illness can be treated well.
+vorbeugen|Wer sich viel bewegt, beugt Rückenschmerzen vor.|If you exercise a lot, you prevent back pain.
+diagnostizieren|Der Arzt diagnostizierte eine Lungenentzündung.|The doctor diagnosed pneumonia.
+ausbrechen|In der Nacht ist ein Feuer ausgebrochen.|A fire broke out during the night.
+abschalten|Im Urlaub kann ich endlich abschalten.|On holiday I can finally switch off.
+schwächen|Der Schlafmangel schwächt das Immunsystem.|Lack of sleep weakens the immune system.
+fasten|Viele Menschen fasten im Frühling.|Many people fast in spring.
+beruhigen|Der Vater versucht, das weinende Kind zu beruhigen.|The father is trying to calm the crying child.
+erziehen|Sie erziehen ihre Kinder zweisprachig.|They're bringing their children up bilingually.
+aufteilen|Wir haben die Hausarbeit gerecht aufgeteilt.|We've divided up the housework fairly.
+sich verpflichten|Mit der Unterschrift verpflichten Sie sich, die Miete pünktlich zu zahlen.|By signing, you commit yourself to paying the rent on time.
+verwöhnen|Die Großeltern verwöhnen ihre Enkel.|The grandparents spoil their grandchildren.
+vernachlässigen|Wegen der Arbeit vernachlässigt er seine Freunde.|He neglects his friends because of work.
+nachlassen|Die Schmerzen lassen langsam nach.|The pain is slowly easing.
+steigern|Die Firma konnte ihren Umsatz um zehn Prozent steigern.|The company was able to increase its turnover by ten per cent.
+haften|Eltern haften für ihre Kinder.|Parents are liable for their children.
+beschweren|Ich möchte mich über das laute Zimmer beschweren.|I'd like to complain about the noisy room.
+erstatten|Die Firma erstattet Ihnen die Reisekosten.|The company will reimburse your travel expenses.
+bemängeln|Viele Kunden bemängeln den schlechten Service.|Many customers criticise the poor service.
+umwerben|Junge Kunden werden von den Banken stark umworben.|Young customers are heavily courted by the banks.
+abziehen|Die Steuer wird direkt vom Gehalt abgezogen.|The tax is deducted directly from the salary.
+inszenieren|Die Regisseurin inszeniert zum ersten Mal eine Oper.|The director is staging an opera for the first time.
+darstellen|Das Bild stellt eine Szene aus der Bibel dar.|The picture portrays a scene from the Bible.
+fesseln|Der Roman hat mich von der ersten Seite an gefesselt.|The novel captivated me from the first page.
+auszeichnen|Der Film wurde mit einem Preis ausgezeichnet.|The film was awarded a prize.
+würdigen|Der Bürgermeister würdigte die Arbeit der Freiwilligen.|The mayor paid tribute to the work of the volunteers.
+nachempfinden|Ich kann deine Enttäuschung gut nachempfinden.|I can well understand your disappointment.
+anmuten|Die leere Stadt mutet seltsam an.|The empty city seems strange.
+erlassen|Die Regierung hat ein neues Gesetz erlassen.|The government has enacted a new law.
+verstoßen|Wer hier parkt, verstößt gegen die Regeln.|Anyone who parks here is breaking the rules.
+anzeigen|Sie hat den Diebstahl bei der Polizei angezeigt.|She reported the theft to the police.
+klagen|Die Mieter klagen gegen die Hausverwaltung.|The tenants are suing the property management.
+verurteilen|Das Gericht verurteilte ihn zu einer Geldstrafe.|The court sentenced him to a fine.
+vorlegen|Legen Sie bitte Ihren Reisepass vor.|Please present your passport.
+in Kraft treten|Das neue Gesetz tritt am 1. Jänner in Kraft.|The new law comes into force on 1 January.
+einhalten|Alle müssen die Regeln einhalten.|Everyone has to comply with the rules.
+auflösen|Der Verein hat sich nach zehn Jahren aufgelöst.|The association dissolved after ten years.
+aneignen|Sie hat sich die Kenntnisse selbst angeeignet.|She acquired the knowledge by herself.
+erfassen|Das Programm erfasst alle Daten automatisch.|The program records all data automatically.
+herausfordern|Die neue Aufgabe fordert mich heraus.|The new task challenges me.
+scheuen|Er scheut die Verantwortung.|He shies away from responsibility.
+anspornen|Das Lob hat mich angespornt, weiterzulernen.|The praise spurred me on to keep learning.
+beaufsichtigen|Wer beaufsichtigt die Kinder am Nachmittag?|Who supervises the children in the afternoon?
+sitzen bleiben|Er ist in der dritten Klasse sitzen geblieben.|He had to repeat the third year.
+vortragen|Sie trägt morgen die Ergebnisse vor.|She's presenting the results tomorrow.
+entnehmen|Weitere Informationen entnehmen Sie bitte dem Prospekt.|Please see the brochure for further information.
+eingehen|Auf diesen Punkt möchte ich näher eingehen.|I'd like to go into this point in more detail.
+stützen|Die Zahlen stützen diese These.|The figures support this theory.
+dienen|Der Raum dient als Lager.|The room serves as a storeroom.
+ausgehen (von)|Ich gehe davon aus, dass die Preise weiter steigen.|I assume that prices will continue to rise.
+führen (zu)|Zu wenig Schlaf führt zu Konzentrationsproblemen.|Too little sleep leads to problems with concentration.
+liegen (an)|Das liegt am schlechten Wetter.|That's due to the bad weather.
+ankommen (auf)|Es kommt darauf an, wie viel Zeit wir haben.|It depends on how much time we have.
+gehen (um)|In dem Text geht es um gesunde Ernährung.|The text is about healthy eating.
+verlaufen|Die Prüfung ist gut verlaufen.|The exam went well.
+steigen|Die Mieten steigen jedes Jahr.|Rents go up every year.
+zurückgehen|Die Zahl der Unfälle ist zurückgegangen.|The number of accidents has declined.
+anstreben|Sie strebt eine Karriere in der Forschung an.|She's aiming for a career in research.
+umfassen|Der Kurs umfasst 60 Stunden.|The course comprises 60 hours.
+erfolgen|Die Anmeldung erfolgt online.|Registration takes place online.
+bieten|Die Stadt bietet viele Möglichkeiten.|The city offers many opportunities.
+Essig|Zum Salat nehme ich Essig und Öl.|I use vinegar and oil for the salad.
+gleichfalls|„Schönes Wochenende!“ – „Danke, gleichfalls!“|"Have a nice weekend!" – "Thanks, you too!"
+Inserat|Ich habe Ihr Inserat in der Zeitung gelesen.|I read your advert in the newspaper.
+original|Das ist die original Wiener Sachertorte.|This is the original Viennese Sachertorte.
+zuwandern|Viele junge Leute wandern aus anderen EU-Ländern zu.|Many young people immigrate from other EU countries.
+zugreifen|Von zu Hause kann ich nicht auf die Daten zugreifen.|I can't access the data from home.
+nachreichen|Das fehlende Dokument können Sie nachreichen.|You can hand in the missing document later.
+aufzählen|Können Sie drei Vorteile aufzählen?|Can you list three advantages?
+zuordnen|Ordnen Sie die Überschriften den Texten zu.|Match the headings to the texts.

@@ -842,7 +842,7 @@ v anstarren|to stare at
 v erröten|to blush
 v grüßen|to greet
 v dolmetschen|to interpret
-v umgehen|to deal with; to avoid
+v umgehen (mit)|to deal with, to handle
 v sich gewöhnen|to get used to
 unsichtbar|invisible
 sichtbar|visible

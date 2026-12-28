@@ -2,31 +2,16 @@
 Usage: python -I tools/build_vocab.py <repo> <data_dir> <tat.pkl>"""
 import csv,json,re,sys,pickle,collections,os
 R,D,T=sys.argv[1:4]
-SEIN=set("""sein bleiben werden gehen kommen fahren fliegen laufen rennen reisen wandern steigen einsteigen aussteigen umsteigen aufstehen einschlafen aufwachen ankommen abfahren abfliegen losfahren mitkommen mitfahren zurückkommen wiederkommen verreisen landen starten passieren geschehen fallen hinfallen stürzen springen klettern schwimmen spazieren reiten umziehen einziehen ausziehen auswandern einwandern zuwandern abwandern zurückkehren aufwachsen wachsen sterben verschwinden auftauchen entstehen gelingen scheitern begegnen folgen fliehen flüchten ausweichen zusammenstoßen platzen explodieren sinken ansteigen steigen zurückgehen aufbrechen eintreten beitreten auftreten zurücktreten ausbrechen einbrechen schmelzen austrocknen vorkommen aussterben erscheinen verlaufen ablaufen erfolgen ausfallen eingehen aufsteigen einfallen schrumpfen altern vereinsamen übersiedeln stolpern abbiegen anreisen abreisen vorbeigehen weggehen fortgehen ausgehen rasen fließen auskommen zurechtkommen entgegenkommen erschrecken erröten kaputtgehen vorgehen umgehen einschlagen dazukommen hinzukommen verblühen eintauchen spazierengehen joggen pendeln bummeln schwinden reifen verfallen anwachsen zunehmen_x""".split())-{'einschlagen','umgehen','verfallen'}
+sys.path.insert(0,R+'/tools')
+from verbforms import forms
+SEIN=set("""sein bleiben werden gehen kommen fahren fliegen laufen rennen reisen wandern steigen einsteigen aussteigen umsteigen aufstehen einschlafen aufwachen ankommen abfahren abfliegen losfahren mitkommen mitfahren zurückkommen wiederkommen verreisen landen starten passieren geschehen fallen hinfallen stürzen springen klettern schwimmen spazieren reiten umziehen einziehen ausziehen auswandern einwandern zuwandern abwandern zurückkehren aufwachsen wachsen sterben verschwinden auftauchen entstehen gelingen scheitern begegnen folgen fliehen flüchten ausweichen zusammenstoßen platzen explodieren sinken ansteigen steigen zurückgehen aufbrechen eintreten beitreten auftreten zurücktreten ausbrechen einbrechen schmelzen austrocknen vorkommen aussterben erscheinen verlaufen ablaufen erfolgen ausfallen eingehen aufsteigen einfallen schrumpfen altern vereinsamen übersiedeln stolpern abbiegen anreisen abreisen vorbeigehen weggehen fortgehen ausgehen rasen fließen auskommen zurechtkommen entgegenkommen erschrecken erröten kaputtgehen vorgehen umgehen auffallen durchfallen zurückfahren abweichen vorbeigehen dazukommen hinzukommen verblühen eintauchen spazierengehen joggen pendeln bummeln schwinden reifen verfallen anwachsen zunehmen_x""".split())-{'verfallen','ausziehen'}
 nouns=collections.defaultdict(list)
 for r in csv.DictReader(open(D+'/gnx/german_nouns/nouns.csv',encoding='utf8')): nouns[r['lemma']].append(r)
 VB=json.load(open(D+'/german-verbs-dict-3.4.0/package/dist/verbs.json'))
-# verbs missing from the source dictionary: prefix+known base, or regular (weak) formation
-def weak(inf,pp,ins=False):
-    st=re.sub(r'e?n$','',inf);e='e' if re.search(r'[td]$',st) else ''
-    s2='st'
-    if inf.endswith(('eln','ern')): one=(st[:-2]+st[-1] if inf.endswith('eln') else st)+'e'
-    else: one=st+'e'
-    P={'S':{'1':one,'2':st+e+s2,'3':st+e+'t'},'P':{'1':inf,'2':st+e+'t','3':inf}}
-    T={'S':{'1':st+e+'te','2':st+e+'test','3':st+e+'te'},'P':{'1':st+e+'ten','2':st+e+'tet','3':st+e+'ten'}}
-    return {'INF':inf,'PA2':pp,'PRÄ':P,'PRT':T,'KJ2':T,'IMP':{'S':one if not inf.endswith('ieren') else st+'e'},'hasPrefix':False}
-for i_,p_ in dict(frühstücken='gefrühstückt',surfen='gesurft',chatten='gechattet',klicken='geklickt',vereinbaren='vereinbart',immatrikulieren='immatrikuliert',restaurieren='restauriert',schlussfolgern='geschlussfolgert',unterfordern='unterfordert',recherchieren='recherchiert',streamen='gestreamt',adoptieren='adoptiert',übersiedeln='übersiedelt').items(): VB.setdefault(i_,weak(i_,p_))
-def pref(pf,b):
-    B=VB[b];mp=lambda t:{n:{k:[v,pf] if isinstance(v,str) else v for k,v in d.items()} for n,d in t.items()}
-    bp=B['PA2'][0] if isinstance(B['PA2'],list) else B['PA2'];I=(B.get('IMP') or {}).get('S','')
-    if isinstance(I,dict): I=next(iter(I.values()),'')
-    return {'INF':pf+b,'PA2':pf+bp,'PRÄ':mp(B['PRÄ']),'PRT':mp(B['PRT']),'KJ2':mp(B['KJ2']),'IMP':{'S':[I,pf]},'hasPrefix':True}
-for pf,b in [('mit','kommen'),('an','haben'),('herunter','laden'),('hoch','laden'),('an','klicken'),('weh','tun'),('los','fahren'),('vor','haben'),('wieder','aufbauen'),('fort','gehen'),('wieder','verwerten'),('wohl','fühlen'),('heraus','finden'),('heraus','fordern'),('dazu','gehören')]:
-    if b=='aufbauen':
-        x=pref('wiederauf','bauen');VB.setdefault('wiederaufbauen',{**x,'PRÄ':{n:{k:[v[0],'wieder auf'] for k,v in d.items()} for n,d in x['PRÄ'].items()},'PRT':{n:{k:[v[0],'wieder auf'] for k,v in d.items()} for n,d in x['PRT'].items()}});continue
-    if b in VB: VB.setdefault(pf+b,pref(pf,b))
-    else: print('no base',b)
-VB['klicken']=VB.get('klicken') or weak('klicken','geklickt')
+# The source dictionary only tells us which verbs exist. Its forms are unreliable (old spelling, wrong prefixes), so tools/verbforms.py makes them.
+KNOWN=set(VB)|set('frühstücken surfen chatten klicken immatrikulieren restaurieren schlussfolgern recherchieren streamen adoptieren'.split())
+def F(w): return forms(w,KNOWN)
+def sepn(w): p=F(w)['p'][2].split(' ',1);return p[1].replace(' ','') if len(p)>1 else ''
 FQ={}
 for i,l in enumerate(open(D+'/de_50k.txt',encoding='utf8')): FQ.setdefault(l.split(' ')[0].lower(),i+1)
 IPA={}
@@ -56,36 +41,18 @@ for f in ['a1','a2','b1','b2','extra']:
         if key in seen: continue
         seen.add(key);e['id']=e['k']+':'+e['de']+(':'+e['art'] if e['k']=='n' else '');out.append(e)
 out.sort(key=lambda e:e['u'])
-def j(x): return ' '.join(x) if isinstance(x,list) else x
-def imp(V):
-    I=V.get('IMP') or {};x=I.get('S','')
-    if isinstance(x,dict): x=next(iter(x.values()),'')
-    if not x and V.get('hasPrefix'):
-        f=V['PRÄ'].get('S',{}).get('3')
-        if isinstance(f,list):
-            b=VB.get(V['INF'][len(f[1]):]) if V.get('INF','').startswith(f[1]) else None
-            if b:
-                y=(b.get('IMP') or {}).get('S','');y=next(iter(y.values()),'') if isinstance(y,dict) else y
-                if y: x=[j(y),f[1]]
-    return j(x) or ''
 verbs={}
 for e in out:
     b=bare(e['de']);w=b
     if e['k']=='v':
         w=re.sub(r'^sich ','',b);w=re.sub(r' (für|von|aus|auf|mit|an|zu)$','',w);last=w.split(' ')[-1];pre=' '.join(w.split(' ')[:-1])
-        V=VB.get(w) or VB.get(last)
-        if V and w not in VB and pre: e['_multi']=pre
-        if V:
-            prs=V['PRÄ'].get('S',{});pr=V['PRT'].get('S',{});pp=V['PA2']
-            pp=pp[0] if isinstance(pp,list) else pp
-            base=w if w in VB else last
-            aux='sein' if base in SEIN or last in SEIN else 'haben'
-            refl=b.startswith('sich ');
-            e['f']=[j(prs.get('3','')),j(pr.get('3','')),pp,'ist' if aux=='sein' else 'hat']
-            if pre and w not in VB: e['f'][0]+=' '+pre;e['f'][1]+=' '+pre;e['f'][2]=pre+' '+e['f'][2]
-            if base not in verbs:
-                g=lambda t,n:[j(V.get(t,{}).get(n,{}).get(k,'')) for k in '123']
-                verbs[base]={'p':g('PRÄ','S')+g('PRÄ','P'),'t':g('PRT','S')+g('PRT','P'),'k':g('KJ2','S')+g('KJ2','P'),'i':imp(V),'pp':pp,'a':aux,'u':e['u'],'en':e['en']}
+        base=last if pre else w
+        if base!='möchten':
+            f=F(base);refl=b.startswith('sich ')
+            aux='ist' if (base in SEIN or pre=='in Kraft') and not refl else 'hat'
+            e['f']=[f['p'][2],f['t'][2],f['pp'],aux]
+            if pre: e['f'][0]+=' '+pre;e['f'][1]+=' '+pre;e['f'][2]=pre+' '+e['f'][2]
+            if base not in verbs: verbs[base]={**f,'a':'sein' if base in SEIN else 'haben','u':e['u'],'en':e['en']}
         w=last
     elif e['k']=='n': w=b
     if ' ' not in w:
@@ -119,12 +86,10 @@ for i,(r,toks) in enumerate(tat):
     meta.append((n,mx,unk,prop))
     for l in {t[1] for t in toks}|{t[0] for t in toks}: idx[l].append(i)
 def verbhit(toks,inf):
-    V=VB.get(inf);
+    pf=sepn(inf) if ' ' not in inf else ''
     for a,t in enumerate(toks):
         if t[2] in('VERB','AUX') and t[1]==inf: return True
-        if V and V.get('hasPrefix') and t[2]=='VERB' and inf.endswith(t[1]):
-            pf=inf[:-len(t[1])]
-            if pf and any(x[0]==pf and x[6]==a for x in toks): return True
+        if pf and t[2]=='VERB' and pf+t[1]==inf and any(x[0]==pf and x[3]=='PTKVZ' and x[6]==a for x in toks): return True
     return False
 used=collections.Counter()
 def pick(e,k=3):
@@ -135,10 +100,8 @@ def pick(e,k=3):
         c={i for i in idx.get(first,[]) if w.strip('!?.').lower() in tat[i][0][0].lower()}
     elif e['k']=='v':
         c=set(idx.get(w,[]))
-        V=VB.get(w)
-        if V and V.get('hasPrefix'):
-            f=V['PRÄ'].get('S',{}).get('3');pf=f[1] if isinstance(f,list) else None
-            if pf: c|=set(idx.get(w[len(pf):],[]))&set(idx.get(pf,[]))
+        pf=sepn(w)
+        if pf: c|=set(idx.get(w[len(pf):],[]))&set(idx.get(pf,[]))
         c={i for i in c if verbhit(tat[i][1],w)}
         if e['de'].startswith('sich '): c={i for i in c if re.search(r'\b(sich|mich|dich|uns|euch|mir|dir)\b',tat[i][0][0])}
     elif e['k']=='n':
@@ -170,7 +133,7 @@ def pick(e,k=3):
     return [[a,b,c] for a,b,c,_ in res]
 no=collections.Counter();tot=collections.Counter()
 own={}
-for f in ('examples1.txt','examples2.txt'):
+for f in ('examples1.txt','examples2.txt','examples3.txt'):
     for l in open(R+'/content/vocab/'+f,encoding='utf8'):
         if l.strip(): a=l.rstrip('\n').split('|');assert len(a)==3,l;own[a[0]]=a[1:]
 miss_own=set(own)
@@ -205,4 +168,4 @@ for i in order:
 json.dump(bank,open(R+'/data/sentences.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 miss=[e['de'] for e in out if e['k']=='v' and 'f' not in e]
 print('entries',len(out),dict(tot),'no example',dict(no),'verbs',len(verbs),'ipa',sum('ipa' in e for e in out),'bank',dict(qs))
-print('unused own examples',sorted(miss_own));print('verbs without forms',miss);print('no ex:',[e['de'] for e in out if 'ex' not in e][:400])
+print('unused own examples',sorted(miss_own));0;print('no ex:',[e['de'] for e in out if 'ex' not in e][:400])

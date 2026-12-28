@@ -531,7 +531,7 @@ v entscheiden|to decide
 v werden|to become; will
 v interessieren|to interest
 v träumen|to dream
-v schaffen|to manage; to create
+v schaffen|to manage, to get done
 die Ausbildung|Ausbildungen|training, apprenticeship
 die Lehre|Lehren|apprenticeship; doctrine
 der Lehrling|Lehrlinge|apprentice
