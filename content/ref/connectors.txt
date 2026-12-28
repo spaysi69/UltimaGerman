@@ -1,0 +1,57 @@
+# function | connector | type (0 = position 0, 1 = position 1/adverb, v = verb last, 2 = two-part, p = preposition) | level | example
+reason|denn|0|A2|Ich bleibe zu Hause, denn ich bin krank.
+reason|weil|v|A2|Ich bleibe zu Hause, weil ich krank bin.
+reason|da|v|B1|Da es regnet, nehmen wir den Bus.
+reason|nämlich|1|B1|Ich kann nicht kommen, ich bin nämlich krank.
+reason|wegen|p|B1|Wegen des Regens nehmen wir den Bus.
+reason|aufgrund|p|B2|Aufgrund der hohen Kosten wurde das Projekt beendet.
+reason|zumal|v|B2|Ich nehme das Rad, zumal es gesünder ist.
+result|deshalb|1|A2|Ich bin krank, deshalb bleibe ich zu Hause.
+result|also|1|A2|Es regnet, also nehmen wir den Bus.
+result|daher|1|B1|Die Miete ist hoch, daher suche ich eine WG.
+result|sodass|v|B1|Es war so laut, dass / sodass ich nicht schlafen konnte.
+result|folglich|1|B2|Die Preise steigen, folglich wird weniger gekauft.
+result|infolgedessen|1|B2|Der Strom fiel aus, infolgedessen standen alle Züge.
+contrast|aber|0|A1|Die Wohnung ist klein, aber hell.
+contrast|sondern|0|A2|Er kommt nicht heute, sondern morgen.
+contrast|obwohl|v|A2|Er geht arbeiten, obwohl er krank ist.
+contrast|trotzdem|1|A2|Er ist krank, trotzdem geht er arbeiten.
+contrast|trotz|p|B1|Trotz des Regens gehen wir spazieren.
+contrast|während|v|B1|Während ich gern koche, bäckt meine Frau lieber.
+contrast|dennoch|1|B2|Es war teuer, dennoch hat es sich gelohnt.
+contrast|allerdings|1|B1|Die Lage ist gut, allerdings ist die Miete hoch.
+contrast|hingegen|1|B2|Wien wächst, viele Dörfer hingegen schrumpfen.
+contrast|zwar … aber|2|B1|Das Zimmer ist zwar klein, aber gemütlich.
+contrast|einerseits … andererseits|2|B1|Einerseits spart man Zeit, andererseits ist man allein.
+purpose|damit|v|B1|Ich spreche langsam, damit alle mich verstehen.
+purpose|um … zu|2|B1|Ich lerne Deutsch, um hier zu studieren.
+purpose|zwecks|p|B2|Bitte rufen Sie zwecks Terminvereinbarung an.
+condition|wenn|v|A2|Wenn du Zeit hast, komm vorbei.
+condition|falls|v|B1|Falls es regnet, gehen wir ins Museum.
+condition|sonst|1|A2|Beeil dich, sonst verpassen wir den Zug.
+condition|sofern|v|B2|Sofern nichts dazwischenkommt, bin ich um acht da.
+condition|es sei denn|0|B2|Wir gehen wandern, es sei denn, es regnet.
+condition|vorausgesetzt, dass|v|B2|Ich komme mit, vorausgesetzt, dass ich freibekomme.
+time|bevor|v|A2|Bevor ich gehe, mache ich das Licht aus.
+time|nachdem|v|B1|Nachdem wir gegessen hatten, gingen wir spazieren.
+time|während|v|B1|Während sie kocht, hört sie Radio.
+time|als|v|A2|Als ich klein war, wohnten wir in Graz.
+time|seit|v|B1|Seit ich hier lebe, geht es mir besser.
+time|bis|v|A2|Warte, bis ich zurück bin.
+time|sobald|v|B1|Ich rufe an, sobald ich angekommen bin.
+time|solange|v|B1|Solange es regnet, bleiben wir hier.
+manner|indem|v|B1|Man lernt Wörter, indem man sie benutzt.
+manner|ohne … zu|2|B1|Er ging, ohne sich zu verabschieden.
+manner|anstatt … zu|2|B1|Anstatt zu lernen, sah er fern.
+manner|dadurch, dass|v|B2|Dadurch, dass er früh aufsteht, hat er mehr Zeit.
+manner|als ob|v|B2|Er tut so, als ob er nichts wüsste.
+addition|außerdem|1|A2|Das Hotel ist schön, außerdem ist es billig.
+addition|sowohl … als auch|2|B1|Sie spricht sowohl Deutsch als auch Ungarisch.
+addition|nicht nur … sondern auch|2|B1|Er ist nicht nur klug, sondern auch fleißig.
+addition|weder … noch|2|B1|Ich mag weder Fisch noch Fleisch.
+addition|entweder … oder|2|B1|Wir fahren entweder ans Meer oder in die Berge.
+addition|darüber hinaus|1|B2|Darüber hinaus sprechen auch finanzielle Gründe dafür.
+addition|zudem|1|B2|Die Arbeit ist interessant und zudem gut bezahlt.
+comparison|je … desto|2|B1|Je mehr ich übe, desto besser werde ich.
+comparison|im Vergleich zu|p|B1|Im Vergleich zu früher lebt man heute länger.
+comparison|ebenso|1|B2|Die Eltern waren ebenso überrascht.

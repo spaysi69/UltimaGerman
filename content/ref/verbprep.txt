@@ -1,0 +1,139 @@
+# verb | preposition | case | English | example
+sich freuen|auf|A|look forward to|Ich freue mich auf das Wochenende.
+sich freuen|über|A|be pleased about|Sie freut sich über das Geschenk.
+warten|auf|A|wait for|Wir warten auf den Bus.
+denken|an|A|think of|Ich denke oft an meine Familie.
+sich erinnern|an|A|remember|Erinnerst du dich an unseren Lehrer?
+glauben|an|A|believe in|Er glaubt an seinen Erfolg.
+sich gewöhnen|an|A|get used to|Man gewöhnt sich an das frühe Aufstehen.
+schreiben|an|A|write to|Ich schreibe an die Hausverwaltung.
+sich wenden|an|A|turn to, contact|Wenden Sie sich bitte an den Kundendienst.
+sich halten|an|A|stick to|Alle müssen sich an die Regeln halten.
+teilnehmen|an|D|take part in|Sie nimmt an einem Kurs teil.
+arbeiten|an|D|work on|Er arbeitet an einem neuen Projekt.
+zweifeln|an|D|doubt|Ich zweifle an seiner Geschichte.
+leiden|an|D|suffer from (illness)|Sie leidet an einer Allergie.
+leiden|unter|D|suffer from (situation)|Viele leiden unter dem Lärm.
+liegen|an|D|be due to|Das liegt an dem schlechten Wetter.
+sterben|an|D|die of|Er ist an einem Herzinfarkt gestorben.
+erkennen|an|D|recognise by|Ich habe dich an deiner Stimme erkannt.
+mangeln|an|D|lack|Es mangelt an bezahlbaren Wohnungen.
+achten|auf|A|pay attention to|Achten Sie auf die Uhrzeit!
+aufpassen|auf|A|look after|Kannst du auf die Kinder aufpassen?
+antworten|auf|A|answer|Bitte antworten Sie auf meine E-Mail.
+verzichten|auf|A|do without|Ich verzichte auf Zucker.
+sich vorbereiten|auf|A|prepare for|Sie bereitet sich auf die Prüfung vor.
+sich verlassen|auf|A|rely on|Auf ihn kann man sich verlassen.
+ankommen|auf|A|depend on|Es kommt auf das Wetter an.
+hoffen|auf|A|hope for|Wir hoffen auf eine Antwort.
+reagieren|auf|A|react to|Wie hat sie auf die Nachricht reagiert?
+sich konzentrieren|auf|A|concentrate on|Ich kann mich nicht auf den Text konzentrieren.
+hinweisen|auf|A|point out|Ich möchte Sie auf einen Fehler hinweisen.
+sich beziehen|auf|A|refer to|Ich beziehe mich auf Ihre Anzeige.
+sich beschränken|auf|A|limit oneself to|Beschränken Sie sich auf das Wichtigste.
+sich einlassen|auf|A|get involved in|Sie hat sich auf das Abenteuer eingelassen.
+schätzen|auf|A|estimate at|Ich schätze ihn auf vierzig Jahre.
+bestehen|auf|D|insist on|Er besteht auf einer Entschuldigung.
+beruhen|auf|D|be based on|Der Film beruht auf einer wahren Geschichte.
+bestehen|aus|D|consist of|Der Test besteht aus vier Teilen.
+folgen|aus|D|follow from|Daraus folgt, dass wir sparen müssen.
+sich bedanken|bei|D|say thank you to|Ich bedanke mich bei meinen Kollegen.
+sich beschweren|bei|D|complain to|Er beschwert sich beim Chef.
+sich entschuldigen|bei|D|apologise to|Entschuldige dich bei ihr!
+sich bewerben|bei|D|apply to (company)|Sie bewirbt sich bei einer Bank.
+helfen|bei|D|help with|Kannst du mir beim Umzug helfen?
+sich erkundigen|bei|D|enquire with|Erkundigen Sie sich beim Magistrat.
+danken|für|A|thank for|Ich danke Ihnen für Ihre Hilfe.
+sich bedanken|für|A|say thanks for|Ich bedanke mich für die Einladung.
+sich entschuldigen|für|A|apologise for|Er entschuldigt sich für die Verspätung.
+sich interessieren|für|A|be interested in|Interessierst du dich für Politik?
+sich entscheiden|für|A|decide on|Ich habe mich für das blaue Kleid entschieden.
+sorgen|für|A|take care of, provide|Wer sorgt für die Getränke?
+halten|für|A|consider to be|Ich halte das für einen Fehler.
+sich einsetzen|für|A|stand up for|Sie setzt sich für den Klimaschutz ein.
+kämpfen|für|A|fight for|Sie kämpfen für bessere Löhne.
+gelten|für|A|apply to|Die Regel gilt für alle.
+sich eignen|für|A|be suitable for|Das Spiel eignet sich für Kinder.
+stimmen|für|A|vote for|Die meisten stimmten für den Plan.
+kämpfen|gegen|A|fight against|Er kämpft gegen die Müdigkeit.
+protestieren|gegen|A|protest against|Viele protestieren gegen das Gesetz.
+verstoßen|gegen|A|violate|Das verstößt gegen die Hausordnung.
+sich verlieben|in|A|fall in love with|Er hat sich in seine Nachbarin verliebt.
+übersetzen|in|A|translate into|Bitte übersetzen Sie den Text ins Deutsche.
+einteilen|in|A|divide into|Wir teilen die Klasse in drei Gruppen ein.
+sich verwandeln|in|A|turn into|Der Platz verwandelt sich in einen Markt.
+investieren|in|A|invest in|Die Firma investiert in neue Maschinen.
+sich täuschen|in|D|be wrong about (person)|Ich habe mich in ihm getäuscht.
+sich unterscheiden|in|D|differ in|Die Modelle unterscheiden sich im Preis.
+anfangen|mit|D|start with|Fangen wir mit der ersten Aufgabe an.
+aufhören|mit|D|stop|Hör bitte mit dem Lärm auf!
+beginnen|mit|D|begin with|Der Kurs beginnt mit einem Test.
+sich beschäftigen|mit|D|deal with, be busy with|Der Artikel beschäftigt sich mit dem Klima.
+rechnen|mit|D|expect|Wir rechnen mit fünfzig Gästen.
+sich treffen|mit|D|meet|Ich treffe mich mit Freunden.
+sich verstehen|mit|D|get on with|Sie versteht sich gut mit ihrer Chefin.
+sprechen|mit|D|speak to|Ich möchte mit Frau Berger sprechen.
+telefonieren|mit|D|be on the phone with|Er telefoniert mit seiner Mutter.
+vergleichen|mit|D|compare with|Vergleichen Sie Ihr Land mit Österreich.
+umgehen|mit|D|handle, deal with|Sie kann gut mit Stress umgehen.
+sich abfinden|mit|D|come to terms with|Damit kann ich mich nicht abfinden.
+zusammenhängen|mit|D|be connected with|Das hängt mit dem Alter zusammen.
+verbinden|mit|D|associate with, connect to|Was verbinden Sie mit dem Wort „Heimat"?
+einverstanden sein|mit|D|agree to|Ich bin mit dem Vorschlag einverstanden.
+fragen|nach|D|ask about|Ein Mann hat nach dir gefragt.
+suchen|nach|D|search for|Die Polizei sucht nach Zeugen.
+riechen|nach|D|smell of|Hier riecht es nach Kaffee.
+schmecken|nach|D|taste of|Die Suppe schmeckt nach Fisch.
+sich sehnen|nach|D|long for|Sie sehnt sich nach dem Meer.
+sich erkundigen|nach|D|enquire about|Er erkundigt sich nach den Preisen.
+sich richten|nach|D|go by, follow|Ich richte mich nach dir.
+sich umsehen|nach|D|look around for|Sie sieht sich nach einer neuen Stelle um.
+sich ärgern|über|A|be annoyed about|Ich ärgere mich über den Nachbarn.
+sprechen|über|A|talk about|Wir sprechen über das Wetter.
+diskutieren|über|A|discuss|Sie diskutieren über Politik.
+nachdenken|über|A|think about, reflect on|Denk bitte über meinen Vorschlag nach.
+sich beschweren|über|A|complain about|Die Gäste beschweren sich über das Essen.
+sich informieren|über|A|find out about|Informieren Sie sich über die Kurse.
+sich unterhalten|über|A|chat about|Wir haben uns über Filme unterhalten.
+lachen|über|A|laugh at|Alle lachen über den Witz.
+berichten|über|A|report on|Die Zeitung berichtet über den Unfall.
+sich wundern|über|A|be surprised at|Ich wundere mich über den Preis.
+sich aufregen|über|A|get worked up about|Reg dich nicht über Kleinigkeiten auf!
+sich einigen|auf|A|agree on|Wir haben uns auf einen Termin geeinigt.
+verfügen|über|A|have at one's disposal|Das Hotel verfügt über zwei Pools.
+sich bewerben|um|A|apply for|Er bewirbt sich um ein Stipendium.
+bitten|um|A|ask for|Ich bitte Sie um einen Termin.
+sich kümmern|um|A|look after|Wer kümmert sich um den Hund?
+gehen|um|A|be about|In dem Buch geht es um die Liebe.
+sich handeln|um|A|be (a matter of)|Es handelt sich um ein Missverständnis.
+sich bemühen|um|A|make an effort for|Sie bemüht sich um eine Lösung.
+ersuchen|um|A|request (Austrian formal)|Ich ersuche um eine Fristverlängerung.
+sich Sorgen machen|um|A|worry about|Ich mache mir Sorgen um dich.
+abhängen|von|D|depend on|Das hängt vom Preis ab.
+träumen|von|D|dream of|Sie träumt von einer Weltreise.
+erzählen|von|D|tell about|Erzähl mir von deiner Reise!
+sich verabschieden|von|D|say goodbye to|Er verabschiedet sich von allen.
+überzeugen|von|D|convince of|Ich konnte ihn von der Idee überzeugen.
+halten|von|D|think of (opinion)|Was hältst du von dem Plan?
+sich erholen|von|D|recover from|Sie erholt sich von der Krankheit.
+abraten|von|D|advise against|Der Arzt rät mir vom Rauchen ab.
+sich unterscheiden|von|D|differ from|Wien unterscheidet sich stark von Graz.
+handeln|von|D|be about (story)|Der Roman handelt von einer Familie.
+profitieren|von|D|benefit from|Alle profitieren von der neuen Regelung.
+ausgehen|von|D|assume|Ich gehe davon aus, dass er kommt.
+befreien|von|D|free from, exempt|Er ist von der Prüfung befreit.
+Angst haben|vor|D|be afraid of|Hast du Angst vor Hunden?
+warnen|vor|D|warn about|Die Polizei warnt vor Taschendieben.
+sich fürchten|vor|D|be afraid of|Sie fürchtet sich vor Gewittern.
+schützen|vor|D|protect from|Die Creme schützt vor der Sonne.
+fliehen|vor|D|flee from|Sie sind vor dem Krieg geflohen.
+einladen|zu|D|invite to|Ich lade dich zu meiner Party ein.
+gratulieren|zu|D|congratulate on|Wir gratulieren dir zum Geburtstag.
+gehören|zu|D|be part of|Das gehört zu meinen Aufgaben.
+passen|zu|D|match|Die Schuhe passen gut zum Kleid.
+führen|zu|D|lead to|Stress kann zu Krankheiten führen.
+beitragen|zu|D|contribute to|Jeder kann zum Umweltschutz beitragen.
+raten|zu|D|advise to do|Sie hat mir zu diesem Kurs geraten.
+sich entschließen|zu|D|decide to|Er hat sich zum Umzug entschlossen.
+zwingen|zu|D|force to|Niemand kann dich dazu zwingen.
+neigen|zu|D|tend to|Sie neigt zu Übertreibungen.

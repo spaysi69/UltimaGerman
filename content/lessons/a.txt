@@ -1,0 +1,307 @@
+@1|Guten Tag!|?
+goal: Greet people and say goodbye, formally and informally|Introduce yourself: name, origin, languages|Spell your name and give your phone number
+Lena@f2: Hallo! Ist hier noch frei?
+Tomás@m1: Ja, bitte. Ich bin Tomás. Und wie heißt du?
+Lena@f2: Ich heiße Lena. Woher kommst du, Tomás?
+Tomás@m1: Aus Chile, aus Santiago. Und du?
+Lena@f2: Ich komme aus Linz. Was machst du in Wien?
+Tomás@m1: Ich lerne Deutsch. Ich spreche Spanisch und Englisch, aber mein Deutsch ist noch nicht so gut.
+Lena@f2: Doch, du sprichst sehr gut! Ah, da kommt Frau Berger.
+Frau Berger@f1: Grüß Gott! Mein Name ist Berger. Ich bin die Kursleiterin.
+Tomás@m1: Guten Tag, Frau Berger. Wie geht es Ihnen?
+Frau Berger@f1: Danke, gut. So, fangen wir an!
+q: Woher kommt Tomás? || Aus Chile. || Aus Linz. || Aus Spanien.
+q: Was macht Tomás in Wien? || Er lernt Deutsch. || Er lernt Spanisch. || Er arbeitet.
+q: Wer ist Frau Berger? || Die Kursleiterin. || Eine Studentin. || Die Mutter von Lena.
+q: Wie begrüßt Frau Berger die Gruppe? || Grüß Gott! || Servus! || Tschüs!
+note: In Austria you say *Grüß Gott* to strangers and *Servus* or *Griaß di* to friends. *Servus* also means goodbye. *Tschüs* is understood, but *Auf Wiedersehen* or *Pfiat di* sounds more local.
+write: Introduce yourself in five sentences: name, origin, home, languages, job or studies.
+speak: Say who you are, where you come from, which languages you speak. Then spell your surname.
+@2|Sprachen öffnen Türen|?
+goal: Talk about languages, jobs and studies|Count to 100 and give your age|Ask for things in the classroom
+Moderatorin@f3: Wir sind heute im Sprachinstitut in Graz. Guten Tag! Warum lernen Sie Deutsch?
+Yuki@f2: Ich heiße Yuki und komme aus Japan. Ich bin Ingenieurin. Ich arbeite bei einer Firma in Graz. Im Büro sprechen wir Englisch, aber in der Pause sprechen alle Deutsch!
+Moderatorin@f3: Und Sie?
+Omar@m1: Ich bin Omar, ich bin 24 Jahre alt. Ich studiere Medizin. Ich spreche Arabisch und Französisch. Deutsch ist nicht leicht, aber die Sprache gefällt mir.
+Moderatorin@f3: Haben Sie einen Tipp?
+Omar@m1: Ja! Ich lerne jeden Tag zehn neue Wörter, immer mit Artikel. Und ich habe keine Angst vor Fehlern.
+q: Was ist Yuki von Beruf? || Ingenieurin || Lehrerin || Ärztin
+q: Welche Sprache spricht Yuki im Büro? || Englisch || Deutsch || Japanisch
+q: Wie alt ist Omar? || 24 || 42 || 34
+q: Wie lernt Omar? || Er lernt Wörter mit Artikel. || Er lernt nur am Wochenende. || Er lernt zwanzig Wörter pro Tag.
+note: Learn every noun with its article and plural from day one. It is the one habit that decides whether adjective endings and cases will be easy or painful in B1.
+write: Write five sentences: why you are learning German, which languages you speak and how you learn.
+speak: Interview yourself: What do you do? Which languages do you speak? Why German?
+@3|Studentenleben|
+goal: Shop for food and order in a café|Talk about what you like to eat and drink|Name prices and quantities
+Verkäuferin@f1: Grüß Gott! Was darf es sein?
+Milan@m1: Guten Tag! Ich möchte ein Kilo Paradeiser und zehn Deka Käse, bitte.
+Verkäuferin@f1: Gern. Sonst noch etwas?
+Milan@m1: Ja, vier Semmeln. Haben Sie auch Marillenmarmelade?
+Verkäuferin@f1: Natürlich, hier. Das Glas kostet drei Euro neunzig.
+Milan@m1: Gut, die nehme ich. Was macht das zusammen?
+Verkäuferin@f1: Das sind zwölf Euro sechzig. Brauchen Sie ein Sackerl?
+Milan@m1: Nein danke, ich habe eine Tasche.
+q: Was kauft Milan nicht? || Milch || Käse || Semmeln
+q: Wie viel Käse möchte er? || 100 Gramm || 10 Gramm || 1 Kilo
+q: Was kostet alles zusammen? || 12,60 € || 3,90 € || 16,20 €
+q: Was ist ein Sackerl? || Eine Tüte || Ein Glas || Ein Brot
+note: Austrian food words come up in ÖSD texts: *Paradeiser* (Tomate), *Erdäpfel* (Kartoffeln), *Semmel* (Brötchen), *Marille* (Aprikose), *Topfen* (Quark), *Schlagobers* (Schlagsahne). *10 Deka* = 100 grams.
+write: Write your shopping list for a weekend with friends, with articles in the accusative (*Ich brauche einen …*).
+speak: You are at the market. Order four things and ask for the price.
+@4|Wirtschaft trifft Kultur|
+goal: Tell the time and make appointments|Describe your day|Accept or turn down a suggestion
+Sara@f2: Hast du am Donnerstag Zeit? Im Museumsquartier gibt es ein Konzert.
+Jonas@m1: Am Donnerstag? Da arbeite ich bis sechs. Wann fängt das Konzert an?
+Sara@f2: Um halb acht.
+Jonas@m1: Das geht! Ich stehe zwar am Freitag um halb sechs auf, aber das macht nichts.
+Sara@f2: Super! Treffen wir uns um sieben vor dem Eingang?
+Jonas@m1: Lieber um Viertel nach sieben, ich komme direkt aus dem Büro. Kaufst du die Karten?
+Sara@f2: Ja, die Karten kosten 18 Euro. Ich rufe dich morgen noch einmal an.
+q: Wann beginnt das Konzert? || 19.30 Uhr || 20.30 Uhr || 19.00 Uhr
+q: Wann treffen sich Sara und Jonas? || 19.15 Uhr || 19.00 Uhr || 18.00 Uhr
+q: Was macht Jonas am Donnerstag bis sechs? || Er arbeitet. || Er schläft. || Er kauft Karten.
+q: Wann steht Jonas am Freitag auf? || 5.30 Uhr || 6.30 Uhr || 6.00 Uhr
+note: *Halb acht* = 7:30. In Vienna and eastern Austria you'll hear *viertel acht* (7:15) and *drei viertel acht* (7:45). Listening tasks love clock times, so train them until they are automatic.
+write: Describe your normal weekday with six clock times and at least three separable verbs.
+speak: Arrange to meet a friend: suggest a time, turn one down politely, agree.
+@5|Spiel und Spaß|?
+goal: Talk about family and hobbies|Say what you can, must and want to do|Describe people
+Oma@f1: Wer ist denn das auf dem Foto?
+Nina@f2: Das ist mein Freund Marco, Oma. Und das sind seine Eltern und seine zwei Schwestern.
+Oma@f1: Der ist aber fesch! Kann er auch tanzen?
+Nina@f2: Nein, tanzen kann er gar nicht. Aber er spielt sehr gut Gitarre, und er kocht gern.
+Oma@f1: Kochen ist wichtiger. Dein Großvater konnte nur Eier kochen! Wann darf ich ihn kennenlernen?
+Nina@f2: Am Sonntag? Er muss am Samstag arbeiten, aber am Sonntag hat er frei.
+Oma@f1: Gut, dann backe ich einen Apfelstrudel. Mag er Apfelstrudel?
+Nina@f2: Oma, alle mögen deinen Apfelstrudel!
+q: Wer ist Marco? || Ninas Freund || Ninas Bruder || Ninas Vater
+q: Was kann Marco nicht? || Tanzen || Kochen || Gitarre spielen
+q: Wann besucht Marco die Oma? || Am Sonntag || Am Samstag || Heute
+q: Was macht die Oma am Sonntag? || Sie bäckt einen Strudel. || Sie kocht Eier. || Sie geht tanzen.
+note: *Fesch* (good-looking) is an Austrian compliment you'll hear everywhere. *Der Bub* = boy, *das Mädel* = girl.
+write: Describe your family in 6–8 sentences. Use *mein/meine, sein/ihr* and at least two modal verbs.
+speak: Talk about your hobbies for one minute: what, how often, with whom, since when?
+@6|Endlich ein Zimmer|
+goal: Understand flat ads|Describe rooms and furniture|Say where things are
+Vermieterin@f1: Kommen Sie herein! Das hier ist das Vorzimmer, und links ist die Küche.
+Samira@f2: Oh, die Küche ist groß. Und wo ist mein Zimmer?
+Vermieterin@f1: Hier rechts, neben dem Bad. Es hat achtzehn Quadratmeter.
+Samira@f2: Es ist sehr hell! Aber es gibt nur einen Kasten und ein Bett.
+Vermieterin@f1: Der Schreibtisch steht noch im Keller, den können Sie gern haben.
+Samira@f2: Sehr gut! Wie hoch ist die Miete?
+Vermieterin@f1: 420 Euro im Monat mit Heizung, Strom kostet extra. Die Kaution ist zwei Monatsmieten.
+Samira@f2: Und wann kann ich einziehen?
+Vermieterin@f1: Am ersten März. Aber bitte: Rauchen dürfen Sie hier nicht.
+q: Wo ist Samiras Zimmer? || Neben dem Bad || Im Keller || Links von der Küche
+q: Wo ist der Schreibtisch jetzt? || Im Keller || Im Zimmer || In der Küche
+q: Was ist in der Miete enthalten? || Heizung || Strom || Internet
+q: Wie hoch ist die Kaution? || 840 € || 420 € || 1.260 €
+note: Austrian housing words: *der Kasten* (Schrank), *der Sessel* (Stuhl), *das Vorzimmer* (Flur), *das Stiegenhaus* (Treppenhaus), *die Stiege* (staircase; part of Viennese addresses: *Gasse 5/2/14* = house 5, staircase 2, door 14).
+write: Write a flat ad for your own room or flat (about 30 words).
+speak: Describe your room: what is where? Use *in, an, auf, neben, zwischen*.
+@7|Neue Kleider – neue Freunde|
+goal: Buy clothes and give opinions|Say what you did (Perfekt)|Use the dative with *gefallen, passen, helfen*
+Verkäufer@m1: Kann ich Ihnen helfen?
+Elif@f2: Ja, ich habe gestern diese Jacke gekauft, aber sie passt mir leider nicht.
+Verkäufer@m1: Haben Sie sie nicht anprobiert?
+Elif@f2: Nein, ich habe sie online bestellt und hier abgeholt. Sie ist zu eng.
+Verkäufer@m1: Kein Problem. Möchten Sie sie in Größe vierzig probieren? In Blau haben wir sie auch.
+Elif@f2: Blau gefällt mir sogar besser. Ja, die passt! Wie steht sie mir?
+Verkäufer@m1: Ausgezeichnet! Und sie ist heute reduziert, Sie bekommen zehn Euro zurück.
+q: Warum bringt Elif die Jacke zurück? || Sie ist zu klein. || Sie ist kaputt. || Sie ist zu teuer.
+q: Wo hat Elif die Jacke gekauft? || Im Internet || In einem anderen Geschäft || Auf dem Markt
+q: Welche Farbe nimmt sie jetzt? || Blau || Schwarz || Grün
+q: Was ist heute anders? || Die Jacke kostet weniger. || Die Jacke kostet mehr. || Das Geschäft schließt.
+note: Past tense: in Austria the *Perfekt* is used for nearly everything you say. Learn each verb with *hat/ist* + participle: *ist gefahren, hat gekauft*.
+write: What did you do last weekend? Write six sentences in the Perfekt.
+speak: You are in a shop: the trousers don't fit. Explain the problem and ask for another size.
+@8|Grüezi in der Schweiz|?
+goal: Ask for and give directions|Buy train tickets|Talk about the weather
+Touristin@f2: Entschuldigung, wie komme ich zum Kunsthaus?
+Passant@m3: Grüezi! Zum Kunsthaus? Gehen Sie hier geradeaus bis zur Brücke. Nach der Brücke nehmen Sie die zweite Straße links.
+Touristin@f2: Also über die Brücke und dann links. Ist es weit?
+Passant@m3: Zu Fuß etwa fünfzehn Minuten. Sie können auch das Tram nehmen, die Linie drei. Steigen Sie bei der dritten Haltestelle aus.
+Touristin@f2: Es regnet, da nehme ich lieber das Tram. Wo bekomme ich ein Ticket?
+Passant@m3: Dort am Automaten. Aber Achtung, der nimmt nur Karten oder Franken!
+Touristin@f2: Vielen Dank! Sie haben mir sehr geholfen.
+Passant@m3: Gern geschehen. Ade!
+q: Wohin möchte die Touristin? || Ins Kunsthaus || Zum Bahnhof || Zur Brücke
+q: Wie lange braucht man zu Fuß? || 15 Minuten || 3 Minuten || 50 Minuten
+q: Warum nimmt sie das Tram? || Es regnet. || Sie ist krank. || Es ist gratis.
+q: Wo steigt sie aus? || Bei der dritten Haltestelle || Bei der zweiten Haltestelle || Bei der Brücke
+note: ÖSD exams use German from all three countries. Swiss German standard: *das Tram, das Velo* (Fahrrad), *das Billett* (Ticket), *parkieren, das Spital*, and *ss* instead of *ß*. Austria: *die Straßenbahn / die Bim, das Rad, die Karte*.
+write: Send a friend a message: how do they get from the station to your flat?
+speak: Explain the way from your home to the nearest supermarket.
+@9|Ein Grund zum Feiern|
+goal: Write and answer invitations|Give reasons with *weil* and *deshalb*|Congratulate people and choose presents
+Theo@m1: Was schenken wir Miriam zum Dreißiger?
+Agnes@f2: Sie hat gesagt, dass sie nichts braucht.
+Theo@m1: Das sagen alle! Letztes Jahr wollte ich ihr einen Schal schenken, aber dann hat ihre Mutter ihr genau denselben gekauft.
+Agnes@f2: Ich weiß etwas: Sie wollte immer schon Keramik machen, hatte aber nie Zeit. Schenken wir ihr einen Kurs!
+Theo@m1: Gute Idee! Können wir uns das leisten?
+Agnes@f2: Wenn alle zehn Euro zahlen, dann schon. Ich frage Peter und die anderen.
+Theo@m1: Und ich backe die Torte, weil ich beim Geschenk keine gute Idee hatte.
+Agnes@f2: Lieber nicht. Erinnerst du dich an letztes Jahr? Die Feuerwehr war sehr nett, aber …
+q: Was schenken sie Miriam? || Einen Kurs || Einen Schal || Eine Torte
+q: Warum hat Miriam noch keinen Kurs gemacht? || Sie hatte keine Zeit. || Es war zu teuer. || Es gefällt ihr nicht.
+q: Wer bezahlt das Geschenk? || Mehrere Freunde zusammen || Nur Agnes || Miriams Mutter
+q: Warum soll Theo nicht backen? || Letztes Jahr gab es ein Problem. || Miriam mag keine Torten. || Er hat keine Zeit.
+note: *Der Dreißiger* = the 30th birthday (Austria). Congratulating **before** the day is considered bad luck.
+write: Invite a friend to your birthday (about 40 words): when, where, what to bring, please reply.
+speak: A friend invites you, but you can't come. Say thank you, give a reason, suggest another day.
+@10|Neue Arbeit – neue Stadt|
+goal: Organise a move|Say where you put things (*Wohin?*) and where they are (*Wo?*)|Handle registration at the office
+Beamter@m2: Grüß Gott, was kann ich für Sie tun?
+Carla@f2: Guten Tag! Ich bin letzte Woche nach Linz gezogen und möchte mich anmelden.
+Beamter@m2: Haben Sie das Formular ausgefüllt? Den Meldezettel?
+Carla@f2: Ja, hier. Aber ich weiß nicht, was ich bei „Unterkunftgeber" schreiben muss.
+Beamter@m2: Dort muss Ihr Vermieter unterschreiben. Das fehlt leider.
+Carla@f2: Oh. Kann ich das nachbringen?
+Beamter@m2: Ja, aber Sie müssen sich innerhalb von drei Tagen nach dem Umzug anmelden. Kommen Sie am besten heute noch einmal, wir haben bis achtzehn Uhr offen.
+Carla@f2: Gut, dann fahre ich gleich zu meinem Vermieter. Brauche ich auch meinen Reisepass?
+Beamter@m2: Ja, den Pass und das Formular. Mehr nicht.
+q: Was möchte Carla machen? || Ihren Wohnsitz anmelden || Eine Wohnung mieten || Einen Pass beantragen
+q: Was fehlt auf dem Formular? || Die Unterschrift des Vermieters || Ihre Adresse || Ein Foto
+q: Wann muss man sich anmelden? || Innerhalb von drei Tagen || Innerhalb von drei Wochen || Am selben Tag
+q: Was braucht Carla noch? || Ihren Reisepass || Einen Mietvertrag || Geld
+note: The *Meldezettel* is the document you need for almost everything in Austria. You must register within three days of moving in.
+write: Email a friend about your new home: what is where, what still needs doing? (40–50 words)
+speak: Give instructions to helpers on moving day: *Stell das Regal bitte an die Wand!*
+@11|Neu in Köln|?
+goal: Talk about media habits|Describe the rules in a shared house|Use reflexive verbs
+Hausbewohner@m3: Entschuldigen Sie, sind Sie die neue Mieterin aus dem zweiten Stock?
+Ayumi@f2: Ja, ich bin Ayumi Tanaka. Ich freue mich, Sie kennenzulernen!
+Hausbewohner@m3: Krämer, erster Stock. Sagen Sie, haben Sie sich schon die Hausordnung angesehen?
+Ayumi@f2: Ehrlich gesagt noch nicht. Habe ich etwas falsch gemacht?
+Hausbewohner@m3: Nun ja, gestern um elf Uhr abends habe ich noch Ihre Waschmaschine gehört.
+Ayumi@f2: Oh, das tut mir leid! Das wusste ich nicht. Bis wann darf man denn waschen?
+Hausbewohner@m3: Bis zehn. Und am Sonntag bitte gar nicht. Aber ärgern Sie sich nicht, das passiert allen am Anfang.
+Ayumi@f2: Danke, dass Sie es mir gesagt haben. Ich mache mir jetzt einen Tee. Möchten Sie auch einen?
+q: Was hat Herrn Krämer gestört? || Die Waschmaschine || Laute Musik || Der Müll
+q: Bis wann darf man waschen? || Bis 22 Uhr || Bis 23 Uhr || Bis 20 Uhr
+q: Wie reagiert Ayumi? || Sie entschuldigt sich. || Sie ärgert sich. || Sie sagt nichts.
+q: Was macht man am Sonntag nicht? || Wäsche waschen || Tee trinken || Nachbarn besuchen
+note: Quiet hours and Sunday rest matter in all German-speaking countries. House rules are also a classic reading task in the B1 exam (part 5).
+write: Leave a note for your neighbour: apologise for the noise and explain the reason.
+speak: Talk about your media day: when do you look at your phone, what do you watch, what annoys you?
+@12|Geldgeschichten|
+goal: Compare prices and products|Deal with a bank|Complain politely about a faulty product
+Kundin@f2: Guten Tag! Ich möchte diesen Wasserkocher reklamieren. Er funktioniert nicht mehr.
+Verkäufer@m1: Wann haben Sie ihn denn gekauft?
+Kundin@f2: Vor drei Wochen. Ich habe auch die Rechnung dabei.
+Verkäufer@m1: Gut. Wir können das Gerät zur Reparatur schicken, das dauert ungefähr zehn Tage. Oder Sie bekommen ein neues.
+Kundin@f2: Dann lieber ein neues. Haben Sie auch einen, der leiser ist? Der hier war lauter als mein Staubsauger!
+Verkäufer@m1: Dieses Modell ist am leisesten, aber es ist zwölf Euro teurer.
+Kundin@f2: Hm. Kann ich auch das Geld zurückbekommen?
+Verkäufer@m1: Leider nur einen Gutschein.
+Kundin@f2: Na gut, dann nehme ich den leisen und zahle die zwölf Euro dazu.
+q: Was ist das Problem? || Das Gerät ist kaputt. || Das Gerät ist zu teuer. || Die Rechnung fehlt.
+q: Wie lange dauert eine Reparatur? || Etwa zehn Tage || Drei Wochen || Zwölf Tage
+q: Wie ist das andere Modell? || Leiser und teurer || Lauter und billiger || Kleiner und billiger
+q: Wie löst die Kundin das Problem? || Sie nimmt ein anderes Modell. || Sie nimmt einen Gutschein. || Sie bekommt Geld zurück.
+note: *Die Kassa* (Austria) = *die Kasse* (Germany). *Die Bankomatkarte* = debit card. *Der Bankomat* = cash machine.
+write: Write to an online shop: what did you order, what is wrong, what do you want? (50 words)
+speak: Compare two phones or two supermarkets: *billiger als, so gut wie, am besten*.
+@13|Ohne Gesundheit läuft nichts!|
+goal: Make a doctor's appointment|Describe symptoms|Give advice with *sollte*
+Ärztin@f1: Guten Morgen, Herr Novák. Was fehlt Ihnen denn?
+Herr Novák@m1: Ich habe seit vier Tagen Halsschmerzen, und seit gestern habe ich auch Fieber.
+Ärztin@f1: Wie hoch ist das Fieber?
+Herr Novák@m1: Heute früh waren es achtunddreißig Komma fünf.
+Ärztin@f1: Lassen Sie mich einmal in Ihren Hals schauen … Ja, der ist ganz rot. Haben Sie Allergien?
+Herr Novák@m1: Nur gegen Katzen.
+Ärztin@f1: Ich verschreibe Ihnen ein Medikament. Nehmen Sie es dreimal täglich nach dem Essen. Sie sollten viel trinken und im Bett bleiben.
+Herr Novák@m1: Darf ich am Donnerstag wieder arbeiten?
+Ärztin@f1: Nein, ich schreibe Sie bis Freitag krank. Wenn es nicht besser wird, kommen Sie bitte noch einmal.
+q: Seit wann hat Herr Novák Halsschmerzen? || Seit vier Tagen || Seit gestern || Seit Freitag
+q: Wie soll er das Medikament nehmen? || Dreimal am Tag nach dem Essen || Einmal vor dem Schlafen || Dreimal am Tag vor dem Essen
+q: Was soll er tun? || Im Bett bleiben || Am Donnerstag arbeiten || Seine Katze weggeben
+q: Bis wann ist er im Krankenstand? || Bis Freitag || Bis Donnerstag || Vier Tage
+note: Austrian health words: *die Ordination* (Praxis), *das Spital* (Krankenhaus), *der Krankenstand* (Krankschreibung), *die E-Card* (insurance card), *die Rettung* (ambulance, call 144).
+write: Email your course leader: you're ill, say how long and ask about homework. (40 words)
+speak: Phone the surgery: say what's wrong and ask for an appointment as soon as possible.
+@14|Griasdi in München|
+goal: Describe people, clothes and places with adjectives|Talk about sport and free time|Understand a weather forecast
+Fremdenführer@m2: Grüß Gott und herzlich willkommen im Englischen Garten! Er ist größer als der Central Park in New York.
+Touristin@f2: Ist es wahr, dass man hier surfen kann?
+Fremdenführer@m2: Ja, dort vorne am Eisbach. Das ist eine kleine, aber gefährliche Welle, nur für geübte Surfer. Sie kommen auch im kalten Winter!
+Tourist@m1: Und wo ist der berühmte Biergarten?
+Fremdenführer@m2: Beim Chinesischen Turm, zehn Minuten von hier. Dort darf man übrigens sein eigenes Essen mitbringen, nur die Getränke muss man kaufen.
+Touristin@f2: Das ist ja eine gute Idee! Haben Sie einen Tipp für heute Abend?
+Fremdenführer@m2: Heute Abend kommt leider ein Gewitter. Gehen Sie lieber in ein gemütliches Wirtshaus in der Altstadt.
+q: Was kann man am Eisbach machen? || Surfen || Eis laufen || Angeln
+q: Was darf man in den Biergarten mitnehmen? || Essen || Getränke || Essen und Getränke
+q: Warum empfiehlt er ein Wirtshaus? || Das Wetter wird schlecht. || Der Biergarten ist zu. || Es ist billiger.
+q: Für wen ist die Welle? || Für Leute mit Erfahrung || Für Anfänger || Für Kinder
+note: *Griasdi* (Grüß dich) is Bavarian and Austrian. Adjective endings are the most frequent mistake in B1 and B2 texts, so do the ending drill daily from here on.
+write: Describe your favourite place in 50 words. Use at least six adjectives with endings.
+speak: Describe a person you like: appearance, clothes, character.
+@15|Eine Reise nach Wien|
+goal: Plan and book a trip|Ask for information at a tourist office|Tell people about a trip
+Angestellte@f1: Tourismusinformation Wien, guten Tag! Wie kann ich Ihnen helfen?
+Herr Bauer@m3: Wir sind drei Tage in Wien. Was sollten wir unbedingt sehen?
+Angestellte@f1: Waren Sie schon in Schönbrunn? Kaufen Sie die Karten am besten online, sonst warten Sie lange.
+Herr Bauer@m3: Meine Frau interessiert sich für Kunst.
+Angestellte@f1: Dann empfehle ich Ihnen das Obere Belvedere. Dort hängt „Der Kuss" von Klimt. Mit der Straßenbahnlinie D fahren Sie direkt hin.
+Herr Bauer@m3: Und wo kann man gemütlich etwas essen, nicht zu teuer?
+Angestellte@f1: Auf dem Naschmarkt oder in einem Beisl im siebten Bezirk. Und am Abend fahren Sie zu einem Heurigen nach Grinzing oder Stammersdorf!
+Herr Bauer@m3: Was ist denn ein Heuriger?
+Angestellte@f1: Ein Lokal, in dem ein Winzer seinen eigenen Wein verkauft. Dazu gibt es ein kaltes Buffet.
+q: Warum soll man Karten online kaufen? || Weil man dann nicht lange wartet. || Weil es dort billiger ist. || Weil es keine anderen gibt.
+q: Wo kann man „Der Kuss" sehen? || Im Oberen Belvedere || In Schönbrunn || Auf dem Naschmarkt
+q: Was ist ein Beisl? || Ein einfaches Gasthaus || Ein Markt || Ein Weinberg
+q: Was bekommt man beim Heurigen? || Wein und kaltes Essen || Nur Kaffee || Warmes Frühstück
+note: Learn your coffees for Vienna: *kleiner Brauner* (small with cream), *Melange* (half milk foam), *Verlängerter* (longer espresso). A glass of water always comes with it.
+write: Write a postcard or email from a trip: where are you, what have you seen, what was special? (50 words)
+speak: Plan a weekend trip with a partner: where, how, what to see, where to sleep.
+@16|Ausbildung oder Studium?|
+goal: Talk about school and training|Say what you would like to do|Compare options
+Beraterin@f1: Also, Fabian, du bist in der vierten Klasse Mittelschule. Weißt du schon, was du nachher machen möchtest?
+Fabian@m1: Ich würde gern etwas mit den Händen machen. Mein Vater möchte aber, dass ich die Matura mache.
+Beraterin@f1: Du musst dich nicht für das eine oder das andere entscheiden. Kennst du die „Lehre mit Matura"?
+Fabian@m1: Nein, was ist das?
+Beraterin@f1: Du lernst einen Beruf, zum Beispiel Tischler, und machst daneben Kurse für die Matura. Die Kurse sind kostenlos.
+Fabian@m1: Dann könnte ich später sogar studieren?
+Beraterin@f1: Genau. Aber es ist anstrengend. Du hättest weniger Freizeit als deine Freunde.
+Fabian@m1: Dafür würde ich schon Geld verdienen! Kann ich vorher ein paar Tage in einer Firma schnuppern?
+Beraterin@f1: Natürlich. Ich gebe dir eine Liste mit Betrieben.
+q: Was möchte Fabians Vater? || Dass Fabian die Matura macht || Dass Fabian Tischler wird || Dass Fabian Geld verdient
+q: Was ist der Vorteil der „Lehre mit Matura"? || Man hat einen Beruf und kann später studieren. || Sie ist sehr leicht. || Sie dauert kürzer.
+q: Was ist ein Nachteil? || Man hat weniger Freizeit. || Die Kurse sind teuer. || Man verdient nichts.
+q: Was möchte Fabian als Nächstes tun? || Einige Tage in einer Firma mitarbeiten || Mit seinem Vater sprechen || Eine Prüfung machen
+note: Austria: *die Matura* = Abitur, *die Volksschule* = Grundschule, *der Lehrling* = Azubi, *die Lehre* = apprenticeship, *schnuppern* = try out a job for a few days.
+write: Describe your education and your plans in 60 words. Use *würde gern, möchte, könnte*.
+speak: What did you want to be as a child? What are you today, and what would you like to change?
+@17|Erste Erfahrungen in der Arbeitswelt|
+goal: Talk about jobs and working life in the past|Write a short formal email|Understand a CV
+Personalchefin@f1: Frau Demir, erzählen Sie bitte kurz von sich.
+Frau Demir@f2: Gern. Als ich vor sechs Jahren nach Österreich kam, sprach ich noch kein Wort Deutsch. Zuerst arbeitete ich als Küchenhilfe in einem Hotel in Kitzbühel.
+Personalchefin@f1: Und wie ging es dann weiter?
+Frau Demir@f2: Nach einem Jahr durfte ich an die Rezeption, weil ich vier Sprachen kann. Später machte ich einen Kurs für Buchhaltung und wechselte zu einer Baufirma.
+Personalchefin@f1: Warum möchten Sie dort weggehen?
+Frau Demir@f2: Die Kollegen sind sehr nett. Aber die Firma ist klein, und ich möchte mich weiterentwickeln.
+Personalchefin@f1: Was war denn Ihr größter Fehler?
+Frau Demir@f2: Einmal habe ich eine Rechnung über 200 Euro mit 20.000 Euro geschickt. Der Kunde hat zum Glück gelacht. Seitdem kontrolliere ich alles zweimal.
+q: Wo arbeitete Frau Demir zuerst? || In einer Hotelküche || An der Rezeption || In einer Baufirma
+q: Warum durfte sie an die Rezeption? || Wegen ihrer Sprachkenntnisse || Weil sie einen Kurs gemacht hat || Weil sie freundlich ist
+q: Warum sucht sie eine neue Stelle? || Sie möchte beruflich weiterkommen. || Sie versteht sich nicht mit den Kollegen. || Sie verdient zu wenig.
+q: Was hat sie aus ihrem Fehler gelernt? || Sie prüft alles zweimal. || Sie schreibt keine Rechnungen mehr. || Sie telefoniert mit den Kunden.
+note: Formal greeting: *Sehr geehrte Frau …, / Sehr geehrter Herr …,* then a comma and lower case. Close with *Mit freundlichen Grüßen*, without a comma.
+write: Write to your boss, Herr Lang: you'd like to have Friday off. Give a reason and offer a solution. (50 words)
+speak: Tell the story of your first job in the past tense: *Als ich … war, …*
+@18|Endlich Semesterferien!|
+goal: Describe nature and holidays|Use relative clauses|Talk about looking forward to things
+Radio@f3: Urlaub auf der Alm, und zwar mit Arbeit! Jeden Sommer helfen Freiwillige auf Tiroler Bauernhöfen. Wir haben mit Sebastian gesprochen, der zum dritten Mal dabei ist.
+Sebastian@m1: Ich studiere Informatik und sitze das ganze Jahr vor dem Computer. Auf der Alm stehe ich um fünf Uhr auf und helfe beim Melken. Das ist die Arbeit, die ich am Anfang am meisten gehasst habe. Jetzt mag ich sie.
+Radio@f3: Was bekommst du dafür?
+Sebastian@m1: Kein Geld, aber ein Bett, gutes Essen und Berge, die man auf keinem Bildschirm so schön sehen kann. Außerdem gibt es kaum Internet. Nach drei Tagen denke ich gar nicht mehr an mein Handy.
+Radio@f3: Gibt es etwas, vor dem du Angst hast?
+Sebastian@m1: Vor Gewittern. Wenn es blitzt, müssen wir die Kühe holen, die noch oben auf der Wiese sind. Das ist wirklich gefährlich.
+q: Was macht Sebastian im Sommer? || Er arbeitet auf einem Bauernhof. || Er studiert in Tirol. || Er macht einen Computerkurs.
+q: Was bekommt er für seine Arbeit? || Essen und einen Schlafplatz || Geld || Einen Laptop
+q: Welche Arbeit mochte er zuerst nicht? || Das Melken || Das Kochen || Das Aufstehen
+q: Was ist gefährlich? || Bei Gewitter die Tiere zu holen || Der Weg ins Tal || Die Kühe zu melken
+note: This is the end of A2. Take the **A2 checkpoint** now. If you score above 70%, go on. If not, repeat the weak areas first. B1 is built on this foundation.
+write: Write about your best holiday (60–80 words). Use at least three relative clauses.
+speak: Talk for two minutes about a place in nature that means something to you.

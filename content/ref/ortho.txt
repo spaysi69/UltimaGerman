@@ -1,0 +1,41 @@
+# dictation sentences by level
+A1|Ich heiße Clara und komme aus Italien.
+A1|Der Zug fährt um acht Uhr dreißig ab.
+A1|Wir haben heute keine Zeit für das Kino.
+A1|Meine Schwester wohnt mit ihrem Mann in Salzburg.
+A1|Möchten Sie den Kaffee mit oder ohne Zucker?
+A1|Am Wochenende schlafe ich gern bis zehn Uhr.
+A1|Das Zimmer ist klein, aber sehr hell.
+A1|Entschuldigung, wo ist hier die nächste Apotheke?
+A1|Gestern habe ich zwei Kilo Äpfel gekauft.
+A1|Kannst du mir bitte das Salz geben?
+A2|Ich konnte nicht kommen, weil mein Zug Verspätung hatte.
+A2|Wenn das Wetter schön ist, machen wir einen Ausflug an den See.
+A2|Der neue Kollege, der aus Spanien kommt, ist sehr nett.
+A2|Sie hat sich über das Geschenk ihrer Freundin gefreut.
+A2|Früher musste ich jeden Tag um sechs Uhr aufstehen.
+A2|Das ist das schönste Zimmer, das ich je gesehen habe.
+A2|Könnten Sie mir bitte sagen, wie viel das kostet?
+A2|Wir stellen das große Regal neben die Tür.
+A2|Er interessiert sich nicht für Fußball, sondern für Musik.
+A2|Nächste Woche ziehen wir in eine größere Wohnung um.
+B1|Obwohl es stark regnete, gingen die Kinder ohne Schirm zur Schule.
+B1|Nachdem wir die Koffer gepackt hatten, fuhren wir zum Flughafen.
+B1|Je länger ich hier lebe, desto wohler fühle ich mich.
+B1|Das alte Rathaus wurde im vergangenen Jahr vollständig renoviert.
+B1|Ich hätte dich angerufen, wenn ich deine Nummer gehabt hätte.
+B1|Sie hat aufgehört zu rauchen, um gesünder zu leben.
+B1|Wegen des Streiks fallen heute sämtliche Regionalzüge aus.
+B1|Können Sie mir erklären, warum die Rechnung so hoch ist?
+B1|Sowohl die Eltern als auch die Lehrer waren mit dem Ergebnis zufrieden.
+B1|Lassen Sie Ihr Gepäck bitte nicht unbeaufsichtigt stehen.
+B2|Angesichts der steigenden Preise verzichten viele Haushalte auf größere Anschaffungen.
+B2|Die von der Gemeinde geplanten Maßnahmen stoßen bei den Anrainern auf Widerstand.
+B2|Der Minister betonte, er habe von den Vorwürfen erst aus den Medien erfahren.
+B2|Es ist nicht auszuschließen, dass sich die Lage in den kommenden Wochen verschlechtert.
+B2|Hätte man früher reagiert, wäre der Schaden wesentlich geringer ausgefallen.
+B2|Zahlreiche Untersuchungen belegen, dass ausreichend Schlaf die Konzentration fördert.
+B2|Sofern alle Unterlagen vollständig sind, wird Ihr Antrag innerhalb eines Monats bearbeitet.
+B2|Dass sie die Stelle trotz ihrer Erfahrung nicht bekommen hat, kann ich nicht nachvollziehen.
+B2|Der Vortrag war so anschaulich, dass selbst Laien den Zusammenhang verstanden.
+B2|Statt sich zu beschweren, sollte man konkrete Verbesserungsvorschläge machen.

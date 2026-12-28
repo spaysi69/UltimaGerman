@@ -1,0 +1,86 @@
+# Austria | Germany | Switzerland | English
+das Sackerl|die Tüte|der Sack / das Säckli|bag
+der Paradeiser|die Tomate|die Tomate|tomato
+der Erdapfel|die Kartoffel|die Kartoffel|potato
+die Marille|die Aprikose|die Aprikose|apricot
+der Karfiol|der Blumenkohl|der Blumenkohl|cauliflower
+die Fisole|die grüne Bohne|die Bohne|green bean
+der Kukuruz|der Mais|der Mais|sweetcorn
+der Topfen|der Quark|der Quark|curd cheese
+das Schlagobers|die Schlagsahne|der Schlagrahm|whipped cream
+der Sauerrahm|die saure Sahne|der Sauerrahm|sour cream
+die Semmel|das Brötchen|das Brötli|bread roll
+das Faschierte|das Hackfleisch|das Hackfleisch|minced meat
+das Hendl|das Hähnchen|das Poulet|chicken
+der Vogerlsalat|der Feldsalat|der Nüsslisalat|lamb's lettuce
+die Eierspeis|das Rührei|das Rührei|scrambled eggs
+der Palatschinken|der Pfannkuchen|die Omelette|pancake
+die Ribisel|die Johannisbeere|die Johannisbeere|currant
+der Kren|der Meerrettich|der Meerrettich|horseradish
+die Jause|die Brotzeit / der Imbiss|der Znüni / das Zvieri|snack
+das Nachtmahl|das Abendessen|das Nachtessen|dinner
+der Kasten|der Schrank|der Kasten|wardrobe
+der Sessel|der Stuhl|der Stuhl|chair
+das Stiegenhaus|das Treppenhaus|das Treppenhaus|stairwell
+die Stiege|die Treppe|die Treppe|stairs
+das Vorzimmer|der Flur / die Diele|der Korridor|hallway
+der Lift|der Aufzug|der Lift|lift
+der Polster|das Kissen|das Kissen|cushion
+der Rauchfang|der Schornstein|das Kamin|chimney
+der Mistkübel|der Mülleimer|der Abfalleimer|bin
+die Kassa|die Kasse|die Kasse|checkout
+der Bankomat|der Geldautomat|der Bancomat|cash machine
+die Matura|das Abitur|die Matur(a)|school-leaving exam
+die Volksschule|die Grundschule|die Primarschule|primary school
+die Mittelschule|die Sekundarschule|die Sekundarschule|lower secondary school
+der Lehrling|der / die Auszubildende|der Lehrling|apprentice
+die Schularbeit|die Klassenarbeit|die Prüfung|written class test
+der Kindergarten|die Kita / der Kindergarten|der Kindergarten|nursery
+das Spital|das Krankenhaus|das Spital|hospital
+die Ordination|die Praxis|die Praxis|doctor's surgery
+der Krankenstand|die Krankschreibung|die Krankschreibung|sick leave
+die Rettung|der Krankenwagen|die Ambulanz|ambulance
+die Straßenbahn / die Bim|die Straßenbahn|das Tram|tram
+der Führerschein|der Führerschein|der Führerausweis|driving licence
+der Autobus|der Bus|das Postauto / der Bus|bus
+das Fahrrad / das Rad|das Fahrrad|das Velo|bicycle
+der Schaffner|der Schaffner / Zugbegleiter|der Kondukteur|conductor
+der Fahrschein|die Fahrkarte|das Billett|ticket
+parken|parken|parkieren|to park
+grillen|grillen|grillieren|to barbecue
+der Jänner|der Januar|der Januar|January
+der Feber|der Februar|der Februar|February
+heuer|dieses Jahr|dieses Jahr|this year
+in der Früh|morgens / am Morgen|am Morgen|in the morning
+die Trafik|der Tabakladen|der Kiosk|tobacconist's, newsagent
+das Kuvert|der Briefumschlag|das Couvert|envelope
+das Gewand|die Kleidung|die Kleider|clothes
+die Haube|die Mütze|die Mütze|woolly hat
+der Schlapfen|der Hausschuh|der Finken|slipper
+das Pickerl|der Aufkleber / die Plakette|der Kleber|sticker
+der Zipp|der Reißverschluss|der Reissverschluss|zip
+picken|kleben|kleben|to stick
+sperren (zusperren)|abschließen|abschliessen|to lock
+schauen|gucken|schauen / luege|to look
+sich ausgehen|reichen, klappen|reichen|to work out, be enough
+ich bin gesessen|ich habe gesessen|ich bin gesessen|I sat
+ich bin gestanden|ich habe gestanden|ich bin gestanden|I stood
+Grüß Gott|Guten Tag|Grüezi|hello (formal)
+Servus|Hallo / Tschüss|Salü / Tschau|hi / bye
+Auf Wiederschauen|Auf Wiedersehen|Auf Wiederluege|goodbye
+Baba|Tschüss|Tschau|bye (informal)
+Mahlzeit!|Guten Appetit!|En Guete!|enjoy your meal
+der Hausmeister|der Hausmeister|der Abwart / Hauswart|caretaker
+der Meldezettel|die Meldebescheinigung|die Wohnsitzbestätigung|proof of residence
+das Bundesland|das Bundesland|der Kanton|federal state / canton
+der Landeshauptmann|der Ministerpräsident|der Regierungspräsident|head of state government
+der Nationalrat|der Bundestag|der Nationalrat|lower house of parliament
+der Magistrat|die Stadtverwaltung|die Stadtverwaltung|city administration
+der Zivildiener|der Bundesfreiwillige|der Zivildienstleistende|person doing civilian service
+die Aktion|das Sonderangebot|die Aktion|special offer
+das Pfand|das Pfand|das Depot|deposit
+der Konsument|der Verbraucher|der Konsument|consumer
+die Karenz|die Elternzeit|der Elternurlaub|parental leave
+die Pension|die Rente|die Rente / Pensionierung|(old-age) pension
+der Pensionist|der Rentner|der Rentner|pensioner
+der Selbstbehalt|die Selbstbeteiligung|der Selbstbehalt|excess (insurance)

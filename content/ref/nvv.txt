@@ -1,0 +1,77 @@
+# phrase | plain verb | English | example
+eine Entscheidung treffen|entscheiden|make a decision|Wir müssen heute eine Entscheidung treffen.
+eine Rolle spielen|wichtig sein|play a role|Das Alter spielt keine Rolle.
+in Anspruch nehmen|nützen|make use of|Sie können die Beratung kostenlos in Anspruch nehmen.
+zur Verfügung stehen|verfügbar sein|be available|Für Fragen stehe ich Ihnen gern zur Verfügung.
+zur Verfügung stellen|geben|provide|Die Firma stellt uns Laptops zur Verfügung.
+Maßnahmen ergreifen|handeln|take measures|Die Regierung muss Maßnahmen ergreifen.
+einen Beitrag leisten|beitragen|make a contribution|Jeder kann einen Beitrag zum Klimaschutz leisten.
+Kritik üben|kritisieren|criticise|Die Opposition übt Kritik an dem Gesetz.
+in Frage stellen|bezweifeln|call into question|Niemand stellt die Ergebnisse in Frage.
+in Frage kommen|möglich sein|be an option|Ein Umzug kommt für mich nicht in Frage.
+eine Frage stellen|fragen|ask a question|Darf ich Ihnen eine Frage stellen?
+Bescheid geben|informieren|let someone know|Bitte geben Sie mir bis Freitag Bescheid.
+Bescheid wissen|informiert sein|know about it|Weiß die Chefin schon Bescheid?
+Rücksicht nehmen auf|rücksichtsvoll sein|be considerate of|Nehmen Sie bitte Rücksicht auf die Nachbarn.
+Verantwortung übernehmen|verantwortlich sein|take responsibility|Sie möchte mehr Verantwortung übernehmen.
+Verantwortung tragen|verantwortlich sein|bear responsibility|Eltern tragen Verantwortung für ihre Kinder.
+Einfluss haben auf|beeinflussen|influence|Das Wetter hat Einfluss auf unsere Stimmung.
+Abschied nehmen|sich verabschieden|say farewell|Es fiel ihr schwer, Abschied zu nehmen.
+Platz nehmen|sich setzen|take a seat|Bitte nehmen Sie Platz!
+Stellung nehmen zu|seine Meinung sagen|comment on|Der Minister wollte dazu nicht Stellung nehmen.
+in Kauf nehmen|akzeptieren|put up with|Dafür nehme ich einen langen Weg in Kauf.
+Abstand halten|nicht zu nahe kommen|keep one's distance|Halten Sie bitte Abstand.
+ein Gespräch führen|sprechen|have a conversation|Wir haben ein langes Gespräch geführt.
+einen Vertrag abschließen|vereinbaren|sign a contract|Sie hat einen neuen Vertrag abgeschlossen.
+einen Antrag stellen|beantragen|file an application|Den Antrag können Sie online stellen.
+Beschwerde einlegen|sich beschweren|lodge a complaint|Gegen den Bescheid kann man Beschwerde einlegen.
+Forderungen stellen|fordern|make demands|Die Gewerkschaft stellt neue Forderungen.
+Interesse wecken|interessant machen|arouse interest|Der Titel hat mein Interesse geweckt.
+Hoffnung machen|ermutigen|give hope|Die Ärztin hat uns Hoffnung gemacht.
+Eindruck machen auf|beeindrucken|impress|Sie hat großen Eindruck auf mich gemacht.
+den Eindruck haben|glauben|have the impression|Ich habe den Eindruck, dass er müde ist.
+Erfahrungen sammeln|lernen|gain experience|Im Ausland kann man viele Erfahrungen sammeln.
+Fortschritte machen|besser werden|make progress|Du hast große Fortschritte gemacht.
+sich Mühe geben|sich bemühen|make an effort|Er gibt sich viel Mühe.
+Druck ausüben|zwingen wollen|put pressure on|Die Medien üben Druck auf die Politik aus.
+unter Druck stehen|Stress haben|be under pressure|Viele Jugendliche stehen unter Druck.
+Schaden anrichten|beschädigen|cause damage|Der Sturm hat großen Schaden angerichtet.
+Hilfe leisten|helfen|give help|Bei einem Unfall muss man Erste Hilfe leisten.
+Widerstand leisten|sich wehren|resist|Die Bewohner leisteten Widerstand gegen den Plan.
+zum Ausdruck bringen|ausdrücken|express|Er brachte seinen Dank zum Ausdruck.
+zur Sprache bringen|ansprechen|raise (a topic)|Sie hat das Problem zur Sprache gebracht.
+in Betracht ziehen|überlegen|consider|Haben Sie auch andere Lösungen in Betracht gezogen?
+in Erfüllung gehen|wahr werden|come true|Ihr Traum ist in Erfüllung gegangen.
+in Kraft treten|gültig werden|come into force|Das Gesetz tritt am 1. Jänner in Kraft.
+in Vergessenheit geraten|vergessen werden|fall into oblivion|Das alte Handwerk gerät in Vergessenheit.
+ums Leben kommen|sterben|lose one's life|Bei dem Unfall kam niemand ums Leben.
+zu Ende gehen|enden|come to an end|Der Urlaub geht leider zu Ende.
+zu Ende bringen|beenden|finish|Ich möchte das Projekt noch zu Ende bringen.
+zu Wort kommen|sprechen dürfen|get a chance to speak|In der Diskussion kamen alle zu Wort.
+zustande kommen|gelingen|come about|Die Einigung kam erst nach Stunden zustande.
+Bezug nehmen auf|sich beziehen auf|refer to|Ich nehme Bezug auf Ihr Schreiben vom 3. Mai.
+Vertrauen haben zu|vertrauen|trust|Zu meiner Ärztin habe ich großes Vertrauen.
+Zeit verbringen|–|spend time|Wir verbringen viel Zeit miteinander.
+Lust haben auf|wollen|feel like|Hast du Lust auf ein Eis?
+Recht haben|–|be right|Damit haben Sie natürlich recht.
+Gefahr laufen|riskieren|run the risk|Wir laufen Gefahr, den Termin zu verpassen.
+ein Risiko eingehen|riskieren|take a risk|Dieses Risiko möchte ich nicht eingehen.
+Vorbereitungen treffen|vorbereiten|make preparations|Wir treffen gerade die letzten Vorbereitungen.
+eine Vereinbarung treffen|vereinbaren|make an agreement|Sie haben eine schriftliche Vereinbarung getroffen.
+eine Lösung finden|lösen|find a solution|Gemeinsam finden wir sicher eine Lösung.
+Ordnung schaffen|aufräumen|bring order|Der neue Chef will Ordnung schaffen.
+den Vorschlag machen|vorschlagen|make the suggestion|Darf ich einen Vorschlag machen?
+Wert legen auf|wichtig finden|attach importance to|Ich lege großen Wert auf Pünktlichkeit.
+auf Kosten gehen|schaden|be at the expense of|Der Stress geht auf Kosten der Gesundheit.
+im Mittelpunkt stehen|am wichtigsten sein|be the centre of attention|Bei uns steht der Mensch im Mittelpunkt.
+in der Lage sein|können|be able to|Ich bin leider nicht in der Lage zu kommen.
+einen Fehler begehen|falsch handeln|make a mistake|Er hat einen schweren Fehler begangen.
+Protest erheben|protestieren|protest|Die Anrainer erhoben Protest.
+Anerkennung finden|anerkannt werden|be recognised|Ihre Arbeit fand weltweit Anerkennung.
+Verständnis haben für|verstehen|understand, sympathise|Ich habe Verständnis für Ihre Situation.
+Gebrauch machen von|gebrauchen|make use of|Machen Sie von Ihrem Wahlrecht Gebrauch!
+sich Gedanken machen über|nachdenken|think about|Hast du dir darüber schon Gedanken gemacht?
+Nachteile mit sich bringen|nachteilig sein|bring disadvantages|Das Pendeln bringt viele Nachteile mit sich.
+zur Folge haben|verursachen|result in|Der Streik hatte große Verspätungen zur Folge.
+Abhilfe schaffen|ein Problem lösen|remedy the situation|Ein neues Gesetz soll Abhilfe schaffen.
+Auskunft geben|informieren|give information|Können Sie mir bitte Auskunft geben?

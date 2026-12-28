@@ -1,0 +1,45 @@
+- group: Official exam material
+  items:
+  - [ÖSD model tests and practice books, "https://osd.at/", "B1 B2", "Free PDFs for every level. Do one at the start and keep two unseen for the last three weeks.", key]
+  - [Testsam: audio for the ÖSD model tests, "https://www.testsam.at", "B1 B2", "Free recordings that go with the official papers. Few learners know it exists.", hidden]
+  - [Goethe B1 model tests, "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_erwachsene.pdf", "B1", "ÖSD B1 and Goethe B1 are the same joint exam, so every Goethe B1 paper is valid practice.", hidden]
+  - [Goethe online exercises, "https://www.goethe.de/ins/ro/de/spr/ueb.html", "A1 B2", "Free exercises, podcasts and model papers, sorted by level."]
+  - [LexDeutsch: ÖSD B2 task descriptions, "https://www.lexdeutsch.com/oesd-b2/horen", "B2", "Unofficial, but the clearest explanation of the listening table task."]
+- group: Austrian German
+  items:
+  - [ÖIF Sprachportal, "https://sprachportal.at", "A1 B2", "Free courses, listening texts and exam practice from the Austrian Integration Fund.", key]
+  - [ORF news in simple language, "https://orf.at/einfach/", "A2 B1", "Daily Austrian news with the vocabulary and accent of the exam.", hidden]
+  - [APA TopEasy news, "https://www.capito.eu/en/projects/the-apa-topeasy-news/", "A2 B1", "Every story in two versions, A2 and B1, five days a week. Austrian newspapers and ORF teletext carry it. Read A2 first, then B1.", hidden]
+  - [Austrian Parliament in plain German, "https://www.parlament.gv.at/services/barrierefreiheit/einfache-sprache/", "B1", "Short B1 articles about politics, with audio since November 2025.", hidden]
+  - [Ö1 podcasts, "https://oe1.orf.at/podcast", "B2", "Interviews and features. This is what the B2 radio task sounds like."]
+- group: Listening
+  items:
+  - [DW Nicos Weg, "https://learngerman.dw.com/", "A1 B1", "Free video series with exercises.", key]
+  - [DW Top-Thema, "https://learngerman.dw.com/", "B1 B2", "Slow report with text and exercises, twice a week."]
+  - [DW slowly spoken news, "https://learngerman.dw.com/", "B2", "Daily. Listen first, then read along, then repeat aloud."]
+  - [Easy German, "https://www.easygerman.org/", "A2 B2", "Street interviews with subtitles. Good training for the survey voices in B2 listening."]
+  - [Slow German, "https://slowgerman.com/", "A2 B1", "Calm monologues with transcripts."]
+- group: Reading and vocabulary
+  items:
+  - [Klexikon, "https://klexikon.zum.de/", "B1", "A German encyclopedia for children: real text, clear sentences. This app's reading library comes from it.", hidden]
+  - [Onleihe / Goethe eLibrary, "https://www.goethe.de/onleihe", "A2 B2", "Borrow German e-books, audiobooks and magazines free."]
+  - [Tagesschau in simple language, "https://www.tagesschau.de/einfache-sprache", "A2 B1", "Video news on weekdays, reworded and read slowly."]
+  - [DWDS, "https://www.dwds.de/", "B2", "Dictionary with real collocations. Look up a noun and see which verbs go with it.", hidden]
+  - [Tatoeba, "https://tatoeba.org/de/", "A1 B2", "Open sentence database. Source of the example sentences here."]
+- group: Pronunciation and speaking
+  items:
+  - [YouGlish German, "https://youglish.com/german", "A1 B2", "Type a word and hear it in hundreds of real videos.", hidden]
+  - [Forvo, "https://de.forvo.com/languages/de/", "A1 B2", "Words spoken by natives, with Austrian and Swiss speakers."]
+  - [Tandem partners, "https://www.tandem.net/", "A2 B2", "The one thing no software replaces: a person who interrupts you. Two sessions a week from B1."]
+- group: Open tools for deeper work
+  items:
+  - [MERLIN corpus, "https://www.merlin-platform.eu/", "B1 B2", "Real exam texts by learners, rated A1–C1. Read what a passing B1 or B2 text actually looks like.", hidden]
+  - [LanguageTool, "https://languagetool.org/de", "A2 B2", "Open-source grammar checker. Use it after your own correction, never before."]
+  - [DAFlex, "https://cental.uclouvain.be/cefrlex/daflex/", "B2", "Shows at which CEFR level a word appears in textbooks.", hidden]
+  - [Verbformen, "https://www.verbformen.de/", "A1 B2", "Every form of every verb."]
+  - [Anki, "https://apps.ankiweb.net/", "A1 B2", "The scheduler used here, FSRS, is also built into Anki. You can export your words from this app."]
+- group: Books that fit
+  items:
+  - [DaF kompakt neu, "https://www.klett-sprachen.de/", "A1 B1", "Your course book. Its 30 lessons are stations 1–30 of the map. It ends at B1.", key]
+  - [Aspekte neu B2 or Mittelpunkt neu B2, "https://www.klett-sprachen.de/", "B2", "If you want a printed book after DaF kompakt neu."]
+  - [ÖSD practice books B1 and B2, "https://osd.at/", "B1 B2", "Printed collections of further papers with audio."]

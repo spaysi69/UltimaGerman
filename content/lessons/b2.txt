@@ -1,0 +1,194 @@
+@31|Argumentieren und Meinungen|own
+goal: Build an argument: claim, reason, example, conclusion|Use B2 connectors precisely|Disagree politely
+Moderatorin@f3: Soll man Autos aus den Innenstädten verbannen? Darüber diskutieren heute die Verkehrsplanerin Helene Marx und der Kaufmann Rudolf Zach.
+Helene Marx@f1: Es ist unbestritten, dass weniger Verkehr die Luft verbessert. In mehreren Städten ist außerdem die Zahl der Unfälle deutlich zurückgegangen. Entscheidend ist aber etwas anderes: Straßen sind der größte öffentliche Raum, den wir haben, und wir stellen Blech darauf ab.
+Rudolf Zach@m2: Das klingt schön, geht jedoch an der Realität vorbei. Meine Kundinnen kommen zum Teil aus Dörfern, in denen zweimal täglich ein Bus fährt. Wenn sie hier nicht mehr parken können, fahren sie eben ins Einkaufszentrum am Stadtrand.
+Helene Marx@f1: Diesen Einwand verstehe ich. Untersuchungen zeigen allerdings, dass Geschäftsleute den Anteil der Autofahrer unter ihren Kunden oft weit überschätzen.
+Rudolf Zach@m2: Mag sein. Dennoch sollte man mit den Betrieben reden, bevor man Schilder aufstellt, und nicht erst danach.
+Helene Marx@f1: Darin sind wir uns völlig einig.
+q: Was ist für Helene Marx das wichtigste Argument? || Der Platz in der Stadt || Die Luftqualität || Die Unfallzahlen
+q: Was befürchtet Rudolf Zach? || Den Verlust von Kunden || Höhere Mieten || Mehr Busse
+q: Was sagt Helene Marx über Geschäftsleute? || Sie irren sich oft über die Verkehrsmittel ihrer Kunden. || Sie wollen keine Veränderungen. || Sie fahren selbst zu viel Auto.
+q: Worin stimmen beide überein? || Man muss die Betriebe rechtzeitig einbeziehen. || Autos sollten verboten werden. || Der Busverkehr ist gut.
+note: B2 paragraph formula: **claim → reason → example → link**. *Meiner Ansicht nach … Das liegt daran, dass … So zum Beispiel … Folglich …*
+write: Take a position (120 words): „Autos raus aus der Innenstadt?" Two arguments for, one against, your conclusion.
+speak: Discuss with yourself: two minutes for, two minutes against. Record both.
+@32|Arbeitswelt und Bewerbung|own
+goal: Apply for a job in writing and speech|Talk about strengths, weaknesses and conditions|Negotiate
+Herr Fuchs@m2: Frau Osei, Ihre Unterlagen haben uns überzeugt. Was reizt Sie an der Stelle als Teamleiterin?
+Frau Osei@f2: Ich habe in den letzten drei Jahren immer wieder Projekte koordiniert, offiziell aber nie die Verantwortung dafür getragen. Diesen Schritt würde ich jetzt gern machen.
+Herr Fuchs@m2: Sie haben zwischen 2021 und 2022 eine Lücke im Lebenslauf.
+Frau Osei@f2: In dieser Zeit habe ich meine Mutter gepflegt. Ich bin froh, dass ich das getan habe, und ich habe dabei gelernt, unter Druck ruhig zu bleiben.
+Herr Fuchs@m2: Das kann ich gut nachvollziehen. Wie würden Sie mit einem Mitarbeiter umgehen, der ständig zu spät kommt?
+Frau Osei@f2: Zunächst würde ich unter vier Augen nach den Gründen fragen. Sollte sich nichts ändern, müsste man klare Vereinbarungen treffen, am besten schriftlich.
+Herr Fuchs@m2: Und Ihre Gehaltsvorstellung?
+Frau Osei@f2: Ich habe mich am Kollektivvertrag orientiert. Aufgrund meiner Erfahrung stelle ich mir 3.600 Euro brutto vor. Wichtiger wäre mir allerdings ein Tag Homeoffice pro Woche.
+q: Warum bewirbt sich Frau Osei? || Sie möchte Verantwortung übernehmen. || Sie wurde gekündigt. || Sie möchte weniger arbeiten.
+q: Was hat sie 2021–2022 gemacht? || Ein Familienmitglied betreut || Eine Ausbildung || Eine Reise
+q: Was würde sie bei Problemen zuerst tun? || Ein persönliches Gespräch führen || Eine schriftliche Warnung schicken || Den Mitarbeiter entlassen
+q: Was ist ihr wichtiger als das Gehalt? || Teilweise zu Hause zu arbeiten || Ein Firmenauto || Kürzere Arbeitszeit
+note: In Austrian job ads the minimum gross salary must be stated, usually according to the *Kollektivvertrag* and paid **14 times** a year.
+write: Write a cover letter email for a job you'd like (120 words): reason, experience, strengths, request for an interview.
+speak: Role play: job interview. Answer: strengths, weakness, gap in the CV, salary.
+@33|Wissenschaft und Forschung|own
+goal: Understand reports about studies|Unpack nominal style and participle phrases|Describe results carefully
+Moderatorin@f3: Immer wieder liest man in der Zeitung: „Studie beweist: Schokolade macht schlank." Peter Lang, Sie sind Wissenschaftsjournalist. Kann man so etwas glauben?
+Peter Lang@m1: Dieses Beispiel ist wunderbar, denn es war ein Trick. Ein Journalist hat 2015 absichtlich eine schlechte Studie durchgeführt, um zu zeigen, wie leicht sich Medien täuschen lassen. Mit nur fünfzehn Versuchspersonen! Trotzdem wurde sie weltweit zitiert.
+Moderatorin@f3: Woran erkenne ich denn eine seriöse Studie?
+Peter Lang@m1: Achten Sie auf drei Dinge. Erstens: Wie viele Menschen haben teilgenommen? Zweitens: Wer hat die Untersuchung bezahlt? Und drittens, das wird am häufigsten vergessen: Ein Zusammenhang ist noch keine Ursache.
+Moderatorin@f3: Das müssen Sie erklären.
+Peter Lang@m1: Wenn mehr Eis verkauft wird, ertrinken auch mehr Menschen. Natürlich ist nicht das Eis schuld, sondern der Sommer. Bei Gesundheitsthemen merken wir das oft nicht.
+Moderatorin@f3: Sollte man also gar nichts mehr glauben?
+Peter Lang@m1: Im Gegenteil! Gute Wissenschaft sagt eben auch, was sie nicht weiß.
+q: Was war an der Schokoladenstudie besonders? || Sie sollte die Medien testen. || Sie hatte sehr viele Teilnehmer. || Sie wurde nie veröffentlicht.
+q: Welcher Fehler ist am häufigsten? || Zusammenhang und Ursache zu verwechseln || Zu viele Personen zu befragen || Die Kosten zu verschweigen
+q: Wozu dient das Beispiel mit dem Eis? || Es zeigt, dass ein dritter Faktor wirken kann. || Es zeigt, dass Eis gefährlich ist. || Es zeigt, dass Studien falsch zitiert werden.
+q: Was denkt Peter Lang über gute Wissenschaft? || Sie nennt ihre Grenzen. || Sie ist selten. || Sie beweist alles.
+note: Careful language scores at B2: *Die Studie legt nahe, dass … / Es scheint, als ob … / Vermutlich hängt das damit zusammen, dass …*
+write: Summarise the interview in 80 words. Don't copy any full sentence.
+speak: Explain a scientific fact or invention to a friend in two minutes.
+@34|Medien und Digitalisierung|own
+goal: Discuss media and artificial intelligence|Understand reported speech in the news|Express assumptions
+Sprecher@m2: In einer Wiener Volksschule sollen Kinder lernen, Falschmeldungen zu erkennen. Die Lehrerin Miriam Koch zeigt ihnen dafür ein Bild des Stephansdoms, auf dem ein riesiger Tintenfisch sitzt.
+Miriam Koch@f1: Zuerst lachen alle. Dann zeige ich ihnen ein zweites Bild, auf dem einfach nur ein Politiker in einem Café sitzt, und frage: Echt oder nicht? Da wird es plötzlich still.
+Sprecher@m2: Auch dieses Foto war mit künstlicher Intelligenz erzeugt worden. Laut Koch hätten die Kinder sofort nach Fehlern gesucht: Eines habe entdeckt, dass die Hand sechs Finger hatte.
+Miriam Koch@f1: Solche Fehler wird es bald nicht mehr geben. Deshalb bringe ich ihnen andere Fragen bei: Wer hat das veröffentlicht? Wem nützt es? Steht es auch woanders?
+Sprecher@m2: Die Eltern hätten sich übrigens gewünscht, dass die Lehrerin denselben Kurs auch für Erwachsene anbiete. Der erste Termin sei nach zwei Tagen ausgebucht gewesen.
+q: Warum zeigt die Lehrerin das zweite Bild? || Weil man die Fälschung nicht sofort erkennt. || Weil es lustiger ist. || Weil es einen Politiker lobt.
+q: Was hat ein Kind bemerkt? || Einen Fehler an der Hand || Einen falschen Namen || Ein altes Datum
+q: Worauf sollen die Kinder achten? || Auf die Herkunft und den Zweck einer Meldung || Auf die Qualität der Farben || Auf die Anzahl der Finger
+q: Wie reagierten die Eltern? || Sie wollten den Kurs auch besuchen. || Sie beschwerten sich. || Sie verboten ihren Kindern das Internet.
+note: Konjunktiv I (*er habe, sie sei*) signals reported speech. In the newspaper texts of the B2 exam it tells you: this is someone's claim, not a fact.
+write: Take a position (120 words): „Sollen Schüler künstliche Intelligenz für Hausübungen verwenden dürfen?"
+speak: Describe your media consumption yesterday. What was useful, what was wasted time?
+@35|Umwelt und Klima|own
+goal: Discuss environmental problems and solutions|Use noun-verb phrases|Describe causes and effects
+Moderator@m3: Frau Doktor Thaler, Sie messen seit zwanzig Jahren die Pasterze, den größten Gletscher Österreichs. Was beobachten Sie?
+Frau Thaler@f1: Als ich anfing, konnte man das Eis noch direkt vom Parkplatz aus erreichen. Heute steigt man fast eine Stunde ab. In manchen Jahren hat die Zunge mehr als sechzig Meter an Länge verloren.
+Moderator@m3: Spielt das für Menschen im Tal überhaupt eine Rolle?
+Frau Thaler@f1: Eine sehr große. Gletscher sind Wasserspeicher. Wenn sie verschwinden, fehlt im Sommer Wasser für die Kraftwerke und die Landwirtschaft. Außerdem wird der Boden instabil, sodass es häufiger zu Felsstürzen kommt.
+Moderator@m3: Was kann der Einzelne tun? Ist es nicht sinnlos, wenn ich auf einen Flug verzichte?
+Frau Thaler@f1: Dieses Argument höre ich oft. Natürlich muss vor allem die Politik Maßnahmen ergreifen. Aber Politik verändert sich, wenn sich Menschen verändern. Für die Pasterze ist es übrigens zu spät. Für viele andere Dinge nicht.
+q: Was hat sich an der Pasterze verändert? || Der Weg zum Eis ist viel länger geworden. || Der Parkplatz wurde verlegt. || Das Eis ist dicker geworden.
+q: Welche Folge hat das Schmelzen? || Im Sommer gibt es weniger Wasser. || Die Kraftwerke produzieren mehr Strom. || Der Boden wird stabiler.
+q: Wer muss laut Frau Thaler vor allem handeln? || Die Politik || Die Bauern || Die Touristen
+q: Wie sieht sie die Zukunft der Pasterze? || Sie ist nicht mehr zu retten. || Sie wird wieder wachsen. || Sie ist noch unklar.
+note: Noun-verb phrases (*eine Rolle spielen, Maßnahmen ergreifen, einen Beitrag leisten*) appear in the gap letter of the B2 reading exam. Learn them as one block.
+write: Letter to the editor (120 words): what should your city do for the climate? One counter-argument, one example.
+speak: Discuss: „Fliegen sollte viel teurer werden."
+@36|Gesundheit und Psychologie|own
+goal: Talk about stress, sleep and habits|Advise someone in detail|Use adjectives with prepositions
+Tobias@m1: Ich bin ständig müde, obwohl ich acht Stunden im Bett liege. Vielleicht sollte ich Tabletten nehmen?
+Beraterin@f1: Davon würde ich vorerst abraten. Erzählen Sie mir lieber, wie Ihre Abende aussehen.
+Tobias@m1: Um zehn schaue ich noch schnell die Mails durch. Dann noch ein paar Videos, um abzuschalten. Gegen elf mache ich das Licht aus, und dann fängt mein Kopf erst richtig zu arbeiten an.
+Beraterin@f1: Und was tun Sie dann?
+Tobias@m1: Ich schaue auf die Uhr und rechne, wie viele Stunden mir noch bleiben.
+Beraterin@f1: Genau das macht Sie wach! Drehen Sie den Wecker um. Und noch etwas: Wenn Sie nach zwanzig Minuten nicht schlafen, stehen Sie auf und tun Sie etwas Langweiliges. Ihr Gehirn soll lernen, dass das Bett zum Schlafen da ist und nicht zum Grübeln.
+Tobias@m1: Und die Mails?
+Beraterin@f1: Schreiben Sie um acht Uhr alles auf, was Sie morgen erledigen müssen. Was auf dem Papier steht, muss nicht im Kopf bleiben.
+q: Warum ist Tobias müde? || Er kann nicht einschlafen. || Er geht zu früh ins Bett. || Er nimmt Tabletten.
+q: Was hält die Beraterin von Tabletten? || Sie rät im Moment davon ab. || Sie empfiehlt sie. || Sie verschreibt sie sofort.
+q: Was soll Tobias tun, wenn er nicht schlafen kann? || Aufstehen || Auf die Uhr schauen || Videos ansehen
+q: Wozu dient die Liste am Abend? || Um den Kopf freizubekommen || Um mehr Arbeit zu schaffen || Um früher aufzustehen
+note: Task 1 of the B2 oral exam is a **counselling conversation**. Ask first (*Wie sieht dein Alltag aus?*), then advise, react to objections, sum up.
+write: Reply to a friend who is overworked (120 words): show understanding, give three pieces of advice, make an offer.
+speak: Counselling role play: your partner wants to stop smoking / learn better / find a hobby.
+@37|Gesellschaft und Migration|own
+goal: Discuss family models and generations|Use formal prepositions|Weigh up social issues
+Moderatorin@f3: Vier Generationen unter einem Dach, das klingt nach früher. In Wien-Aspern wohnen im Projekt „Gemeinsam" sechzig Menschen zwischen null und neunundachtzig Jahren, die nicht miteinander verwandt sind. Herr Seidl, wie funktioniert das?
+Herr Seidl@m3: Jeder hat seine eigene Wohnung, das ist wichtig. Dazu gibt es eine große Küche, eine Werkstatt und einen Garten für alle. Einmal im Monat setzen wir uns zusammen und streiten.
+Moderatorin@f3: Worüber streitet man denn?
+Herr Seidl@m3: Über Kinderwagen im Gang, über Hunde, über die Frage, ob man Fleisch grillen darf. Angesichts dessen, was andere Menschen in meinem Alter erleben, sind das aber herrliche Probleme.
+Moderatorin@f3: Wie meinen Sie das?
+Herr Seidl@m3: Viele meiner ehemaligen Kollegen reden tagelang mit niemandem. Als ich im Winter die Grippe hatte, standen drei Töpfe Suppe vor meiner Tür. Dafür repariere ich Fahrräder und höre mir Liebeskummer an.
+q: Wer wohnt in dem Haus? || Menschen verschiedenen Alters, die keine Familie sind || Eine große Familie || Nur ältere Menschen
+q: Was teilen sich die Bewohner? || Küche, Werkstatt und Garten || Die Wohnungen || Die Autos
+q: Wie bewertet Herr Seidl die Konflikte? || Sie sind harmlos im Vergleich zur Einsamkeit. || Sie machen ihn krank. || Sie sind sehr ernst.
+q: Was gibt Herr Seidl den anderen? || Hilfe und ein offenes Ohr || Geld || Kochkurse
+note: Formal prepositions with genitive (*angesichts, hinsichtlich, aufgrund*) make a text sound like B2 at once. One or two per text are enough.
+write: Take a position (120 words): „Kinder sollten im Alter für ihre Eltern sorgen."
+speak: Describe the family model in your country and compare it with Austria.
+@38|Wirtschaft und Konsum|own
+goal: Write a convincing complaint|Talk about consumption and advertising|Express regret with *hätte … sollen*
+Anrufer@m1: Guten Tag, ich rufe wegen einer Rechnung an, die ich nicht nachvollziehen kann. Laut Vertrag kostet mein Handytarif neunzehn Euro, abgebucht wurden aber dreiundsechzig.
+Kundenservice@f2: Einen Moment, ich sehe nach. Ja, da wurde ein Zusatzpaket aktiviert.
+Anrufer@m1: Das habe ich nie bestellt!
+Kundenservice@f2: Es wurde am vierten März über Ihr Handy bestätigt. Möglicherweise haben Sie eine Werbung angeklickt.
+Anrufer@m1: Selbst wenn, dann hätte man mich deutlich auf die Kosten hinweisen müssen. Ich widerspreche der Rechnung und möchte das auch schriftlich bestätigt haben.
+Kundenservice@f2: Ich verstehe Ihren Ärger. Ich könnte Ihnen die Hälfte gutschreiben.
+Anrufer@m1: Damit bin ich nicht einverstanden. Wenn wir uns nicht einigen, wende ich mich an die Arbeiterkammer.
+Kundenservice@f2: Warten Sie bitte kurz … Also, wir schreiben Ihnen den ganzen Betrag gut und sperren solche Pakete für die Zukunft.
+Anrufer@m1: Danke. Ich hätte gleich so deutlich werden sollen!
+q: Worüber beschwert sich der Anrufer? || Über zu hohe Kosten || Über ein kaputtes Handy || Über schlechten Empfang
+q: Wie erklärt die Firma den Betrag? || Ein Zusatzpaket wurde bestätigt. || Der Tarif ist teurer geworden. || Er hat zu viel telefoniert.
+q: Welches Angebot lehnt der Anrufer ab? || Die Hälfte zurückzubekommen || Den ganzen Betrag zurückzubekommen || Ein neues Handy
+q: Was bringt die Firma zum Nachgeben? || Die Ankündigung, sich an die Arbeiterkammer zu wenden || Eine Kündigung || Ein Brief vom Anwalt
+note: Complaint structure for the B2 exam: reference (order, date) → what was promised → what happened (2–3 defects) → what you did → **concrete demand with deadline** → closing.
+write: Complaint (120 words): a language course wasn't as advertised. Four content points, clear demand.
+speak: Phone a company, refuse the first offer, reach a compromise.
+@39|Kultur und Literatur|own
+goal: Describe and interpret pictures|Talk about books and films|Speculate about people and situations
+Buchhändlerin@f1: Suchen Sie etwas Bestimmtes?
+Kunde@m1: Ein Geschenk für meine Schwester. Sie lebt seit Kurzem in Wien und möchte etwas lesen, das hier spielt. Es sollte nicht zu schwer sein.
+Buchhändlerin@f1: Kennt sie „Der Trafikant" von Robert Seethaler? Ein siebzehnjähriger Bursche kommt 1937 vom Attersee nach Wien, arbeitet in einer Trafik und freundet sich mit Sigmund Freud an.
+Kunde@m1: Das klingt fast ein bisschen lustig.
+Buchhändlerin@f1: Am Anfang ist es das auch. Doch dann ändert sich mit der Politik die Stimmung, und man spürt, wie die Angst in den Alltag kriecht. Die Sätze sind kurz und klar, deshalb empfehle ich es gern Menschen, die Deutsch lernen.
+Kunde@m1: Gibt es davon nicht auch einen Film?
+Buchhändlerin@f1: Ja, mit Bruno Ganz als Freud. Aber sie sollte unbedingt zuerst das Buch lesen. Im Kopf sind die Bilder immer besser.
+q: Was für ein Buch sucht der Kunde? || Ein leicht lesbares, das in Wien spielt || Einen Krimi || Ein Buch über Politik
+q: Wovon handelt „Der Trafikant"? || Von einem jungen Mann im Wien der 1930er-Jahre || Von Freuds Kindheit || Vom Attersee heute
+q: Warum eignet sich das Buch für Lernende? || Wegen der einfachen Sätze || Weil es kurz ist || Weil es lustig ist
+q: Was rät die Buchhändlerin? || Zuerst zu lesen und dann den Film anzusehen || Nur den Film anzusehen || Ein anderes Buch zu nehmen
+note: Picture task formula: **choice → overview → details (foreground, background, left, right) → people and mood → speculation (*dürfte, könnte*) → own experience.**
+write: Review a film or book for a magazine (120 words): content, strengths, one criticism, recommendation.
+speak: Choose a photo on your phone and describe it for three minutes with the formula.
+@40|Recht, Politik und Verwaltung in Österreich|own
+goal: Deal with authorities|Understand official letters|Use register and modal particles
+Frau Kovács@f2: Ich habe diesen Brief bekommen und verstehe ehrlich gesagt nur die Hälfte. „Sie werden ersucht, binnen vierzehn Tagen die fehlenden Unterlagen nachzureichen, widrigenfalls Ihr Antrag zurückgewiesen wird."
+Sozialarbeiter@m2: Das klingt schlimmer, als es ist. Man bittet Sie, innerhalb von zwei Wochen etwas nachzuschicken. Wenn Sie es nicht tun, wird Ihr Antrag abgelehnt.
+Frau Kovács@f2: Und welche Unterlagen fehlen denn?
+Sozialarbeiter@m2: Hier unten steht es: der Einkommensnachweis der letzten drei Monate und der Meldezettel Ihres Sohnes.
+Frau Kovács@f2: Den Lohnzettel vom letzten Monat bekomme ich aber erst Ende des Monats!
+Sozialarbeiter@m2: Dann rufen Sie am besten gleich an und ersuchen um eine Fristverlängerung. Lassen Sie sich das unbedingt per Mail bestätigen. Und falls doch eine Ablehnung kommt: Gegen einen Bescheid kann man binnen vier Wochen Beschwerde einlegen.
+Frau Kovács@f2: Warum schreiben die denn nicht so, wie Sie reden?
+Sozialarbeiter@m2: Das fragt sich halb Österreich.
+q: Was muss Frau Kovács tun? || Dokumente nachreichen || Eine Strafe zahlen || Einen neuen Antrag stellen
+q: Was bedeutet „widrigenfalls"? || Wenn das nicht geschieht || In jedem Fall || Trotzdem
+q: Warum braucht sie mehr Zeit? || Ein Lohnzettel fehlt noch. || Ihr Sohn ist verreist. || Sie versteht den Brief nicht.
+q: Was kann man gegen einen Bescheid tun? || Innerhalb von vier Wochen Beschwerde einlegen || Nichts || Vierzehn Tage warten
+note: Useful offices: *Magistrat / Bezirkshauptmannschaft* (city / district authority), *ÖGK* (health insurance), *AMS* (job centre), *Arbeiterkammer* (free legal advice for employees), *Finanzamt*.
+write: Ask an authority for an extension of a deadline (120 words): reference, reason, new date, thanks.
+speak: Explain to a friend how to register, open an account or get insured in Austria.
+@41|Bildung und lebenslanges Lernen|own
+goal: Compare education systems|Discuss how people learn|Vary register
+Vortragender@m2: Meine Damen und Herren, ich beginne mit einer schlechten Nachricht: Das meiste von dem, was ich Ihnen heute erzähle, werden Sie bis morgen vergessen haben. Das liegt nicht an Ihnen. Unser Gehirn wirft weg, was es nicht braucht.
+Vortragender@m2: Die gute Nachricht lautet: Man kann ihm zeigen, was es behalten soll. Dafür gibt es zwei gut belegte Methoden. Die erste ist, sich selbst abzufragen, statt denselben Text immer wieder zu lesen. Das ist mühsam und fühlt sich deshalb schlechter an, wirkt aber viel besser.
+Vortragender@m2: Die zweite Methode heißt Verteilen. Wer eine Stunde lernt, sollte sie auf mehrere Tage aufteilen. Kurz bevor man etwas vergisst, ist der beste Zeitpunkt, es zu wiederholen.
+Vortragende@f1: Darf ich etwas einwenden? In der Nacht vor der Prüfung habe ich immer am meisten gelernt.
+Vortragender@m2: Und die Prüfung haben Sie wahrscheinlich bestanden. Aber könnten Sie sie heute noch einmal bestehen? Sehen Sie. Es kommt eben darauf an, ob man für den nächsten Tag lernt oder für das nächste Jahrzehnt.
+q: Warum vergessen wir vieles? || Das Gehirn sortiert Unwichtiges aus. || Wir schlafen zu wenig. || Wir lernen zu langsam.
+q: Welche Methode funktioniert gut, ist aber anstrengend? || Sich selbst zu prüfen || Texte mehrmals zu lesen || In der Nacht zu lernen
+q: Wann soll man am besten wiederholen? || Kurz vor dem Vergessen || Sofort danach || Vor dem Schlafen
+q: Was sagt der Vortragende über das Lernen in der letzten Nacht? || Es hilft kurzfristig, aber nicht dauerhaft. || Es hilft nie. || Es ist die beste Methode.
+note: These two methods, self-testing and spacing, are exactly how this app schedules your vocabulary.
+write: Take a position (120 words): „Noten sollten abgeschafft werden."
+speak: Give a short talk: how do you learn best, and what have you changed?
+@42|Prüfungstraining ÖSD B2|own
+goal: Use exam strategies for every task|Manage time and nerves|Take full mock exams
+Prüferin@f1: Guten Tag, nehmen Sie bitte Platz. Mein Name ist Hartmann, das ist mein Kollege, Herr Wolf. Konnten Sie sich gut vorbereiten?
+Kandidatin@f2: Guten Tag! Ja, danke. Ich bin ein bisschen nervös, aber das gehört wohl dazu.
+Prüferin@f1: Das geht allen so. Wir beginnen mit dem ersten Teil. Lassen Sie sich ruhig Zeit.
+Kandidatin@f2: Darf ich kurz nachfragen? Soll ich Ihnen Ratschläge geben, oder besprechen wir das gemeinsam?
+Prüferin@f1: Sie beraten mich. Ich möchte ein Musikinstrument lernen und weiß nicht, welches.
+Kandidatin@f2: Verstehe. Dann würde ich gern zuerst wissen, ob Sie schon einmal ein Instrument gespielt haben.
+Prüferin@f1: Als Kind Blockflöte, aber ich habe es gehasst.
+Kandidatin@f2: Das kann ich gut verstehen! In diesem Fall würde ich etwas empfehlen, bei dem man schnell Erfolg hat, zum Beispiel Ukulele. Was mir gerade nicht einfällt … wie sagt man … das Ding, mit dem man die Saiten zupft?
+Prüferin@f1: Das Plektrum.
+Kandidatin@f2: Genau, danke! Das brauchen Sie bei der Ukulele nämlich gar nicht.
+q: Wie reagiert die Kandidatin, als sie etwas nicht genau weiß? || Sie fragt nach. || Sie schweigt. || Sie spricht Englisch.
+q: Was macht sie zu Beginn der Beratung? || Sie stellt Fragen. || Sie gibt sofort einen Rat. || Sie erzählt von sich.
+q: Was tut sie, als ihr ein Wort fehlt? || Sie umschreibt es. || Sie bricht ab. || Sie wechselt das Thema.
+q: Wie ist die Stimmung in der Prüfung? || Freundlich || Streng || Hektisch
+note: Asking back and paraphrasing is **not** a mistake. Examiners reward it as a communication strategy.
+write: Do both writing tasks of a B2 mock exam in 90 minutes, by hand, with a dictionary.
+speak: Record all three speaking tasks of a B2 mock exam in 15 minutes.

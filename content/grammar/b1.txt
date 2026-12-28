@@ -282,8 +282,12 @@ After *etwas, nichts, viel, wenig*: etwas Schön**es**, nichts Neu**es**. After 
 > Das Problem kann gelöst werden. (sich lassen) => Das Problem lässt sich lösen.
 > Die Tür kann nicht geöffnet werden. (sein + zu) => Die Tür ist nicht zu öffnen.
 ? Das Formular ___ bis Montag abzugeben. | ist | hat | wird
+= Das Fahrrad {lässt} sich leicht reparieren. (lassen)
+= Diese Pilze sind giftig, sie sind nicht {essbar}. (man kann sie nicht essen)
+> Man kann den Text gut lesen. (-bar) => Der Text ist gut lesbar.
+> Alle Fenster müssen geschlossen werden. (sein + zu) => Alle Fenster sind zu schließen.
 # wortbildung|B1|30|Word formation
-> Understand ten times more words without learning them.
+> Understand many more words without learning each one.
 | Pattern | Meaning | Example |
 | -ung, -heit, -keit, -schaft (die) | abstract nouns | Meinung, Freiheit |
 | -er / -erin | person who does it | Lehrer |

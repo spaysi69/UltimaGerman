@@ -1,0 +1,45 @@
+abhängig|von|D|dependent on|Viele sind vom Auto abhängig.
+arm|an|D|poor in|Der Boden ist arm an Nährstoffen.
+aufmerksam|auf|A|aware of|Durch eine Anzeige wurde ich auf die Stelle aufmerksam.
+begeistert|von|D|enthusiastic about|Alle waren von der Aufführung begeistert.
+bekannt|für|A|known for|Graz ist für seine Altstadt bekannt.
+beliebt|bei|D|popular with|Der Trainer ist bei den Kindern sehr beliebt.
+bereit|zu|D|ready for|Sind Sie zu einem Gespräch bereit?
+besorgt|um|A|worried about|Sie ist um ihre Gesundheit besorgt.
+beteiligt|an|D|involved in|An dem Unfall waren drei Autos beteiligt.
+böse|auf|A|angry with|Bist du noch böse auf mich?
+dankbar|für|A|grateful for|Ich bin für jeden Tipp dankbar.
+eifersüchtig|auf|A|jealous of|Er ist eifersüchtig auf seinen Bruder.
+einverstanden|mit|D|in agreement with|Sind alle mit dem Termin einverstanden?
+enttäuscht|von|D|disappointed by|Ich bin von dem Service enttäuscht.
+entschlossen|zu|D|determined to|Sie ist zu allem entschlossen.
+fähig|zu|D|capable of|Er ist zu großen Leistungen fähig.
+frei|von|D|free of|Das Produkt ist frei von Zucker.
+froh|über|A|glad about|Wir sind froh über deine Hilfe.
+geeignet|für|A|suitable for|Der Weg ist für Kinderwagen geeignet.
+gewöhnt|an|A|used to|Ich bin an die Kälte gewöhnt.
+gut|in|D|good at|Sie ist gut in Mathematik.
+interessiert|an|D|interested in|Ich bin an der Wohnung interessiert.
+müde|von|D|tired from|Er ist müde von der Arbeit.
+neidisch|auf|A|envious of|Sie ist neidisch auf meinen Balkon.
+neugierig|auf|A|curious about|Ich bin neugierig auf das Ergebnis.
+nützlich|für|A|useful for|Die App ist nützlich für die Prüfung.
+reich|an|D|rich in|Orangen sind reich an Vitamin C.
+schädlich|für|A|harmful to|Rauchen ist schädlich für die Gesundheit.
+schuld|an|D|to blame for|Wer ist schuld an dem Unfall?
+sicher|vor|D|safe from|Hier sind wir vor dem Regen sicher.
+stolz|auf|A|proud of|Du kannst stolz auf dich sein.
+süchtig|nach|D|addicted to|Manche sind süchtig nach ihrem Handy.
+typisch|für|A|typical of|Das ist typisch für Wien.
+überzeugt|von|D|convinced of|Ich bin von der Idee überzeugt.
+unabhängig|von|D|independent of|Sie möchte von ihren Eltern unabhängig sein.
+verantwortlich|für|A|responsible for|Wer ist für den Einkauf verantwortlich?
+verheiratet|mit|D|married to|Er ist mit einer Ärztin verheiratet.
+verliebt|in|A|in love with|Sie ist in ihren Kollegen verliebt.
+verschieden|von|D|different from|Die Schwestern sind sehr verschieden voneinander.
+verwandt|mit|D|related to|Ich bin mit ihm verwandt.
+voll|von|D|full of|Der Text ist voll von Fehlern.
+wichtig|für|A|important for|Schlaf ist wichtig für das Lernen.
+wütend|auf|A|furious with|Ich war wütend auf mich selbst.
+zufrieden|mit|D|satisfied with|Sind Sie mit dem Zimmer zufrieden?
+zuständig|für|A|in charge of|Für Pässe ist der Magistrat zuständig.

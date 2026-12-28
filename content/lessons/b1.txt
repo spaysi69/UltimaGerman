@@ -1,0 +1,190 @@
+@19|Im Auto unterwegs|
+goal: Report an accident or breakdown|Say what you would do (*Konjunktiv II*)|Link events in time: *bevor, nachdem, während*
+Polizistin@f1: Beruhigen Sie sich bitte und erzählen Sie der Reihe nach. Was ist passiert?
+Herr Sadik@m1: Nachdem ich an der Ampel losgefahren war, kam plötzlich von rechts ein Radfahrer. Ich habe sofort gebremst, und das Auto hinter mir ist in meines hineingefahren.
+Polizistin@f1: Ist jemand verletzt?
+Herr Sadik@m1: Nein, zum Glück nicht. Der Radfahrer ist weitergefahren, ohne sich umzudrehen!
+Polizistin@f1: Gibt es Zeugen?
+Herr Sadik@m1: Die Dame dort drüben hat alles gesehen, während sie auf den Bus gewartet hat.
+Polizistin@f1: Gut. Haben Sie schon Fotos gemacht?
+Herr Sadik@m1: Ja, bevor wir die Autos an den Rand gestellt haben.
+Polizistin@f1: Das war richtig. Füllen Sie jetzt bitte gemeinsam den Unfallbericht aus. Wenn der andere Fahrer mehr Abstand gehalten hätte, wäre nichts passiert.
+q: Warum hat Herr Sadik gebremst? || Wegen eines Radfahrers || Wegen der Ampel || Wegen des Busses
+q: Was ist dann passiert? || Ein Auto ist von hinten in seines gefahren. || Er ist gegen den Radfahrer gefahren. || Er hat sich verletzt.
+q: Wer hat den Unfall beobachtet? || Eine Frau an der Haltestelle || Die Polizistin || Der Radfahrer
+q: Was meint die Polizistin? || Der andere Fahrer war zu nah. || Herr Sadik ist schuld. || Der Radfahrer hat richtig reagiert.
+note: Reporting events in order is exactly what B1 speaking part 2 and writing part 1 ask for. Practise *zuerst – dann – nachdem – schließlich*.
+write: Tell a friend about a breakdown on holiday (80 words): what happened, how you solved it, a suggestion for the next trip.
+speak: What would you do if you didn't have a car? What if petrol were free?
+@20|Pendlerin zwischen den Ländern|
+goal: Weigh up advantages and disadvantages|Use two-part connectors|Talk about work, pay and paperwork
+Moderator@m2: Frau Szabó, Sie leben in Sopron in Ungarn und arbeiten in Eisenstadt. Wie sieht Ihr Alltag aus?
+Frau Szabó@f2: Ich stehe um halb fünf auf, denn mein Dienst im Pflegeheim beginnt um sechs. Sowohl mein Mann als auch ich pendeln. Je früher wir losfahren, desto weniger Verkehr gibt es.
+Moderator@m2: Warum ziehen Sie nicht einfach nach Österreich?
+Frau Szabó@f2: Darüber haben wir oft gesprochen. Einerseits würden wir viel Zeit sparen, andererseits leben unsere Eltern in Sopron. Außerdem gehen die Kinder dort gern zur Schule.
+Moderator@m2: Verdienen Sie hier deutlich mehr?
+Frau Szabó@f2: Ja, fast doppelt so viel. Allerdings war die Bürokratie am Anfang schrecklich. Ich musste mein Diplom anerkennen lassen, das hat neun Monate gedauert.
+Moderator@m2: Was raten Sie anderen?
+Frau Szabó@f2: Weder das Geld noch die Karriere ist alles. Man sollte vorher ausprobieren, ob man das Pendeln wirklich aushält.
+q: Warum fährt Frau Szabó so früh los? || Weil dann weniger Verkehr ist. || Weil der Zug so früh fährt. || Weil ihre Kinder in die Schule müssen.
+q: Warum zieht die Familie nicht um? || Wegen der Familie und der Schule || Wegen der hohen Mieten || Weil ihr Mann nicht pendelt
+q: Was war am Anfang schwierig? || Die Anerkennung der Ausbildung || Die Sprache || Die Arbeit im Pflegeheim
+q: Was empfiehlt sie? || Das Pendeln vorher zu testen || Mehr auf das Geld zu achten || Sofort umzuziehen
+note: *Einerseits … andererseits* is made for slide 4 of the B1 presentation (advantages and disadvantages) and for the forum post.
+write: Forum post (80 words): commute or move? Give your opinion with reasons and an example.
+speak: Present the pros and cons of working from home for two minutes.
+@21|Kreativ in Hamburg|
+goal: Describe works of art and events|Use the passive|Give an opinion on culture
+Kuratorin@f1: Dieses Gebäude wurde 1888 als Lagerhaus gebaut. Hier wurden früher Kaffee und Teppiche gelagert, heute wird hier Kunst gemacht.
+Besucher@m1: Wem gehören denn die Ateliers?
+Kuratorin@f1: Der Stadt. Sie werden günstig an junge Künstlerinnen und Künstler vermietet, allerdings nur für drei Jahre.
+Besucherin@f2: Und was passiert mit den Werken?
+Kuratorin@f1: Einmal im Jahr werden sie bei einer großen Ausstellung gezeigt. Dieses riesige Bild hier ist übrigens aus Plastikflaschen gemacht worden, die im Hafen gefunden wurden.
+Besucher@m1: Ehrlich gesagt, ich hätte es für Müll gehalten.
+Kuratorin@f1: Damit sind Sie nicht allein! Letztes Jahr wurde ein Kunstwerk tatsächlich von der Putzfirma weggeworfen. Der Künstler hat sich gefreut: Er meinte, es sei der ehrlichste Kommentar gewesen, den er je bekommen habe.
+q: Was war früher in dem Gebäude? || Ein Lager || Eine Fabrik || Ein Museum
+q: Wie lange dürfen die Künstler bleiben? || Drei Jahre || Ein Jahr || So lange sie wollen
+q: Woraus ist das große Bild? || Aus Flaschen aus dem Hafen || Aus Kaffee || Aus alten Teppichen
+q: Was ist letztes Jahr passiert? || Ein Kunstwerk landete im Müll. || Ein Bild wurde gestohlen. || Die Ausstellung fiel aus.
+note: Museums, tours and announcements are typical for B1 listening part 2. You hear it **only once**: read the items first and underline key words.
+write: Email a friend about an exhibition, concert or film (80 words): describe, give reasons, make a suggestion.
+speak: Describe a picture you like: what does it show, how was it made, why do you like it?
+@22|In Kontakt bleiben|
+goal: Discuss communication and friendship|Ask indirect questions|Contrast with *obwohl* and *trotzdem*
+Philipp@m1: Ich weiß nicht, ob ich Julian noch einmal schreiben soll.
+Nora@f2: Was ist denn los? Ihr wart doch immer beste Freunde!
+Philipp@m1: Eben. Aber seit er in Zürich wohnt, meldet er sich kaum noch. Obwohl ich ihm zum Geburtstag gratuliert habe, kam nur ein Daumen nach oben.
+Nora@f2: Hast du ihn schon einmal gefragt, wie es ihm dort geht?
+Philipp@m1: Nein. Ich wollte nicht so tun, als wäre ich beleidigt.
+Nora@f2: Aber genau das bist du doch! Weißt du, meine Schwester lebt seit fünf Jahren in Oslo. Wir schreiben uns fast nie, trotzdem verstehen wir uns besser als früher. Wir telefonieren einfach jeden Sonntag, und zwar beim Kochen.
+Philipp@m1: Beim Kochen?
+Nora@f2: Ja, man muss dabei nicht ständig etwas Wichtiges sagen. Ruf ihn an! Eine Nachricht versteht man so leicht falsch.
+q: Warum ist Philipp enttäuscht? || Julian meldet sich selten. || Julian hat seinen Geburtstag vergessen. || Julian ist beleidigt.
+q: Wo wohnt Julian jetzt? || In Zürich || In Oslo || In Wien
+q: Wie hält Nora Kontakt zu ihrer Schwester? || Sie telefonieren regelmäßig. || Sie schreiben sich jeden Tag. || Sie besuchen sich oft.
+q: Was rät Nora? || Julian anzurufen || Eine lange Nachricht zu schreiben || Zu warten
+note: Indirect questions (*Ich wüsste gern, ob …*) lift every formal message by a whole level.
+write: Forum post: „Handys zerstören Freundschaften." Do you agree? (80 words)
+speak: Call a friend you haven't spoken to for a long time. Ask at least four indirect questions.
+@23|Studium in Deutschland|
+goal: Understand study and application information|Summarise and structure a talk|Use n-nouns and connectors
+Studienberaterin@f1: Setzen Sie sich, Herr Petrov. Sie möchten also in Deutschland Maschinenbau studieren?
+Herr Petrov@m1: Ja. Ich habe in Bulgarien schon zwei Jahre studiert. Ich weiß aber nicht, ob mir das angerechnet wird.
+Studienberaterin@f1: Das entscheidet die jeweilige Universität. Sie bewerben sich über ein Onlineportal und müssen Ihre Zeugnisse übersetzt und beglaubigt hochladen. Die Frist endet am 15. Juli.
+Herr Petrov@m1: Und welches Sprachniveau wird verlangt?
+Studienberaterin@f1: Für einen deutschsprachigen Studiengang meistens C1, für die Zulassung zu einem Vorbereitungskurs reicht oft B2. Außerdem brauchen Sie einen Nachweis, dass Sie genug Geld haben.
+Herr Petrov@m1: Darf ich neben dem Studium arbeiten?
+Studienberaterin@f1: Als EU-Bürger ohne Einschränkung. Trotzdem sollten Sie im ersten Semester nicht zu viel arbeiten. Viele unterschätzen, wie viel man selbstständig lernen muss.
+q: Was hat Herr Petrov schon gemacht? || Zwei Jahre studiert || In Deutschland gearbeitet || Eine C1-Prüfung bestanden
+q: Was muss er hochladen? || Beglaubigte Übersetzungen seiner Zeugnisse || Einen Arbeitsvertrag || Ein Foto
+q: Bis wann muss er sich bewerben? || Bis Mitte Juli || Bis Ende Juli || Bis zum Semesterbeginn
+q: Wovor warnt die Beraterin? || Vor zu viel Arbeit am Anfang || Vor der Sprachprüfung || Vor hohen Kosten
+note: Structuring a talk is worth points: *Zuerst möchte ich … Danach … Zum Schluss …* The B1 presentation lasts about 3–4 minutes and follows five slides.
+write: Email a university (80 words): introduce yourself, ask about admission, language level and deadlines.
+speak: Give a 3-minute talk with five slides: „Studieren im Ausland".
+@24|Freiwillig arbeiten|
+goal: Explain motives and experiences|Use *lassen* and genitive prepositions|Convince someone
+Reporter@m2: Während andere am Samstag ausschlafen, stehen hier in der Küche des Vereins „Suppentopf" schon um sieben Uhr zehn Leute und schneiden Gemüse. Frau Haas, warum tun Sie das?
+Frau Haas@f1: Nach dem Tod meines Mannes bin ich in ein Loch gefallen. Eine Freundin hat nicht lockergelassen, bis ich mitgekommen bin. Wegen der Menschen hier bin ich geblieben.
+Reporter@m2: Und du, Kevin? Du bist erst siebzehn.
+Kevin@m1: Ehrlich? Ich musste nach einer Dummheit dreißig Sozialstunden machen. Die sind längst vorbei, aber ich komme trotzdem noch. Hier fragt keiner, was ich früher gemacht habe.
+Reporter@m2: Kommen auch Gäste, denen man die Armut gar nicht ansieht?
+Frau Haas@f1: Immer öfter. Trotz einer Arbeit reicht bei manchen das Geld nicht bis zum Monatsende. Viele schämen sich. Deshalb lassen wir die Tür zum Hof offen, damit niemand durch den Haupteingang muss.
+q: Wie kam Frau Haas zu dem Verein? || Durch eine Freundin || Durch ihren Mann || Durch eine Anzeige
+q: Warum kam Kevin zum ersten Mal? || Er musste. || Er hatte Hunger. || Er wollte Koch werden.
+q: Wer kommt zum Essen? || Auch Menschen, die arbeiten || Nur Menschen ohne Wohnung || Nur ältere Menschen
+q: Warum bleibt die Hoftür offen? || Weil sich manche Gäste schämen. || Weil der Haupteingang kaputt ist. || Weil es in der Küche heiß ist.
+note: About half of Austrians volunteer. *Das Ehrenamt* and *die Freiwillige Feuerwehr* are popular ÖSD topics.
+write: Email a club: you want to help. Say what you can do and when, and ask two questions. (80 words)
+speak: Convince your partner to volunteer. React to: „Ich habe keine Zeit."
+@25|Sich verstehen – ganz einfach?|
+goal: Talk about misunderstandings between cultures|Describe behaviour and body language|React politely to criticism
+Trainerin@f1: Willkommen zum Seminar „Andere Länder, andere Sitten". Beginnen wir mit einer Geschichte. Frau Li, Sie wollten uns etwas erzählen.
+Frau Li@f2: Ja. In meiner ersten Woche in Wien hat mich eine Kollegin zum Essen eingeladen. Sie hat gefragt: „Möchten Sie noch etwas?" In China sagt man zuerst zweimal Nein, das ist höflich. Beim dritten Mal nimmt man es an. Aber sie hat nur einmal gefragt! Ich bin hungrig nach Hause gegangen.
+Teilnehmer@m1: Bei uns im Büro war es umgekehrt. Ein neuer Kollege hat zu meinem Vorschlag gesagt: „Das ist interessant." Ich habe mich gefreut. Erst später habe ich verstanden, dass er die Idee furchtbar fand.
+Trainerin@f1: Wunderbar, Sie sehen: Beide Seiten waren höflich, und trotzdem hat man sich missverstanden. Was könnte man tun?
+Frau Li@f2: Nachfragen. Heute sage ich einfach, dass bei uns andere Regeln gelten. Die meisten finden das spannend.
+q: Warum blieb Frau Li hungrig? || Sie hatte aus Höflichkeit abgelehnt. || Das Essen schmeckte ihr nicht. || Die Kollegin hatte nichts gekocht.
+q: Was bedeutete „Das ist interessant"? || Der Vorschlag gefiel dem Kollegen nicht. || Der Vorschlag gefiel ihm sehr. || Er hatte ihn nicht verstanden.
+q: Was haben die beiden Geschichten gemeinsam? || Alle wollten höflich sein. || Jemand war absichtlich unfreundlich. || Es ging um Essen.
+q: Was macht Frau Li heute? || Sie erklärt die Unterschiede. || Sie nimmt keine Einladungen an. || Sie sagt immer sofort Ja.
+note: Austrians often say no indirectly: *Schauen wir einmal* or *Das ist eher schwierig* usually means no.
+write: Forum post: „Man sollte sich im Ausland immer anpassen." Your opinion with an example. (80 words)
+speak: Tell the story of a misunderstanding you have experienced: situation, problem, solution.
+@26|Auf nach Dresden|
+goal: Understand historical information|Tell stories in several past tenses|Plan a city trip
+Stadtführer@m3: Wir stehen hier vor der Frauenkirche. Im Februar 1945 wurde Dresden durch Bomben fast völlig zerstört, und auch die Kirche stürzte ein. Mehr als vierzig Jahre lang blieb sie eine Ruine. In der DDR ließ man die Steine einfach liegen, als Mahnung gegen den Krieg.
+Touristin@f2: Und wann hat man sie wieder aufgebaut?
+Stadtführer@m3: Nachdem Deutschland wiedervereinigt worden war, sammelten Menschen auf der ganzen Welt Geld. 1994 begannen die Arbeiten, 2005 wurde die Kirche eröffnet. Sehen Sie die dunklen Steine? Das sind die alten, die man aus den Trümmern geholt hatte.
+Tourist@m1: Stimmt es, dass das Kreuz aus England kommt?
+Stadtführer@m3: Ja, es wurde in London hergestellt, und einer der Goldschmiede war der Sohn eines Piloten, der 1945 beim Angriff dabei gewesen war. Ein schöneres Zeichen für den Frieden kann ich mir nicht vorstellen.
+q: Was geschah in der DDR mit der Ruine? || Man ließ sie, wie sie war. || Man baute sie sofort auf. || Man baute dort ein Museum.
+q: Woher kam das Geld für den Wiederaufbau? || Aus der ganzen Welt || Nur aus England || Von der DDR
+q: Was sind die dunklen Steine? || Teile der alten Kirche || Neue Steine aus London || Schmutzige Steine
+q: Was ist das Besondere am Kreuz? || Der Sohn eines Kriegspiloten arbeitete daran. || Es ist älter als die Kirche. || Es wurde im Krieg gerettet.
+note: Numbers and years in listening tasks: *neunzehnhundertfünfundvierzig* = 1945. Before 2000 count in hundreds, then *zweitausendfünf*.
+write: Write a blog post about a historical place in your country. (80–100 words)
+speak: Plan a city trip with a partner: transport, accommodation, programme, budget.
+@27|Geschichten und Gesichter Berlins|
+goal: Understand biographies|Talk about past and present|Use adjectives as nouns
+Interviewerin@f3: Frau Winkler, Sie wurden 1950 in Ostberlin geboren. Woran erinnern Sie sich, wenn Sie an den 13. August 1961 denken?
+Frau Winkler@f1: Es war ein Sonntag. Mein Vater kam ins Zimmer und sagte: „Heute besuchen wir Tante Hilde nicht." Sie wohnte drei Straßen weiter, aber im Westen. Ich habe sie erst mit neununddreißig wiedergesehen.
+Interviewerin@f3: Haben Sie nie daran gedacht zu fliehen?
+Frau Winkler@f1: Gedacht schon. Ein Bekannter hat es versucht und ist zwei Jahre ins Gefängnis gekommen. Außerdem wollte ich meine Eltern nicht allein lassen.
+Interviewerin@f3: Und wie haben Sie den Abend erlebt, an dem die Mauer fiel?
+Frau Winkler@f1: Verschlafen! Ich hatte Frühdienst und war um neun im Bett. Am nächsten Morgen war ich die Einzige, die pünktlich im Krankenhaus stand. Die anderen kamen mittags, lachend, mit Bananen in der Hand.
+q: Warum konnte die Familie Tante Hilde nicht besuchen? || Wegen der Mauer || Weil sie krank war || Weil sie umgezogen war
+q: Wann sah Frau Winkler ihre Tante wieder? || Nach dem Fall der Mauer || 1961 || Nie
+q: Warum floh sie nicht? || Wegen ihrer Eltern || Weil es ihr gut ging || Weil sie im Gefängnis war
+q: Was machte sie in der Nacht des Mauerfalls? || Sie schlief. || Sie feierte. || Sie arbeitete.
+note: Key dates for general knowledge: 1945 end of the war, 1949 two German states, 1955 Austrian State Treaty (*Staatsvertrag*), 1961 the Wall, 1989 its fall, 1990 reunification, 1995 Austria joins the EU.
+write: Write the biography of someone in your family (100 words) in the Präteritum.
+speak: Talk about an event that changed your country.
+@28|Von hier nach dort – von dort nach hier|
+goal: Discuss migration|Describe statistics|Explain consequences with *sodass, indem*
+Moderatorin@f3: Rund ein Viertel der Menschen in Österreich hat Eltern, die im Ausland geboren wurden. Einer von ihnen ist der Gemüsehändler Hüseyin Kaya. Herr Kaya, wie kam Ihre Familie nach Vorarlberg?
+Herr Kaya@m2: Mein Großvater kam 1972 als sogenannter Gastarbeiter in eine Textilfabrik. Er wollte zwei Jahre bleiben. Es wurden vierzig daraus.
+Moderatorin@f3: Fühlen Sie sich als Österreicher oder als Türke?
+Herr Kaya@m2: Warum muss ich mich entscheiden? Ich träume auf Deutsch und schimpfe auf Türkisch. In der Türkei sagen sie, ich sei zu pünktlich, und hier sagen sie, ich sei zu laut.
+Moderatorin@f3: Was hat Ihnen geholfen, sich zurechtzufinden?
+Herr Kaya@m2: Der Fußball. Mein Trainer hat mir Deutsch beigebracht, indem er mich ständig angeschrien hat. Heute trainiere ich selbst die Kinder. Bei uns spielen neun Nationen in einer Mannschaft, sodass wir uns schon beim Aufwärmen auf Deutsch einigen müssen.
+q: Wie lange blieb der Großvater? || Viel länger als geplant || Zwei Jahre || Bis 1972
+q: Wie sieht Herr Kaya seine Identität? || Er gehört zu beiden Kulturen. || Er fühlt sich nur als Türke. || Er fühlt sich nirgends wohl.
+q: Wie hat er Deutsch gelernt? || Beim Fußball || In der Fabrik || In einem Kurs
+q: Warum sprechen die Kinder Deutsch miteinander? || Weil sie aus vielen Ländern kommen. || Weil der Trainer kein Türkisch kann. || Weil es verboten ist, anders zu sprechen.
+note: Phrases for statistics: *rund ein Viertel, mehr als die Hälfte, um 5 Prozent gestiegen, auf 30 Prozent gesunken.* **um** = by, **auf** = to.
+write: Forum post: What helps people settle in a new country? (80 words, two examples)
+speak: Presentation: „Leben in zwei Kulturen", five slides.
+@29|Interessieren Sie sich für Politik?|
+goal: Discuss rules and laws|Agree, disagree and compromise|Understand how the state works
+Lehrerin@f1: Stellt euch vor, unsere Schule bekommt 10.000 Euro, und ihr dürft entscheiden, was damit gemacht wird. Gibt es Vorschläge?
+Emma@f2: Ich bin für Solarzellen auf dem Dach. Damit könnte man jedes Jahr Geld sparen.
+Luca@m1: Dagegen! 10.000 Euro reichen dafür nie. Ich fordere bessere Computer.
+Emma@f2: Die sind in drei Jahren doch wieder alt.
+Lehrerin@f1: Lasst einander bitte ausreden. Aisha, du hast noch nichts gesagt.
+Aisha@f3: Ich finde, wir sollten zuerst alle fragen und nicht nur unsere Klasse. Wir könnten in der Aula abstimmen, und jede Klasse stellt eine Idee vor.
+Luca@m1: Dann gewinnt doch einfach die größte Klasse.
+Aisha@f3: Nicht, wenn man nicht für die eigene Idee stimmen darf.
+Lehrerin@f1: Seht ihr, jetzt habt ihr gerade ein Wahlrecht erfunden. Genau so funktioniert Demokratie: Man streitet, man sucht Regeln, und am Ende ist niemand ganz zufrieden.
+q: Warum ist Emma für Solarzellen? || Weil man damit spart. || Weil sie billig sind. || Weil Computer schlecht sind.
+q: Was kritisiert Luca an Emmas Idee? || Das Geld reicht nicht. || Das Dach ist zu klein. || Sie nützt nur einer Klasse.
+q: Was schlägt Aisha vor? || Alle Klassen abstimmen zu lassen || Das Geld zu sparen || Die Lehrerin entscheiden zu lassen
+q: Welche Regel erfindet Aisha? || Man darf nicht für den eigenen Vorschlag stimmen. || Die größte Klasse gewinnt. || Nur Lehrer dürfen wählen.
+note: Austria: *der Nationalrat* (parliament), *der Bundesrat*, *der/die Bundespräsident/in* (directly elected), voting age **16**, *neun Bundesländer*.
+write: Forum post: „Wählen sollte Pflicht sein." Your opinion. (80 words)
+speak: Agree with a partner on one of three projects for your town. Use *Ich bin dafür/dagegen, weil …; Einverstanden, aber …*
+@30|Deutsch und andere Sprachen|
+goal: Talk about language learning|Use word formation to guess meanings|Get ready for the B1 exam
+Moderator@m2: Frau Professor Berger, warum haben so viele Menschen Angst vor der deutschen Sprache?
+Professorin@f1: Das liegt zum Teil an ihrem Ruf. Mark Twain hat gespottet, man brauche dreißig Jahre dafür. Dabei ist vieles logisch. Wer das Wort „Handschuh" sieht, versteht es sofort, wenn er „Hand" und „Schuh" kennt.
+Moderator@m2: Und die drei Artikel?
+Professorin@f1: Die muss man üben, da gibt es keinen Trick. Aber ich sage meinen Studierenden immer: Niemand wird Sie nicht verstehen, nur weil Sie „der Messer" sagen. Fehler sind ein Zeichen dafür, dass Sie etwas riskieren.
+Moderator@m2: Was machen erfolgreiche Lernende anders?
+Professorin@f1: Sie warten nicht, bis sie perfekt sind. Sie wiederholen in kleinen Portionen, jeden Tag und nicht einmal pro Woche. Und sie benutzen die Sprache für etwas, das ihnen wirklich wichtig ist: ein Hobby, eine Freundschaft, einen Streit mit der Hausverwaltung.
+q: Warum ist „Handschuh" leicht zu verstehen? || Man kann es aus zwei Wörtern erschließen. || Es ist ein internationales Wort. || Es ist sehr kurz.
+q: Wie lernt man die Artikel? || Durch Übung || Mit einem Trick || Gar nicht
+q: Wie denkt die Professorin über Fehler? || Sie gehören zum Lernen. || Man sollte sie vermeiden. || Sie stören die Verständigung.
+q: Wie oft sollte man wiederholen? || Täglich in kleinen Mengen || Einmal pro Woche lange || Nur vor der Prüfung
+note: This is the end of the textbook series. **DaF kompakt neu stops at B1**, so units 31–42 of this course are the B2 track. First take a full B1 mock exam under exam conditions.
+write: Do writing tasks 1–3 of a B1 mock exam in 60 minutes.
+speak: Record a full B1 presentation and check it with the rubric.
