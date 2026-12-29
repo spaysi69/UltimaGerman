@@ -1,5 +1,5 @@
 @How this course works
-You move along the map one station at a time. Each station gives you a dialogue, words, grammar, and one task each for writing and speaking. Every day starts with reviews, because forgetting is the main enemy in the long run.
+You move along the map one station at a time. Each station gives you a dialogue, words, grammar, a page of real-life situations and texts, and one task each for writing and speaking. Every day starts with reviews, because forgetting is the main enemy in the long run.
 
 **The daily order matters:**
 - **Review** first, while you are fresh. The scheduler shows each word shortly before you would forget it.

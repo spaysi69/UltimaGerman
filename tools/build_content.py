@@ -308,10 +308,32 @@ for name in ('verbprep', 'adjprep'):
     for r in ref[name]:
         if r[2] not in 'AD': bad(name, r)
 dump('ref.json', ref)
+
+# Tap dictionary: function words, names, inflected and rare words. Equal counts of forms and meanings pair up one to one.
+gl = {}; names = []
+for l in (R/'content/ref/gloss.txt').read_text(encoding='utf-8').splitlines():
+    if not l.strip() or l[0] == '#': continue
+    if l[0] == '@': names += l[1:].split(); continue
+    if l[0] == '=': # a part without its own "word: " belongs to the meaning before it
+        for q in l[1:].split('; '):
+            m = re.match(r"([\wÀ-ÿ’'-]+): (.+)", q)
+            if not m: gl[last][0] += '; ' + q; continue
+            last = m[1].lower()
+            if last in gl: bad('gloss twice', last); last = '#'; gl['#'] = ['']; continue
+            gl[last] = [m[2]]
+        gl.pop('#', 0); continue
+    c = l.split('|'); w = c[0].lower().split(); m = c[1]
+    if len(c) > 2 and c[2] not in {t['id'] for t in topics}: bad('gloss topic', l)
+    ms = m.split('; ') if len(w) > 1 and len(m.split('; ')) == len(w) else m.split(', ') if len(w) > 1 and '(' not in m and len(m.split(', ')) == len(w) else [m] * len(w)
+    if len(set(w)) < len(w): bad('gloss twice in line', l)
+    for a, b in zip(w, ms):
+        if a in gl: bad('gloss twice', a); continue
+        gl[a] = [b] + c[2:]
+dump('gloss.json', {'w': gl, 'names': ' '.join(sorted(set(names)))})
 g = dict(info=yaml.safe_load((C/'examinfo.yaml').read_text(encoding='utf-8')), res=yaml.safe_load((C/'resources.yaml').read_text(encoding='utf-8')), method=[])
 for l in (C/'method.txt').read_text(encoding='utf-8').splitlines():
     if l.startswith('@'): g['method'].append([l[1:], ''])
     else: g['method'][-1][1] += l + '\n'
 dump('guide.json', g); dump('grammar.json', topics); dump('lessons.json', lessons); dump('real.json', real)
 print(len(topics), 'topics', sum(len(t['ex']) for t in topics), 'exercises |', len(lessons), 'lessons |', len(exams), 'exams |', {k: len(v) for k, v in ref.items()})
-if errs: print(len(errs), 'PROBLEMS'); print('\n'.join(errs[:80])); sys.exit(1)
+if errs: print(len(errs), 'PROBLEMS'); print('\n'.join(errs[:200])); sys.exit(1)

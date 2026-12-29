@@ -60,7 +60,7 @@ const byId = (a, b) => { const m = new Map(); for (const x of [...(a || []), ...
 export function mergeState(o) {
   if (!v2(o)) return;
   if ((o.set?.ts || 0) > (S.set.ts || 0)) S.set = { ...S.set, ...o.set };
-  for (const k in o.st || {}) { const a = S.st[k] ??= {}; for (const f in o.st[k]) a[f] = Math.max(a[f] || 0, o.st[k][f] || 0); }
+  for (const k in o.st || {}) { const a = S.st[k] ??= {}; for (const f in o.st[k]) a[f] = f === 'rl' ? a.rl | o.st[k].rl : Math.max(a[f] || 0, o.st[k][f] || 0); }
   for (const k in o.gr || {}) { const a = S.gr[k], b = o.gr[k]; S.gr[k] = !a ? b : { best: Math.max(a.best, b.best), n: Math.max(a.n, b.n), last: Math.max(a.last, b.last) }; }
   for (const k in o.dr || {}) { const a = S.dr[k], b = o.dr[k]; if (!a || b[1] > a[1]) S.dr[k] = b; }
   S.days = mergeDays(S.days, o.days || {}); S.ex = byId(S.ex, o.ex); S.tx = byId(S.tx, o.tx); S.rd = { ...o.rd, ...S.rd };

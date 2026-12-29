@@ -68,9 +68,11 @@ for v in vb:
         if f and ' ' not in f: vf.setdefault(f.lower(), i)
 txt = [a['x'] for a in out]
 for L in json.load(open(D/'lessons.json')): txt += [t[2] for t in L['talk']]
+for v in json.load(open(D/'real.json')).values(): txt += [b if isinstance(b, str) else b[2] for x in v for b in x['body']]
 for p in D.glob('exam-*.json'):
     txt.append(re.sub(r'"[a-z]+":', ' ', p.read_text(encoding='utf-8')))
 for s in json.load(open(D/'sentences.json')): txt.append(s[1])
+for p in D.glob('vocab-*.json'): txt += [e if isinstance(e, str) else e[0] for x in json.load(open(p)) for e in x.get('ex') or []]
 for t in json.load(open(D/'grammar.json')): txt += [e[0] for e in t['eg']]
 toks = {t for x in txt for t in re.findall(r"[A-Za-zÄÖÜäöüß]+(?:-[A-Za-zÄÖÜäöüß]+)*", x)}
 def find(t, noun):

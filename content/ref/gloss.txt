@@ -1,0 +1,1729 @@
+# Tap dictionary for words that are not course vocabulary. Format: forms separated by spaces | meaning | grammar topic (optional)
+der|the (masculine; also feminine dative and genitive, plural genitive); who, which|artikel
+die|the (feminine and plural); who, which|artikel
+das|the (neuter); that; which|artikel
+den|the (masculine accusative, plural dative); whom, which|akkusativ
+dem|the (masculine and neuter dative); whom, which|dativ
+des|of the (masculine and neuter genitive)|genitiv
+ein|a, an; one|ein-kein
+eine|a, an (feminine)|ein-kein
+einen|a, an (masculine accusative)|akkusativ
+einem|a, an (masculine and neuter dative)|dativ
+einer|a, an (feminine dative and genitive); one (of them)|dativ
+eines|of a (masculine and neuter genitive); one (of them)|genitiv
+sich|himself, herself, itself, themselves, yourself; each other|reflexiv
+du|you (one person, informal)|pronomen-nom
+dich|you (accusative of du)|personalpronomen
+im|in the (in + dem)|wechselpraep
+ins|into the (in + das)|wechselpraep
+zum|to the (zu + dem)|praep-dat
+zur|to the (zu + der)|praep-dat
+vom|from the, of the (von + dem)|praep-dat
+beim|at the; while doing (bei + dem)|praep-dat
+am|at the, on the (an + dem); with superlatives: am besten|wechselpraep
+ans|to the, up to the (an + das)|wechselpraep
+aufs|onto the (auf + das)|wechselpraep
+fürs|for the (für + das)|praep-akk
+ums|around the (um + das)|praep-akk
+denen|whom, which (dative plural); to those|relativ1
+deren|whose (feminine and plural)|relativ2
+dessen|whose (masculine and neuter)|relativ2
+dazu|for that, in addition, to that|verweis
+daran|on it, of it, about it|verb-praep1
+darauf|on it, for it; after that|verb-praep1
+darin|in it|verb-praep1
+darüber|about it, above it|verb-praep1
+davon|of it, from it, about it|verb-praep1
+davor|before it, in front of it|verb-praep1
+darunter|below it; among them|verb-praep1
+worauf woraus wovon wozu|what … on, out of what, of what, what for|verb-praep2
+zwar|admittedly; “zwar …, aber”: it’s true that …, but|zweiteilig
+entweder|either (entweder … oder)|zweiteilig
+weder|neither (weder … noch)|zweiteilig
+sowohl|both (sowohl … als auch)|zweiteilig
+je|ever; each; “je …, desto”: the …, the …|zweiteilig
+desto|the (je mehr, desto besser: the more, the better)|zweiteilig
+einerseits andererseits|on the one hand, on the other hand|zweiteilig
+gar|at all (gar nicht, gar kein)|nicht2
+jene|those, that|dieser
+irgendein irgendeine irgendwelche irgendwelchen|any, some … or other|irgend
+soweit|as far as|konditional2
+sofern|provided that|konditional2
+anstelle|in place of (+ genitive)|genitiv-praep
+binnen|within (binnen 14 Tagen)|genitiv-praep
+samt mitsamt|together with (+ dative)|genitiv-praep
+oberhalb unterhalb|above, below (+ genitive)|genitiv-praep
+nebst|together with, besides (+ dative)|genitiv-praep
+aufkommen|to pay for (für etwas); to arise|verb-praep2
+gerne|gladly; like to (same as gern)|gern
+alleine|alone (same as allein)
+bisschen|“ein bisschen”: a little|indefinit
+eigene eigenen eigenem eigenes eigener|own
+lange|for a long time, long; to be enough (langen)
+vorbei|over, finished; past
+herum|around
+herab hinab|down
+hinaus hinauf hinunter hinweg|out, up, down, away (away from the speaker)|hin-her
+hinzu|in addition, added to it
+dran|colloquial for “daran”; “ich bin dran”: it’s my turn
+zuvor|before that, previously
+bzw|short for “beziehungsweise”: or rather, respectively
+usw|short for “und so weiter”: and so on
+sog|short for “sogenannt”: so-called
+inkl|short for “inklusive”: including
+ca|short for “circa”: about
+z|part of “z. B.”: zum Beispiel, for example
+b|part of “z. B.”: zum Beispiel, for example
+d|part of “d. h.”: das heißt, that is
+u|part of “u. a.”: unter anderem, among other things
+v|part of “v. a.”: vor allem, above all
+tel|short for “Telefon”
+st|short for “Sankt” (Saint) or “Stück” (piece)
+dr|short for “Doktor”
+=mo: Monday (short); di: Tuesday (short); mi: Wednesday (short); do: Thursday (short); fr: Friday (short); sa: Saturday (short); so: so; Sunday (short)
+ml|millilitre
+hallo servus moin grüezi|hello (Servus: Austria and Bavaria, Moin: the north, Grüezi: Switzerland)
+entschuldigung|excuse me; sorry; excuse
+ach oh ah aha hm na puh wow oje äh aaah|a sound people make: oh, well, phew …
+ade|goodbye (Switzerland, south-west Germany)
+okay|okay
+yalla|“come on!”, a word from Arabic
+danke bitte|thank you; please
+tausend|a thousand
+hundert|a hundred
+tausende tausenden hunderte hunderttausende|thousands, hundreds, hundreds of thousands
+dutzend|a dozen
+=zwanziger: the twenties; dreißiger: the thirties; vierziger: the forties; fünfziger: the fifties; sechziger: the sixties; siebziger: the seventies; achtziger: the eighties; neunziger: the nineties
+zweit|“zu zweit”: in twos, as a pair
+hälfte|half
+jährige jährigen jähriger|…-year-old
+eineinhalb|one and a half
+zweieinhalb dreieinhalb|two and a half, three and a half
+fünftel|a fifth
+viertens|fourthly
+viermal|four times
+einmalig|one-off; unique
+dreimal|three times
+letzten letzte letzter letztes|last
+jetzige jetzigen|current
+besondere besonderen besonderes besonderer|special, particular
+einzige einziges einzigen einziger|only, single
+allermeisten allermeiste|the vast majority of
+liebsten|“am liebsten”: like doing best|komparativ
+ehesten|“am ehesten”: most likely, soonest
+weitem|“bei weitem”: by far
+nahe näher|near; closer
+ferner|furthermore; also a Tyrolean word for a glacier
+vorne vorn|at the front
+unten oben|below; above
+hinten|at the back
+rundherum|all around
+nacheinander hintereinander|one after the other
+zwischendurch|in between
+demnächst|soon, before long
+vorerst|for now
+oftmals|often
+manchmal|sometimes
+tagelang monatelang|for days, for months
+zeitlang|“eine Zeitlang”: for a while
+weile|a while
+reihum|in turn
+freilich|of course, admittedly
+vergleichsweise|comparatively
+richtigerweise|rightly
+bedauerlicherweise|unfortunately
+möglicherweise|possibly
+verhältnismäßig|relatively
+erstaunlich|astonishing
+inwiefern|in what way, how far
+irgendwann|at some point
+erachtens|“meines Erachtens”: in my opinion
+namens|by the name of
+sonstige|other
+genannte genannten|mentioned
+sogenannte sogenanntes sogenannten|so-called
+gewisse|certain
+ziemlich|quite
+unzählige unzähliger|countless
+allerlei|all sorts of
+allgemeinheit|the general public
+gesamtheit|the whole
+überall|everywhere
+weise|way, manner (auf diese Weise); wise
+süße süßen|sweet
+leid|sorrow; “es tut mir leid”: I’m sorry
+offene|open
+liegenden liegende|situated
+umliegenden|surrounding
+fehlenden fehlende|missing
+lebenden|living
+führenden|leading
+laufenden|running, current
+kreisenden|circling
+steigenden|rising
+wechselnden|changing
+bevorstehende|coming, about to happen
+bevorstehen bevorsteht|to be about to happen
+entstehenden|resulting
+schmelzende|melting
+bleibende|lasting
+baldige|soon to come
+unterschätzende|“nicht zu unterschätzende”: not to be underestimated|partizipialattribut
+geehrte geehrter geehrten|dear (formal letters: Sehr geehrte Damen und Herren)
+geliebter|beloved
+geübte|practised, experienced
+gewählten gewähltes|chosen or elected
+gewünschten|wanted, desired
+gespeicherte|saved, stored
+gemachtes|made
+getrocknete getrockneten|dried
+gekeimte|sprouted
+gebackenen|baked
+gebliebene|remaining
+geführten|guided; led
+genähten|sewn
+gestreckten|stretched out
+gedämpftem|dimmed
+unterschriebenen|signed
+ausgebildete|trained, qualified
+ausgeruhte|well-rested
+ausgediente|worn out, no longer used
+ausgeschriebene|advertised (job)
+eingetragener eingetragenen|registered
+aufgeschreckten|startled
+bedeckten|covered
+besiedelten|populated
+bewohnten|inhabited
+eingeatmeten|breathed in
+erkrankten erkrankter|who has fallen ill
+angesehener|respected
+angeführter|“oben angeführter”: mentioned above
+organisatorischen|organisational
+zeitliche|of time, temporal
+überfüllten|overcrowded
+versteinerten|fossilised
+verstopften|blocked
+verspäteter|late, delayed
+vollgelaufene|flooded, filled with water
+vorangegangenen|previous
+weggeworfenen|thrown away
+unverkaufte|unsold
+unverheiratet unverheiratete|unmarried
+unbemannte|unmanned
+unbenutzt ungenutzt|unused
+unbeachtet|unnoticed
+unbeantwortet|unanswered
+unbeeindruckt|unimpressed
+unbestimmte|indefinite
+ungeborene|unborn
+ungesund ungesunde|unhealthy
+ungewollt|unwanted, unintended
+unglücklich|unhappy
+unlesbare|illegible
+unmöbliert möblierte|unfurnished; furnished
+unmotivierte|unmotivated
+unnatürliche|unnatural
+unpünktlich|unpunctual, late
+unregelmäßiger|irregular
+unschädlich unschädliches|harmless
+unterernährt|undernourished
+ununterbrochen|non-stop
+unvollständig|incomplete
+unwichtig|unimportant
+unwohl|unwell, uneasy
+uneinig|in disagreement
+unfreundlich|unfriendly
+instabil|unstable
+aufregende|exciting
+beliebte beliebten|popular
+begehrte|sought after
+benachbarte|neighbouring
+berufsbildende|vocational (school)
+allgemeinbildende|providing general education (school)
+bevölkerungsreichste|with the largest population
+berühmteste|most famous
+mächtig mächtigen mächtigsten|powerful; most powerful
+zweitgrößte zweitlängste nächstgrößere|second largest, second longest, next larger
+mittelgroße|medium-sized
+ältere|older, elderly
+reichere|richer
+gesünder|healthier
+geschickter|more skilful
+milder|milder
+anfälliger|more vulnerable
+reißfester|harder to tear
+wacher|more awake
+wirksamsten|most effective
+handlicher|handier
+konzentrierter|concentrated; more focused
+brennbar brennbarem|flammable
+beweglich|mobile, flexible
+bergiger|mountainous
+bekömmlich|easy to digest
+beheizter|heated
+bedenklich|worrying
+bettelarm|desperately poor
+erfinderisch|inventive
+altertümlich|old-fashioned
+alberne|silly
+absolutistisch absolutistische|with one ruler holding all the power
+absperrbare verschließbaren|lockable
+alkoholische|alcoholic
+demokratische|democratic
+dreidimensional|three-dimensional
+dörflich|like a village
+dunkelgrün dunkelroten hellblaue|dark green, dark red, light blue
+dunstig|hazy
+edel|noble, fine
+empörendes|outrageous
+eintönigen|monotonous
+essbar trinkbar|edible, drinkable
+farbenfroh farbig|colourful, coloured
+ferngesteuert|remote-controlled
+fern|far away
+festlicher|more festive
+finanzierbar|affordable
+finnische|Finnish
+fesch|smart, good-looking (Austria)
+gelaunt|“gut gelaunt”: in a good mood
+genießbarer|fit to eat
+germanische Germanen|Germanic; Germanic peoples
+glimpflich|“glimpflich ausgehen”: to end without much harm
+gutmütige|good-natured
+griechische griechischen|Greek
+haltbar|keeps for a long time, durable
+herrschaftlich|grand
+hochstehend|of high standing
+hohl|hollow
+hygienischen hygienischer|hygienic
+indischen indisches|Indian
+italienischsprachig|Italian-speaking
+deutschsprachigen deutschsprachige|German-speaking, in German
+einsprachigen|in one language
+kaiserliche|imperial
+kommunistischer kommunistische kommunistischen|communist
+nationalsozialistisch|National Socialist, Nazi
+kostbares|precious
+kreisfreien|(town) that forms its own district
+kristallin|crystalline
+kundenbezogene|customer-related
+kunstvoll|artistic, elaborate
+kündbar|can be cancelled
+kupferfarben|copper-coloured
+langjährigen|of many years
+leiblichen|biological (parents)
+lichtempfindlich|light-sensitive
+luftig luftleeren|airy, light; airless
+länglich|oblong
+löschbarer|erasable
+misstrauisch|suspicious, distrustful
+motorisierte|motorised
+nachdenklich|thoughtful
+nächtlichen|nightly
+niederländischen|Dutch
+öde|dull, bleak
+olympische olympischen|Olympic
+paralympischen|Paralympic
+orientalisch|oriental
+österreichisch österreichische österreichischen österreichischer österreichischem|Austrian
+bayerische|Bavarian
+brandenburgische|of Brandenburg
+britische|British
+europäische europäischen|European
+preußisch|Prussian
+protestantische|Protestant
+römische römischen|Roman
+romanische|Romance (languages); Romanesque
+rätoromanischen|Romansh
+schweizerische schweizerischen schweizerisches|Swiss
+schwedischen|Swedish
+chinesischen|Chinese
+portugiesisch|Portuguese
+tschechisch|Czech
+ungarisch|Hungarian
+niederländisch|Dutch
+phantasievoll|imaginative
+planmäßige|scheduled
+pur|pure
+prominente|well-known; celebrities
+prunkvolle|magnificent
+ruckelig|jerky
+rückwirkende|retroactive
+schneesicheres|with guaranteed snow
+schlicht|simple, plain
+schrill|shrill, loud
+schuldunfähig|not criminally responsible
+schulpflichtige|of school age
+schwerfällig|clumsy
+sechswöchige|six-week
+sehnsüchtig|longing, eager
+siebzehnjähriger zehnjähriges|seventeen-year-old, ten-year-old
+sinnbildlich|symbolic
+sorgenlos|carefree
+sonnenklar|crystal clear
+spezifische|specific
+starre|rigid
+sterbenslangweilig|deadly boring
+stichfester|firm (cheese)
+stille|silence; quiet
+stimmlos|voiceless
+strafbar|punishable
+straffrei|unpunished
+strafmündig|old enough to be held responsible in court
+tierärztliche|veterinary
+tragbare|portable
+trüb|cloudy, dull
+übergeordneten|higher-level
+übernatürlichen|supernatural
+vegane vegetarischen|vegan, vegetarian
+verkehrssicher|roadworthy
+verseucht|contaminated
+voreilige|hasty
+vorsorglich|as a precaution
+vorschnelle|hasty
+weitverzweigtes|with many branches
+weggetreten|absent-minded, not all there
+windstillen|windless
+wirkungsvoll|effective
+wählerisch|choosy
+zerkratzt|scratched
+zivile|civil
+zustande|“zustande kommen”: to come about
+zweifarbig|two-coloured
+abgeholzte|cleared of trees
+führerscheinfrei|without a driving licence
+# Verbs
+abchecken abklären|to check, to clarify
+abdrucken|to print
+abfließen|to drain away
+abfüllen abgefüllt|to fill into bottles, bottled
+abgehen|to come off; to leave
+abgelegt|taken (exam); put down
+abgesiebt|sieved off
+abgeschaut|copied from someone
+abkochen|to boil
+abmelden|to deregister, to cancel
+abordnen|to delegate
+abraten|to advise against|verb-praep1
+abräumen|to clear away
+abrutscht abzurutschen|slips down; to slip down
+abschrecken|to deter
+absenden|to send off
+absperren|to lock
+abstoßen|to push off; to repel
+abtreiben|to have an abortion
+abtötet abtötete|kills, killed (germs)
+abwählen|to vote out of office
+alarmiert|alerted
+angeklagt anklagt|accused; accuses
+angefahren|hit (by a car)
+angeglichen|adjusted, aligned
+angehäuft|piled up
+angepflanzt anpflanzen|planted; to plant
+angerechnet|counted towards, credited
+angeschrien|shouted at
+angetrieben|driven, powered
+angetrunken|slightly drunk
+angucken|to look at (colloquial)
+ankurbelt|gives a boost to
+anreichert|enriches
+ansammeln|to build up
+anschwillt|swells up
+anzusetzen ansetzen|to apply, to start
+aufbewahren|to keep, to store
+aufblähen|to inflate
+auffangen aufgefangen|to catch; caught
+aufgehen|to rise (dough); to open
+aufgesagt|recited
+aufgestaut|dammed up
+aufgezeichnet|recorded
+aufzumalen|to paint on
+aufzureißen|to tear open
+ausbezahlt|paid out
+ausborgen|to borrow (Austria)
+ausdehnt|expands
+ausführen|to carry out
+ausgerüstet|equipped
+ausgepresst auspressen|squeezed out; to squeeze out
+ausgestopft|stuffed (animal)
+ausgeteilt|handed out
+ausgeweitet|extended
+auslassen|to leave out
+ausrechnen|to calculate
+ausschlafen|to have a lie-in
+auszuhelfen|to help out
+auszusperren|to lock out
+bauen|to build
+bearbeitet|edited; worked on
+beben bebt|to shake; shakes
+bedienen|to serve
+befahren|to drive on
+befiehlt|orders, commands
+begraben|to bury; buried
+behämmert|hammered; crazy (colloquial)
+beigeben beigemischt|to add; mixed in
+belagert|besieged
+belädt|loads
+benützt|uses, used (Austria for benutzt)
+beraubt|robbed
+bereiten bereitet|to prepare, to cause (Freude bereiten)
+bescheinigte|certified
+beschnitten|pruned
+beschossen|shot at
+besiedelt besiedeln siedelten|settled; to settle
+betreffend|concerning
+betätigt|operates
+betäubt|stunned, numbed
+beugen|to bend
+bewacht|guarded
+bewohnt|lived in
+bewässert|irrigated
+bilden bildet|to form, to make up, to educate
+billigen|cheap; to approve
+bohren|to drill
+brauen|to brew
+breitete breiteten|“sich ausbreiten”: spread
+dahintersteckt|is behind it
+dasitzen|to sit there
+dazugab dazugegeben|added
+dazugehört dazugehöre|belongs to it; belong
+dazugezahlt|paid on top
+dazusagen|to add (say)
+dazuverdienen|to earn extra
+deckt|covers; sets (the table)
+draufsteht|is written on it
+drankommen|to have one’s turn
+durchbricht|breaks through
+durcheinanderbringt durcheinanderbringe|mixes up; mix up
+durchfließt|flows through
+durchzulernen|to study without a break
+einbezahlt|paid in
+eingedeckt|covered; stocked up
+eingelangt einlangen|arrived; to arrive (Austrian official German)
+eingelassen|let in
+eingelöst|redeemed, cashed
+eingepfercht zusammengepfercht|crammed together
+eingeschlossen|locked in, enclosed
+eingeschult|started school
+eingesperrt|locked up
+eingeweicht|soaked
+einlegen|to put in; “eine Pause einlegen”: to take a break
+einschmelzen|to melt down
+entfliehen entkommen|to escape
+entlanggehen|to walk along
+entlädt|discharges
+entrichten|to pay (a fee, a tax)
+entsetzt|horrified
+entspringt|rises, has its source
+erkranken|to fall ill
+ernten erntet erntete geerntet|to harvest; harvests; harvested
+erprobt|tested
+errechnet|calculated
+erstrecken|“sich erstrecken”: to stretch
+ersuche ersuchen ersucht|to request; request (formal, Austrian offices)
+ertrinken|to drown
+ertönt|sounds, is heard
+erwachsen|grown-up
+erzwingen|to force
+festgeschrieben festgeschriebene|laid down in writing
+festigen gefestigt|to strengthen; strengthened
+filmt|films
+flackert|flickers
+fortbestehen|to continue to exist
+freikommt|is released
+freizuhalten|to keep free
+freundet|“sich anfreunden”: makes friends
+fällte|cut down
+gebahnt|“sich einen Weg bahnen”: made one’s way
+gebessert|improved
+gedeiht|thrives
+gedämmt|insulated
+geglückt|succeeded
+gehisst|raised (a flag)
+gelagert lagert|stored; stores
+geliefert gelieferten|delivered
+gepresst|pressed
+geputscht|staged a coup
+gereimt|rhymed
+gerinnt|curdles
+gerissen|torn; cunning
+geröstet|roasted
+geschlachtet schlachten|slaughtered; to slaughter
+geschnitzt|carved
+geschult|trained
+geschädigt schädigt schädigen|harmed; harms; to harm
+gespottet|mocked
+gespritzt|injected; sprayed
+gesteuert steuert|steered, controlled; steers
+gestraft|punished
+gestrickt strickt stricken|knitted; knits; to knit
+gewertet|counted, scored
+gleicht|resembles
+glänzen|to shine
+grenzten|bordered
+gutgeschrieben gutschreiben|credited; to credit
+guttut|does good
+gähnen|to yawn
+gären|to ferment
+hartes|hard
+hegen|to cherish
+heimgegangen heimkommen|went home; to come home
+hängen|to hang
+herausholen herausnimmt herauskommt|to take out; takes out; comes out
+hereinbekommen|to get in
+hergezogen|moved here
+herkommen|to come from
+herrichtet|gets ready, repairs
+herumsteht|stands around
+herumtragen|to carry around
+herunterkommen|to come down
+hineindürfen|to be allowed in
+hineingefahren|driven into
+hineinlegen|to put in
+hineinsehen|to look in
+hineinversetzen|“sich hineinversetzen”: to put yourself in someone’s place
+hinausgehen hinausgeworfen|to go out; thrown out
+hindurchfließen|to flow through
+hingehören|to belong somewhere
+hinkommen|to get there
+hinunterrollen|to roll down
+hinziehen|“sich hinziehen”: to drag on
+hobeln|to plane
+hochspritzt|splashes up
+hämmerten|hammered
+inkludiert inbegriffen|included
+kahlgeschlagen|cleared of all trees
+kauern|to crouch
+keimen|to sprout
+keltern|to press (grapes)
+kneten|to knead
+krankmachen|to make ill
+kreuzt|crosses; marks with a cross
+kriecht|crawls
+kursieren|to go around, to circulate
+kutschieren|to drive (in a carriage)
+lautet lautete|is, reads; was
+lockergelassen|“nicht lockerlassen”: not give up
+lockt|attracts
+losgehen|to start; to set off
+läuten läutete|to ring; rang
+mitarbeiten|to work with others, to contribute
+mitbestimmen mitentscheiden mitzubestimmen|to have a say
+mitgestaltet|helped to shape
+mitgetragen|carried along
+mithelfen|to help
+mitregieren|to share in governing
+mitschleppen|to lug along
+mittippt|types along
+mästen|to fatten (animals)
+mündet|flows into
+musizieren|to make music
+meditieren|to meditate
+nachbestellen|to reorder
+nachbringen|to bring later
+nachdruckt|prints copies
+nachgerechnet nachrechnet|checked the sums; checks the sums
+nachgespielt|re-enacted
+nachwachsen nachwächst|to grow back; grows back
+nachzuschicken|to send later
+niedergelegt|laid down; resigned
+pfeift|whistles
+predigte|preached
+programmieren programmiere|to program
+projiziert|projected
+pumpen pumpt pumpten|to pump; pumps; pumped
+reißen|to tear
+richten richtet richteten|to direct (sich richten an: to be aimed at); in Austria also: to repair
+ritzt|scratches
+roden|to clear (a forest)
+rutschen|to slide, to slip
+räumt|clears
+saubermachen|to clean
+saugen|to suck; to vacuum
+schnippt|flicks
+schnuppern|to sniff; to try a job for a few days
+schont|spares, is gentle on
+schreckt|startles
+sickern|to seep
+spannen spannte|to stretch; stretched
+stauen|“sich stauen”: to build up
+stolperte|stumbled
+strahlte|beamed, broadcast
+straffen|to tighten
+streicheln|to stroke
+taugt|is suitable, is any good
+tobte|raged
+überbacken|to top with cheese and bake
+überbewertet|overrated
+überfallen überfiel|attacked
+überhört|failed to hear
+überschätzen|to overestimate
+übertönen|to drown out (a sound)
+umgebaut|rebuilt
+umgeformt|reshaped
+umgehört|“sich umhören”: asked around
+umsorgt|looked after
+umströmt|flowed around
+unterdrückte|suppressed, oppressed
+untergebracht|housed, stored
+verachtet|despised
+veranstaltet veranstaltete veranstalten|organised; to organise
+verarmen|to become poor
+verbannen|to ban, to exile
+verbreitert|widened
+verdankten|owed (to)
+verdauen|to digest
+verdorrten|dried up
+verfaulen|to rot
+verfilzten|matted
+verfüttert|fed to animals
+vergütet|paid, compensated
+verjagt|chased away
+verkehren|to run (buses, trains)
+verkleiden|to dress up
+verklären|to romanticise
+vermehren|to increase; to reproduce
+vermerkt|noted
+verrechnen verrechnet|to charge (Austria); charged
+versank versinken versinkt|sank; to sink; sinks
+verschlafen|to oversleep; sleepy
+verschweigen verschweigt|to keep quiet about; keeps quiet about
+versickert|seeps away
+versiegelt|sealed
+verspotteten|mocked
+verstecken|to hide
+vertragen verträgt|to tolerate (food), to get on (sich vertragen)
+verwahren|to keep safe
+verzehrt|eats, consumes
+verzeichnen|to record
+verzieren|to decorate
+vorbeibringen|to drop off
+vorbestellt|ordered in advance
+vorgeschrieben vorschreiben|required by rule; to prescribe
+vorgestanden|headed, led
+vorsingen|to sing to someone; an audition
+vorwärtskommt|makes progress, moves forward
+weggeräumt|tidied away
+weggeschickt|sent away
+wegschaufeln|to shovel away
+wegziehen wegzieht|to move away; moves away
+weiterentwickeln weiterentwickelt|to develop further; developed further
+weiterfließt|flows on
+weitergedreht|turned further
+weiterkommen|to get further
+weiterschicken|to send on
+welken|to wilt
+wiedergesehen wiederzusehen|seen again; to see again
+wiedergefunden wiederzuhaben|found again; to have back
+wischen|to wipe; to swipe
+zerlegt|taken apart
+zerschnitten|cut up
+zersägten|sawed up
+zudecken zugedeckt|to cover; covered
+zufriedengeben|“sich zufriedengeben”: to be content with
+zufügt zuzufügen|causes, inflicts; to inflict
+zugesperrt|closed, locked (Austria, south)
+zugesprochen|awarded
+zugutekommen|to benefit
+zupft|plucks
+zurückbekommen|to get back
+zurückgeschickt zurückzuschicken|sent back; to send back
+zurückgewiesen|rejected
+zurückhalten|to hold back
+zurücklegen|to cover (a distance); to put back
+zurückzuerobern|to reconquer
+zurückzuerstatten|to refund
+zurückzuführen|“ist zurückzuführen auf”: is due to
+zusammenarbeiten zusammenarbeitet zusammengearbeitet|to work together; works together; worked together
+zusammengedrückt plattgedrückt|pressed together; flattened
+zusammengeflossen|flowed together
+zusammengerechnet|added up
+zusammengeschlossen|joined together
+zusammengestellt zusammenzustellen|put together; to put together
+zusammenklappen|to fold up; to collapse
+zusammenwohnen|to live together
+zusammenzählen|to add up
+zusammenziehen|to contract; to move in together
+zusehen|to watch
+zutrifft|applies, is true
+zuwirft|throws to
+zündet|lights
+zitiertes|quoted
+großzuziehen|to bring up (children)
+halbtoten|half-dead
+# Nouns: people
+anfänger|beginner
+fortgeschrittene|advanced learners
+adel|nobility
+alleinherrscher herrscher herrscherin herrschern|sole ruler; ruler
+allergiker|person with an allergy
+allesfresser allesfressern|animal that eats everything
+fleischfresser pflanzenfresser|meat eater, plant eater
+angehöriger|relative; member
+arbeitssoziologin soziologin|sociologist (f)
+archäologen|archaeologists
+artgenossen|animals of the same species
+astronautin|astronaut (f)
+auszubildender|trainee, apprentice
+autorin|author (f)
+babysitterin|babysitter (f)
+barista|barista
+bauarbeiten|building works
+beamter|civil servant, official
+befürworter|supporter
+benutzer|user
+besatzer|occupying forces
+besitzer besitzerin|owner
+besucherinnen|visitors (f)
+betroffenen|those affected
+bibliothekarin|librarian (f)
+bischof erzbischof|bishop; archbishop
+bote|messenger, courier
+bub|boy (Austria, south)
+buchhalterin|accountant (f)
+bundespräsidentin|president (f)
+bursche|lad
+bäuerin|farmer (f)
+bürgermeisterin|mayor (f)
+bühnenbildner kostümbildner maskenbildner|stage designer, costume designer, make-up artist
+diener|servant
+diktator|dictator
+direktorin|head, director (f)
+dirigentin|conductor (f)
+erzieher|nursery teacher
+fabrikant fabrikanten|manufacturer
+fahrerinnen|drivers (f)
+feldherrn|commander
+forscherinnen|researchers (f)
+funker militärfunker|radio operator
+gefangenen|prisoners
+gefolge|followers, entourage
+geschäftsführerin|managing director (f)
+goldschmiede|goldsmiths
+grafen|counts, earls
+grenzgängerin|cross-border commuter (f)
+gärtner gärtnerin|gardener
+hausbesitzer|house owner
+hauswart|caretaker (Switzerland, Germany)
+heilpädagoge|special-needs teacher
+helfer helferinnen|helper
+hörerinnen zuhörerinnen|listeners (f)
+imker imkerin|beekeeper
+indianer indianerhäuptling|(older word) Native American; chief
+ingenieurin|engineer (f)
+italiener|Italian
+jugendlicher|teenager
+jungfrau|virgin; Virgo; a mountain in Switzerland
+kaffeetrinker|coffee drinker
+kaiserin|empress
+kameraden|comrades
+katholiken|Catholics
+kinobesitzer|cinema owner
+kommissarin|detective inspector (f)
+konsumentenschützern|consumer advocates
+kronprinz|crown prince
+=kölner: from Cologne; münchner: from Munich; berner: from Bern; grazer: from Graz; salzburger: from Salzburg; berliner: from Berlin; doughnut (in much of Germany); wiener: from Vienna; steirer: person from Styria; tiroler: from Tyrol; südtiroler: from South Tyrol
+landbesitzer grundbesitzer waldbesitzer|landowner, forest owner
+landeshauptmann landeshauptfrau|governor of an Austrian state
+lehrenden lernende lernenden|teachers; learners
+leiterin teamleiterin|head, team leader (f)
+lenker|driver (Austria); handlebars
+leserinnen|readers (f)
+mediziner|doctor, medical scientist
+mentorin|mentor (f)
+messerschmied|knife maker
+mieterin|tenant (f)
+mitgründer mitgründerin|co-founder
+moderatorin|presenter (f)
+monarchen|monarchs
+mönche|monks
+nachbarin|neighbour (f)
+nationalsozialisten|National Socialists, Nazis
+naturschützer|conservationist
+papst|pope
+patenkind|godchild
+physiotherapeutin|physiotherapist (f)
+pilotin|pilot (f)
+pirat|pirate
+praktikantin projektassistentin|intern (f); project assistant (f)
+professorin|professor (f)
+programmierer programmiererin|programmer
+prüferin|examiner (f)
+psychologin|psychologist (f)
+pädagogin|teacher, educator (f)
+radfahrerin|cyclist (f)
+reformator|reformer
+regisseurin|film director (f)
+reporterin|reporter (f)
+restauratorinnen|restorers (f)
+römer römern|Romans
+sanitäterin|paramedic (f)
+schuster|shoemaker
+schwedin|Swede (f)
+segelflieger|glider pilot; glider
+sklaven|slaves
+skispringer|ski jumper
+=slawen: Slavs; slowenen: Slovenes; kroaten: Croats; tschechen: Czechs; rumänen: Romanians; briten: British people; franzosen: French people; kelten: Celts; azteken: Aztecs; araber: Arabs; arabern: Arabs; chinesen: Chinese people; ägypter: Egyptians
+sportlerinnen|sportswomen
+sprachforscher|linguist
+sprecherin|speaker (f)
+stadtführerin|tour guide (f)
+sängerknabe|choirboy
+tischler|carpenter
+torwart|goalkeeper
+trafikant|owner of a Trafik, a tobacco and newspaper shop (Austria)
+trainerinnen|trainers (f)
+turnier|tournament
+turmwächter|tower guard
+urlauber urlaubern|holidaymaker
+unterkunftgeber|person providing accommodation (registration form)
+unterstützer|supporter
+veganer flexitarier|vegan; someone who rarely eats meat
+verkäuferin verkäuferinnen|shop assistant (f)
+verkehrsplanerin|traffic planner (f)
+vorfahren|ancestors
+vorsitzenden|chairperson
+vorsteher|head
+wahlhelfer|election volunteer
+waldpädagogin waldtrainerin|forest educator, forest trainer (f)
+werbende werbenden|advertiser
+winzer|winegrower
+wohltäter|benefactor
+teilnehmende teilnehmenden|participants
+sechserabteil abteil|train compartment (for six)
+spätzünder|slow starter, late bloomer
+# Nouns: things and ideas
+abendkurs|evening class
+abgase|exhaust fumes
+ablenkung|distraction
+abonnement|subscription
+abschiedsfest|farewell party
+absolutismus|absolutism, rule by one person without limits
+abwasser abwassers|waste water
+abwehr|defence
+achtung|attention, careful!; respect
+ackerbau|arable farming
+adoption adoptionen adoptivkind|adoption; adopted child
+adenosin|adenosine, the substance in the body that makes you tired
+ag aktiengesellschaften|AG: public limited company
+aids|AIDS
+akrobatik|acrobatics
+akt|act (of a play)
+aktienwesen|the share system
+altersunterschieds|age difference
+altertum|antiquity
+altsteinzeit steinzeit|Old Stone Age; Stone Age
+ameisen|ants
+ams arbeiterkammer|Austrian job centre (AMS); Chamber of Labour
+amseln|blackbirds
+anmeldefrist|registration deadline
+antenne|aerial, antenna
+antrieb|drive, motivation
+antriebslosigkeit|lack of drive
+apfelstrudel strudel|apple strudel
+aquarium|aquarium
+arbeitsjahr|year of work
+armee armeen|army
+arztpraxen|doctors’ surgeries
+asche|ash
+ast|branch
+aufbau|structure, construction
+aufgabentypen|task types
+aufklärung|explanation; the Enlightenment
+aufsicht|supervision, invigilator
+aufstände|uprisings
+auftrieb|lift, uplift
+aula|school hall
+ausbildungsbetrieb lehrbetrieb|company that trains apprentices
+ausbleiben|absence, failure to happen
+ausläufer|offshoot; foothills
+ausnahmefällen|exceptional cases
+ausrüstung|equipment
+ausschluss|exclusion
+ausweg|way out
+ausübung|exercise, practice
+autofahrt|car journey
+automechanikers|car mechanic
+autonome|autonomous
+bachelorstudium|bachelor’s degree
+backpulver|baking powder
+bakterien|bacteria
+ballon|balloon
+ballspiel|ball game
+bargeldlos|cashless
+baumstämme|tree trunks
+baustil baustile|architectural style
+bauteil bauteile bauteilen|component, part
+becken sandbecken|basin or pool
+beendigung|ending, termination
+beeren|berries
+befehlszentrale|command centre
+befestigungen|fortifications
+befriedigung|satisfaction
+behälter|container
+beihilfen wohnbeihilfe|benefits; housing benefit
+bereitstellung|provision
+bergbau|mining
+beseitigung|removal
+bibel|the Bible
+bienenstöcke|beehives
+bilderbuch|picture book
+bildersuche|image search
+bildungsgänge|courses of education
+billigflüge|cheap flights
+binder|tie
+blech|sheet metal
+blende|aperture (camera)
+blockflöte|recorder
+bläschen|small bubbles
+blöcken|blocks
+bohrungen|drillings
+bord|“an Bord”: on board
+brandbekämpfung brandschutzes|firefighting; fire protection
+brauerei|brewery
+brexit|Brexit
+brocken|lump; the highest mountain in the Harz
+bruchteil|fraction
+brunch|brunch
+bruttogehalt|gross salary
+brotteig|bread dough
+buchdruck|printing
+bürgersteig gehsteige|pavement (Austria: Gehsteig)
+bussi|kiss, peck on the cheek (Austria)
+bücherregale|bookshelves
+chat|chat
+chemie|chemistry
+chirurgie|surgery
+cockpit|cockpit
+computertechnik|computer technology
+crashkurs|crash course
+dampflokomotiven dampfschiffe|steam locomotives, steamships
+dax|the German share index
+ddr stasi|the GDR, former East Germany; its secret police
+deflation|deflation
+delfin delfinen|dolphin
+delta|delta
+demenz|dementia
+projektor|projector
+persönlich|personal
+ansage|announcement
+kolumbus|Columbus, the explorer who reached America in 1492
+studentenbude|student’s room
+elefantenherz|elephant’s heart
+stiller|quieter
+waisenhaus|orphanage
+trennungszeit|time of separation
+depot|storage room
+deutung traumdeutung|interpretation; interpretation of dreams
+diamanten|diamonds
+dienstleistungs-betriebe|service companies
+dienstverhältnis dienstverhältnisses|employment
+dinosauriern dinosauriersaal|dinosaurs; dinosaur hall
+drachen|dragon; kite
+draht stacheldraht|wire; barbed wire
+drehorgel|barrel organ
+druckgrafiken|prints
+drumherum|everything around it
+dummheit|stupidity
+durchwahl|direct extension (phone)
+dämonen|demons
+e-bike e-bikes e-scooter|electric bike, electric scooter
+eheversprechen|promise of marriage
+ehrengrab|grave of honour
+eichenpfählen|oak posts
+eigentum|property
+eindeutschung|adapting a word to German
+eingemeindung eingemeindungen|merging a village into a town
+einheitlichkeit|uniformity
+einigkeit|unity
+einkommensnachweis einkommensnachweise|proof of income
+einlass|admission
+einschulung|starting school
+einstufungstest|placement test
+einwohnerzahl|number of inhabitants
+einzelfall|individual case
+eiswürfeln|ice cubes
+eiszeit|ice age
+eiweiß eiweiße proteine|protein; egg white
+elfmeterschießen|penalty shoot-out
+endmoräne seitenmoräne mittelmoränen|moraines, rock and earth left by a glacier
+engstelle|narrow point
+entdeckung|discovery
+entgelt|pay, remuneration
+entladung|discharge
+entlehnung|borrowing; loan word
+entstehung|origin
+erdboden erdbodens|ground or soil
+erdbeben|earthquake
+erdgeschoß|ground floor (Austrian spelling)
+erntedank|harvest festival
+ersatzteile|spare parts
+erscheinung|appearance
+erz|ore
+erzeugnissen|products
+eszett|the letter ß
+etappen|stages
+ethanol|ethanol
+eu ezb|the European Union; the European Central Bank
+exekutive|executive
+fabrik kamerafabrik|factory; camera factory
+fadenkreuz|crosshairs
+fahne fahnen|flag
+fahrstunden|driving lessons
+fahrradfahren|cycling
+fahrradsattel sattel|bicycle saddle
+fairteiler|shared food shelf (from fair and verteilen)
+faschingsdienstag|Shrove Tuesday, the last day of carnival
+fässer fässern|barrels
+feinmechanik|precision engineering
+felsblöcke findlinge|boulders
+felsstürzen|rockfalls
+fermentation gärung|fermentation
+fernleihe|inter-library loan
+fernsehsendungen|TV programmes
+festspiele|festival
+festtag|holiday, feast day
+feuchtigkeit|moisture
+feuerwache|fire station
+fiaker pferdekutschen pferdekutsche kutsche kutschen|horse-drawn carriage (Fiaker: in Vienna)
+flachland|lowlands
+flugmodus|flight mode
+folter|torture
+forschungsinstitute|research institutes
+fotobuch|photo book
+foyer|foyer
+fraktur|old German printing type; fracture
+franken|Swiss francs; Franconia
+fristverlängerung|extension of a deadline
+fußballspiel|football match
+funk funke|radio; spark
+gabenbringer|bringer of gifts
+gattung|type, genre
+geflügel|poultry
+gefühllosigkeit|numbness
+gehaltsvorstellung|salary expectation
+geldbetrag|sum of money
+geldscheine|banknotes
+geldwert|value of money
+gelächter|laughter
+gemeinderat stadtrat|town council
+generalstreik|general strike
+generator|generator
+gerste weizen|barley, wheat
+geröll gerölls|loose stones
+geschehnisse|events
+gesetzbuch|code of law
+gestein gesteinsart|rock; type of rock
+gestelle|frames, racks
+gewaltherrschaft|tyranny
+gewebe|fabric, tissue
+gewässern|waters: rivers and lakes
+geschicklichkeit|skill
+getreidekorn|grain of cereal
+getreidemühlen mühle mühlen|mill, flour mill
+gleitflügeln|gliding wings
+gletschertor|glacier mouth
+glukose|glucose
+gottesdienst gottesdiensten|church service
+goldgraveur|gold engraver
+grundmandat|a seat won directly in a constituency
+grundnahrungsmitteln|staple foods
+grundregeln|basic rules
+grundsatz|principle
+gummi|rubber
+haltbarmachung|preservation
+halt|stop; support; just (particle)
+halbmond|crescent, half moon
+handelsgeschäften|trade deals
+handelsregister|trade register
+handelsware|merchandise
+handgelenk|wrist
+handkurbel|hand crank
+handyempfang|phone reception
+handyverbot|phone ban
+handwerksgilden zünfte zünften|guilds
+hang|slope
+hanse|Hanseatic League
+harzes erzgebirges|the Harz, the Ore Mountains
+haube hauben|bonnet, cap, woolly hat (Austria)
+hausübungen|homework (Austria)
+hautausschlag|rash
+hefe hefepilze hefe-pilze|yeast
+heizsysteme|heating systems
+hektaren|hectares
+herbstmesse messe-center|autumn fair; exhibition centre
+herrschaft alleinherrschaft|rule, power; sole rule
+herzens herzklappen herzkammern herzschlag herzschlags|heart: of the heart, valves, chambers, heartbeat
+herzogtum|duchy
+heuernte|hay harvest
+heuriger|wine tavern with its own wine (Austria)
+hilfsmittel|aids, tools
+hinterteil|rear, bottom
+hirnrinde inselrinde stirnlappen schläfenlappen lappen großhirns|parts of the brain
+hochwacht|lookout post
+hochzeitsfest|wedding party
+holzabfälle|wood waste
+hopfen malz|hops, malt
+hotline|hotline
+hymne nationalhymne kaiserhymne|hymn, anthem
+höhle höhlenbären|cave; cave bears
+hölle|hell
+hörfunk rundfunk|radio, broadcasting
+impressum|legal notice with the publisher’s name
+imbissstand|snack stand
+info|information
+informatik|computer science
+island|Iceland
+jagd|hunting, hunt
+jogurt|yoghurt
+jugendcamp|youth camp
+jugendstil|Art Nouveau
+kaisertum kaisertums|empire
+kakaopflanze kakaopulver|cacao plant, cocoa powder
+kamelle|sweets thrown at carnival (Cologne)
+kamille pfefferminze salbei hibiskus rooibos zimt|camomile, peppermint, sage, hibiscus, rooibos, cinnamon
+kammer kammern|chamber
+kanton kantonsrat|canton; cantonal parliament
+karbonsäure|carboxylic acid
+kartenspielen|playing cards
+karnevalsfest karnevals-feiern karnevalszüge straßenumzüge|carnival, carnival parades
+kassa|till, checkout (Austria)
+kasein|casein, a protein in milk
+kastell|Roman fort
+kaufverhalten|buying habits
+keime mikroben|germs, microbes
+kennenlernfest|get-to-know-you party
+keramik|ceramics
+kernwerk|core of a fortress
+kessel|kettle, boiler
+ketchup|ketchup
+kies|gravel
+kinderkrippen kindertagesstätten kita|day nurseries
+kinderlähmung|polio
+kleidertausch|clothes swap
+klexikon|the children’s encyclopedia these articles come from
+knochen|bone
+koffein|caffeine
+kohlenstoffdioxid|carbon dioxide
+komfort|comfort
+kommunen|municipalities
+kompositionen|compositions
+konzertsälen|concert halls
+kopfkissen|pillow
+korn körnern|grain
+korrekturflüssigkeit|correction fluid
+kostengründen|cost reasons
+krankenstände|sick leave (Austria)
+krankheitsauslöser|cause of illness
+krapfen|doughnut (Austria, Bavaria)
+kräutertees früchtetees früchtetee|herbal teas, fruit teas
+kreuzfahrt|cruise
+kriegsbündnis|war alliance
+krippenspiel krippenspielen|nativity play
+krügen|mugs, jugs
+kuhställen|cowsheds
+kulissen|stage scenery
+kulturgut|cultural asset
+kulturstätte|cultural site
+kundendaten|customer data
+kupfer|copper
+kursbeginn|start of the course
+kübel|bucket
+künstlername|stage name
+kästchen|small box, square
+käserei|cheese dairy
+käsekrainer|sausage with cheese inside (Austria)
+körperfett|body fat
+lab|rennet, used to make cheese
+ladinisch ladinischsprecher|Ladin (a language of the Dolomites); speaker of Ladin
+lagerhaus lagerhäuser|warehouse
+landesinneren innern|interior of the country
+landesteilen|parts of the country
+landkreise landkreises|rural districts (Germany)
+landtag|parliament of a federal state
+laufrad laufräder|wheel or balance bike
+lawine lawinen lawinenschutze lawinenverbauungen|avalanche; avalanche barriers
+lebensende|end of life
+lebensunterhalt|living, livelihood
+lehm|clay
+lehrbuch|textbook
+lehrveranstaltungen|university classes
+leichtathletikfest|athletics festival
+leihräder|hire bikes
+lesesaal lesesälen|reading room
+lichtbildausweis|photo ID (Austria)
+lichtspielhaus|old word for cinema
+ligatur|two letters joined into one
+lohnzettel|payslip
+luftfahrt|aviation
+lufthülle|atmosphere
+lärchen tannen enzian edelweiß|larches, firs, gentian, edelweiss
+gämse steinbock alpenmurmeltier braunbär|chamois, ibex, alpine marmot, brown bear
+löschzug|fire brigade unit
+mammuts|mammoths
+mark|mark: the old German currency; marrow
+marketingabteilung|marketing department
+masche|bow (Austria); stitch; trick
+maschinenbau|mechanical engineering
+maske|mask
+masern röteln keuchhusten mumps typhus tetanus windpocken malaria tollwut|measles, rubella, whooping cough, mumps, typhus, tetanus, chickenpox, malaria, rabies
+matsch|mud, slush
+matten|mats; mountain meadows (Switzerland)
+meisterbrief|master craftsman’s certificate
+melken|to milk
+menschenleben|human life
+menschsein|being human
+meldebestätigung|proof of registered address
+meteorit|meteorite
+meteorologie|meteorology
+milchschäumer|milk frother
+minderheitenrechten|minority rights
+misstrauen|distrust
+mitternachtsmesse|midnight mass
+mitteleuropa mitteleuropas|central Europe
+moderation|presentation
+molke|whey
+monatsende|end of the month
+monetarismus|monetarism
+morgenstund|“Morgenstund hat Gold im Mund”: the early bird catches the worm
+muscheln|shells, mussels
+museumspark|museum park
+musikprogrammen musikspielen|music programmes, playing music
+mönch|monk
+mündung|mouth of a river
+nachforschung|enquiry, search
+nachkriegszeit|post-war period
+nachspielzeit|injury time
+nachtdiensten|night shifts
+nachtruhe|quiet hours at night
+nachwelt|posterity
+narben|scars
+narrenrufe|carnival shouts
+nektar|nectar
+netz|net, network
+neujahr|New Year’s Day
+neuzeit|modern times
+nitrat|nitrate
+norden nord ost west|north, east, west
+notdienst|emergency service
+notruftelefone|emergency phones
+nugat|nougat
+nullen null|zeros; zero
+oberhaupt|head
+obermieter|main tenant
+oberstufe unterstufe mittelschule|upper secondary, lower secondary, middle school (Austria)
+oktoberfest wiesn|beer festival in Munich
+onlinekurs|online course
+operette|operetta
+orden ordens|order or medal
+ordinationsassistenz ordination|doctor’s receptionist; surgery (Austria)
+osterfest|Easter
+pacht|lease
+papierstampfen|paper mills
+paragraf|section (law)
+pedale pedalen|pedals
+pferd|horse
+pfingsten|Pentecost, Whitsun
+pflastersteine|cobblestones
+pflichtjahr|compulsory year
+physik|physics
+pilotprojekten|pilot projects
+plausch|chat
+plektrum|plectrum
+pollen|pollen
+pool|pool
+privilegierung|privilege
+probemonat probetag|trial month, trial day
+product-placement|product placement
+propeller|propeller
+prosit prost|cheers!
+provinz|province
+prozessor|processor
+prämie|premium, bonus
+prüfungsort prüfungsteil|exam centre, exam part
+pulver|powder
+putztag putzfirma|cleaning day, cleaning company
+quartier|district; accommodation
+quadratkilometern|square kilometres
+quelle|spring; source
+radrennen|cycle race
+radstrecken radfernweg donauradweg|cycle routes; long-distance cycle path; Danube cycle path
+rahmen|frame; setting
+raps|rapeseed
+reben rebstöcke wein-pflanzen|vines
+rechnungswesen|accounting
+reflektoren|reflectors
+regionalzug railjet|regional train; Austrian high-speed train
+reife|maturity
+reifezeugnis|school-leaving certificate
+reinigungsarbeiten|cleaning work
+reinraum|cleanroom
+rekordgewinne|record profits
+renaissance|Renaissance
+republik|republic
+reserve|reserve
+rosinen|raisins
+rotweine|red wines
+rückenmark|spinal cord
+rückgabe rückgabebox|return, returns box
+rücktrittsrecht|right to withdraw from a contract
+rückzahlung|repayment
+rutsch|“Guten Rutsch!”: Happy New Year!
+rätoromanisch|Romansh, a language of Switzerland
+röhren|pipes
+sachfrage|factual question
+saiten|strings (of an instrument)
+sammelstelle|collection point
+sanskrit|Sanskrit
+satelliten|satellites
+sauerteig teig|sourdough; dough
+saccharose|sucrose, sugar
+schall|sound
+schadensersatz|damages, compensation
+schaufeln|to shovel; shovels, blades
+schaum|foam
+schauspiel|play, drama
+schicht schichtdienst|shift; shift work
+schilling|the former Austrian currency
+schimmel|mould; white horse
+schlacht|battle
+schlagzeug|drums
+schlachtung|slaughter
+schlauch|hose
+schlosspark|palace park
+schmiede schmiedehämmer schmiedestahl|smithy, forge hammers, forged steel
+schneehöhen|depths of snow
+schock|shock
+schonung|care, protection
+schrift schriftart|writing; typeface
+schrittweise|step by step
+schulleben|school life
+schutzbleche|mudguards
+schutzmächten|protecting powers
+schwangerschaftsabbrüche|abortions
+schweiß|sweat
+schwerhörigkeit|hearing loss
+schwingungen|vibrations
+schädel|skull
+schöpfung|creation
+seelenleben|inner life
+segen|blessing
+seilbahn seilwinden|cable car; winches
+seele|soul
+selbstbedienung|self-service
+selbstlaut|vowel
+senat|senate
+sendungsnummer|tracking number
+sexualität|sexuality
+sicherung|protection; fuse
+sicherheitsrat|the UN Security Council
+sicherheitsschulung|safety training
+siedlung|settlement
+sinfonie sinfonien|symphony
+sirte schotte waddike milke|regional words for whey
+skala richter-skala|scale; Richter scale
+skifahren skipisten skikurs|skiing, ski slopes, ski course
+soja|soya
+solarmodule solarzellen|solar panels, solar cells
+sommerfest|summer party
+sommerspiele sommerspielen winterspiele winterspielen|Summer Games, Winter Games
+sonneneinstrahlung|sunshine
+sonnengottes|sun god
+sozialjahr|voluntary year in social work
+spaghetti gnocchi sushi|spaghetti, gnocchi, sushi
+speicherstadt|the old warehouse district in Hamburg
+speiseeis|ice cream
+spitze|top, tip; lace; great!
+sportschuhe straßenschuhen|trainers, outdoor shoes
+sprachcafé sprachcafés|language café
+sprechenlernen vokabellernen|learning to speak, learning words
+sprungschanze|ski jump
+staatspräsident|president
+staatsvertrag|state treaty
+stadtpark|city park
+städtchen|small town
+stadtbüchereien|public libraries
+statuarstädte statutarstädte|Austrian towns with their own statute
+statuen|statues
+statuten|statutes
+staubkorn|speck of dust
+staudamm|dam
+stellung|position
+steuergeldern|tax money
+steuerung|control
+stichen|stings, stitches
+stillschweigen|silence
+stoffkanäle|fabric channels (of a tent)
+streifen streifens|stripe or strip
+stresshormone|stress hormones
+stroh|straw
+stromschlag|electric shock
+studenten-wg wg|shared flat
+studienberechtigungsprüfung vorstudienlehrgang|exam or course for entry to an Austrian university
+stundenplan|timetable
+sturz|fall
+stöße|bumps
+suppe tagessuppe|soup of the day
+sympathie|liking
+synapsen|synapses
+säure|acid
+talabwärts flussaufwärts|down the valley; up the river
+tastentelefon|push-button phone
+tauschwaren|goods for exchange
+tee-strauches tee-pflanze teepflanze|tea bush, tea plant
+teekesselchen|a guessing game with words that have two meanings
+teileigentum|part ownership
+telegrafie|telegraphy
+teleskop|telescope
+textaufbau|structure of a text
+theorieprüfung|theory test
+therme thermentag|thermal baths; day at the thermal baths
+thermik|thermals, rising warm air
+thron|throne
+tierhäuten|animal skins
+toaster|toaster
+tonne tonnen|tonne or bin
+transatlantikliner|ocean liner
+transistor|transistor
+traubensafts traubenmost|grape juice
+trauer|grief
+trauung|wedding ceremony
+tresor|safe
+trinkwassers|drinking water
+tropen|the tropics
+troubadour|troubadour
+turbine turbinen wasserturbinen|turbine, water turbine
+überreste|remains
+übermittlung|sending, transmission
+umbau|conversion, rebuilding
+umdrehung|turn, rotation
+umlauf|circulation
+umstellung|change, adjustment
+un uno united organization|the United Nations
+unesco unicef who ikrk|the UN organisation for culture and education; the UN children’s fund; the World Health Organization; the International Committee of the Red Cross
+unfallort|scene of the accident
+union|union
+unrat|rubbish
+vakuum|vacuum
+vanille|vanilla
+veranstaltungstipp|event tip
+verbände berufsverbänden|associations; professional associations
+vereinheitlichung|standardisation
+vereinsregister|register of associations
+vereinte vereinten|united (Vereinte Nationen: United Nations)
+verdorbenes|spoiled
+verborgenen|“im Verborgenen”: in secret
+verhütung|contraception, prevention
+verkehrsregeln|traffic rules
+verkleidungen|costumes
+verkürzung|shortening
+verlorene|lost
+vermittlung|arrangement
+verpflichtung|obligation
+verschluss|cap, lock
+verschwiegenheit|confidentiality
+versicherungs-gesellschaften|insurance companies
+versöhnung|reconciliation
+versteinerungen|fossils
+versuchspersonen|test subjects
+verwirrung|confusion
+viereck|quadrilateral, square
+viertagewoche|four-day week
+vlies|fleece
+vollzeitstelle|full-time job
+volksentscheid volksentscheide|referendum
+vorführung|screening, demonstration
+vorläufer|forerunner
+vortag|the day before
+vorzimmer|hall (Austria)
+waggons|carriages, wagons
+wahllokale wahllokals wahlurne|polling station, ballot box
+waldbaden|forest bathing
+wallanlagen wälle|ramparts
+warenkorb|shopping basket
+wasserkocher|kettle
+wasserräder wasserrad|water wheels
+wassertank|water tank
+wechselkurs|exchange rate
+weihnachtsmärkten|Christmas markets
+weltnaturerbe unesco-weltnaturerbe|World Natural Heritage site
+weltgeschehen|world events
+werften|shipyards
+wertverlust|loss of value
+wesen|being, creature; nature
+widrigenfalls|failing which, otherwise (official German)
+wiederherstellung|restoration
+windmühlen windräder windrad|windmills, wind turbines
+wintersemester|winter term
+wintersonnenwende|winter solstice
+wirtschaftsgemeinschaften|economic communities
+witterung|weather
+wohlfahrt|welfare
+wortteil wortteile|part of a word
+www world wide web|the World Wide Web
+zahnpasta zähneputzen zahnschmelz|toothpaste, brushing teeth, tooth enamel
+zahntechnik|dental technology
+zehnten|tithe (an old tax); tenth
+zensur|censorship
+zersetzung|decomposition
+zubettgehen|going to bed
+zuckerrüben zuckerrohr|sugar beet, sugar cane
+zucchini|courgettes
+zugtickets|train tickets
+zusatzpaket|add-on package
+zusammenhalt|solidarity
+zyklus|cycle
+zuhausebleiben|staying at home
+übungen|exercises
+handytarif|phone plan
+textilfabrik|textile factory
+tintenfisch|squid
+liebeskummer|heartache
+wissenschaftsjournalist|science journalist
+gesundheitsthemen|health topics
+standardlieferung|standard delivery
+nebenbeschäftigung|second job
+geschäftsleute|business people
+eishockeyteam|ice hockey team
+grünraum|green space
+crash|crash
+eingang|entrance
+ganzjährig|all year round
+kassabon|receipt (Austria)
+reparaturcafé|repair café
+gratis|free of charge
+pop|pop
+brainstorming|brainstorming
+abgas|exhaust fumes
+ukulele|ukulele
+belvedere hofburg schönbrunn stephansdom stephansdoms prater naschmarkt karlsplatz stephansplatz museumsquartier wien-aspern döbling hernals hietzing mariahilf grinzing stammersdorf spittelau secession hundertwasserhaus mariahilfer|a place in Vienna
+=donau: the Danube; rhein: the Rhine; elbe: the Elbe; inn: the river Inn; salzach: the river Salzach; alster: the river Alster in Hamburg; binnenalster: the smaller Alster lake in Hamburg; außenalster: the larger Alster lake in Hamburg; spree: the river Spree in Berlin; havel: the river Havel near Berlin; moldau: the Vltava, the river of Prague; drau: the river Drava; limmat: the river Limmat in Zurich; sihl: the river Sihl in Zurich; rhone: the Rhône; bille: a river in Hamburg; este: a river near Hamburg; seerhein: the Rhine between the two parts of Lake Constance; hochrhein: the Rhine between Lake Constance and Basel
+=bodensee: Lake Constance; bodensees: Lake Constance; attersee: a lake in Upper Austria; wörthersee: a lake in Carinthia; wannsee: a lake in Berlin; müggelsee: a lake in Berlin; obersee: the larger part of Lake Constance; untersee: the smaller part of Lake Constance; zürichsees: Lake Zurich; neusiedler: “Neusiedler See”: a lake in Burgenland; hallstatt: a village by a lake in Upper Austria
+=großglockner: the highest mountain in Austria; pasterze: the largest glacier in Austria; ortler: the highest mountain in South Tyrol; dolomiten: the Dolomites; tauern: a mountain range in Austria; mont: part of “Mont Blanc”, the highest mountain in the Alps; blanc: part of “Mont Blanc”, the highest mountain in the Alps; elbrus: the highest mountain in the Caucasus; kaukasus: the Caucasus; bergisel: a hill with a ski jump in Innsbruck; brenner-pass: the Brenner Pass between Austria and Italy; arlberg: a mountain pass between Tyrol and Vorarlberg
+mittelmeer|the Mediterranean
+wien|Vienna
+österreich österreichs|Austria
+deutschland|Germany
+schweiz|Switzerland
+österreich-ungarn|Austria-Hungary, the empire that ended in 1918
+norddeutschland süddeutschland mitteldeutschland ostdeutschland westdeutschland|northern, southern, central, eastern, western Germany
+niederösterreich oberösterreich oberösterreichs|Lower Austria, Upper Austria (Austrian states)
+=steiermark: Styria, an Austrian state; stajerska: the Slovene name for Styria; kärnten: Carinthia, an Austrian state; kärntner: from Carinthia; tirol: Tyrol, an Austrian state; tirols: Tyrol; vorarlberg: the westernmost Austrian state; vorarlbergs: the westernmost Austrian state; burgenland: the easternmost Austrian state; burgenlandes: the easternmost Austrian state; osttirol: East Tyrol
+südtirol|South Tyrol, a German-speaking province of Italy
+=bayern: Bavaria; sachsen: Saxony; sachsen-anhalt: Saxony-Anhalt; thüringen: Thuringia; brandenburg: Brandenburg; brandenburger: from Brandenburg; nordrhein-westfalen: North Rhine-Westphalia; saarland: Saarland, the smallest German state apart from the cities; baden-württemberg: a state in south-west Germany; schleswig-holstein: the northernmost German state; preußen: Prussia, a former state; schlesien: Silesia, a former Prussian province
+=aargau: a Swiss canton; graubünden: Grisons, a Swiss canton; wallis: Valais, a Swiss canton; valais: the French name for Wallis; tessin: Ticino, a Swiss canton; appenzell-innerrhoden: the smallest Swiss canton by population
+graz linz salzburg innsbruck bregenz eisenstadt klagenfurt villach wels steyr leoben krems dornbirn feldkirch amstetten tulln mödling kitzbühel bischofshofen velden zell pölten melk ybbs wachau salzkammergut aussee loipersdorf oberndorf sonnblick horn rust braunau hallein|a place in Austria
+=münchen: Munich; köln: Cologne
+berlin berlins hamburg hamburgs dresden leipzig frankfurt bonn bremen mainz aachen potsdam düsseldorf karlsruhe magdeburg freiberg passau weimarer wusterhausen altenwerder jenischpark ohlsdorf neuwerk westberlin ostberlin west-berlin ost-berlin ostzone frauenkirche|a place in Germany
+=zürich: Zurich; bern: Bern; genf: Geneva; basel: Basel; altenrhein: a village on Lake Constance; bahnhofstrasse: the main shopping street in Zurich; fröschengraben: a street name in Zurich; hirschengraben: a street in Zurich; schanzengraben: a canal in Zurich; seilergraben: a street in Zurich; sechseläuten: spring festival in Zurich
+vaduz liechtenstein ländle|Liechtenstein; Vaduz is its capital. Ländle: a nickname for Vorarlberg
+bozen meran brixen|towns in South Tyrol
+ungarn rumänien bulgarien slowenien kroatien serbien slowakei tschechien tschechoslowakei jugoslawien ukraine polen russland sowjetunion litauen lettland estland|Hungary, Romania, Bulgaria, Slovenia, Croatia, Serbia, Slovakia, Czechia, Czechoslovakia, Yugoslavia, Ukraine, Poland, Russia, Soviet Union, Lithuania, Latvia, Estonia
+belgien dänemark schweden finnland irland großbritannien portugal griechenland niederlande luxemburg malta zypern andorra monaco marino vatikan flandern|Belgium, Denmark, Sweden, Finland, Ireland, Great Britain, Portugal, Greece, the Netherlands, Luxembourg, Malta, Cyprus, Andorra, Monaco, San Marino, the Vatican, Flanders
+=ägypten: Egypt; china: China; indien: India; israel: Israel; brasilien: Brazil; mexiko: Mexico; kanada: Canada; chile: Chile; peru: Peru; libanon: Lebanon; georgien: Georgia (the country); senegal: Senegal; vietnam: Vietnam; neuseeland: New Zealand; malediven: the Maldives; karibik: the Caribbean; nordafrika: North Africa; südamerika: South America; nordamerika: North America; ost-afrika: East Africa; südost-asien: South-East Asia; südosteuropas: south-eastern Europe; osteuropa: eastern Europe; kleinasien: Asia Minor; mesopotamien: Mesopotamia; arktis: the Arctic; antarktis: the Antarctic
+=london: London; paris: Paris; rom: Rome; moskau: Moscow; new: part of “New York”; york: part of “New York”; athen: Athens; brüssel: Brussels; verona: Verona; florenz: Florence; toskana: Tuscany; budapest: Budapest; bratislava: Bratislava; belgrad: Belgrade; sopron: a town in Hungary; lissabon: Lisbon; dublin: Dublin; oslo: Oslo; prag: Prague; triest: Trieste; versailles: Versailles; santiago: Santiago, the capital of Chile; rio: part of “Rio de Janeiro”; janeiro: part of “Rio de Janeiro”; san: part of a place name such as “San Francisco”; francisco: part of “San Francisco”; chamonix: a ski resort in France; olympia: Olympia in ancient Greece; dollar: dollar
+sechzehn|sixteen
+habsburg habsburger habsburgern habsburg-lothringen wettiner|a family of rulers: the Habsburgs in Austria, the Wettins in Saxony
+heiligen|saints; holy
+jesus christus nikolaus|Jesus Christ; Saint Nicholas
+nibelungen|the Nibelungs, heroes of an old German legend
+europarat|the Council of Europe
+reichstag reichskanzler|the parliament building in Berlin; chancellor of the old empire
+regierungsrat|cantonal government (Switzerland)
+kinderhilfswerk|children’s charity
+kabelfernsehen|cable TV
+hardware|hardware
+whatsapp tiktok facebook iphone nokia apple daimler bmw lindt|a company or product
+fifa|the world football association
+g-jugend a-jugend|the youngest and oldest youth teams in football
+special olympics|sports event for people with learning disabilities
+polo|polo
+ects-punkte|credit points at European universities
+rem rem-schlaf rapid eye movement|REM sleep, the phase with dreams
+raclette camembert brie gorgonzola rivella tortillas|food and drink from other countries
+helau alaaf|a carnival shout from the Rhineland
+kölsch|the dialect and the beer of Cologne
+r|the letter R; short for “Richard”, “rund” …
+aufwachen|to wake up
+föhn|warm mountain wind; hairdryer
+nickel|nickel
+vorder|front …
+geschäfts|business …
+farb|colour …
+fernseh|TV …
+aroma|flavour …
+diplomierte|qualified, with a diploma (Austria)
+eiserne|iron
+osmanischen|Ottoman
+pensionierter|retired
+gedrucktes gesprochenes geschriebene|printed, spoken, written (things)
+erwachsener|adult
+beatles|the Beatles
+alkoholsucht|alcohol addiction
+zehntausende|tens of thousands
+happen|bite, morsel
+herzliche|warm, cordial
+naturhistorischen|of natural history
+weinverkostung heurigenbesuch kulturreise|wine tasting, visit to a wine tavern, cultural trip
+farbklecks|splash of colour
+riesling|Riesling, a white wine
+onlineshop online-gästebuch|online shop, online guest book
+blauwals|blue whale
+kleie weizenkleie|bran, wheat bran
+tiefschlaf|deep sleep
+ständeräte|members of the Council of States (Switzerland)
+familienfest|family celebration
+baumaterialien|building materials
+fliegende|flying
+unvollendete|unfinished
+cowboy|cowboy
+anderweitig|elsewhere, in another way
+surfer|surfer
+viennale|film festival in Vienna
+wasserproben|water samples
+ice metro tramway subway underground|a train or underground railway
+chocolaterien chocolatiers|chocolate shops, chocolate makers
+ölfilm|film of oil
+mittlere mittleren|middle, medium
+gerechte|just, fair
+weisen|to show, to point; the wise
+milchsäure-bakterien|lactic acid bacteria
+kurvenfahren|cycling round bends
+fürstenhöfe|royal courts
+puntigamer|a beer from Graz
+elbflorenz|“Florence on the Elbe”, a nickname for Dresden
+fünft|“zu fünft”: in a group of five
+@ Maria Georg Freud Paul Leitner Berger Peter Haas Theresia Moser Duden Ludwig Martin Klimt Hofer Beethoven Friedrich Miriam Anna Philipp Demir Huber Felix Franz Karl Haydn Schubert Wagner Mira Eva Leo Tobias David Jakob Luther Maurer Joseph Lena Sebastian Seidl Jonas Aigner Sara Clara Sabine Gruber Irene Hedwig Amadeus Schiller Johann Jackson Tomás Kaya Rudolf Robert Rahimi Amir Costa Sofia Santos Helga Fischer Paolo Paula Birgit Stephan Schabowski Nannerl Walter Julia Michael Wright Henri Dunant Yuki Omar Deka Marco Ayumi Tanaka Krämer Novák Fabian Szabó Julian Petrov Kevin Li Winkler Hilde Hüseyin Aisha Twain Helene Marx Zach Osei Thaler Seethaler Bruno Beatriz Emil Lin Chen Kim Jana Ayla Wieser Pavić Vroni Egger Giulia Marchetti Ines Radu Mia Wenzel Silva Petzold Haddad Oberhuber Adolf Hitler Napoleon Bonaparte Matthias Leopold Alexander Günter Huldrych Zwingli Benito Mussolini Esterhazy Gustav Adele Friedensreich Klee Egon Schiele Martha Bernays Giuseppe Verdi Richard William Shakespeare Hamlet Romeo Molière Tell Fröbel Julius Cäsar Goethe Winnetou Christoph Lindt Konstantin Charles Drais Guglielmo Marconi Zeus Pierre Coubertin Tom Lindner Tamara Verena Lukas Niko Emir Laura Okafor Hanna Schmid Kraus Ingrid Karin Daniel Gudrun Vera Simon Hartl Renate Beate Hödl Kaindl Johanna Riedl Max Katrin Riegler Pichler Maier Pawel Ali Sophie Gerti Markus Petrović Susanne Thomas Lisa Oliver Theresa Wallner Magdalena Reiter Vogl Popova Rossi Herbert Pointner Marta Philipps Ebner Stefan Wimmer Lea Nina Bettina Brandl Eder Mozart Teresa Ana Petra Jan Soukup Arnulf Stadler Dejan Ilić Lorenz Elena Inês Koller Bello Erika Lindqvist Daniela Yılmaz Ivana Mirjana Oskar Elif Sandra Novak Lechner Aida Barbara Emma Kovács Judith Monika Steiner Alina Goran Ben Bernhard Nadja Sigrid Mehmet Clemens Patrizia Ilse Milica Horvat Zelenka Christa Verba Aylin Haller Nikola Marina Aziz Hannes Gerlinde Yusuf Erich Constanze Pereira Sarah Auer Elisabeth Lucía Fernández Klara Marlene Ruth Amann Plattner Aichinger Köhler Piotr Zieliński Wolfgang Sigmund Hartmann Baumann Konrad Wilhelm Steinmeier Frank-Walter Kampmann Sigismund Shatterhand Mary John Marie Manuela Johannes Bergmann Nero Nixon Milton Toms Urs Johannsen Thaler Kublai Khan Nestroy Sally Ken Bob Alice Nancy Jim Bill Jack Emily Dan Lucy Jane Mike Betty Fuji Schubert Einstein Kafka Sophie Hans Fritz Klaus Heidi Jürgen Uwe Dieter
+# Compact pairs, word: meaning
+=voller: full of; fort: away, gone; jener: that (one); jenes: that; jenen: those; jenem: that; bezug: reference, relation; pommes: chips, French fries; frites: part of “Pommes frites”: chips; auswendig: by heart; überein: “übereinstimmen”: to agree; komplizierter: more complicated; komplizierte: complicated; geht's: short for “geht es”; willen: will; irgendwas: something, anything; übernächste: the one after next; anstellung: job, employment
+=herunter: down; wassermelonen: watermelons; führer: leader; guide; km: kilometre; mutet: “anmuten”: seems; mutete: “anmuten”: seemed; räumte: cleared, tidied; voran: ahead; co: “und Co.”: and company; CO₂: carbon dioxide; behilflich: helpful; leib: body; weist: “hinweisen, aufweisen”: points, shows; wies: pointed, showed; alphabetischer: alphabetical; alphabetisch: alphabetical; verheiratete: married; tolle: great; armbanduhr: wristwatch; verzögern: to delay; verzögerte: delayed; mission: mission; nieder: down; enthoben: removed (from office); hervor: forth, out; kratzer: scratch
+=unwissen: ignorance; unwissend: ignorant; dringenden: urgent; abgedruckten: printed; riss: tore; tear; feuchte: damp; schnallen: to buckle; to get it (colloquial); schnallte: buckled; verben: verbs; gewehr: rifle; rebellen: rebels; orf: Austrian public broadcaster; ein-: prefix “ein-”: in; trott: daily routine; fügen: “sich fügen”: to comply; füge: add; flut: flood, high tide; gefeuert: fired; feuerten: fired; cheered on; feuerte: fired; cheered on; schneefall: snowfall; tagt: meets, is in session; dar: part of “darstellen”: to present; tätig: active, working; haiku: haiku; unrecht: wrong, injustice; wettbewerbsfähig: competitive; mikroskop: microscope
+=pressesprecher: press officer; verleger: publisher; lehnen: to lean; lehnt: leans; “ablehnen”: refuses; richtete: directed; verbreitung: spread; weinende: crying; verweigern: to refuse; verweigerte: refused; weigerung: refusal; widerrechtliches: unlawful; ersparnisse: savings; tschüs: bye; hey: hey; entschuldigungen: excuses, apologies; wiederhören: “Auf Wiederhören”: goodbye (on the phone); steinwurf: stone’s throw; pfau: peacock; revier: territory; freischaffender: freelance; erzeugnisse: products; ananas: pineapple; vegetarische: vegetarian; fußballturnier: football tournament; std: short for “Stunde”: hour; zither: zither
+=erlernendes: “zu erlernendes”: to be learned; motel: motel; belog: lied to; belogen: lied to; lieblingsessen: favourite food; hochgehen: to go up; abstellkammer: storage room; liegenschaften: properties; anzustreichen: to paint; rechnerbildschirmes: computer screen; güte: goodness, quality; maße: measurements; spärlich: sparse; granit: granite; gehauen: carved, hit; popcorn: popcorn; undicht: leaking; aufgegossen: poured on; ausgefranste: frayed; pelz: fur; pelzmäntel: fur coats; heruntergekommen: run-down; come down; nochmal: once again; notebook: laptop; blondine: blonde woman; sonderlich: particularly; baumelte: dangled; actinium: actinium
+=karierte: checked (pattern); modisch: fashionable; tower: tower; rappelvoll: jam-packed; krach: noise; row; irgendeinen: any, some; sonnensystems: solar system; bedienung: service; waiter; eroberer: conqueror; gemischte: mixed; aufschnitte: cold meats; wär’s: short for “wäre es”; zart: tender; bereite: prepare; kehrte: returned; swept; kehrten: returned; althergebrachte: traditional; altar: altar; kimchi: kimchi; koreanische: Korean; papierflieger: paper plane; gastgeberin: host (f); bestandenen: passed; chinesisch: Chinese; chinesischer: Chinese; zünden: to light; boykott: boycott; statteten: “einen Besuch abstatten”: paid a visit
+=tinte: ink; begeben: “sich begeben”: to go; bodenschätzen: mineral resources; hinterlegen: to deposit; geerdeten: earthed; nachrichtendienst: intelligence service; gehaltskürzung: pay cut; wasserheizer: water heater; mundharmonika: harmonica; deckung: cover; hab': short for “habe”; verschüttete: spilled; geschüttet: poured; sichtlich: visibly; fragmentiert: fragmented; mikrophonen: microphones; rollte: rolled; pappröhre: cardboard tube; saturn: Saturn; vokal: vowel; abgewiesen: turned away; quantität: quantity; presste: pressed; unnütze: useless; eingegebene: entered; verbuchen: to enter in the books; wiegten: rocked; kätzchen: kitten; polio: polio
+=einzufangen: to catch; einmassiert: massaged in; proteinarm: low in protein; stechenden: stabbing, pungent; vergräbt: buries; gepflegte: well-kept; rauen: rough; brandfall: “im Brandfall”: in case of fire; antibiotika: antibiotics; mäht: mows; ruh: short for “ruhe”: rest; geschwollen: swollen; festigkeit: firmness; anführers: leader; bewundernswerte: admirable; kleverländisch: a dialect on the lower Rhine; prügel: a beating; olympiade: Olympic Games; stände: stalls; langärmliges: long-sleeved; klemmt: is stuck; schauer: shower (rain); gebrannte: roasted (almonds); reiseleiterin: tour guide (f); entwerten: to validate (a ticket); erfrischungen: refreshments; tyrann: tyrant; nu: “im Nu”: in no time
+=tennisballgroße: the size of a tennis ball; stätten: places; gurt: belt; umgekehrte: reverse; gulasch: goulash; biegen: to bend, to turn; angefreundet: made friends; stellenbewerberin: job applicant (f); aufgebauscht: exaggerated; fiktion: fiction; spielereien: gimmicks; zusammengetragen: collected; attest: medical certificate; moralisch: moral; miserabel: miserable; stressige: stressful; teamfähige: able to work in a team; gewählte: elected, chosen; fischverarbeitenden: fish-processing; meisterin: master, champion (f); scherflein: “sein Scherflein beitragen”: to do one’s bit; gegenüberliegenden: opposite; urwald: jungle; wilder: wilder; wild; verschluckt: swallowed; ausmessen: to measure; freiwilligendienst: voluntary service; pandas: pandas
+=themse: the Thames; erklommen: climbed; teich: pond; taucher: diver; hostel: hostel; mitanzusehen: to watch (something bad); titanic: the Titanic; hydranten: hydrant; hinkommt: gets there, goes (place); selbständig: independent, self-employed; erstaunliche: astonishing; verunglückte: had an accident; freigeschaufelt: shovelled clear; drosseln: to throttle; thrushes; zurückzulegen: to put aside, to cover (distance); match: match; schlich: crept; vergebens: in vain; stabilisieren: to stabilise; aufgerufen: called up; administrator: administrator; neuyork: New York; unbebauten: undeveloped; rutschig: slippery; minimum: minimum; privileg: privilege; privilegiertes: privileged; beeinträchtigte: impaired; verbeult: dented; beschlagen: steamed up; knowledgeable; rehs: deer
+=aufprall: impact; spracherwerb: language acquisition; posierte: posed; malerin: painter (f); lockte: lured; popularität: popularity; entleerte: emptied; künstlerischste: most artistic; veranlagt: “künstlerisch veranlagt”: artistically gifted; pkw: car; designers: designer; bankrotts: bankruptcy; hebammen: midwives; zurückliegendes: past; fertigt: makes; “anfertigen”: produces; zweier: of two; boxer: boxer; wombats: wombats; flickr: a photo website; pärchen: couple; schmerzhaftigkeit: painfulness; herumtrollen: to troll around; netzpräsenz: web presence; klassenkameraden: classmates; internetsucht: internet addiction; blockiert: blocked; fremdsprachliche: foreign-language; unschuld: innocence; passage: passage; yuan-dynastie: Yuan dynasty; dreieck: triangle
+=anleihen: bonds; haushaltsdefizit: budget deficit; haushaltsdefizits: budget deficit; minderjährige: minors; zahlbar: payable; herablassen: to lower; absinkt: drops; soziologie: sociology; notleidende: people in need; fell: fur; erlegt: killed (hunting); au-pair-stellen: au pair jobs; zugewanderten: immigrants; pfennig: penny (old German coin); talers: thaler (old coin); flinte: “die Flinte ins Korn werfen”: to throw in the towel; einzig: only, unique; desaster: disaster; neuankömmlinge: newcomers; zärtlichkeitsbekundungen: shows of affection; zugebracht: spent (time); tapferkeit: bravery; bewunderung: admiration; unbezahlte: unpaid; schwertut: “sich schwertun”: finds it hard; säule: column; tomatenpflanzen: tomato plants; misten: to muck out; entbehren: to do without
+=weitererzählt: passed on; bergsteigen: mountaineering; starrte: stared; narbe: scar; halbwissen: superficial knowledge; umgehende: prompt; wiederherzustellen: to restore; wandelndes: walking; konstantinopel: Constantinople; vokabular: vocabulary; hofnarr: court jester; gebärden: to behave; gestures; vergnüglich: enjoyable; ermatteten: tired out; ertranken: drowned; zunichte: “zunichtemachen”: to ruin; spröde: brittle; vitrine: display case; schabe: cockroach; botaniker: botanist; flora: plant life; mangos: mangoes; mendel: Mendel, who discovered the laws of heredity; allerheiligen: All Saints’ Day; segnet: blesses; segnete: blessed; befindlichen: situated; embargo: embargo; ethnische: ethnic; unterdrückung: oppression; einklang: harmony
+=bestehende: existing; zeitlupe: slow motion; säuberten: cleaned; gefangener: prisoner; unvergesslicher: unforgettable; wasserstand: water level; gelähmt: paralysed; favoriten: favourites; a district of Vienna; knallte: banged; verdächtiges: suspicious; ramadan: Ramadan; buddhistischen: Buddhist; bildest: form; “sich einbilden”: imagine; refrain: chorus; arbeitslosenrate: unemployment rate; geheimnisumwoben: shrouded in mystery; bescheidener: modest; auftragen: to apply; herrchens: master (of a dog); flexibilität: flexibility; unvorhergesehene: unforeseen; gegebener: given; trimester: trimester; betätigungen: activities; niederzureißen: to tear down; parkende: parked; zurecht: “zurechtkommen”: to cope; blickt: looks; weltbekannt: world-famous; binationalen: binational; vorletzten: last but one
+=korrupt: corrupt; schuldhaftem: culpable; amigos: cronies; erfolglos: unsuccessful; kongo: the Congo; betraute: entrusted; kongress: congress; vage: vague; finanzministeriums: ministry of finance; herausgeber: publisher, editor; internetauftritts: website; geometrie: geometry; fehlschlag: failure; fehlschlägt: fails; verstauchung: sprain; wachsende: growing; generaldirektorin: director general (f); paragraph: section, paragraph; tatverdächtigen: suspect; lügner: liar; biograph: biographer; biographie: biography; wiederverwertung: recycling; thai: Thai; thailändisch: Thai; thailands: Thailand; erschieß: shoot (dead); feststehende: fixed; adjektivs: adjective; seance: séance; anbau: cultivation; extension; vakuumröhren: vacuum tubes; bessern: “sich bessern”: to improve
+=passivrauchens: passive smoking; heimweg: way home; magnetfeldes: magnetic field; sich’s: short for “sich es”; fehlerwahrscheinlichkeit: probability of error; inspirierendes: inspiring; quijote: Don Quixote; don: Don Quixote; anrainer: local resident (Austria); rot-weiß-rot: red-white-red, the Austrian flag; dialektale: dialectal; satzteile: parts of a sentence; rezession: recession; inne: “innehaben”: to hold; wägte: weighed; infrage: “infrage stellen”: to question; überraschenden: surprising; gewagte: daring; ausstehen: “nicht ausstehen können”: can’t stand; verlässlich: reliable; tu’s: short for “tu es”; sofern’s: short for “sofern es”; maßlose: excessive; beilegen: to enclose; to settle; gravierende: serious; fundierte: well-founded; landleben: country life; aufbleiben: to stay up; aufzubleiben: to stay up; angeleint: on a lead; sprecher: speaker
+=wohnungsnot: housing shortage; leitende: senior, leading; abteilungsleiterin: head of department (f); beutet: “ausbeuten”: exploits; versicherungsunternehmen: insurance company; standhalten: to withstand; methodische: methodical; aussagekräftige: meaningful; nächstmöglichen: next possible; theoretiker: theorist; amazonas-dschungel: Amazon jungle; fragebögen: questionnaires; pokermiene: poker face; dudelsäcke: bagpipes; weicht: “abweichen”: differs; gläubigkeit: faith; verrichten: to carry out; essentielle: essential; kapitäns: captain; ausgehend: “ausgehend von”: based on; formt: shapes; lebenswichtiges: vital; rostet: rusts; wasserrohre: water pipes; masken: masks; naturwissenschaftliches: scientific; achse: axis; mars: Mars; wider: against; bewährte: proven; lächerlichkeit: ridiculousness
+=einstündige: one-hour; krieger: warrior; strahlt: shines, beams; populärwissenschaftlichen: popular science; unterliegt: is subject to; loses to; sichergehen: to make sure; mutieren: to mutate; verfallen: to expire, to decay; inländische: domestic; urzeit: prehistoric times; knabe: boy (old or Swiss); mafia: mafia; food: food; ölvorräte: oil reserves; beleidigend: insulting; schlafwandelt: sleepwalks; läutet: rings; eingefahren: driven in; deeply ingrained; staffeln: seasons (of a series); clown: clown; anfällig: vulnerable; abbestellt: cancelled; betrüger: fraudster; unseriösen: dubious; hilferuf: call for help; schreckensschrei: scream of horror; komasaufen: binge drinking; wasserlache: puddle of water; eiswürfel: ice cube; alarmierend: alarming; geahndet: punished
+=entfernbar: removable; kleber: glue; uran: uranium; erzeugung: production; schreckte: startled; öltanker: oil tanker; hungersnot: famine; isoliert: isolated; insulated; verheerend: devastating; gefrorene: frozen; abholzung: deforestation; stiftete: donated; grundbesitz: land ownership; schreitet: strides; “fortschreiten”: progresses; erneuerbarer: renewable; abbaubar: degradable; nikkei-index: Japanese share index; verunreinigen: to pollute; palmen: palm trees; bewirtschaftet: farmed, run; unblutig: bloodless; benziner: petrol car; led: LED; kreist: circles; schlucht: gorge; steinschlag: falling rocks; biber: beaver; wanderer: hiker; watt: mudflats; watt; harz: resin; the Harz mountains; eiche: oak; leert: empties; leerte: emptied
+=beugt: bends; “vorbeugen”: prevents; gehirntumor: brain tumour; leukämie: leukaemia; räucherstäbchen: incense sticks; reiß: tear; blutverlusts: blood loss; aufsuchen: to go and see; ökonom: economist; ausgedehnte: extensive; entschädigen: to compensate; strotzt: is bursting with; meeresschildkröten: sea turtles; beständig: constant, steady; papierkram: paperwork; spray: spray; tänzerin: dancer (f); gelenke: joints; schwillt: swells; nachtdienst: night shift; beizuwohnen: to attend; grobheit: rudeness; meerschweinchen: guinea pig; verteidiger: defender; missachtung: disregard; egoistischer: more selfish; verhängt: imposed; weithin: widely; unantastbar: inviolable; kartenspiel: card game; manieren: manners; börsennotiert: listed on the stock exchange
+=überraschenderweise: surprisingly; schwefel: sulphur; handelsbilanz: trade balance; zulegte: gained; größtenteils: mostly; ärmlichen: poor, shabby; raupe: caterpillar; verhandelbar: negotiable; verstopft: blocked; streuen: to scatter, to grit; pflücken: to pick; kaiserschmarrn: shredded sweet pancake (Austria); schalt: switch (on, off); scolded (old); ungleich: unequal; mondlandungen: moon landings; mondscheinsonate: Moonlight Sonata; mondreise: trip to the moon; aussah: looked; sprechendes: talking; eichhörnchen: squirrel; pianist: pianist; rechtschaffenheit: honesty; doppelklicken: double-click; darbietung: performance; rätselhafte: mysterious; befallen: infested; umjubelte: celebrated; statue: statue; ranken: to climb (plants); grenzenlos: boundless; geigerin: violinist (f); ahmen: “nachahmen”: to imitate; dorffest: village fair; umgekippt: tipped over
+=besitzers: owner; erhob: raised; erhoben: raised; mutmaßlichen: alleged; lebenslänglicher: life (sentence); hineingetan: put in; blumenkohl: cauliflower; laibchen: patty (Austria); ausgeführt: carried out; exported; wohlgefallen: pleasure; ausgesagt: testified; beschmiert: smeared; schränkt: “einschränken”: limits; unerlaubtes: unauthorised; jubiläums: anniversary; weiterzulernen: to go on learning; spornte: “anspornen”: spurred on; auswendiglernen: learning by heart; garant: guarantee; betagte: elderly; schleppte: dragged; hinzuverdienen: to earn extra; erfreute: pleased; viert: “zu viert”: in a group of four; nomen: noun; detaillierte: detailed; kehrvers: chorus; böige: gusty; reduzierung: reduction; tellerwäscher: dishwasher (person); letztendliche: final; diskussionswürdig: worth discussing; übers: over the (über + das); dehnt: stretches; ironie: irony; kürzt: shortens
+=aufginge: would open; obgleich: although; wenngleich: although; trottel: idiot; abstreiten: to deny; beläuft: “sich belaufen auf”: amounts to; wiedersehen: to see again; reunion; benützen: to use (Austria); schmierst: smear; gebautes: built; liegenlassen: to leave behind; abtippen: to type out; erschossen: shot dead; eröffnungsrede: opening speech; befugt: authorised; hineingesteckt: put in; ansehnliche: considerable; polieren: to polish; beglückt: happy; verdanken: to owe; schlips: tie; college: college; gossendeckel: drain cover; unsympathisch: unpleasant; umhinkommen: “nicht umhinkommen”: to have no choice; ineinander: into each other; hinausbringen: to take out; knast: prison (colloquial); verübt: committed (a crime); fahrlässig: negligent; erwehren: “sich erwehren”: to resist
+=obendrein: on top of that; konstruktion: construction; begriffsstutzig: slow on the uptake; hereinplatzen: to burst in; hereinstürzen: to rush in; klebrige: sticky; durchstehen: to get through; übergegangen: passed over, changed over; geriet: got into; blutung: bleeding; herausrutscht: slips out; heruntergefallen: fallen down; aufrechtzuerhalten: to maintain; kommenden: coming; fingerabdrücke: fingerprints; tagesplan: daily schedule; fies: nasty; einigung: agreement; gierig: greedy; stammes: tribe; schreienden: screaming; rausgehst: go out; lehnstühlen: armchairs; muttersprachliche: native-language; bedrückt: depressed; mitbekommen: to notice, to understand; mitbekommst: notice, understand; beigekommen: got the better of; benommen: dazed; fortzusetzten: to continue (correct: fortzusetzen); eiskalt: ice-cold; vorbeischicken: to send round; strittig: disputed
+=zahm: tame; imstande: able; unerfahren: inexperienced; gewälzt: rolled; herausfinde: find out; herausfindet: finds out; vorderen: front; mine: mine; pen refill; kindersterblichkeitsrate: child mortality rate; hurrikans: hurricanes; rentieren: “sich rentieren”: to be worth it; pedal: pedal; ausgelacht: laughed at; wasserreservoir: water reservoir; tennisspiel: game of tennis; regenreichsten: rainiest; straßenlaterne: street lamp; ausgelassen: left out; high-spirited; bildnis: portrait; entsandt: sent; herbegeben: “sich herbegeben”: to come here; unmöglichkeit: impossibility; wegräumen: to clear away; fertigstellung: completion; ausrasten: to lose it; to rest (Austria); kostspielige: expensive; vorherrschen: to predominate; abdrehen: to turn off; verirren: “sich verirren”: to get lost; erwacht: awakes; flugzeugabsturz: plane crash; munition: ammunition
+=zermartere: “sich den Kopf zermartern”: rack one’s brains; befahrenen: busy (road); dinosaurier: dinosaur; ungünstiger: less favourable; erweckt: arouses; erfreuen: to please; herauskommen: to come out; unentbehrlich: indispensable; gedemütigt: humiliated; erdbebens: earthquake; schöpfer: creator; reiflich: “reiflich überlegen”: to think over carefully; beklagen: “sich beklagen”: to complain; vorhinein: “im Vorhinein”: in advance; geldschein: banknote; euro-schein: euro note; euro-scheine: euro notes; berufsverband: professional association; rücktrittbremse: back-pedal brake; sonnenschein: sunshine; ortsteile: parts of a town; pressten: pressed; radiohören: listening to the radio; buch-behälter: book container; e-bücher: e-books; schwarz-weiß: black and white; blau-lila: bluish purple; autoscheinwerfern: car headlights; elektro: electrical; sonntagmorgen: Sunday morning; darf's: short for “darf es”
+=japan: Japan; japanisch: Japanese; japanische: Japanese; japanischen: Japanese; japaner: Japanese (person); japans: Japan; osaka: a city in Japan; tokio: Tokyo; tokyo: Tokyo; kyōto: Kyoto; kyoto: Kyoto; kioto: Kyoto; nagoya: a city in Japan; hokkaido: an island in Japan; yen: Japanese currency; amerikanische: American; amerikanischen: American; amerikanischer: American; amerikaner: American (person); boston: Boston; harvard: Harvard; honolulu: Honolulu; aarhus: a city in Denmark; dänemarks: Denmark; marokko: Morocco; madrid: Madrid; haiti: Haiti; lyon: Lyon; valencia: Valencia; neapel: Naples; liberia: Liberia; kinshasa: a city in the Congo; mitsubishi: a Japanese company
+@ Kennedy Hawking Benjamin Franklin Darwin Lincoln Mona Sampras Roflex King Danubia Schlomo Brunn
+zweijährigen|two-year-olds
+anteils-schein|share certificate
+center central|centre
+kase-iin turist riseikling maunten-beik i-beik smart-fohn walä|shows how the word is pronounced
