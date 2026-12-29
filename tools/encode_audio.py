@@ -13,7 +13,7 @@ def mp3(a):
 def load(p):
     z = np.load(P / f'{p}.npz'); ids, marks = json.load(open(P / f'{p}.json')); return {c: (z[str(i)], marks[c]) for i, c in enumerate(ids)}
 FIX = {}
-for f in P.glob('fix-*.json'): FIX.update(load(f.stem))
+for f in sorted(P.glob('fix-*.json'), key=lambda f: int(''.join(filter(str.isdigit, f.stem)) or 0)): FIX.update(load(f.stem))  # the newest take wins
 def pack(p):
     if not (P / f'{p}.json').exists() or not (P / f'{p}.npz').exists(): return p, None, 0
     D = load(p); out = bytearray(); ix = {}; sec = 0

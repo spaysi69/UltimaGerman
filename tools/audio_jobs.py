@@ -31,7 +31,13 @@ for p in sorted(R.glob('exam-*.json')):
         for k, a in au: add('x-' + e['id'], k, [[V[v], t] for _, v, t in a], SP[e['level']])
 GV = {'der': 8, 'die': 1, 'das': 4}
 def say(t): return re.sub(r'\s*\([^)]*\)', '', t).rstrip('-')   # dictionary notes are for the eye only
+# Foreign words the voice gets wrong, written the way they sound
+SOUNDS = {'Couch': 'Kautsch', 'Croissant': 'Kroassan', 'Stewardess': 'Stjuardess', 'Steward': 'Stjuard', 'Lkw': 'Elkawee', 'Dirndl': 'Dirndel', 'quer': 'kwer', 'Vignette': 'Winjette', 'Annonce': 'Anongse', 'Zivilcourage': 'Zivilkurasche', 'PIN': 'Pinn'}
 def word(x):
+    v, t = plain(x)
+    for a, b in SOUNDS.items(): t = re.sub(r'\b' + a, b, t)
+    return v, t
+def plain(x):
     if x['k'] == 'n':
         pl = x.get('pl') or ''
         if pl == 'pl': pl = ''   # plural only: die Leute
