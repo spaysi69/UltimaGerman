@@ -37,7 +37,7 @@ The look comes from the Vienna underground. Each level is a line, each lesson is
 | der, die, das | 72 rules with hit rates and exceptions, the reason for 82 % of the 4,017 course nouns, a finder for any noun, memory pictures, seven trainers |
 | Quick practice | 20 generators: articles, endings, word stress, cases, verb forms, fixed prepositions, B2 cut-off text, B2 gap letter, dictation and more |
 | Exams | 8 mock papers in the ÖSD format (A1, A2, three B1, three B2) with timer, audio, and the official pass rules |
-| Reading | 135 texts with a tap-a-word dictionary |
+| Reading | 135 texts. Tap any word, name or number, here and in the example sentences, for its meaning; small words link to their grammar lesson |
 | Writing | Exam tasks, offline checker, model answers, criteria, examiner feedback from Claude |
 | Speaking | Echo (shadowing) with recording, 15 groups of similar sounds, timed speaking, role plays |
 | Reference | Verbs, adjectives and nouns with prepositions, connectors, phrases, Austrian German, idioms, verb tables |
