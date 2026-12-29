@@ -17,7 +17,7 @@ def norm(t):
     t = re.sub(r'(\d+),(\d)0?\b', lambda m: num2words(int(m[1]), lang='de') + ' Komma ' + num2words(int(m[2]), lang='de'), t)
     t = re.sub(r'\b(1[1-9]\d\d)(er)?\b', lambda m: year(int(m[1])) + (m[2] or ''), t)
     t = re.sub(r'\d+', lambda m: num2words(int(m[0]), lang='de'), t)
-    return re.sub(r'\s+', ' ', t).strip()
+    return re.sub(r'\s+', ' ', t.replace(' / ', ', ')).strip()
 J = []
 def add(pack, cid, parts, sp): J.append([pack, cid, [[v, norm(t)] for v, t in parts], sp])
 ref = json.load(open(R/'ref.json'))
@@ -29,16 +29,18 @@ for p in sorted(R.glob('exam-*.json')):
         au = [(f'{i}', s['audio'])] if 'audio' in s else [(f'{i}-{k}', t['audio']) for k, t in enumerate(s['texts'], 1)]
         for k, a in au: add('x-' + e['id'], k, [[V[v], t] for _, v, t in a], SP[e['level']])
 GV = {'der': 8, 'die': 1, 'das': 4}
+def say(t): return re.sub(r'\s*\([^)]*\)', '', t).rstrip('-')   # dictionary notes are for the eye only
 def word(x):
     if x['k'] == 'n':
         pl = x.get('pl') or ''
+        if pl == 'pl': pl = ''   # plural only: die Leute
         a = x.get('art') or ''
-        t = f"{a} {x['de']}".strip()
+        t = f"{a} {say(x['de'])}".strip()
         if a in GV and pl and not pl.startswith('-') and pl != x['de'] or (a in GV and pl == x['de']): t += f', die {pl}'
         return GV.get(a.split('/')[0], 3), t + '.'
     if x['k'] == 'v' and x.get('f') and len(x['f']) == 4 and x['f'][2]:
-        f = x['f']; return 5, f"{x['de'].split('|')[0]}, {f[0]}, {f[1]}, {f[3]} {f[2]}."
-    return 3, x['de'].rstrip('.!?') + ('?' if x['de'].endswith('?') else '.')
+        f = x['f']; return 5, f"{say(x['de'].split('|')[0])}, {f[0]}, {f[1]}, {f[3]} {f[2]}."
+    return 3, say(x['de']).rstrip('.!?') + ('?' if x['de'].endswith('?') else '.')
 for lv in ('a1', 'a2', 'b1', 'b2'):
     for x in json.load(open(R/f'vocab-{lv}.json')):
         v, t = word(x); add(f'w-{x["u"]:02d}', x['id'], [[v, t]], .92)

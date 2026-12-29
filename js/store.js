@@ -35,7 +35,7 @@ export function save(now) {
 const shard = id => parseInt(hash(id), 36) % SHARDS;
 export function touchCard(id, a) { C[id] = a; dirty.add(shard(id)); clearTimeout(t2); t2 = setTimeout(() => write(CK, C), 400); cloudLater(); }
 export function flush() { clearTimeout(t1); clearTimeout(t2); write(KEY, S); write(CK, C); }
-addEventListener('pagehide', flush); addEventListener('visibilitychange', () => { if (document.hidden) flush(); });
+addEventListener('pagehide', flush); addEventListener('visibilitychange', () => { if (document.hidden) { flush(); if (ready) push(); } });
 
 export const today = () => S.days[dayKey()] ??= { sec: 0, rev: 0, neu: 0, ok: 0, all: 0, in: 0, out: 0, stu: 0, flu: 0 };
 export function logReview(isNew, ok) { const d = today(); d.rev++; if (isNew) d.neu++; d.all++; if (ok) d.ok++; save(); }
@@ -86,10 +86,11 @@ async function get(p) {
   }
   throw new Error('offline');
 }
-function cloudLater() { if (!ready) return; clearTimeout(timer); timer = setTimeout(push, 6000); }
+// At most six seconds behind, also while the learner answers without a pause.
+function cloudLater() { if (ready && !timer) timer = setTimeout(push, 6000); }
 let lastMain = '';
 async function push() {
-  if (busy) return cloudLater(); busy = true;
+  clearTimeout(timer); timer = 0; if (busy) return cloudLater(); busy = true;
   try {
     const pack = () => { const { drafts, run, plan, ...rest } = S; return JSON.stringify(rest); };
     if (pack() !== lastMain) { mergeState(await get('main')); lastMain = pack(); await db.doc(base + 'main').set({ json: lastMain }); }
@@ -103,6 +104,6 @@ async function push() {
 export const exportAll = () => JSON.stringify({ app: 'UltimaGerman', v: 1, at: new Date().toISOString(), s: S, c: C });
 export function importAll(txt) { const o = JSON.parse(txt); if (o.app !== 'UltimaGerman' || !o.s) throw new Error('This file is not a backup from this app.'); mergeState(o.s); if (!S.set.ready) S.set = { ...S.set, ...o.s.set }; const n = mergeCards(o.c); for (const id in C) dirty.add(shard(id)); flush(); save(); return n; }
 export async function wipe() {
-  Object.assign(S, fresh()); for (const k in C) delete C[k]; clearTimeout(timer); flush();
+  Object.assign(S, fresh()); for (const k in C) delete C[k]; clearTimeout(timer); timer = 0; flush();
   if (ready) { ready = false; await Promise.allSettled(['main', ...Array.from({ length: SHARDS }, (_, i) => 'cards' + i)].map(p => db.doc(base + p).delete())); }
 }

@@ -17,12 +17,12 @@ function nav(name) {
   put($('#side'), html`<a class="brand" href="#today"><img src="icon.svg" alt="" width="32" height="32">UltimaGerman</a>${NAV.map(([k, l]) => html`<a class="nv ${k === 'setup' ? 'low' : ''}" href="#${k}" ${cur === k ? 'aria-current=page' : ''}>${icon(k)}<span>${l}</span></a>`)}<claude-share></claude-share>`);
    put($('#tabs'), html`${TABS.map(([k, l]) => html`<a href="#${k}" ${t === k ? 'aria-current=page' : ''}>${icon(k)}${l}</a>`)}`);
 }
-let run = 0; const LVC = { A1: 'l1', A2: 'l2', B1: 'l3', B2: 'l4' };
+let run = 0, shown = false; const LVC = { A1: 'l1', A2: 'l2', B1: 'l3', B2: 'l4' };
 export async function route() {
   let h = decodeURIComponent(location.hash.slice(1)) || 'today'; if (h === 'main') return;
   let [name, ...rest] = h.split('-'); if (!MOD[name]) { name = 'today'; rest = []; }
   if (!S.set.ready && name !== 'placement') { if (name !== 'setup' || rest[0] !== 'first') rest = ['first']; name = 'setup'; }
-  const me = ++run; leave.forEach(f => { try { f(); } catch (e) { console.error(e); } }); leave = []; stop(); closeGloss(); hideArrival(); setStrand(STRAND[name] || 'stu'); document.body.className = S.set.ready ? LVC[levelOf(current())] : name === 'setup' ? 'l1 focus intro' : 'l1 focus'; nav(name);
+  const me = ++run; shown = S.set.ready; leave.forEach(f => { try { f(); } catch (e) { console.error(e); } }); leave = []; stop(); closeGloss(); hideArrival(); setStrand(STRAND[name] || 'stu'); document.body.className = S.set.ready ? LVC[levelOf(current())] : name === 'setup' ? 'l1 focus intro' : 'l1 focus'; nav(name);
   const m = $('#main');
   try {
     const mod = await import(`./${MOD[name]}.js`); if (me !== run) return;
@@ -34,7 +34,7 @@ export async function route() {
 document.addEventListener('click', e => { if (e.target.closest('[data-skip]')) { e.preventDefault(); $('#main').focus(); } });
 const start = d => {
   boot(d); route(); addEventListener('hashchange', route); connect(); warm();
-  onChange(synced => { const n = location.hash.slice(1).split('-')[0] || 'today'; nav(MOD[n] ? n : 'today'); if (synced === true && /^(today|map|progress|setup)$/.test(n)) route(); });
+  onChange(synced => { const n = location.hash.slice(1).split('-')[0] || 'today'; nav(MOD[n] ? n : 'today'); if (synced === true && S.set.ready && (!shown || /^(today|map|progress|setup)$/.test(n))) route(); });
 };
 const hot = window.claude?.hot; hot?.snapshot?.(() => ({ s: S, c: C }));
 hot?.ready ? hot.ready(start) : start(hot?.data ?? {});

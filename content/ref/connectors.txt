@@ -9,7 +9,7 @@ reason|zumal|v|B2|Ich nehme das Rad, zumal es gesünder ist.
 result|deshalb|1|A2|Ich bin krank, deshalb bleibe ich zu Hause.
 result|also|1|A2|Es regnet, also nehmen wir den Bus.
 result|daher|1|B1|Die Miete ist hoch, daher suche ich eine WG.
-result|sodass|v|B1|Es war so laut, dass / sodass ich nicht schlafen konnte.
+result|sodass|v|B1|Es war sehr laut, sodass ich nicht schlafen konnte.
 result|folglich|1|B2|Die Preise steigen, folglich wird weniger gekauft.
 result|infolgedessen|1|B2|Der Strom fiel aus, infolgedessen standen alle Züge.
 contrast|aber|0|A1|Die Wohnung ist klein, aber hell.
