@@ -38,7 +38,7 @@ der Swimmingpool|Swimmingpools|swimming pool||Das Hotel hat einen Swimmingpool.|
 die Etage|Etagen|floor, storey||Die Wohnung ist in der dritten Etage.||The flat is on the third floor.
 das Obergeschoss|Obergeschosse|upper floor||Das Schlafzimmer ist im Obergeschoss.||The bedroom is on the upper floor.
 die Stiege|Stiegen|staircase, stairs (Austria)||Ich wohne auf Stiege zwei.||I live on staircase two.
-der Sitz|Sitze|seat||Der Sitz ist nicht bequem.||The seat isn't comfortable.
+der Sitz|Sitze|seat; headquarters||Der Sitz ist nicht bequem.||The seat isn't comfortable.
 der Fauteuil|Fauteuils|armchair (Austria, Switzerland)||Der Fauteuil steht neben dem Sofa.||The armchair is next to the sofa.
 die Matratze|Matratzen|mattress||Die Matratze ist mir zu weich.||The mattress is too soft for me.
 die Mikrowelle|Mikrowellen|microwave||Das Essen ist in der Mikrowelle.||The food is in the microwave.

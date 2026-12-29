@@ -444,7 +444,7 @@ der Garten|Gärten|garden
 der Keller|Keller|cellar, basement
 der Flur|Flure|hallway
 die Treppe|Treppen|stairs
-der Stock|Stöcke|floor, storey
+der Stock|Stöcke|floor, storey; stick
 das Erdgeschoss|Erdgeschosse|ground floor
 der Lift|Lifte|lift
 die Miete|Mieten|rent
@@ -452,7 +452,7 @@ die Nebenkosten|pl|additional costs (utilities)
 der Vermieter|Vermieter|landlord
 der Nachbar|Nachbarn|neighbour
 die Wohngemeinschaft|Wohngemeinschaften|shared flat
-die Anzeige|Anzeigen|advert
+die Anzeige|Anzeigen|advert; report to the police
 der Quadratmeter|Quadratmeter|square metre
 die Möbel|pl|furniture
 der Tisch|Tische|table
@@ -612,7 +612,7 @@ v unterschreiben|to sign
 v verlieren|to lose
 v vergessen|to forget
 der Bahnhof|Bahnhöfe|railway station
-der Zug|Züge|train
+der Zug|Züge|train; draught
 die Bahn|Bahnen|railway, train
 der Bus|Busse|bus
 die Straßenbahn|Straßenbahnen|tram

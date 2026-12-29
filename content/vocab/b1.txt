@@ -89,7 +89,7 @@ die Arbeitserlaubnis|Arbeitserlaubnisse|work permit
 die Aufenthaltserlaubnis|Aufenthaltserlaubnisse|residence permit
 die Staatsangehörigkeit|Staatsangehörigkeiten|nationality
 die Behörde|Behörden|authority, office
-der Antrag|Anträge|application (official)
+der Antrag|Anträge|application (official); motion
 der Zoll|Zölle|customs; duty
 die Europäische Union|-|European Union
 der Lebensstandard|Lebensstandards|standard of living
@@ -171,7 +171,7 @@ das Gedicht|Gedichte|poem
 das Werk|Werke|work (of art); plant
 das Publikum|-|audience
 die Bühne|Bühnen|stage
-die Rolle|Rollen|role
+die Rolle|Rollen|role; roll
 die Handlung|Handlungen|plot; act
 der Stil|Stile|style
 die Mode|Moden|fashion

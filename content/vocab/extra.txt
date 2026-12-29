@@ -517,7 +517,7 @@ der Beamte|Beamten|civil servant, official
 der Sozialarbeiter|Sozialarbeiter|social worker
 der Fachbegriff|Fachbegriffe|technical term
 der Bescheid|Bescheide|information; official decision
-die Vertretung|Vertretungen|substitute, cover
+die Vertretung|Vertretungen|substitute, cover; agency
 die Teamsitzung|Teamsitzungen|team meeting
 die Industrie|Industrien|industry
 die Produktion|Produktionen|production
@@ -677,7 +677,7 @@ die Kreation|Kreationen|creation
 das Material|Materialien|material
 das Original|Originale|original
 die Form|Formen|form, shape
-der Kreis|Kreise|circle
+der Kreis|Kreise|circle; district
 die Linie|Linien|line
 der Rand|Ränder|edge
 das Ballett|Ballette|ballet

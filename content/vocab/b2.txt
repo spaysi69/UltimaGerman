@@ -171,7 +171,7 @@ der Versuch|Versuche|attempt; experiment
 die Erkenntnis|Erkenntnisse|finding, insight
 die Hypothese|Hypothesen|hypothesis
 der Beweis|Beweise|proof
-die Quelle|Quellen|source
+die Quelle|Quellen|source; spring (water)
 die Messung|Messungen|measurement
 die Schätzung|Schätzungen|estimate
 die Prognose|Prognosen|forecast
@@ -541,7 +541,7 @@ die Konkurrenz|Konkurrenzen|competition, rivals
 der Konkurrent|Konkurrenten|competitor
 der Hersteller|Hersteller|manufacturer
 die Herstellung|-|manufacture
-die Marke|Marken|brand
+die Marke|Marken|brand; stamp
 der Export|Exporte|export
 der Import|Importe|import
 der Handel|-|trade
@@ -835,7 +835,7 @@ v bieten|to offer
 v dazugehören|to belong to it
 der Leserbrief|Leserbriefe|letter to the editor
 die Überschrift|Überschriften|heading
-der Absatz|Absätze|paragraph
+der Absatz|Absätze|paragraph; sales; heel
 die Einleitung|Einleitungen|introduction
 der Hauptteil|Hauptteile|main part
 der Schluss|Schlüsse|conclusion, end
@@ -847,7 +847,7 @@ das Stichwort|Stichwörter|keyword
 die Notiz|Notizen|note
 die Lücke|Lücken|gap
 die Textstelle|Textstellen|passage
-der Auszug|Auszüge|excerpt
+der Auszug|Auszüge|excerpt, statement; moving out
 der Umfang|Umfänge|extent, length
 die Reihenfolge|Reihenfolgen|order, sequence
 der Schwerpunkt|Schwerpunkte|focus

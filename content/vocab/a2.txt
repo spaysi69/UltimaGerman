@@ -537,13 +537,13 @@ die Lehre|Lehren|apprenticeship; doctrine
 der Lehrling|Lehrlinge|apprentice
 der Azubi|Azubis|trainee (Germany)
 das Studium|Studien|university studies
-das Fach|Fächer|subject
+das Fach|Fächer|subject; compartment
 das Semester|Semester|semester
 die Vorlesung|Vorlesungen|lecture
 das Seminar|Seminare|seminar
 das Referat|Referate|oral presentation
 die Prüfung|Prüfungen|exam
-die Note|Noten|grade, mark
+die Note|Noten|grade, mark; musical note
 das Zeugnis|Zeugnisse|school report, certificate
 der Abschluss|Abschlüsse|degree, qualification
 das Abitur|-|school-leaving exam (Germany)
@@ -646,7 +646,7 @@ die Hilfe|Hilfen|help
 der Erfolg|Erfolge|success
 der Eindruck|Eindrücke|impression
 der Unterschied|Unterschiede|difference
-der Grund|Gründe|reason
+der Grund|Gründe|reason; ground, bottom
 stressig|stressful
 flexibel|flexible
 teamfähig|able to work in a team
