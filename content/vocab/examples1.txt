@@ -38,7 +38,7 @@ Gebäck|Zum Tee gibt es süßes Gebäck.|There are sweet pastries with the tea.
 Altstadt|Die Altstadt von Graz ist sehr schön.|The old town of Graz is very beautiful.
 Einkaufsmöglichkeit|In der Nähe gibt es viele Einkaufsmöglichkeiten.|There are many places to shop nearby.
 Meldeamt|Nach dem Umzug muss man zum Meldeamt.|After moving you have to go to the registration office.
-um ... herum|Wir sind um den See herum gelaufen.|We ran around the lake.
+um ... herum|Wir sind um den See herumgelaufen.|We ran around the lake.
 an ... vorbei|Gehen Sie an der Kirche vorbei.|Walk past the church.
 Zange|Gib mir bitte die Zange!|Please hand me the pliers!
 chatten|Sie chattet jeden Abend mit Freunden.|She chats with friends every evening.

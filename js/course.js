@@ -22,9 +22,9 @@ export function daysTo(k) { const [y, m, d] = k.split('-').map(Number), n = new 
 export async function newWords() { // unseen words from the start station up to the current one
   const { unit } = await vocab(), cur = current(), o = [];
   for (let u = S.set.start; u <= cur; u++) for (const w of unit[u] || []) if (!has('r:' + w.id)) o.push(w);
-  return o;
+  return [...o.filter(w => !w.m), ...o.filter(w => w.m)]; // words only one textbook lists come last
 }
-export async function unitWords(n) { const w = (await vocab()).unit[n] || []; return { all: w.length, seen: w.filter(x => has('r:' + x.id)).length }; }
+export async function unitWords(n) { const l = (await vocab()).unit[n] || [], w = l.filter(x => !x.m); return { all: w.length, seen: w.filter(x => has('r:' + x.id)).length, more: l.length - w.length, rest: l.filter(x => x.m && !has('r:' + x.id)).length }; } // a station needs its core words
 export function producible(limit = 10) { // recognition is stable, so ask for active recall
   const o = []; for (const id in C) if (id.startsWith('r:') && C[id][7] === 2 && C[id][1] >= 5 && C[id][5] > 1 && !has('p:' + id.slice(2))) { o.push(id.slice(2)); if (o.length >= limit) break; } return o;
 }

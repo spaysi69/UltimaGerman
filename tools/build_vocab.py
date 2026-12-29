@@ -4,7 +4,7 @@ import csv,json,re,sys,pickle,collections,os
 R,D,T=sys.argv[1:4]
 sys.path.insert(0,R+'/tools')
 from verbforms import forms
-SEIN=set("""sein bleiben werden gehen kommen fahren fliegen laufen rennen reisen wandern steigen einsteigen aussteigen umsteigen aufstehen einschlafen aufwachen ankommen abfahren abfliegen losfahren mitkommen mitfahren zurückkommen wiederkommen verreisen landen starten passieren geschehen fallen hinfallen stürzen springen klettern schwimmen spazieren reiten umziehen einziehen ausziehen auswandern einwandern zuwandern abwandern zurückkehren aufwachsen wachsen sterben verschwinden auftauchen entstehen gelingen scheitern begegnen folgen fliehen flüchten ausweichen zusammenstoßen platzen explodieren sinken ansteigen steigen zurückgehen aufbrechen eintreten beitreten auftreten zurücktreten ausbrechen einbrechen schmelzen austrocknen vorkommen aussterben erscheinen verlaufen ablaufen erfolgen ausfallen eingehen aufsteigen einfallen schrumpfen altern vereinsamen übersiedeln stolpern abbiegen anreisen abreisen vorbeigehen weggehen fortgehen ausgehen rasen fließen auskommen zurechtkommen entgegenkommen erschrecken erröten kaputtgehen vorgehen umgehen auffallen durchfallen zurückfahren abweichen vorbeigehen dazukommen hinzukommen verblühen eintauchen spazierengehen joggen pendeln bummeln eilen schwinden reifen verfallen anwachsen zunehmen_x treten loswerden vorbeikommen vergehen weitergehen hingehen""".split())-{'verfallen','ausziehen'}
+SEIN=set("""sein bleiben werden gehen kommen fahren fliegen laufen rennen reisen wandern steigen einsteigen aussteigen umsteigen aufstehen einschlafen aufwachen ankommen abfahren abfliegen losfahren mitkommen mitfahren zurückkommen wiederkommen verreisen landen starten passieren geschehen fallen hinfallen stürzen springen klettern schwimmen spazieren reiten umziehen einziehen ausziehen auswandern einwandern zuwandern abwandern zurückkehren aufwachsen wachsen sterben verschwinden auftauchen entstehen gelingen scheitern begegnen folgen fliehen flüchten ausweichen zusammenstoßen platzen explodieren sinken ansteigen steigen zurückgehen aufbrechen eintreten beitreten auftreten zurücktreten ausbrechen einbrechen schmelzen austrocknen vorkommen aussterben erscheinen verlaufen ablaufen erfolgen ausfallen eingehen aufsteigen einfallen schrumpfen altern vereinsamen übersiedeln stolpern abbiegen anreisen abreisen vorbeigehen weggehen fortgehen ausgehen rasen fließen auskommen zurechtkommen entgegenkommen erschrecken erröten kaputtgehen vorgehen umgehen auffallen durchfallen zurückfahren abweichen vorbeigehen dazukommen hinzukommen verblühen eintauchen spazierengehen joggen pendeln bummeln eilen schwinden reifen verfallen anwachsen zunehmen_x treten loswerden vorbeikommen vergehen weitergehen hingehen abstürzen kentern ersticken verhungern auslaufen austreten verdunsten einfrieren abschwellen zusammenwachsen schwerfallen leichtfallen hochfahren umfallen eindringen eintreffen untergehen umkehren einspringen schiefgehen wegfallen verbleiben misslingen missglücken aufkommen nachgehen schleichen schlüpfen zusammenbrechen ausklingen herumgehen wegfahren weiterfahren einlaufen gleiten einbiegen einreisen zerbrechen umkommen herumlaufen vorbeifahren weglaufen zukommen emigrieren vertrocknen vorankommen klarkommen""".split())-{'verfallen','ausziehen'}
 nouns=collections.defaultdict(list)
 for r in csv.DictReader(open(D+'/gnx/german_nouns/nouns.csv',encoding='utf8')): nouns[r['lemma']].append(r)
 VB=json.load(open(D+'/german-verbs-dict-3.4.0/package/dist/verbs.json'))
@@ -20,8 +20,9 @@ for l in open(D+'/open-dict-data_ipa-dict/data/de.txt',encoding='utf8'):
 def level(u): return 'A1' if u<=8 else 'A2' if u<=18 else 'B1' if u<=30 else 'B2'
 def bare(s): return re.sub(r'\s*\([^)]*\)','',s).strip()
 out=[];seen=set()
+MORE={l.strip() for l in open(R+'/content/vocab/more.txt',encoding='utf8') if l[0]!='#'}
 inline={}
-for f in ['a1','a2','b1','b2','extra','extra2','extra3','extra4']:
+for f in ['a1','a2','b1','b2','extra','extra2','extra3','extra4','extra5','extra6']:
     u=0
     for ln in open(f'{R}/content/vocab/{f}.txt',encoding='utf8'):
         ln=ln.rstrip('\n')
@@ -39,6 +40,7 @@ for f in ['a1','a2','b1','b2','extra','extra2','extra3','extra4']:
             assert len(p)==2,(f,ln)
             e.update(k='x',de=h,en=p[1])
         if at:e['at']=1
+        if h in MORE and f in('extra5','extra6'):e['m']=1
         key=e['k']+':'+e['de'].lower()+(':'+e['art'] if e['k']=='n' else '')
         # a word met in an earlier unit stays there; identical headword+kind only once
         if key in seen:
@@ -70,6 +72,7 @@ for e in out:
 # ---- examples
 import pickle
 tat=pickle.load(open(T,'rb'))
+DROP={l.rstrip('\n') for l in open(R+'/content/vocab/drop.txt',encoding='utf8') if l[0]!='#'}
 known={}
 for e in out:
     if '_new' in e: continue
@@ -79,6 +82,7 @@ BADW=re.compile(r'\b(töt|mord|sex|nackt|hure|scheiß|arsch|fick|selbstmord|umbr
 idx=collections.defaultdict(list);meta=[]
 for i,(r,toks) in enumerate(tat):
     de,en,tid,au=r
+    if de in DROP: meta.append(None);continue
     if BADW.search(de) or re.search(r'\b(kill|sex|suicide|rape|damn|hell|shit|fuck|gay|nigger|Nazi)',en,re.I): meta.append(None);continue
     n=sum(1 for t in toks if t[2]!='PUNCT');mx=0;unk=0
     for t in toks:

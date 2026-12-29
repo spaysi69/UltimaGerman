@@ -49,7 +49,7 @@ async function session(box, mode, unit) {
   let queue = [], done = 0, right = 0, miss = new Map(), cur = null, dead = false, seen = new Set(), t0 = Date.now(); onLeave(() => { dead = true; removeEventListener('keydown', key); });
   if (mode === 'rev') queue = due();
   else {
-    const V = await vocab(), n = unit ? V.unit[unit].filter(w => !has('r:' + w.id)) : await newWords(), lim = unit ? 12 : Math.max(5, S.set.newWords - today().neu);
+    const V = await vocab(), n = unit ? V.unit[unit].filter(w => !has('r:' + w.id)).sort((a, b) => (a.m || 0) - (b.m || 0)) : await newWords(), lim = unit ? 12 : Math.max(5, S.set.newWords - today().neu);
     queue = n.slice(0, lim).map(w => 'r:' + w.id); if (!unit) queue.push(...producible(Math.ceil(S.set.newWords / 2)).map(i => 'p:' + i));
   }
   const back = unit ? `station-${unit}-words` : 'today';

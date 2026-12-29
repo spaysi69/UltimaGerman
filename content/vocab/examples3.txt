@@ -354,3 +354,5 @@ zugreifen|Von zu Hause kann ich nicht auf die Daten zugreifen.|I can't access th
 nachreichen|Das fehlende Dokument können Sie nachreichen.|You can hand in the missing document later.
 aufzählen|Können Sie drei Vorteile aufzählen?|Can you list three advantages?
 zuordnen|Ordnen Sie die Überschriften den Texten zu.|Match the headings to the texts.
+Hauptbahnhof|Der Zug hält am Hauptbahnhof.|The train stops at the main station.
+Festung|Die Festung Hohensalzburg steht hoch über der Stadt.|Hohensalzburg Fortress stands high above the city.
