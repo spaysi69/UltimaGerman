@@ -1,0 +1,133 @@
+@18|65|Work on the mountain pasture: relative clauses
+Sebastian spends his summers with cows instead of computers. He describes everything by adding information: *work that I hated, mountains that you can't see on any screen*. These additions are relative clauses, and with them you can explain any word you don't know. That makes them the most valuable tool of A2.
+This is the last lesson before B1. At the end you'll check if you are ready.
+
+== lines
+1 **Die Alm** is a mountain pasture where cows spend the summer. **Und zwar mit Arbeit** = with work, to be precise. **Freiwillige** = volunteers. **Der zum dritten Mal dabei ist**: relative clause, *der* refers to Sebastian.
+2 **Beim Melken** = while milking: *beim* + verb as a noun. **Die Arbeit, die ich am meisten gehasst habe**: *die* is the object here, *ich* the subject.
+3 **Was bekommst du dafür?** *Dafür* = for that. With things, German joins *da-* and the preposition.
+4 **Berge, die man auf keinem Bildschirm so schön sehen kann.** The verb pair closes the clause. **Kaum** = hardly. **Ich denke nicht mehr an mein Handy**: *denken an* + accusative.
+5 **Gibt es etwas, vor dem du Angst hast?** *Angst haben vor* + dative. The preposition moves in front of the relative pronoun.
+6 **Vor Gewittern.** A one-phrase answer keeps the preposition. **Wenn es blitzt, müssen wir die Kühe holen, die noch oben sind**: *wenn* clause, main clause, relative clause, all in one sentence.
+
+== Relative clauses: explain a noun
+A relative clause gives information about a noun. It stands directly behind it, between commas, with the **verb last**.
+*Das ist der Mann. **Er** verkauft Käse.* → *Das ist der Mann, **der** Käse verkauft.*
+*Das ist der Mann. Ich habe **ihn** gestern getroffen.* → *Das ist der Mann, **den** ich gestern getroffen habe.*
+| | der | das | die | plural |
+| subject (nominative) | **der** | **das** | **die** | **die** |
+| object (accusative) | **den** | **das** | **die** | **die** |
+| dative | **dem** | **dem** | **der** | **denen** |
+Two questions, always in this order: **1. Which noun?** It gives gender and number. **2. What is its job inside the clause?** It gives the case.
+English leaves "that" out ("the man I met"). German never does.
++ Das ist die Frau, die neben mir wohnt. // That's the woman who lives next to me.
++ Der Käse, den wir gekauft haben, schmeckt gut. // The cheese we bought tastes good.
++ Die Leute, denen der Hof gehört, sind sehr nett. // The people the farm belongs to are very nice.
++ Wo ist das Buch, das auf dem Tisch war? // Where is the book that was on the table?
+= Kennst du den Mann, {der} dort steht? // He is standing: subject.
+= Das ist der Film, {den} ich dir empfohlen habe. // *Ich* is the subject, the film is the object.
+? Die Kühe, ___ oben sind, müssen in den Stall. | die | der | denen
+? Der Bauer, ___ ich helfe, heißt Josef. | dem | den | der // *Helfen* takes the dative.
+> Join: Ich habe eine Freundin. Sie spricht fünf Sprachen. => Ich habe eine Freundin, die fünf Sprachen spricht.
+
+== With a preposition: *vor dem, mit der, an die*
+If the verb needs a preposition, it moves in front of the pronoun and decides the case.
+*Ich habe mit einer Frau gesprochen. Die Frau ist Ärztin.* → *Die Frau, **mit der** ich gesprochen habe, ist Ärztin.*
+Never leave the preposition at the end, as English does ("the woman I talked **with**").
+For places **wo** is often simpler: *Das Dorf, **in dem** / **wo** ich wohne.* After *etwas, nichts, alles* use **was**: *Das ist alles, **was** ich weiß.*
++ Das ist der Kollege, mit dem ich ins Büro fahre. // That's the colleague I go to the office with.
++ Die Stadt, in der ich geboren bin, liegt am Meer. // The town where I was born is by the sea.
++ Ist das alles, was du mitgebracht hast? // Is that everything you've brought?
+= Die Freundin, mit {der} ich reise, heißt Mira.
+? Der Urlaub, ___ ich mich freue, beginnt im Juli. | auf den | auf dem | den auf // *Sich freuen auf* + accusative.
+? Das ist das Haus, ___ wir früher gewohnt haben. | in dem | in das | was
+~ Die Frau, mit der ich gesprochen habe, ist Ärztin.
+
+== Verbs with a fixed preposition
+German verbs have partners. Learn verb, preposition and case as **one** word.
+| + accusative | + dative |
+| *denken an, sich erinnern an, warten auf, sich freuen auf* (coming) | *Angst haben vor, träumen von, erzählen von* |
+| *sich freuen über* (is here), *sich ärgern über, sprechen über* | *teilnehmen an, helfen bei, anfangen mit* |
+| *sich interessieren für, danken für, bitten um* | *sich treffen mit, gratulieren zu* |
+Ask about **things** with *wo(r)-*, about **people** with the preposition: ***Worauf** wartest du? – Auf den Bus.* ***Auf wen** wartest du? – Auf Lena.*
+In the answer: things *da(r)-*, people the pronoun: *Ich warte **darauf**. Ich warte **auf sie**.*
++ Worüber habt ihr gesprochen? // What did you talk about?
++ Ich freue mich auf den Urlaub. // I'm looking forward to the holiday.
++ Hast du Angst vor Hunden? – Nein, ich habe keine Angst vor ihnen. // Are you afraid of dogs? – No, I'm not afraid of them.
+? ___ denkst du? – An meine Prüfung. | Woran | An was für | Worauf
+? ___ wartest du? – Auf meine Schwester. | Auf wen | Worauf | Wen auf
+= Ich interessiere mich {für} Geschichte.
+= Sie träumt {von} einer langen Reise.
+
+== A first look at the passive
+Rules, news and descriptions of work often don't say **who** does something. They use **werden + participle**.
+*Man melkt die Kühe um fünf.* → *Die Kühe **werden** um fünf **gemolken**.*
+| present | *Der Käse **wird** hier **gemacht**.* | is made |
+| past | *Der Käse **wurde** hier **gemacht**.* | was made |
+You only need to understand it now, and use it for simple processes. In unit 21 you'll learn it properly.
++ Im Hof wird Käse gemacht und verkauft. // Cheese is made and sold on the farm.
++ Die Kühe werden zweimal am Tag gemolken. // The cows are milked twice a day.
++ Hier wird nicht geraucht. // No smoking here.
+= Das Brot {wird} hier {gebacken}. (backen)
+? *Die Hütte wurde 1920 gebaut.* | It was built in 1920. | It has to be built. | They are building it.
+> Put into the passive: Man verkauft hier Käse. => Hier wird Käse verkauft. || Käse wird hier verkauft.
+
+== say A tiny stop before vowels
+German doesn't glide from word to word like English or French. Before a vowel at the start of a word the throat closes for an instant: *am | Anfang, | um | acht, | ein | alter | Ofen*.
+It also happens inside compounds: *be|antworten, The|ater, Spiegel|ei*. Without the little stop, *ein Ei* turns into *ei nei*.
+Whisper the sentence first. In a whisper you hear the stops better.
++ Um acht Uhr essen alle zusammen am Ofen. // At eight everybody eats together by the stove.
++ Ich habe am Abend immer Angst. // I'm always afraid in the evening.
++ Er antwortet auf alle Anrufe. // He answers all calls.
+
+== exam From A2 to B1: are you ready?
+The A2 exam has reading, listening, writing and speaking, all about everyday life. The difference to **B1** is not harder words but longer thoughts: you give reasons, tell stories in order, state your opinion, and in writing you connect your sentences.
+You're ready for B1 if these six things work without help: a story in the past with *als* and *weil*; relative clauses with *der/den/dem*; adjectives with the right ending in at least two out of three cases; *hätte, wäre, würde, könnte* in requests; a 60-word email in ten minutes; three minutes of talking about yourself.
+Take the A2 checkpoint in the exam section now. From unit 19 on, every lesson has an exam workshop that teaches **one** task of the real B1 exam step by step.
+
+== mistakes
+Der Mann, der ich gestern getroffen habe, ist nett. => Der Mann, den ich gestern getroffen habe, ist nett. // *Ich* is the subject, so the man is the object: *den*.
+Das ist die Stadt, ich wohne in. => Das ist die Stadt, in der ich wohne. // Preposition in front, verb last, and the pronoun is never left out.
+Ich warte für den Bus. => Ich warte auf den Bus. // *Warten auf* + accusative.
+Die Frau, die hat angerufen, ist meine Chefin. => Die Frau, die angerufen hat, ist meine Chefin. // The conjugated verb is last.
+Alles, das du brauchst, ist hier. => Alles, was du brauchst, ist hier. // After *alles, nichts, etwas*: *was*.
+
+== role Back from the holiday|m2|A colleague asks about your summer. You worked as a volunteer on a farm.
+< Na, wie war dein Urlaub? Wo warst du denn? // Well, how was your holiday? Where were you?
+> On a farm that is in the mountains. => Auf einem Bauernhof, der in den Bergen liegt. || Ich war auf einem Bauernhof, der in den Bergen liegt.
+< Auf einem Bauernhof? Was hast du dort gemacht? // On a farm? What did you do there?
+> You helped the farmer to whom the farm belongs. => Ich habe dem Bauern geholfen, dem der Hof gehört.
+< Klingt anstrengend. Hattest du vor etwas Angst? // Sounds exhausting. Were you afraid of anything?
+> At the beginning, of the cows. Now you love them. => Am Anfang vor den Kühen. Jetzt liebe ich sie! || Am Anfang hatte ich Angst vor den Kühen. Jetzt liebe ich sie.
+< Und die Leute? // And the people?
+> The people you worked with were very funny. => Die Leute, mit denen ich gearbeitet habe, waren sehr lustig.
+< Machst du das nächstes Jahr wieder? // Will you do it again next year?
+> Yes, you're already looking forward to it. => Ja, ich freue mich schon darauf! || Ja, ich freue mich schon auf nächstes Jahr.
+
+== test
+=1 Das ist der Rucksack, {den} ich suche.
+=1 Die Kinder, {denen} wir geholfen haben, waren müde. // *Helfen* + dative plural.
+?1 Ich suche jemanden, ___ mir hilft. | der | den | dem
+=2 Der Bus, auf {den} wir warten, kommt nicht.
+~2 Das ist alles, was ich weiß.
+?3 ___ ärgerst du dich? – Über das Wetter. | Worüber | Über wen | Worauf
+=3 Ich erinnere mich gern {an} meine Schulzeit.
+?4 *Der Käse wird im Keller gelagert.* This tells you | what is done with the cheese | who stores the cheese | that the cheese stores something
+?5 Where does a German speaker make a tiny stop? | before *am Abend* | in the middle of *Mutter* | after every word
+
+== write
+Mein schönster Urlaub war vor zwei Jahren in Slowenien. Wir wohnten in einer kleinen Hütte, die direkt an einem See lag. Der Besitzer, den alle nur Opa Janez nannten, brachte uns jeden Morgen frisches Brot. An einem Abend gab es ein Gewitter, vor dem ich große Angst hatte. Aber Opa Janez spielte Akkordeon, und bald lachten alle. Das ist ein Abend, an den ich oft denke.
+-- Four relative clauses in four forms: *die, den, vor dem, an den*. The task asked for three.
+-- One evening is told in detail. That is better than a list of all sights.
+-- *Präteritum* throughout, as in a written story.
+
+== speak
+Ein Ort, der mir viel bedeutet, ist ein kleiner Wald hinter dem Haus meiner Großeltern. Als Kind habe ich dort jeden Sommer gespielt. Es gibt einen Baum, auf den mein Bruder und ich immer geklettert sind. Mein Großvater hat uns die Pflanzen gezeigt, die man essen kann, und die, vor denen man aufpassen muss. Heute lebe ich in der Stadt. Wenn ich Stress habe, denke ich an diesen Wald und werde ruhig. Ich hoffe, dass meine Kinder auch einmal so einen Ort haben.
+-- It moves from then to now to later. That order carries you through two minutes without notes.
+-- The place is described through people and actions, so you need few special words.
+-- The last sentence says why it matters. End with meaning, not with a detail.
+
+== home
+- Explain five objects in your room without naming them: *Das ist ein Ding, mit dem man …*
+- Learn ten verbs with prepositions as whole sentences about yourself.
+- Take the A2 checkpoint in the exam section.

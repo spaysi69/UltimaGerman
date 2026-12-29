@@ -1,0 +1,123 @@
+@15|60|A trip to Vienna: prepositions of place and travel plans
+A couple has three days in Vienna and wants to know what is really worth seeing. You'll learn to ask for recommendations, to give them, and to choose the right little word for every destination: *nach, in, an, auf, zu*. English has one "to". German has five, and this lesson gives you a system for them.
+
+== lines
+1 **Wie kann ich Ihnen helfen?** You know *Was kann ich für Sie tun?* already. Both are standard at a counter.
+2 **Was sollten wir unbedingt sehen?** *Unbedingt* = absolutely, without fail. *Sollten* asks for a recommendation, not for an order.
+3 **Waren Sie schon in Schönbrunn?** With *sein* you use *waren*, not the *Perfekt*. **Am besten online** = online is the best way. **Sonst warten Sie lange**: *sonst* pulls the verb behind it.
+4 **Interessiert sich für Kunst**: the verb brings its own preposition, *für* + accusative. Learn the three parts together.
+5 **Dann empfehle ich Ihnen …**: *empfehlen* has two objects, the person in the dative. **Mit der Linie D fahren Sie direkt hin**: *hin* = there, towards that place.
+6 **Gemütlich essen** can't be translated in one word. It means cosy, relaxed, without hurry.
+7 **Auf dem Naschmarkt**: open places and markets take *auf*. **Ein Beisl** is a simple Viennese pub. **Zu einem Heurigen**: you go *zu* a certain place for a purpose.
+8 **Was ist denn ein Heuriger?** Ask when you don't know a word. *Denn* keeps the question friendly.
+9 **Ein Lokal, in dem ein Winzer … verkauft**: a definition with a relative clause. **Dazu** = with it.
+
+== *nach, in, an, auf, zu*: where are you going?
+| Goal | Wohin? | Wo? | Woher? |
+| city, country without article | **nach** Wien, **nach** Italien | **in** Wien | **aus** Wien |
+| country with article | **in die** Schweiz, **in die** Türkei | **in der** Schweiz | **aus der** Schweiz |
+| into a building or area | **ins** Museum, **in den** Park | **im** Museum | **aus dem** Museum |
+| water, edge, border | **ans** Meer, **an den** See | **am** Meer | **vom** Meer |
+| open surface, island, mountain | **auf den** Markt, **auf** eine Insel | **auf dem** Markt | **vom** Markt |
+| person, event, building as a goal | **zum** Arzt, **zu** Anna | **beim** Arzt, **bei** Anna | **vom** Arzt |
+| home | **nach** Hause | **zu** Hause | **von zu** Hause |
+A rule of thumb: could you be **inside**? Then *in*. Is it a person? Then *zu* and *bei*. *Ich gehe **in die** Bank* means you go through the door. *Ich gehe **zur** Bank* names the destination.
++ Im Sommer fahren wir ans Meer. // In summer we're going to the seaside.
++ Sie fliegt in die Türkei und dann nach Griechenland. // She's flying to Turkey and then to Greece.
++ Ich war gestern beim Zahnarzt. // I was at the dentist's yesterday.
++ Am Samstag gehen wir auf den Markt. // On Saturday we're going to the market.
+= Wir fahren im Juli {nach} Spanien und {ans} Meer.
+? Warst du schon einmal ___ Schweiz? | in der | in die | nach der
+? Ich muss heute noch ___ Arzt. | zum | beim | nach
+= Kommst du gerade {vom} Arzt? (from)
+? Am Wochenende sind wir ___ Bodensee. | am | auf dem | an den
+
+== *hin* and *her*
+**Her** points to the speaker, **hin** points away. Think of *Komm **her**!* and *Geh **hin**!*
+| away from me | *Ich gehe **hin**. Wo gehst du **hin**? hin**auf**, hin**unter**, hin**ein**, hin**aus*** |
+| towards me | *Komm **her**! Wo kommst du **her**? her**auf**, her**unter**, her**ein**, her**aus*** |
+In everyday speech both shrink to an *r*: *rauf, runter, rein, raus*. That is fine when you speak, not in a formal letter.
+*Dort* means "there" for a position, *dorthin* or *hin* for a direction: *Ich war **dort**. Ich fahre **hin**.*
++ Der Aufzug ist kaputt, wir müssen zu Fuß hinauf. // The lift is broken, we have to walk up.
++ Komm herein, die Tür ist offen! // Come in, the door is open!
++ Das Museum ist toll. Wann fahren wir hin? // The museum is great. When are we going?
+? You're upstairs and call your friend from the street: Komm ___ ! | herauf | hinauf | hinunter
+? Schönbrunn ist schön. Wollen wir ___ ? | hinfahren | dort fahren | herfahren
+~ Wo kommst du her?
+
+== Asking for tips and giving them
+| asking | giving |
+| *Was sollten wir unbedingt sehen?* | *Das dürfen Sie nicht verpassen!* |
+| *Können Sie uns etwas empfehlen?* | *Ich empfehle Ihnen das Belvedere.* |
+| *Lohnt sich das?* | *Das lohnt sich auf jeden Fall. / eher nicht.* |
+| *Was kann man bei Regen machen?* | *Am besten gehen Sie ins Museum.* |
+*Es lohnt sich* means "it's worth it". You'll need the phrase constantly. For a plan with a friend: *Wie wäre es mit …? Wir könnten … Hast du Lust auf …?*
++ Lohnt sich die Fahrt nach Hallstatt? // Is the trip to Hallstatt worth it?
++ Wie wäre es mit einem Ausflug in die Berge? // How about a trip to the mountains?
++ Den Blick vom Turm dürfen Sie nicht verpassen. // You mustn't miss the view from the tower.
+? You think a visit is worth the time. | Das lohnt sich. | Das kostet sich. | Das ist Lohn.
+? Hast du Lust ___ einen Ausflug? | auf | für | zu
+= {Wie} {wäre} es mit einem Museum? (How about)
+
+== say Understanding Viennese
+You'll speak standard German, but people in Vienna will answer in their own way. Four things help:
+**1. Vowels merge**: *heiß* sounds like *haaß*, *kaufen* like *kaafn*. **2. Small words shrink**: *ich habe* → *i hob*, *wir sind* → *mir san*, *nicht* → *ned*. **3. *-erl* makes things small**: *ein Sackerl, ein Stamperl*. **4. *Eh* and *halt***: *Das ist eh gut* = it's fine as it is, *Das ist halt so* = that's just how it is.
+In the ÖSD listening texts people speak standard German with an Austrian accent, not dialect. If someone is too hard to follow, say: *Könnten Sie das bitte auf Hochdeutsch sagen?*
++ Das passt eh so. // It's fine like this.
++ Möchten Sie ein Sackerl? // Would you like a bag?
++ Könnten Sie das bitte auf Hochdeutsch sagen? // Could you say that in standard German, please?
+? *Des is ned schlecht.* In standard German: | Das ist nicht schlecht. | Das ist sehr schlecht. | Dies ist neu und schlecht.
+
+== learn Be your own tourist guide
+Choose your own town and prepare a two-minute tour in German: three sights, one place to eat, one tip nobody knows. Record it with your phone. Listen to it the next day with a pencil: where did you stop, which word was missing? Record it once more.
+The recording is honest in a way your memory isn't, and hearing the second version is the best motivation there is.
+
+== mistakes
+Wir fahren zu Italien. => Wir fahren nach Italien. // Countries without an article: *nach*.
+Ich fliege nach die Schweiz. => Ich fliege in die Schweiz. // Countries with an article: *in* + accusative.
+Ich gehe nach dem Arzt. => Ich gehe zum Arzt. // People: *zu*.
+Ich bin zu Hause gegangen. => Ich bin nach Hause gegangen. // Direction: *nach Hause*. Place: *zu Hause*.
+Ich interessiere mich an Kunst. => Ich interessiere mich für Kunst. // The preposition belongs to the verb: *für*.
+
+== role At the tourist office in Salzburg|f1|You're in Salzburg for two days with a friend who loves music.
+< Guten Tag! Wie kann ich Ihnen helfen? // Hello! How can I help you?
+> You're here for two days. Ask what you should definitely see. => Guten Tag! Wir sind zwei Tage hier. Was sollten wir unbedingt sehen?
+< Die Festung natürlich! Mit der Festungsbahn sind Sie schnell oben. // The fortress, of course! The funicular takes you up quickly.
+> Your friend is interested in music. => Meine Freundin interessiert sich für Musik. || Mein Freund interessiert sich für Musik.
+< Dann empfehle ich Ihnen Mozarts Geburtshaus in der Getreidegasse. // Then I recommend Mozart's birthplace in Getreidegasse.
+> Ask if it is worth buying the tickets online. => Lohnt es sich, die Karten online zu kaufen? || Sollten wir die Karten online kaufen?
+< Ja, unbedingt. Sonst warten Sie lange. // Yes, definitely. Otherwise you'll wait a long time.
+> Ask what you can do in the evening, not too expensive. => Und was kann man am Abend machen? Es soll nicht zu teuer sein. || Was kann man am Abend machen, nicht zu teuer?
+< Es gibt jeden Abend Konzerte in den Kirchen, oft ab zehn Euro. // There are concerts in the churches every evening, often from ten euros.
+> That sounds good. Ask how you get to the fortress. => Das klingt gut! Und wie kommen wir zur Festung?
+
+== test
+=1 Nächste Woche fliege ich {in} {die} USA. (to, plural: die USA)
+?1 Die Kinder sind ___ Oma. | bei | zu | nach der
+?1 Wir waren gestern ___ Theater. | im | ins | zum
+=1 Nach der Arbeit gehe ich sofort {nach} Hause.
+?2 You're standing in the cellar. Your sister is at the top: she calls "Komm ___ !" | herauf | hinauf | hinein
+?3 *Das lohnt sich nicht* means | It isn't worth it. | It isn't allowed. | It isn't paid.
+~3 Was kann man bei schlechtem Wetter machen? | Bei schlechtem Wetter, was kann man machen?
+>3 Suggest a trip to the lake with *Wie wäre es mit …* => Wie wäre es mit einem Ausflug an den See? || Wie wäre es mit einem Ausflug zum See?
+?4 In Vienna *eh* in *Das ist eh gut* means about | anyway, as it is | not at all | maybe
+
+== write
+Liebe Oma,
+viele Grüße aus Lissabon! Wir sind seit Dienstag hier und wohnen in einem kleinen Hotel am Fluss. Gestern sind wir mit einer alten Straßenbahn auf einen Berg gefahren. Der Blick von oben war wunderschön! Heute waren wir am Meer, aber das Wasser ist noch sehr kalt. Am Freitag fliegen wir nach Hause. Ich bringe dir etwas mit!
+Bis bald
+dein Milan
+-- *Aus Lissabon, am Fluss, auf einen Berg, am Meer, nach Hause*: five places, five correct prepositions.
+-- One thing you saw and one little problem (cold water) make it sound real.
+-- *Waren* with *sein*, *sind gefahren* in the *Perfekt*: that is how people tell stories.
+
+== speak
+Was hältst du von einem Wochenende in Graz? Wir könnten am Freitag nach der Arbeit mit dem Zug fahren, das dauert von Wien nur zweieinhalb Stunden. Am Samstag gehen wir auf den Schlossberg und am Nachmittag ins Kunsthaus. Für das Essen gibt es einen tollen Bauernmarkt. Schlafen könnten wir in einer Pension in der Altstadt, das ist billiger als ein Hotel. Oder möchtest du lieber an einen See fahren?
+-- Every part of the task is covered: where, how, what to see, where to sleep.
+-- *Wir könnten …* suggests without pushing.
+-- The question at the end is worth points: planning together means asking the other person too.
+
+== home
+- Record the two-minute tour of your town.
+- Write a postcard text to a real person, and use at least four different prepositions of place.
+- Say where you went last week and where you'll go next week, one sentence per day.

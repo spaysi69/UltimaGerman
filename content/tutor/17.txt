@@ -1,0 +1,139 @@
+@17|65|The job interview: telling a life story in the Präteritum
+Frau Demir sits in a job interview and tells how she came to Austria. She changes between two past tenses without thinking about it. You'll learn when to use which, how to connect life events in time, and how to answer the four questions that come up in every interview.
+
+== lines
+1 **Erzählen Sie bitte kurz von sich.** *Erzählen von* + dative. *Kurz* is meant seriously: one to two minutes.
+2 **Als ich vor sechs Jahren nach Österreich kam, sprach ich …** *Als* + one time in the past, verb last, then comma, then verb again. *Kam* and *sprach* are *Präteritum*. **Noch kein Wort** = not a single word yet.
+3 **Und wie ging es dann weiter?** = and what happened next? *Ging … weiter* from *weitergehen*.
+4 **Nach einem Jahr durfte ich an die Rezeption**: *durfte* without a second verb, because "go" is obvious. **Wechselte zu** = changed to.
+5 **Warum möchten Sie dort weggehen?** The dangerous question. Watch how the answer avoids any criticism.
+6 **Die Kollegen sind sehr nett. Aber …** First something positive, then a reason that looks forward: *sich weiterentwickeln*.
+7 **Was war denn Ihr größter Fehler?** A classic. They don't want a perfect person but one who learns.
+8 **Eine Rechnung über 200 Euro**: amounts with *über*. **Zum Glück** = luckily. **Seitdem kontrolliere ich alles zweimal**: mistake, consequence, done.
+
+== The Präteritum: the past of written stories
+*Perfekt* is for speaking, *Präteritum* for telling in writing: newspapers, novels, CVs, reports. In speech you use it for *sein, haben, modals* and a few very frequent verbs.
+| regular | irregular |
+| *arbeiten – ich arbeit**ete*** | *kommen – ich **kam*** |
+| *machen – ich mach**te*** | *gehen – ich **ging*** |
+| *wechseln – ich wechsel**te*** | *sprechen – ich **sprach*** |
+| ich/er -te, du -test, wir/sie -ten, ihr -tet | ich/er **no ending**, du -st, wir/sie -en, ihr -t |
+Again *ich* and *er* are the same: *ich kam, er kam*.
+Learn irregular verbs in three steps: *kommen – kam – ist gekommen, gehen – ging – ist gegangen, sprechen – sprach – hat gesprochen, finden – fand – hat gefunden, bekommen – bekam – hat bekommen, beginnen – begann – hat begonnen, werden – wurde – ist geworden, bleiben – blieb – ist geblieben*.
+A mixed group has a new vowel **and** *-te*: *bringen – brachte, denken – dachte, wissen – wusste, kennen – kannte*.
++ Zuerst arbeitete ich in einem Hotel. // At first I worked in a hotel.
++ Nach drei Jahren fand sie eine bessere Stelle. // After three years she found a better job.
++ Er blieb nur einen Monat in der Firma. // He stayed in the company for only a month.
++ Das wusste ich damals nicht. // I didn't know that then.
+= 2019 {kam} sie nach Wien und {suchte} Arbeit. (kommen, suchen)
+= Danach {ging} er nach Deutschland. (gehen)
+? Ich ___ damals kein Deutsch. | sprach | sprechte | sprachte // Irregular: no ending.
+? Wir ___ sofort eine Wohnung. | bekamen | bekommten | bekam
+> Put it into the *Präteritum*: Sie hat zwei Jahre in Graz gewohnt. => Sie wohnte zwei Jahre in Graz.
+
+== *als* or *wenn*?
+Both can mean "when". The rule fits in one line: **once in the past: *als*. Everything else: *wenn*.**
+| one time or one period in the past | **als** | ***Als** ich achtzehn war, zog ich aus.* |
+| repeated in the past | **(immer) wenn** | ***Immer wenn** ich krank war, kochte Oma Suppe.* |
+| present, future | **wenn** | ***Wenn** ich nach Hause komme, koche ich.* |
+Childhood counts as one period: *Als ich klein war, …*
++ Als ich nach Österreich kam, war ich 24. // When I came to Austria, I was 24.
++ Immer wenn der Chef kam, wurde es still. // Whenever the boss came, it went quiet.
++ Wenn ich die Stelle bekomme, feiern wir. // If I get the job, we'll celebrate.
+? ___ ich ein Kind war, wohnten wir auf dem Land. | Als | Wenn | Wann
+? ___ du Fragen hast, ruf mich an. | Wenn | Als | Wann
+? Immer ___ wir ans Meer fuhren, regnete es. | wenn | als | wann
+~ Als ich die Schule beendete, war ich achtzehn.
+= Als mein Sohn geboren {wurde}, {lebten} wir in Graz. (werden, leben)
+
+== Four interview questions, four safe answers
+| Question | Pattern | Example |
+| *Erzählen Sie von sich.* | past – present – why here | *Zuerst …, dann …, seit … bin ich …* |
+| *Warum möchten Sie wechseln?* | positive + looking forward | *Ich habe viel gelernt. Jetzt suche ich eine neue Aufgabe.* |
+| *Was sind Ihre Stärken?* | adjective + proof | *Ich bin genau. Ich kontrolliere alles zweimal.* |
+| *Was war Ihr größter Fehler?* | small story + lesson | *Einmal habe ich … Seitdem …* |
+Always have two questions of your own: *Wie sieht ein typischer Tag aus? Mit wem würde ich zusammenarbeiten?* Whoever asks nothing seems not to be interested.
+About money: *Meine Gehaltsvorstellung liegt bei 2.600 Euro brutto.* In Austria most jobs pay **14 salaries** a year.
++ Ich arbeite gern im Team, aber auch selbstständig. // I like working in a team, but also independently.
++ Ich habe schon Erfahrung an der Rezeption. // I already have experience at a reception desk.
++ Wie sieht ein typischer Arbeitstag aus? // What does a typical working day look like?
+? The best reason for leaving a job is | Ich möchte mich weiterentwickeln. | Mein Chef ist unmöglich. | Mir ist langweilig.
+? *Brutto* is the salary | before tax | after tax | with holiday money
+= Einmal habe ich einen Termin vergessen. {Seitdem} schreibe ich alles auf. (since then)
+
+== *vor, seit, nach, bis*: time in a life story
+| *vor* + dative | ago, finished | ***vor** sechs Jahren kam ich* |
+| *seit* + dative | since, still going on | ***seit** sechs Jahren **bin** ich hier* |
+| *nach* + dative | after | ***nach** einem Jahr* |
+| *bis* + accusative | until | ***bis** Ende Mai* |
+| *von … bis* | from … to | ***von** 2018 **bis** 2021* |
+| year alone | no preposition | ***2019** kam ich nach Wien* |
+*In 2019* is English. In German say *2019* or *im Jahr 2019*.
++ Vor drei Jahren habe ich den Führerschein gemacht. // I got my driving licence three years ago.
++ Seit Mai arbeite ich in Teilzeit. // I've been working part-time since May.
++ Von 2018 bis 2021 lebte sie in Bern. // From 2018 to 2021 she lived in Bern.
+? ___ zwei Jahren wohne ich in Innsbruck. | Seit | Vor | Nach
+? Ich habe ___ zwei Jahren geheiratet. | vor | seit | für
+= {Nach} dem Studium suchte ich ein Jahr lang Arbeit. (after)
+
+== say Vowels in the Präteritum
+Most irregular forms live from a **long** vowel: *kam, sprach, gab, las, nahm, blieb, schrieb, fuhr, trug*. Three frequent ones are **short**: *ging, fand, stand*. Listen to the pairs: *kommen* short, *kam* long.
+*-te* and *-ete* are always unstressed. In *arbeitete* you hear four syllables, but only the first is strong: ***AR**beitete*.
++ Er kam spät und blieb nicht lange. // He came late and didn't stay long.
++ Sie sprach leise und nahm den Brief. // She spoke quietly and took the letter.
++ Ich ging nach Hause und fand den Schlüssel. // I went home and found the key.
+? Which one has a short vowel? | ging | kam | blieb
+
+== learn The timeline
+Draw a line on a sheet of paper and mark ten points of your life: born, school, moves, jobs, people. Write only a year and one word. Now tell your life along the line, first with *Perfekt* as if to a friend, then with *Präteritum* as if for a newspaper.
+Do that three times this week. On the third day use the time words from this lesson. You'll need exactly this for the interview, the exam and every new acquaintance.
+
+== mistakes
+Wenn ich nach Österreich kam, sprach ich kein Deutsch. => Als ich nach Österreich kam, sprach ich kein Deutsch. // One event in the past: *als*.
+In 2019 ich kam nach Wien. => 2019 kam ich nach Wien. || Im Jahr 2019 kam ich nach Wien. // No *in* with a year, and the verb is second.
+Er gingte nach Hause. => Er ging nach Hause. // Irregular verbs have no *-te*.
+Seit drei Jahren habe ich geheiratet. => Vor drei Jahren habe ich geheiratet. // One finished event: *vor*.
+Als ich habe die Schule beendet, war ich 18. => Als ich die Schule beendet habe, war ich 18. // The conjugated verb goes last after *als*.
+
+== role Your job interview|f1|You are applying for a job at a hotel reception. The head of personnel asks you.
+< Guten Tag! Erzählen Sie bitte kurz von sich. // Hello! Please tell me briefly about yourself.
+> You came to Austria four years ago and first worked in a café. => Ich kam vor vier Jahren nach Österreich und arbeitete zuerst in einem Café. || Vor vier Jahren bin ich nach Österreich gekommen. Zuerst habe ich in einem Café gearbeitet.
+< Und warum möchten Sie wechseln? // And why would you like to change?
+> You learnt a lot there, but now you're looking for a new task. => Ich habe dort viel gelernt, aber jetzt suche ich eine neue Aufgabe.
+< Welche Sprachen sprechen Sie? // Which languages do you speak?
+> Turkish, English and German. You've been learning German for four years. => Türkisch, Englisch und Deutsch. Deutsch lerne ich seit vier Jahren.
+< Was machen Sie, wenn ein Gast unfreundlich ist? // What do you do when a guest is unfriendly?
+> You stay calm, listen and look for a solution. => Ich bleibe ruhig, höre zu und suche eine Lösung.
+< Sehr gut. Haben Sie noch Fragen? // Very good. Do you have any questions?
+> Ask what a typical working day looks like. => Ja, wie sieht ein typischer Arbeitstag aus? || Wie sieht ein typischer Arbeitstag aus?
+
+== test
+=1 Er {schrieb} viele Bewerbungen und {bekam} endlich eine Stelle. (schreiben, bekommen)
+=1 Sie {brachte} jeden Tag Kuchen mit. (mitbringen)
+?1 In a newspaper report about yesterday you'd most likely read | Der Minister kam um zehn Uhr. | Der Minister ist kommen um zehn Uhr. | Der Minister kommte um zehn Uhr.
+?2 ___ ich das erste Mal in Wien war, regnete es. | Als | Wenn | Wann
+=2 {Wenn} ich morgen Zeit habe, helfe ich dir.
+~2 Als ich jung war, spielte ich jeden Tag Fußball.
+?3 An interviewer asks about your weaknesses. Best is | a small, honest weakness and what you do about it | "I have no weaknesses." | a long list
+=4 Ich arbeite {seit} 2020 bei dieser Firma.
+?4 Which is right? | 2015 machte ich die Matura. | In 2015 machte ich die Matura. | Am 2015 machte ich die Matura.
+
+== write
+Sehr geehrter Herr Lang,
+ich möchte Sie bitten, mir am Freitag, den 12. Mai, frei zu geben. Mein Bruder heiratet in Klagenfurt, und die Feier beginnt schon am Vormittag. Die Rechnungen für diese Woche mache ich bis Donnerstag fertig. Frau Kern hat gesagt, dass sie am Freitag das Telefon übernehmen kann.
+Vielen Dank im Voraus und freundliche Grüße
+Elif Demir
+-- Request, reason, solution: a boss has nothing left to ask and can simply say yes.
+-- *Ich möchte Sie bitten, … zu …* is the most useful formula for polite requests in writing.
+-- *Frau Kern hat gesagt, dass …* shows that the colleague has already agreed.
+
+== speak
+Als ich siebzehn war, hatte ich meinen ersten Job. Ich arbeitete im Sommer in einem Freibad und verkaufte Eis. Am ersten Tag war ich so nervös, dass ich einem Kind Senf statt Vanillesoße gegeben habe! Das Kind weinte, die Mutter schimpfte, und mein Chef lachte. Der Lohn war nicht hoch, aber ich lernte viel: früh aufstehen, freundlich bleiben, richtig rechnen. Von dem Geld kaufte ich mir mein erstes eigenes Fahrrad.
+-- *Als ich siebzehn war, …* sets time and scene in half a sentence.
+-- The story has one funny moment. Nobody remembers a list of tasks, everybody remembers the mustard.
+-- The end says what stayed: what you learned and what you did with the money.
+
+== home
+- Draw your timeline and tell it aloud, twice, in both past tenses.
+- Write answers to the four interview questions for a job you'd really like.
+- Read a short newspaper report and underline all *Präteritum* forms.

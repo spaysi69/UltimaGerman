@@ -1,0 +1,125 @@
+@16|60|School, training, plans: would, could, would like
+Fabian is fourteen and has to decide: school or a trade. A careers adviser shows him a third way. You'll learn how school works in Austria, how to talk about wishes and dreams, and how to use the *Konjunktiv II*, the form for everything that isn't real yet.
+
+== lines
+1 **Mittelschule** is the lower secondary school, ages ten to fourteen. **Was du nachher machen möchtest**: question word first, verb last.
+2 **Ich würde gern etwas mit den Händen machen.** *Würde gern* + infinitive = would like to. **Mein Vater möchte, dass ich …**: when two different people are involved, German needs *dass*. "My father wants me to" can't be translated word for word.
+3 **Sich entscheiden für** + accusative. **Die Lehre mit Matura** combines an apprenticeship with the school-leaving exam. In Germany and Switzerland the exam is called *Abitur* and *Matura*.
+4 **Was ist das?** The shortest question for an unknown word, always allowed.
+5 **Du lernst einen Beruf** = you train for a job. **Daneben** = alongside it.
+6 **Dann könnte ich später sogar studieren?** *Könnte* = would be able to. *Studieren* means only "to be at university".
+7 **Du hättest weniger Freizeit als …** *Hättest* = would have.
+8 **Dafür** = on the other hand. **Ein paar Tage schnuppern** = to try out a job for a few days, literally "to sniff".
+9 **Betrieb** = company, workplace. Not to be confused with *Beruf* (profession).
+
+== Wishes and dreams: *würde, hätte, wäre, könnte*
+The *Konjunktiv II* moves a sentence out of reality.
+| | *sein* | *haben* | *können* | all other verbs |
+| ich, er/sie | **wäre** | **hätte** | **könnte** | **würde** … arbeiten |
+| du | wärst | hättest | könntest | würdest … arbeiten |
+| wir, sie | wären | hätten | könnten | würden … arbeiten |
+| ihr | wärt | hättet | könntet | würdet … arbeiten |
+Say *wäre* and *hätte*, not *würde sein* and *würde haben*. For everything else, *würde* + infinitive is right.
+| wish | *Ich **würde gern** Medizin studieren. Ich **wäre gern** Pilotin. Ich **hätte gern** mehr Zeit.* |
+| dream | *In meinem Traumberuf **würde** ich draußen **arbeiten**.* |
+| advice | *Du **könntest** ein Praktikum machen.* |
+| polite | *Ich **hätte** eine Frage.* |
++ Ich würde gern eine Ausbildung zur Köchin machen. // I'd like to train as a cook.
++ Er wäre gern Lehrer geworden. // He would have liked to become a teacher.
++ Hättest du morgen Zeit für mich? // Would you have time for me tomorrow?
+= Ich {würde} gern in einem Büro {arbeiten}. (arbeiten)
+= {Hätten} Sie kurz Zeit? (haben, polite)
+? Ich ___ jetzt gern am Meer. | wäre | würde | hätte // *Sein*: *ich wäre gern dort*.
+? Mit der Matura ___ du später studieren. | könntest | kannst | konntest // It isn't real yet.
+> Make it a wish: Ich habe mehr Freizeit. => Ich hätte gern mehr Freizeit.
+
+== *lernen, studieren, eine Ausbildung machen*
+| *in die Schule gehen* | go to school |
+| *die Schule abschließen / abbrechen* | finish / drop out of school |
+| *die Matura (A, CH), das Abitur (D)* | school-leaving exam |
+| *eine Lehre / eine Ausbildung machen* | do vocational training |
+| *die Lehrstelle, der Lehrling* (A) – *der Ausbildungsplatz, der Azubi* (D) | place, trainee |
+| *studieren, das Studium* | study at university |
+| *sich weiterbilden, ein Kurs* | continue learning, course |
+| *eine Prüfung machen, bestehen* | take, pass an exam |
+*Eine Prüfung **machen*** means only sitting it. If it went well you have ***bestanden***. In Austria you also say *ablegen* for sitting.
+Marks: in Austria **1 is the best** (*Sehr gut*) and 5 means failed.
++ Sie hat die Matura mit Auszeichnung bestanden. // She passed the Matura with distinction.
++ Mein Sohn macht eine Lehre als Tischler. // My son is doing an apprenticeship as a joiner.
++ Ich habe das Studium nach zwei Jahren abgebrochen. // I dropped out of university after two years.
+? Er ist an der Universität. | Er studiert. | Er macht eine Lehre. | Er geht in die Schule.
+? *Ich habe die Prüfung bestanden* means I | passed it | sat it | failed it
+= Nach der Schule habe ich eine {Lehre} als Koch {gemacht}. (apprenticeship)
+
+== Sentences with *zu*, and verbs without it
+Most verbs that take a second verb want **zu**: *Ich habe Lust, eine Pause **zu machen**. Ich versuche, jeden Tag **zu lernen**. Es ist wichtig, Fehler **zu machen**.* With verbs that split, *zu* goes inside: *an**zu**fangen, ein**zu**schlafen*.
+No *zu* after modal verbs, *werden* and *würde*, and after **gehen, bleiben, sehen, hören, lernen, lassen**: *Ich **gehe** schwimmen. Ich **lerne** kochen. Ich **höre** ihn singen.*
+Different subject? Then you need *dass*: *Ich möchte **bleiben**.* but *Ich möchte, **dass du bleibst**.*
++ Ich habe vor, im Herbst einen Kurs zu machen. // I'm planning to do a course in autumn.
++ Hast du Lust, heute ins Kino zu gehen? // Do you feel like going to the cinema today?
++ Mein Vater möchte, dass ich studiere. // My father wants me to go to university.
+= Ich versuche, jeden Tag zehn Wörter {zu} {lernen}. (lernen)
+? Ich gehe jeden Morgen ___ . | laufen | zu laufen | gelaufen
+? "I want you to call me." | Ich möchte, dass du mich anrufst. | Ich möchte dich mich anzurufen. | Ich will du rufst mich an.
+~ Es ist wichtig, pünktlich zu sein.
+
+== say Umlauts carry meaning
+In this lesson one pair of dots changes reality: *ich hatte* (I had) and *ich hätte* (I would have), *wir waren* and *wir wären*, *konnte* and *könnte*.
+**ä** short is open like "e" in "bed": *hätte*. **ä** long in *wäre* is a long open sound; many speakers say a long *e*. **ö** in *könnte*: say *kennte* and round your lips.
+**äu** and **eu** are the same sound, "oy": *Träume, heute, Häuser, neu*.
++ Ich hatte Zeit. Ich hätte gern Zeit. // I had time. I'd like to have time.
++ Wir waren zu Hause. Wir wären gern zu Hause. // We were at home. We'd like to be at home.
++ Davon habe ich heute Nacht geträumt. // I dreamt about that last night.
+? *Könnte* or *konnte*? "I couldn't come yesterday." | konnte | könnte | gekonnt
+
+== exam Speaking: answer more than you were asked
+In every oral exam you talk about yourself: school, work, plans. A short answer is correct and still loses points. Use **answer + reason + example**:
+*Was sind Sie von Beruf?* – *Ich bin Tischler.* That is an answer. *Ich bin Tischler, **weil** ich gern mit den Händen arbeite. **Zum Beispiel** habe ich meinen Küchentisch selbst gebaut.* That is a conversation.
+Prepare twelve sentences about yourself that you can use in any order: job, training, family, languages, free time, plans. Don't learn a speech by heart. Examiners notice it at once and interrupt with a question.
+
+== mistakes
+Ich will dass meine Tochter studiert. => Ich will, dass meine Tochter studiert. // Always a comma before *dass*.
+Ich würde gern sein Arzt. => Ich wäre gern Arzt. // *Sein* has its own form: *wäre*. No article with professions.
+Ich habe Lust gehen ins Kino. => Ich habe Lust, ins Kino zu gehen. // *Zu* + infinitive at the end.
+Ich studiere in der Schule Mathematik. => Ich lerne in der Schule Mathematik. // *Studieren* only at university.
+Er lernt zu schwimmen Schmetterling und ich gehe zu einkaufen. => Er lernt Schmetterling schwimmen und ich gehe einkaufen. // After *lernen* and *gehen* no *zu*.
+
+== role Talking to a careers adviser|f1|You want to change your job. You talk to an adviser at the *AMS*, the Austrian job centre.
+< Guten Tag! Was haben Sie bis jetzt gemacht? // Hello! What have you done so far?
+> You worked in a shop for five years. => Ich habe fünf Jahre in einem Geschäft gearbeitet. || Ich habe fünf Jahre lang als Verkäufer gearbeitet.
+< Und was würden Sie gern machen? // And what would you like to do?
+> You'd like to work with children. => Ich würde gern mit Kindern arbeiten.
+< Schön! Haben Sie die Matura? // Good! Do you have the Matura?
+> No, you left school after nine years. => Nein, ich bin neun Jahre in die Schule gegangen. || Nein, ich habe die Schule nach neun Jahren abgeschlossen.
+< Dann könnten Sie eine Ausbildung zur Kindergartenassistenz machen. Sie dauert ein Jahr. // Then you could train as a kindergarten assistant. It takes a year.
+> Ask if you could work alongside it. => Könnte ich daneben arbeiten? || Könnte ich nebenbei arbeiten?
+< Ja, die Kurse sind am Abend. Es ist aber anstrengend. // Yes, the courses are in the evening. But it's hard work.
+> That's no problem. Ask if you could try it out for a few days first. => Das ist kein Problem. Könnte ich vorher ein paar Tage schnuppern?
+
+== test
+=1 Wenn ich Zeit habe, {würde} ich gern Spanisch {lernen}. (lernen)
+=1 {Wärst} du gern berühmt? (sein, du)
+?1 Yesterday I had no time. | Gestern hatte ich keine Zeit. | Gestern hätte ich keine Zeit. | Gestern habe ich keine Zeit.
+?2 *Lehrling* and *Azubi* are | the same, in Austria and Germany | teacher and pupil | school and university
+?2 In Austria the best mark is | 1 | 5 | 10
+=3 Hast du Zeit, mir {zu} {helfen}? (helfen)
+>3 Say it with *dass*: Lern einen Beruf! Das möchte meine Mutter. => Meine Mutter möchte, dass ich einen Beruf lerne.
+?3 Kannst du mir ___ ? | kochen helfen | kochen zu helfen | zu kochen helfen
+?4 *Träume* has the same vowel sound as | heute | Bäcker | Raum
+
+== write
+In meiner Heimat bin ich zwölf Jahre in die Schule gegangen. Danach habe ich zwei Jahre Wirtschaft studiert, aber das Studium hat mir nicht gefallen. Jetzt arbeite ich in Linz in einer Bäckerei. Im Herbst möchte ich die Lehre als Konditorin beginnen. In zehn Jahren hätte ich gern ein eigenes Café. Dort könnte ich meine eigenen Torten verkaufen, das wäre ein Traum!
+-- Past, present, plan, dream: four steps, so the reader never gets lost.
+-- The dream is in the *Konjunktiv II* (*hätte gern, könnte, wäre*), the plan with *möchte*. That shows the difference.
+-- Breaking off university is said in one honest sentence. No excuse needed.
+
+== speak
+Als Kind wollte ich Tierärztin werden, weil wir auf einem Bauernhof gelebt haben. Später habe ich gemerkt, dass ich kein Blut sehen kann. Das war ein Problem! Heute arbeite ich in einer Apotheke, und das gefällt mir gut. Was ich ändern würde? Ich würde gern weniger am Wochenende arbeiten. Und vielleicht könnte ich noch eine Ausbildung machen, zum Beispiel für Naturmedizin. Was wolltest du als Kind werden?
+-- *Als Kind wollte ich … werden* is the fixed way to say it. Use it word for word.
+-- The small joke in the middle is easy German and makes people listen.
+-- *Was ich ändern würde?* takes up the question of the task, so the examiner sees that you're answering it.
+
+== home
+- Write down your twelve sentences for talking about yourself.
+- Say five wishes with *würde gern, hätte gern* and *wäre gern*.
+- Look for a training course or a job in Austria that would interest you and note five new words.
