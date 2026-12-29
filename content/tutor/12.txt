@@ -1,0 +1,139 @@
+@12|60|Complaining and comparing: better, cheaper, quieter
+A customer brings back a kettle that stopped working after three weeks. She knows what she wants, compares models and negotiates. You'll learn to compare things precisely, to complain without shouting, and to understand what a shop has to offer you.
+
+== lines
+1 **Ich möchte … reklamieren.** *Reklamieren* = to complain about a faulty product. Don't confuse it with *Reklame* (advertising). **Er funktioniert nicht mehr**: *er*, because *der Wasserkocher* is masculine.
+2 **Wann haben Sie ihn denn gekauft?** *Ihn* = the kettle, as an object. Things are *er, sie* or *es*, depending on their article.
+3 **Vor drei Wochen** = three weeks ago. *Vor* + dative. **Die Rechnung dabeihaben** = to have the receipt with you.
+4 **Zur Reparatur schicken** = send for repair. **Ein neues** (*Gerät*): the ending *-es* does the work of the missing *das*.
+5 **Haben Sie einen, der leiser ist?** "one that is quieter": a small relative clause. **Lauter als mein Staubsauger**: comparison with *als*.
+6 **Am leisesten** = the quietest. **Zwölf Euro teurer**: the difference stands before the comparative. *Teuer* loses an *e*: *teurer*.
+7 **Kann ich auch das Geld zurückbekommen?** The direct, polite question. With *kann ich* nobody can be offended.
+8 **Leider nur einen Gutschein.** A voucher. Accusative, because the full sentence is *Sie bekommen nur einen Gutschein*.
+9 **Na gut** = "all right then", said when you accept something you're not thrilled about. **Dazuzahlen** = to pay on top.
+
+== Comparing: *-er* and *am -sten*
+| | basic | comparative | superlative |
+| regular | *leise* | leis**er** | am leise**sten** |
+| with umlaut | *groß, alt, kurz, warm* | gr**ö**ß**er**, **ä**lter | am gr**ö**ß**ten**, am **ä**ltesten |
+| *-er / -el* | *teuer, dunkel* | teu**r**er, dunk**l**er | am teuersten |
+| after *-t, -d, -s, -z* | *laut, kurz* | lauter, kürzer | am laut**e**sten, am kürz**e**sten |
+| irregular | *gut, viel, gern, hoch, nah* | **besser, mehr, lieber, höher, näher** | **am besten, am meisten, am liebsten, am höchsten, am nächsten** |
+Even long adjectives take *-er*: *interessanter*, never *mehr interessant*.
+Different: **als**: *Das ist billiger **als** gestern.* Equal: **so … wie**: *Das ist **so** teuer **wie** gestern.*
+Make it stronger or weaker with *viel, etwas, ein bisschen*: *viel leiser, etwas teurer*.
++ Dieses Handy ist viel billiger als das andere. // This phone is much cheaper than the other one.
++ Der Akku hält nicht so lange wie früher. // The battery doesn't last as long as it used to.
++ Welches Modell ist am leisesten? // Which model is the quietest?
+= Der Zug ist {schneller} als der Bus. (schnell)
+= Wien ist {größer} {als} Graz. (groß)
+? Mein Zimmer ist so groß ___ deins. | wie | als | so
+? Welches Hotel ist ___ ? | am besten | am gutesten | besten
+> Compare with *teuer*: Das Rad: 300 €. Der Roller: 500 €. Der Roller ist … => Der Roller ist teurer als das Rad. || Der Roller ist teurer.
+
+== Comparatives in front of a noun
+In front of a noun the comparative gets the normal adjective ending on top of *-er*: *ein billig**er**-**es** Modell*.
+| der | ein schneller**er** Zug | der schnell**ste** Zug |
+| das | ein billiger**es** Modell | das billig**ste** Modell |
+| die | eine bessere Idee | die be**ste** Idee |
+| accusative der | ich suche einen leiser**en** Wasserkocher | ich nehme den leises**ten** |
+In front of a noun the superlative has no *am*: *das beste Modell*, but *Dieses Modell ist am besten.*
+*Mehr* and *weniger* never take an ending: *mehr Geld, weniger Zeit*.
++ Haben Sie ein billigeres Modell? // Do you have a cheaper model?
++ Das ist die beste Lösung für uns. // That's the best solution for us.
++ Ich hätte gern mehr Zeit und weniger Stress. // I'd like more time and less stress.
+? Ich suche eine ___ Wohnung. | größere | größer | größeren
+? Das ist der ___ Tag im Jahr. | längste | am längsten | längster
+= Wir brauchen einen {stärkeren} Kaffee. (stark, comparative) // Masculine accusative: *-er* + *-en*.
+? Ich habe heute ___ Zeit als gestern. | mehr | mehre | mehrere
+
+== Complaining with success
+Say it in this order and nobody can refuse to listen: **what I bought and when → what is wrong → what I want**.
+| Problem | *… funktioniert nicht. … ist kaputt. … fehlt. … hat einen Fehler.* |
+| Wish | *Ich möchte es umtauschen. Ich hätte gern mein Geld zurück. Können Sie es reparieren?* |
+| Pressure, polite | *Ich habe noch Garantie. Das ist schon das zweite Mal.* |
+In writing: *Sehr geehrte Damen und Herren, am 3. Mai habe ich bei Ihnen … bestellt. Leider … Bitte … Mit freundlichen Grüßen*.
+**Leider** is the most useful word of all. It turns an attack into a problem you solve together.
++ Ich habe die Rechnung noch und das Gerät hat Garantie. // I still have the receipt and the device is under warranty.
++ Leider ist nur ein Schuh im Paket. // Unfortunately there is only one shoe in the parcel.
++ Ich hätte gern mein Geld zurück. // I'd like my money back.
+? The best first sentence is | Ich möchte diese Lampe reklamieren. | Ihre Lampen sind Müll! | Lampe kaputt, Geld her.
+? *umtauschen* means | exchange | throw away | repair
+~ Leider funktioniert das Gerät nicht mehr. | Das Gerät funktioniert leider nicht mehr.
+
+== At the bank
+| *ein Konto eröffnen* | open an account |
+| *Geld abheben / einzahlen* | withdraw / pay in |
+| *Geld überweisen* | transfer |
+| *der Kontostand* | balance |
+| *die Bankomatkarte* | debit card (Austria) |
+| *die Karte sperren lassen* | have the card blocked |
+*Überweisen* doesn't split (*ich überweise*), *abheben* and *einzahlen* do (*ich hebe Geld ab*). If your card is lost, one sentence is enough: *Ich habe meine Karte verloren. Bitte sperren Sie sie sofort!*
++ Ich möchte ein Konto eröffnen. // I'd like to open an account.
++ Wie viel kostet das Konto im Monat? // How much does the account cost per month?
++ Ich überweise die Miete immer am Ersten. // I always transfer the rent on the first.
+? You need cash. | Ich möchte Geld abheben. | Ich möchte Geld überweisen. | Ich möchte Geld einzahlen.
+= Bitte {sperren} Sie meine Karte! (block)
+? Ich ___ das Geld morgen. | überweise | weise über | überweisen
+
+== say Clusters without extra vowels
+German puts many consonants in a row: *Herbst, Gutschein, am leisesten, Geschäft, jetzt, selbst*. Speakers of many languages slip in a small vowel: *Herebst, jetzet*. Don't.
+Build the word from the end: *st – pst – Herpst*. *tst – jetst*. Then say it at normal speed three times.
+**Pf** in *Pfand, Kopf, empfehlen* is one movement: lips closed as for *p*, released into *f*. In relaxed speech many Germans only say *f* at the start.
++ Jetzt ist die Karte endlich gesperrt. // Now the card is finally blocked.
++ Dieser Herbst war am schönsten. // This autumn was the most beautiful.
++ Was empfehlen Sie mir selbst? // What do you yourself recommend to me?
+
+== learn Compare on purpose
+Comparing needs vocabulary you already have, so it's ideal for speaking alone. Take two things a day, two trams, two breads, two films, and find five differences aloud: *Der eine ist billiger, aber der andere schmeckt besser.*
+It also prepares a real exam skill. In B1 and B2 you constantly compare: two offers, two opinions, your country and Austria.
+
+== mistakes
+Dieses Modell ist mehr teuer. => Dieses Modell ist teurer. // Always *-er*, never *mehr*.
+Mein Handy ist besser wie deins. => Mein Handy ist besser als deins. // Different: *als*. You will hear *wie* in dialect, but it's wrong in the exam.
+Er ist so groß als ich. => Er ist so groß wie ich. // Equal: *so … wie*.
+Das ist das am besten Restaurant. => Das ist das beste Restaurant. // In front of a noun there is no *am*.
+Vor drei Woche habe ich es gekauft. => Vor drei Wochen habe ich es gekauft. // *Vor* + dative plural.
+
+== role Back to the electronics shop|m2|You bought headphones two weeks ago. The left side is silent.
+< Guten Tag, was kann ich für Sie tun? // Hello, what can I do for you?
+> You'd like to complain about these headphones. (die Kopfhörer, plural) => Guten Tag! Ich möchte diese Kopfhörer reklamieren.
+< Was ist denn das Problem? // What's the problem?
+> Unfortunately you hear nothing on the left. You bought them two weeks ago. => Leider hört man links nichts. Ich habe sie vor zwei Wochen gekauft. || Links hört man leider nichts mehr. Ich habe sie vor zwei Wochen gekauft.
+< Haben Sie die Rechnung dabei? // Do you have the receipt with you?
+> Yes, here. Ask if you can exchange them. => Ja, hier ist sie. Kann ich die Kopfhörer umtauschen? || Ja, hier, bitte. Kann ich sie umtauschen?
+< Dieses Modell haben wir leider nicht mehr. Dieses hier ist besser, aber 20 Euro teurer. // Unfortunately we don't have this model any more. This one here is better, but 20 euros more expensive.
+> That's too expensive for you. You'd like your money back. => Das ist mir zu teuer. Ich hätte gern mein Geld zurück.
+< Gut, das geht. Möchten Sie es bar oder auf die Karte? // Fine, that's possible. Would you like it in cash or on your card?
+> On the card, please. Thank him for his help. => Auf die Karte, bitte. Vielen Dank für Ihre Hilfe!
+
+== test
+=1 Mein neues Zimmer ist {heller} als mein altes. (hell)
+=1 Im August ist es {am} {wärmsten}. (warm)
+?1 Dieser Film war nicht so gut ___ der erste. | wie | als | dass
+?2 Haben Sie einen ___ Tisch? | kleineren | kleiner | kleinere
+?2 Das ist die ___ Suppe der Welt! | beste | am besten | bessere als
+>3 Make it polite with *Ich hätte gern*: Geben Sie mir mein Geld zurück! => Ich hätte gern mein Geld zurück.
+?3 The right order for a complaint is | purchase, problem, wish | wish, shouting, problem | problem, goodbye, purchase
+?4 *Geld einzahlen* means | pay money in | take money out | change money
+=4 Ich {hebe} am Bankomat 100 Euro {ab}. (abheben)
+
+== write
+Sehr geehrte Damen und Herren,
+am 3. November habe ich in Ihrem Onlineshop einen Rucksack bestellt (Bestellnummer 5521). Gestern ist das Paket angekommen, aber der Rucksack ist kleiner als auf dem Foto, und eine Tasche ist kaputt. Ich möchte ihn deshalb zurückschicken. Bitte überweisen Sie mir das Geld bis Ende November.
+Mit freundlichen Grüßen
+Milan Horvat
+-- Date and order number come first. The company needs them before anything else.
+-- Two concrete problems, then a clear wish with a date.
+-- *Deshalb* links problem and wish. The tone stays polite from start to end.
+
+== speak
+Ich vergleiche zwei Supermärkte in meiner Straße. Der erste ist größer und hat bis 20 Uhr offen. Dort gibt es mehr Obst als im anderen. Der zweite ist kleiner, aber viel billiger. Das Brot ist dort nicht so gut wie im ersten, dafür ist das Gemüse frischer. Am liebsten gehe ich am Samstag auf den Markt. Das ist zwar am teuersten, aber dort schmeckt alles am besten.
+-- One idea per sentence, and each has a comparison.
+-- *Dafür* means "on the other hand, in return". It is a small word that makes a comparison sound balanced.
+-- *Zwar …, aber …* admits something and then gives the main point.
+
+== home
+- Compare your phone with an old one in five sentences.
+- Find a product review in German and note three comparatives.
+- Write a short complaint about something that annoyed you lately, real or invented.

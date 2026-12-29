@@ -1,0 +1,135 @@
+@11|60|Neighbours: rules, apologies and reflexive verbs
+Ayumi meets a neighbour on the stairs, and within a minute he explains the house rules to her. She made a mistake, says sorry and offers tea. You'll learn how to do that gracefully: introduce yourself, apologise, understand rules, and use the verbs with *mich, dich, sich* that Germans love so much.
+
+== lines
+1 **Sind Sie die neue Mieterin aus dem zweiten Stock?** *Aus* + dative. In German-speaking countries the ground floor is not counted, so the second floor is two floors up.
+2 **Ich freue mich, Sie kennenzulernen!** *Sich freuen* is reflexive: *ich freue **mich***. In long infinitives of splitting verbs the *zu* goes inside: *kennen**zu**lernen*.
+3 **Sagen Sie, …** introduces a slightly delicate question. **Haben Sie sich die Hausordnung angesehen?** *Sich etwas ansehen* = to have a look at something.
+4 **Ehrlich gesagt** = to be honest. **Habe ich etwas falsch gemacht?** A direct question clears things up fast.
+5 **Nun ja, …** softens criticism. **Um elf Uhr abends**: after a clock time you say *abends, morgens, nachts*, with *-s* and a small letter.
+6 **Das tut mir leid. Das wusste ich nicht.** The two sentences you need for every small mistake. *Wusste* is the past of *wissen*. *Darf man denn waschen?* asks for the rule.
+7 **Ärgern Sie sich nicht.** *Sich ärgern* = to be annoyed. **Das passiert allen** = that happens to everyone, with the dative *allen*.
+8 **Ich mache mir jetzt einen Tee.** *Mir* = for myself. **Möchten Sie auch einen?** *Einen* stands for *einen Tee*.
+
+== Reflexive verbs: *ich freue mich*
+With these verbs the action comes back to the person. English often says nothing at all.
+| ich | du | er/sie/es | wir | ihr | sie/Sie |
+| freue **mich** | freust **dich** | freut **sich** | freuen **uns** | freut **euch** | freuen **sich** |
+Common ones: *sich freuen, sich ärgern, sich entschuldigen, sich treffen, sich beeilen, sich fühlen, sich interessieren, sich anmelden, sich vorstellen, sich setzen, sich ausruhen*.
+The pronoun stands as early as possible, right after the verb, or after the subject if that comes third: *Heute fühle ich **mich** nicht gut.*
+If there is another object, the person changes to the **dative**: *Ich wasche **mich***, but *Ich wasche **mir** die Hände*. The same with *sich etwas ansehen, sich etwas merken, sich etwas kaufen*.
++ Ich möchte mich vorstellen: Ich bin Ayumi Tanaka. // I'd like to introduce myself: I'm Ayumi Tanaka.
++ Beeil dich, der Bus kommt! // Hurry up, the bus is coming!
++ Wir treffen uns um sieben vor dem Haus. // We're meeting at seven in front of the house.
++ Ich putze mir die Zähne. // I'm brushing my teeth.
+= Interessierst du {dich} für Musik?
+= Meine Eltern freuen {sich} auf den Urlaub.
+? Ich wasche ___ die Hände. | mir | mich | sich // There is a second object (*die Hände*), so the person is dative.
+~ Heute fühle ich mich nicht gut. | Ich fühle mich heute nicht gut.
+
+== Apologise like an adult
+A good apology has three parts: sorry, explanation, solution.
+| Sorry | *Entschuldigung! Es tut mir sehr leid. Das wollte ich nicht.* |
+| Explanation | *Das wusste ich nicht. Ich habe es vergessen.* |
+| Solution | *Es kommt nicht wieder vor. Ich passe ab jetzt auf.* |
+*Entschuldigung* is for small things, *Es tut mir leid* when somebody has a real problem. You can link the reason: *Es tut mir leid, **dass** es so laut war. Ich entschuldige mich **für** den Lärm.*
+The answer is *Kein Problem! Macht nichts! Schon gut!* or, a little stiffer, *Ist schon in Ordnung.*
++ Es tut mir leid, dass es gestern so laut war. // I'm sorry it was so loud yesterday.
++ Das wusste ich nicht. Es kommt nicht wieder vor. // I didn't know that. It won't happen again.
++ Ich möchte mich für den Lärm entschuldigen. // I'd like to apologise for the noise.
+? Entschuldigung! – ___ | Macht nichts! | Es tut mir leid! | Bitte schön, danke!
+= Ich entschuldige {mich} {für} den Lärm.
+> Join with *dass*: Es tut mir leid. Ich komme zu spät. => Es tut mir leid, dass ich zu spät komme.
+
+== Rules of the house
+House rules use a small set of patterns. Learn to recognise them, because they are a reading task in the B1 exam.
+| allowed | *Man darf … / … ist erlaubt / … ist möglich* |
+| forbidden | *Man darf nicht … / … ist verboten / … ist nicht gestattet* |
+| necessary | *Man muss … / … ist zu … (Die Tür ist zu schließen)* |
+| time limits | *von … bis …, ab 22 Uhr, ausschließlich, nur* |
+*Die Ruhezeiten* are the quiet hours, often 10 p.m. to 6 a.m. *Der Müll wird getrennt* means there are separate bins: *Papier, Glas, Plastik, Biomüll, Restmüll*.
++ Von 22 bis 6 Uhr muss es im Haus ruhig sein. // Between 10 p.m. and 6 a.m. it has to be quiet in the building.
++ Grillen ist auf dem Balkon nicht gestattet. // Barbecues are not permitted on the balcony.
++ Man darf die Fahrräder in den Keller stellen. // You may put the bicycles in the cellar.
+? *Das Rauchen im Stiegenhaus ist nicht gestattet.* | Man darf dort nicht rauchen. | Man muss dort nicht rauchen. | Man soll dort rauchen.
+? *Die Haustür ist ab 20 Uhr zu schließen.* After 8 p.m. you | have to close the door. | may leave it open. | can't go out.
+= Am Sonntag {darf} man hier nicht Wäsche waschen. (dürfen)
+
+== Words without their noun: *einer, keiner, welche*
+When the noun is clear, German drops it and gives the little word an ending.
+| | *der* | *das* | *die* | plural |
+| Nominative | ein**er** | ein**s** | ein**e** | welche |
+| Accusative | ein**en** | ein**s** | ein**e** | welche |
+| "none" | kein**er** | kein**s** | kein**e** | keine |
+*Hast du einen Stift? – Ja, hier ist **einer**. / Nein, ich habe **keinen**.* For things without a plural and for more than one use *welch-*: *Ist noch Milch da? – Ja, es ist noch **welche** da.*
+*Mein, dein, sein* work the same way: *Ist das dein Schlüssel? – Ja, das ist **meiner**.*
++ Ich mache mir einen Tee. Möchtest du auch einen? // I'm making myself a tea. Would you like one too?
++ Ist das Ihr Fahrrad? – Nein, meins ist blau. // Is that your bike? – No, mine is blue.
++ Haben wir noch Eier? – Nein, es sind keine mehr da. // Do we have any eggs left? – No, there are none left.
+? Ich brauche ein Glas. – Hier ist ___ . | eins | einer | ein
+? Hast du einen Schirm? – Nein, ich habe ___ . | keinen | keiner | kein
+= Ist das dein Koffer? – Ja, das ist {meiner}. (mein)
+
+== say The h that you hear and the h that you don't
+At the start of a word or syllable **h** is a breath: *Haus, hier, gehören, woher, zu Hause*. After a vowel it's silent and only makes the vowel **long**: *wohnen* = *wo:nen*, *Uhr, sehr, Jahr, gehen* = *ge:en*.
+If you pronounce the *h* in *gehen* or *Ruhe*, it sounds like a theatre actor. If you forget the *h* in *Haus*, people hear *aus*.
++ Wir wohnen hier im Haus. // We live here in the building.
++ Um zehn Uhr ist Ruhe. // At ten there is quiet.
++ Gehen Sie nach Hause? // Are you going home?
+? In which word is the *h* silent? | wohnen | Haus | daheim
+
+== exam Reading at A2: headings for short texts
+You get five short texts and more headings than you need. The wrong headings are built with words that also appear in the text. So don't look for the same word, look for the same **idea**.
+**Step 1**: read a text and close your eyes. Say in three words what it is about, for example "new bus, cheaper".
+**Step 2**: look for a heading that says exactly this. **Step 3**: check the losers. A heading that is true only for one sentence is wrong.
+Do the easy ones first and cross the used headings out. With five texts the last one often solves itself.
+
+== mistakes
+Ich freue auf das Wochenende. => Ich freue mich auf das Wochenende. // *Sich freuen* never stands alone.
+Ich wasche mich die Hände. => Ich wasche mir die Hände. // A second object turns *mich* into *mir*.
+Ich bin leid. => Es tut mir leid. // The phrase is fixed: *Es tut mir leid*.
+Hast du ein Stift? Ja, ich habe ein. => Hast du einen Stift? Ja, ich habe einen. // Masculine accusative, with and without the noun.
+Wir treffen um acht Uhr. => Wir treffen uns um acht Uhr. // Without another person as object you need *uns*.
+
+== role The neighbour rings the bell|m1|It's Sunday. You have just drilled a hole into the wall. Your neighbour, Herr Krämer, is at the door.
+< Guten Tag. Sagen Sie, haben Sie gerade gebohrt? // Hello. Tell me, were you just drilling?
+> Yes. Apologise and ask if it was too loud. => Ja, das tut mir leid! War es zu laut? || Ja, es tut mir leid. War es zu laut?
+< Es ist Sonntag! Am Sonntag darf man hier nicht bohren. // It's Sunday! You're not allowed to drill here on Sundays.
+> Say you didn't know that. You moved in only a week ago. => Das wusste ich nicht. Ich bin erst vor einer Woche eingezogen.
+< Ach so. Haben Sie die Hausordnung nicht bekommen? // I see. Didn't you get the house rules?
+> No. Ask where you can find them. => Nein, leider nicht. Wo kann ich sie finden? || Nein. Wo finde ich sie?
+< Sie hängt unten neben der Haustür. // They're hanging downstairs next to the front door.
+> Say you'll have a look at them right away. It won't happen again. => Ich sehe sie mir gleich an. Es kommt nicht wieder vor. || Danke, ich sehe sie mir gleich an. Das kommt nicht wieder vor.
+< Schon gut. Willkommen im Haus! // That's all right. Welcome to the building!
+> Thank him. You're making coffee. Would he like one too? => Danke! Ich mache mir gerade einen Kaffee. Möchten Sie auch einen?
+
+== test
+=1 Warum ärgerst du {dich} so? 
+=1 Ich habe {mir} ein neues Handy gekauft. (ich)
+~1 Wir treffen uns morgen im Park. | Morgen treffen wir uns im Park.
+?2 *Es tut mir leid, ___ ich zu spät bin.* | dass | weil | ob
+?2 The best answer to an apology is | Kein Problem! | Es tut mir auch leid. | Gern geschehen, danke.
+?3 *… ist ausschließlich im Hof erlaubt* means it is allowed | only in the yard | not in the yard | everywhere except the yard
+?4 Möchtest du ein Stück Kuchen? – Ja, ich nehme gern ___ . | eins | einen | einer
+=4 Ist das Ihr Auto? – Nein, {meins} ist rot. (mein)
+?5 *Ruhe* is said like | Ru-e | Ru-he with a strong h | Ruch-e
+
+== write
+Liebe Frau Berger,
+es tut mir sehr leid, dass es gestern Abend so laut war. Ich habe mit Freunden meinen Geburtstag gefeiert, und wir haben die Uhr vergessen. Ab jetzt passe ich besser auf. Als kleine Entschuldigung stelle ich Ihnen ein Stück Kuchen vor die Tür.
+Viele Grüße
+Ayumi Tanaka, 2. Stock
+-- The three parts are easy to see: sorry, explanation, solution.
+-- *Ich stelle Ihnen ein Stück Kuchen vor die Tür*: *wohin?*, so *vor die Tür*.
+-- Name and floor at the end. In a real building that matters.
+
+== speak
+Am Morgen schaue ich zuerst auf mein Handy, noch im Bett. Ich lese Nachrichten und beantworte ein paar Mails. In der U-Bahn höre ich meistens einen Podcast, weil ich dabei Deutsch lernen kann. Am Abend sehe ich mir oft eine Serie an. Was mich ärgert? Dass alle beim Essen auf ihr Handy schauen. Deshalb legen wir zu Hause die Handys in eine Schublade, wenn wir essen.
+-- It goes through the day in order. That way you never run out of ideas.
+-- *Weil, dass, deshalb, wenn*: four connections in one minute.
+-- *Was mich ärgert?* as a small question to yourself is a good trick to start a new point.
+
+== home
+- Say what you do every morning, with five reflexive verbs or verbs with *mir*.
+- Read real house rules, in your building or online, and write down three in your own words.
+- Write a short note to a neighbour: apologise, invite or ask for help.

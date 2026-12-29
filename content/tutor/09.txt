@@ -1,0 +1,140 @@
+@9|60|Parties and reasons: invitations with weil and dass
+Theo and Agnes need a birthday present for Miriam. They discuss, remember last year and give reasons. For that they need sentences inside sentences: *weil, dass, wenn*. In these the verb moves to the very end, and that one movement separates A1 from A2.
+You'll also write an invitation, the most frequent writing task of the A2 exam.
+
+== lines
+1 **Was schenken wir Miriam?** Two objects: the person in the dative (*Miriam*), the thing in the accusative (*was*). **Zum Dreißiger** is Austrian for "for her thirtieth birthday".
+2 **Sie hat gesagt, dass sie nichts braucht.** Your first *dass* sentence. The verb *braucht* stands at the very end, and there is always a comma before *dass*.
+3 **Wollte ich ihr einen Schal schenken**: *wollte* = wanted to. In the past, modal verbs use this short form, not the *Perfekt*. **Genau denselben** = exactly the same one.
+4 **Sie wollte immer schon Keramik machen, hatte aber nie Zeit.** *Hatte* is the past of *haben*. You say *ich hatte*, hardly ever *ich habe gehabt*. **Schenken wir ihr einen Kurs!** = Let's give her a course!
+5 **Können wir uns das leisten?** *Sich etwas leisten können* = to be able to afford something.
+6 **Wenn alle zehn Euro zahlen, dann schon.** The *wenn* sentence comes first. *Schon* here means "in that case, yes".
+7 **Weil ich beim Geschenk keine gute Idee hatte**: the verb is last again. *Beim* = *bei dem*.
+8 **Erinnerst du dich an letztes Jahr?** *Sich erinnern an* + accusative. Agnes says **lieber nicht** and then stops in the middle of a sentence. The rest is a joke: last year the fire brigade came.
+
+== The verb goes last: *weil, dass, wenn, ob*
+These words open a **subordinate clause**. They push the conjugated verb to the end.
+| *Ich komme nicht. Ich **bin** krank.* | *Ich komme nicht, **weil** ich krank **bin**.* |
+| *Sie braucht nichts. Das sagt sie.* | *Sie sagt, **dass** sie nichts **braucht**.* |
+| *Hast du Zeit? Dann komm!* | *Komm, **wenn** du Zeit **hast**!* |
+| *Kommt er? Ich weiß es nicht.* | *Ich weiß nicht, **ob** er **kommt**.* |
+With two verbs, the conjugated one is the very last: *…, weil ich arbeiten **muss**. …, weil ich viel gearbeitet **habe**.* A verb that splits is written together: *…, weil der Film um acht **anfängt**.*
+If the subordinate clause comes first, it counts as position 1. So the next word is the verb: *Weil ich krank bin, **komme** ich nicht.* Verb, comma, verb: that pattern is your best check.
++ Ich lerne Deutsch, weil ich in Wien arbeite. // I'm learning German because I work in Vienna.
++ Ich hoffe, dass du kommen kannst. // I hope that you can come.
++ Wenn das Wetter schön ist, grillen wir im Park. // If the weather is nice, we'll have a barbecue in the park.
++ Weißt du, ob Peter kommt? // Do you know if Peter is coming?
+= Ich kann nicht kommen, weil ich arbeiten {muss}. (müssen)
+> Join with *weil*: Ich gehe früh. Ich bin müde. => Ich gehe früh, weil ich müde bin.
+> Join with *dass*: Ich glaube es. Sie hat morgen Geburtstag. => Ich glaube, dass sie morgen Geburtstag hat.
+? Wenn alle zehn Euro zahlen, ___ einen Kurs schenken. | können wir | wir können | wir einen können // The clause is position 1, so the verb follows the comma.
+~ Ich komme nicht, weil ich krank bin.
+
+== *weil* or *deshalb*?
+Both connect a reason and its result, but from opposite ends.
+| **weil** + reason | verb last | *Ich komme zu spät, **weil** der Bus nicht **gekommen ist**.* |
+| **denn** + reason | normal order | *Ich komme zu spät, **denn** der Bus **ist** nicht gekommen.* |
+| **deshalb** + result | verb directly after it | *Der Bus ist nicht gekommen, **deshalb komme** ich zu spät.* |
+*Deshalb* is a normal word in position 1. *Deswegen* and *darum* mean the same.
++ Sie hat morgen Prüfung, deshalb bleibt sie zu Hause. // She has an exam tomorrow, so she's staying at home.
++ Ich habe keine Zeit, denn ich muss arbeiten. // I have no time because I have to work.
++ Es hat geregnet, deshalb haben wir drinnen gefeiert. // It rained, so we celebrated indoors.
+? Ich habe kein Geld, ___ kaufe ich kein Geschenk. | deshalb | weil | denn
+? Ich gehe nach Hause, ___ es spät ist. | weil | denn | deshalb // The verb *ist* is last, so it's *weil*.
+> Say it with *deshalb*: Ich komme nicht, weil ich krank bin. => Ich bin krank, deshalb komme ich nicht.
+
+== Short past forms: *war, hatte, wollte, konnte*
+In conversation you use the *Perfekt*, except for *sein, haben* and the modal verbs. These take the short past, because it's quicker.
+| | *sein* | *haben* | *wollen* | *können* | *müssen* | *dürfen* |
+| ich, er/sie | **war** | **hatte** | **wollte** | **konnte** | **musste** | **durfte** |
+| du | warst | hattest | wolltest | konntest | musstest | durftest |
+| wir, sie | waren | hatten | wollten | konnten | mussten | durften |
+| ihr | wart | hattet | wolltet | konntet | musstet | durftet |
+No umlaut in the past: *können*, but *konnte*. The second verb still goes to the end: *Ich **konnte** nicht **schlafen**.*
++ Gestern war ich krank und konnte nicht kommen. // Yesterday I was ill and couldn't come.
++ Wir hatten viel Spaß auf der Party. // We had a lot of fun at the party.
++ Ich wollte dich anrufen, aber mein Handy war leer. // I wanted to call you, but my phone was dead.
+= Letztes Jahr {war} ich in Rom. (sein)
+= Sie {hatten} keine Zeit. (haben)
+= Als Kind {durfte} ich nicht fernsehen. (dürfen)
+? Tut mir leid, ich ___ gestern nicht anrufen. | konnte | könnte | gekonnt // *Konnte* = past, *könnte* = would be able to.
+
+== Congratulate and invite
+| Birthday | *Alles Gute zum Geburtstag!* |
+| Success | *Herzlichen Glückwunsch! Ich gratuliere dir zur Prüfung.* |
+| Christmas, New Year | *Frohe Weihnachten! Einen guten Rutsch! Ein gutes neues Jahr!* |
+| Easter | *Frohe Ostern!* |
+| Before an exam | *Viel Erfolg! Ich drücke dir die Daumen.* |
+Never congratulate before the birthday. It is thought to bring bad luck.
+An invitation has five parts: greeting, reason for the party, when and where, what to bring, please reply. *Bitte sag mir bis Freitag, ob du kommen kannst.*
++ Ich möchte dich zu meiner Geburtstagsfeier einladen. // I'd like to invite you to my birthday party.
++ Du musst nichts mitbringen, nur gute Laune. // You don't have to bring anything, just a good mood.
++ Bitte sag mir bis Freitag, ob du kommst. // Please tell me by Friday if you're coming.
+? A friend has passed an exam. | Herzlichen Glückwunsch! | Frohe Prüfung! | Gute Besserung!
+? Ich lade dich ___ meiner Party ein. | zu | auf | für // *Einladen zu* + dative.
+= Ich gratuliere {dir} zum Geburtstag. (du) // *Gratulieren* takes the dative.
+
+== say Voices go up at the comma
+In a long sentence the voice tells the listener "wait, there's more". At the comma it goes slightly **up**, at the full stop clearly **down**.
+*Ich komme nicht* ↗, *weil ich krank bin* ↘. Between the two there is only a tiny pause. The word that carries the news gets the stress: *weil ich **KRANK** bin*. The verb at the end is quiet.
++ Ich komme nicht, weil ich arbeiten muss. // I'm not coming because I have to work.
++ Wenn du Zeit hast, komm doch vorbei. // If you have time, drop by.
++ Ich glaube, dass das eine gute Idee ist. // I think that's a good idea.
+
+== exam Writing at A2: the personal message
+You get an email from a friend and answer it in about 50 words. Usually there are three points you must cover. Work in four moves:
+**1. Tick the points.** Underline what is asked, usually with question words.
+**2. One or two sentences for each point**, in the same order.
+**3. Frame it**: *Liebe Miriam,* … *Liebe Grüße, dein Theo / deine Agnes*. After the comma in the greeting you continue with a small letter.
+**4. Check three things**: Does every *weil/dass/wenn* sentence end with the verb? Do *du* and *dein* fit all the way through? Are all nouns capitalised?
+A missing point costs more than a wrong ending. So if you have only one minute left, count the points, not the mistakes.
+
+== mistakes
+Ich komme nicht, weil ich bin krank. => Ich komme nicht, weil ich krank bin. // After *weil* the verb goes last.
+Ich denke dass das gut ist. => Ich denke, dass das gut ist. // Always a comma before *dass*.
+Wenn ich habe Zeit, ich komme. => Wenn ich Zeit habe, komme ich. // Verb last in the clause, then verb first after the comma.
+Gestern ich konnte nicht kommen. => Gestern konnte ich nicht kommen. // Position 2 also for the past form.
+Ich gratuliere dich zum Geburtstag. => Ich gratuliere dir zum Geburtstag. // *Gratulieren* + dative.
+
+== role An invitation you have to turn down|f1|Agnes invites you to a party on Saturday. You have to work, but you want to see her.
+< Hallo! Ich mache am Samstag eine Party. Kommst du? // Hi! I'm having a party on Saturday. Are you coming?
+> Thank her. Say you can't come because you have to work. => Danke für die Einladung! Ich kann leider nicht kommen, weil ich arbeiten muss. || Vielen Dank für die Einladung! Leider kann ich nicht kommen, weil ich arbeiten muss.
+< Oh, schade! Bis wann musst du denn arbeiten? // Oh, what a pity! Until when do you have to work?
+> Until ten. You're always tired after that. => Bis zehn. Danach bin ich immer sehr müde. || Bis zehn Uhr, und danach bin ich immer müde.
+< Verstehe. Letztes Jahr warst du auch nicht da! // I see. You weren't there last year either!
+> Say you were ill last year. => Letztes Jahr war ich krank. || Ja, letztes Jahr war ich leider krank.
+< Stimmt. Aber wir müssen uns einmal sehen. // That's right. But we must see each other some time.
+> Suggest: if she has time on Sunday, you could have breakfast together. => Wenn du am Sonntag Zeit hast, können wir zusammen frühstücken. || Wenn du am Sonntag Zeit hast, können wir gemeinsam frühstücken.
+< Super Idee! Um zehn bei mir? // Great idea! At ten at my place?
+> Accept and wish her a nice party. => Gern! Ich freue mich. Viel Spaß auf der Party! || Ja, das passt mir gut. Viel Spaß auf der Party!
+
+== test
+=1 Ich weiß, dass du morgen Geburtstag {hast}. (haben)
+~1 Weil ich müde bin, gehe ich nach Hause.
+?1 Ich frage mich, ___ Miriam schon einen Schal hat. | ob | dass | wenn
+?2 Mein Auto ist kaputt, ___ fahre ich mit dem Zug. | deshalb | weil | denn
+>2 Say it with *weil*: Er ist müde, denn er hat wenig geschlafen. => Er ist müde, weil er wenig geschlafen hat.
+=3 Gestern {musste} ich bis acht arbeiten. (müssen)
+=3 {Wart} ihr am Wochenende zu Hause? (sein)
+?4 Before an exam you wish someone | Viel Erfolg! | Alles Gute zum Geburtstag! | Guten Rutsch!
+=4 Ich möchte dich {zu} meinem Geburtstag einladen.
+
+== write
+Lieber Peter,
+am Samstag werde ich dreißig, und das möchte ich mit dir feiern! Die Party beginnt um 19 Uhr bei mir zu Hause. Wenn das Wetter schön ist, grillen wir im Garten. Kannst du vielleicht einen Salat mitbringen? Bitte sag mir bis Donnerstag, ob du kommst.
+Liebe Grüße
+deine Miriam
+-- After *Lieber Peter,* the text continues with a small letter: *am Samstag …*
+-- When, where, what to bring, please reply: all four points in five sentences.
+-- *Wenn … ist, grillen wir* and *ob du kommst*: two subordinate clauses with the verb in the right place. That is A2 level.
+
+== speak
+Hallo Agnes! Vielen Dank für deine Einladung, das ist wirklich lieb. Leider kann ich am Samstag nicht kommen, weil meine Schwester heiratet. Das ist schon lange geplant. Es tut mir wirklich leid! Aber ich möchte dich gern sehen. Hast du vielleicht am Sonntag Zeit? Dann komme ich vorbei und bringe Kuchen mit. Was meinst du?
+-- Thank first, then regret, then the reason. That order is polite in every situation.
+-- The new suggestion shows that you mean it.
+-- *Was meinst du?* hands the turn back. In an exam conversation you get points for that.
+
+== home
+- Write six sentences about yourself with *weil*, and read them aloud with the voice up at the comma.
+- Send somebody a real invitation or a birthday wish in German.
+- Say what you wanted to be as a child and what you weren't allowed to do.

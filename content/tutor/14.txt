@@ -1,0 +1,125 @@
+@14|65|Describing the world: adjective endings
+A guide shows tourists the English Garden in Munich, with its small but dangerous wave, its famous beer garden and its cosy pubs. Every one of those adjectives has an ending. This is the topic learners fear most, so this lesson takes it apart into two questions and then trains it until it gets easy.
+Give yourself two sessions. The endings pay you back in every text you will ever write.
+
+== lines
+1 **Im Englischen Garten**: dative after *in* (where?), so the adjective takes *-en*. In names, the adjective has a capital letter. **Größer als** you know from unit 12.
+2 **Ist es wahr, dass man hier surfen kann?** A question as a frame for a *dass* clause. Polite and very useful.
+3 **Eine kleine, aber gefährliche Welle**: *eine* already shows feminine, so the adjectives take the weak *-e*. **Für geübte Surfer**: no article, so the adjective works alone.
+4 **Der berühmte Biergarten**: after *der*, nominative, *-e*.
+5 **Sein eigenes Essen**: *sein* has no ending here, so the adjective must show the neuter: *-es*. **Übrigens** = by the way.
+6 **Das ist ja eine gute Idee!** *Ja* adds "I'm pleasantly surprised".
+7 **In ein gemütliches Wirtshaus**: *wohin?*, accusative, neuter, *-es*. **In der Altstadt**: *wo?*, dative.
+
+== Adjective endings in two questions
+Forget the big tables for a moment. German wants one thing: somewhere between article and adjective, the **gender signal** must appear once.
+**Question 1: Does the word in front already show the signal?** *Der, die, das, dem, den, einem, einer …* do. *Ein, mein, kein* without an ending don't, and "nothing" doesn't either.
+**Yes** → the adjective relaxes and takes **-e** or **-en**.
+**No** → the adjective takes over the signal: *-er, -es, -e, -em, -en*.
+| | der | das | die | plural |
+| Nom. | der alt**e** Turm / ein alt**er** Turm | das alt**e** Haus / ein alt**es** Haus | die / eine alt**e** Stadt | die alt**en** Häuser |
+| Acc. | den / einen alt**en** Turm | das alt**e** / ein alt**es** Haus | die / eine alt**e** Stadt | die alt**en** Häuser |
+| Dat. | dem / einem alt**en** Turm | dem / einem alt**en** Haus | der / einer alt**en** Stadt | den alt**en** Häusern |
+**Question 2, when the signal is there: is it -e or -en?** *-en* is the normal case. *-e* appears only in the five "basic" boxes: *der, das, die* in the nominative and *das, die* in the accusative.
+So the short version: dative always **-en**, plural after an article always **-en**, masculine accusative always **-en**.
++ Das ist ein schöner alter Park. // That's a beautiful old park.
++ Ich suche ein kleines, ruhiges Café. // I'm looking for a small, quiet café.
++ Sie trägt einen langen roten Mantel. // She's wearing a long red coat.
++ In der kleinen Altstadt gibt es viele gute Lokale. // In the small old town there are many good places to eat.
+= Das ist ein {großer} Garten. (groß) // *Ein* shows nothing, so the adjective says *-er*.
+= Wir sitzen in einem {gemütlichen} Wirtshaus. (gemütlich) // Dative: always *-en*.
+= Kennst du die {neue} Ausstellung? (neu)
+= Er hat einen {kleinen} Hund. (klein)
+? Das ist mein ___ Fahrrad. | altes | alte | alter
+? Die ___ Wellen sind gefährlich. | großen | große | großer // Plural after *die*: *-en*.
+
+== Without an article: *guter Wein, kaltes Wasser*
+When there is no article at all, the adjective wears the ending of the article itself: *d**er** Wein → gut**er** Wein, da**s** Wasser → kalt**es** Wasser, di**e** Milch → frisch**e** Milch, mit de**m** Käse → mit frisch**em** Käse*.
+This happens with materials and food, in the plural (*frische Eier*), after numbers (*zwei kleine Kinder*) and after *viele, einige, wenige, mehrere*: *viele alte Häuser*.
+Menus and ads are full of it: *Heißer Tee, frisches Brot, kalte Getränke*.
++ Frisches Brot und kalte Butter, mehr brauche ich nicht. // Fresh bread and cold butter, that's all I need.
++ Dort arbeiten viele junge Leute. // Many young people work there.
++ Bei schlechtem Wetter bleiben wir zu Hause. // In bad weather we stay at home.
+? Ich trinke gern ___ Kaffee. | schwarzen | schwarzer | schwarze // Accusative of *der Kaffee*: *den*, so *-en*.
+= {Kaltes} Wasser ist gesund. (kalt)
+= Sie hat zwei {kleine} Kinder. (klein)
+? Bei ___ Wetter fahren wir an den See. | schönem | schönen | schönes // *Bei* + dative: *dem*, so *-em*.
+
+== Verbs that learners mix up
+| *kennen* | know a person, place, thing | *Ich kenne München.* |
+| *wissen* | know a fact | *Ich weiß, dass es dort einen Park gibt.* |
+| *können* | know how to | *Ich kann surfen.* |
+| *lernen / studieren* | learn / be at university | |
+| *sehen / schauen / ansehen* | see / look / look at closely | |
+| *treffen / kennenlernen* | meet / meet for the first time | |
+| *bringen / holen / nehmen / mitnehmen* | bring / fetch / take / take along | |
++ Ich kenne ihn, aber ich weiß nicht, wo er wohnt. // I know him, but I don't know where he lives.
++ Wir haben uns im Urlaub kennengelernt. // We met on holiday.
++ Nimm einen Schirm mit, es kommt ein Gewitter! // Take an umbrella with you, there's a storm coming!
+? ___ du, wann das Konzert beginnt? | Weißt | Kennst | Kannst
+? Ich ___ Salzburg sehr gut. | kenne | weiß | kann
+= Wo habt ihr euch {kennengelernt}? (meet for the first time)
+
+== say The melted -en and the clear endings
+The endings you have just learned are quiet, but they must be there. *-en* shrinks to a hum: *im großen Garten* = *im groß'n Gart'n*. After *b* and *p* it becomes *m*: *haben* = *hab'm*, *lieben* = *lieb'm*.
+**-e** is a short, neutral "uh": *eine kleine Welle*. **-er** is the dark *a* from unit 5: *ein kleiner Park*. **-es** has a clear *s*.
+Read a sentence twice: once with all endings exaggerated, once at normal speed. If the slow version is right, the fast one will be too.
++ Im großen Biergarten sitzen viele junge Leute. // Many young people are sitting in the big beer garden.
++ Ein kleiner Park und eine kleine Straße. // A small park and a small street.
++ Wir haben einen schönen Abend verbracht. // We spent a lovely evening.
+
+== exam Speaking at A2 and beyond: describe a person or picture
+Go from the big to the small: **who or what – where – looks – what is happening – your opinion**. Use two adjectives per sentence, not more.
+| *Auf dem Bild sehe ich …* | In the picture I see … |
+| *Im Vordergrund / Im Hintergrund …* | In the foreground / background … |
+| *Er/Sie trägt …* | He/She is wearing … |
+| *Die Frau ist ungefähr dreißig Jahre alt.* | The woman is about thirty. |
+| *Ich glaube, dass sie …* | I think that she … |
+If an ending is not clear in your head, choose a sentence with *sein*: *Der Mantel ist rot.* After *sein* there is no ending, so there is no risk.
+
+== mistakes
+Das ist ein schön Haus. => Das ist ein schönes Haus. // *Ein* shows no gender, so the adjective must: *-es*.
+Ich kaufe einen neuer Mantel. => Ich kaufe einen neuen Mantel. // Masculine accusative: *-en*.
+Mit meinem alter Auto fahre ich nicht mehr. => Mit meinem alten Auto fahre ich nicht mehr. // Dative: always *-en*.
+Ich weiß Wien sehr gut. => Ich kenne Wien sehr gut. // Places and people: *kennen*.
+Viele alten Häuser stehen hier. => Viele alte Häuser stehen hier. // After *viele* the adjective behaves as if there were no article.
+
+== role Recommending a restaurant|f3|A tourist on the street asks you for a place to eat in your town.
+< Entschuldigung, kennen Sie hier ein gutes Restaurant? // Excuse me, do you know a good restaurant here?
+> Yes, there's a small Italian restaurant in the old town. => Ja, in der Altstadt gibt es ein kleines italienisches Restaurant. || Ja, es gibt ein kleines italienisches Restaurant in der Altstadt.
+< Ist es teuer? // Is it expensive?
+> No. The pizza is very good and the waiters are nice. => Nein. Die Pizza ist sehr gut und die Kellner sind nett. || Nein, es ist nicht teuer. Die Pizza ist sehr gut und die Kellner sind nett.
+< Kann man dort draußen sitzen? // Can you sit outside there?
+> Yes, there is a beautiful garden with old trees. => Ja, es gibt einen schönen Garten mit alten Bäumen. || Ja, dort gibt es einen schönen Garten mit alten Bäumen.
+< Das klingt gut! Und was kann man danach machen? // That sounds good! And what can you do afterwards?
+> Recommend a walk through the old streets. (Machen Sie doch …) => Machen Sie doch einen Spaziergang durch die alten Straßen!
+< Danke! Regnet es heute noch? // Thank you! Will it rain today?
+> You don't know, but they should take an umbrella. => Das weiß ich nicht, aber Sie sollten einen Schirm mitnehmen. || Ich weiß es nicht, aber Sie sollten einen Schirm mitnehmen.
+
+== test
+=1 Wir haben einen {neuen} Kollegen. (neu)
+=1 Das ist ein {interessantes} Buch. (interessant)
+=1 Sie wohnt in einer {ruhigen} Straße. (ruhig)
+?1 Die ___ Schuhe gefallen mir. | roten | rote | roter
+=2 {Frisches} Obst ist gesund. (frisch)
+?2 Es gibt hier viele ___ Cafés. | gemütliche | gemütlichen | gemütlicher
+?3 ___ Sie, wo hier der Bahnhof ist? | Wissen | Kennen | Können
+=3 {Kennst} du den neuen Film schon? (know)
+?4 *Haben* in relaxed speech sounds like | hab'm | ha-ben | hap
+
+== write
+Mein Lieblingsplatz ist ein kleines Café am Donaukanal. Es hat alte Holztische, bunte Sessel und große Fenster. Im Sommer sitze ich draußen in der warmen Sonne, im Winter trinke ich drinnen heiße Schokolade. Die freundliche Besitzerin kennt alle Gäste. Dort lese ich gern dicke Bücher und vergesse die laute Stadt.
+-- Nine adjectives with endings, and not one is there only for decoration. Each adds information.
+-- Safe patterns: plural without article (*alte Holztische*), dative with *-en* (*in der warmen Sonne*).
+-- Summer and winter give the short text a structure.
+
+== speak
+Ich möchte über meine Freundin Leyla sprechen. Sie ist ziemlich klein, hat lange schwarze Haare und trägt meistens bunte Kleider. Ich habe sie vor drei Jahren in einem Deutschkurs kennengelernt. Leyla ist ein sehr offener Mensch. Sie lacht viel und hört immer zu. Was ich besonders mag: Sie ist ehrlich, auch wenn es unangenehm ist. Am Wochenende kochen wir oft zusammen, und sie macht den besten Linsensalat der Welt.
+-- Order: looks, how you met, character, what you do together.
+-- *Was ich besonders mag:* lifts the most important point out of the description.
+-- One concrete detail, the lentil salad, tells more than five more adjectives.
+
+== home
+- Describe your clothes today with colours: *Ich trage einen …, eine …, ein …*
+- Do the ending drill in *Quick practice* for five minutes a day this week.
+- Write an ad for a thing you want to sell, with at least five adjectives.

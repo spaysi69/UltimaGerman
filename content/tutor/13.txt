@@ -1,0 +1,140 @@
+@13|60|At the doctor's: symptoms, advice, polite requests
+Herr Novák has had a sore throat for four days. The doctor asks short questions, and he has to answer exactly: what, since when, how high. You'll learn to describe an illness, to understand instructions about medicine, and to give advice with *sollte*.
+Learn this lesson well. You may need it on a day when you don't feel like speaking German.
+
+== lines
+1 **Was fehlt Ihnen denn?** Literally "What is missing to you?" It means "What's wrong?" The answer starts with *Ich habe …*, never with *Mir fehlt …*
+2 **Seit vier Tagen** + present tense: it began four days ago and still hurts. **Halsschmerzen**: body part + *-schmerzen*, always plural, no article.
+3 **Wie hoch ist das Fieber?** Fever is "high", like rent and prices.
+4 **Heute früh waren es** 38,5. *Es* with a number takes a plural verb. The comma is read as *Komma*.
+5 **Lassen Sie mich einmal … schauen** = let me have a look. **Der ist ganz rot**: *der* = *der Hals*.
+6 **Nur gegen Katzen.** *Allergisch gegen* + accusative.
+7 **Verschreiben** = prescribe. **Dreimal täglich nach dem Essen**: the standard formula on every packet. **Sie sollten viel trinken**: friendly advice.
+8 **Darf ich wieder arbeiten?** He asks for permission, so *dürfen*.
+9 **Ich schreibe Sie krank**: *krankschreiben* means giving a sick note. **Wenn es nicht besser wird**: *besser werden* = to get better.
+
+== Saying what hurts
+Three patterns cover every pain:
+| **haben + -schmerzen** | *Ich habe Kopfschmerzen, Bauchschmerzen, Rückenschmerzen.* |
+| **wehtun** | *Mein Knie **tut weh**. Meine Füße **tun weh**.* |
+| **haben + illness** | *Ich habe Fieber, Husten, Schnupfen, Durchfall, eine Grippe.* |
+Add three details and the doctor has what they need: **seit wann, wie stark, wann genau**. *Seit gestern tut mir der Rücken weh, besonders am Morgen.*
+German uses the article for body parts and puts the person in the dative: *Mir tut **der** Kopf weh. Ich habe **mir das** Bein gebrochen.*
+*Mir ist schlecht* means "I feel sick", *mir ist schwindlig* "I feel dizzy", *mir ist kalt* "I'm cold".
++ Seit drei Tagen habe ich starke Kopfschmerzen. // I've had a bad headache for three days.
++ Mir tut der Rücken weh, wenn ich lange sitze. // My back hurts when I sit for a long time.
++ Ich habe mir in den Finger geschnitten. // I've cut my finger.
++ Mir ist seit gestern schlecht. // I've been feeling sick since yesterday.
+= Meine Augen {tun} {weh}. (wehtun) // Plural subject: *tun*.
+? *Mir ist schlecht.* | I feel sick. | I am a bad person. | I'm sad.
+? Ich habe ___ zwei Tagen Fieber. | seit | vor | für // It isn't over yet, so *seit* with the present tense.
+> Say it with *wehtun*: Ich habe Bauchschmerzen. => Mir tut der Bauch weh. || Mein Bauch tut weh.
+
+== Understanding the doctor and the packet
+| *dreimal täglich* | three times a day |
+| *vor / zu / nach dem Essen* | before / with / after meals |
+| *auf nüchternen Magen* | on an empty stomach |
+| *eine Tablette im Wasser auflösen* | dissolve a tablet in water |
+| *die Nebenwirkungen* | side effects |
+| *das Rezept / rezeptfrei* | prescription / without prescription |
+| *Nehmen Sie … ein!* | Take …! (medicine) |
+Austrian words: *die Ordination* = practice, *das Spital* = hospital, *die E-Card* = insurance card. For *getting* a prescription you say *Ich brauche ein Rezept für …*
+In an emergency call **144** in Austria: *Hier ist … Ich brauche einen Rettungswagen. Die Adresse ist …*
++ Nehmen Sie die Tropfen dreimal täglich vor dem Essen. // Take the drops three times a day before meals.
++ Gibt es Nebenwirkungen? // Are there side effects?
++ Dieses Medikament bekommen Sie nur mit Rezept. // You only get this medicine with a prescription.
+? *Alle sechs Stunden eine Tablette.* How many in 24 hours? | four | six | three
+? *Rezeptfrei* means | you can buy it without a prescription | it is free of charge | you must not take it
+= Nehmen Sie die Tabletten {nach} {dem} Essen. (after the meal)
+
+== Advice: *sollte, würde, könnte*
+| *Du **solltest** mehr schlafen.* | You should sleep more. |
+| *An deiner Stelle **würde** ich zum Arzt **gehen**.* | If I were you, I'd go to the doctor. |
+| *Du **könntest** Tee trinken.* | You could drink tea. |
+| *Geh doch früher ins Bett!* | Why don't you go to bed earlier? |
+Compare: *Du **sollst** im Bett bleiben* means somebody else (the doctor) says so. *Du **solltest** im Bett bleiben* is my own friendly advice.
+The same forms make requests polite: *Könnten Sie mir helfen? Würden Sie bitte warten? Hätten Sie einen Termin für mich?*
++ An deiner Stelle würde ich heute zu Hause bleiben. // If I were you, I'd stay at home today.
++ Könnte ich morgen einen Termin bekommen? // Could I get an appointment tomorrow?
++ Du solltest weniger Kaffee trinken. // You should drink less coffee.
+= Du {solltest} zum Arzt gehen. (sollen, advice)
+= An deiner Stelle {würde} ich viel Tee {trinken}.
+> Make it more polite with *können*: Können Sie mir einen Termin geben? => Könnten Sie mir einen Termin geben?
+? "The doctor said I have to rest." | Ich soll mich ausruhen. | Ich sollte mich ausruhen. | Ich würde mich ausruhen.
+
+== *deshalb, trotzdem, sonst*
+Three words that stand in position 1 and pull the verb behind them:
+| **deshalb** | result | *Ich habe Fieber, **deshalb bleibe** ich zu Hause.* |
+| **trotzdem** | against expectation | *Ich habe Fieber, **trotzdem gehe** ich arbeiten.* |
+| **sonst** | otherwise | *Trink viel, **sonst wirst** du nicht gesund.* |
++ Er ist krank, trotzdem geht er ins Büro. // He is ill, but he still goes to the office.
++ Beeil dich, sonst kommen wir zu spät! // Hurry up, otherwise we'll be late!
++ Ich war müde, deshalb bin ich früh ins Bett gegangen. // I was tired, so I went to bed early.
+? Zieh eine Jacke an, ___ wirst du krank! | sonst | trotzdem | deshalb
+? Es regnet, ___ gehen wir spazieren. Wir haben gute Schuhe! | trotzdem | deshalb | sonst
+~ Ich bin krank, deshalb bleibe ich zu Hause.
+
+== say Long or short vowels
+Vowel length changes meaning: *Beet* (flower bed) and *Bett* (bed), *Ofen* (oven) and *offen* (open), *Fieber* long, *Finger* short.
+**Long**: vowel + one consonant (*Hals* is an exception), double vowel, or vowel + *h*: *Name, Tee, sehr, Zahn*.
+**Short**: vowel before a double or several consonants: *Bett, krank, Schmerzen, Husten* (an exception: long *u*), *Rücken*.
+Exaggerate at first: hold long vowels twice as long as feels normal, and cut short ones off.
++ Ich habe seit Tagen Fieber und Husten. // I've had a fever and a cough for days.
++ Mir tun die Zähne und der Rücken weh. // My teeth and my back hurt.
++ Nehmen Sie den Tee mit ins Bett. // Take the tea to bed with you.
+? Which word has a long vowel? | Zahn | Bett | krank
+
+== learn The emergency card
+Write a small card in German and keep it in your phone: your name, date of birth, blood group if you know it, allergies, medicine you take, a person to call. *Ich bin allergisch gegen … Ich nehme regelmäßig …*
+Read it aloud ten times. When you are ill or nervous, the memory drops out first. A sentence that is automatic stays.
+Then practise with a partner or alone: play both roles, doctor and patient. The questions are always the same six.
+
+== mistakes
+Ich habe Schmerzen in mein Rücken. => Ich habe Rückenschmerzen. || Ich habe Schmerzen im Rücken. // One word, or *im* + dative.
+Seit drei Tagen habe ich Fieber gehabt. => Seit drei Tagen habe ich Fieber. // *Seit* + present tense when it still goes on.
+Meine Füße tut weh. => Meine Füße tun weh. // Plural subject, plural verb.
+Trotzdem ich krank bin, gehe ich arbeiten. => Ich bin krank, trotzdem gehe ich arbeiten. || Obwohl ich krank bin, gehe ich arbeiten. // *Trotzdem* opens a main clause.
+Du solltest zu gehen zum Arzt. => Du solltest zum Arzt gehen. // No *zu* after a modal verb, infinitive at the end.
+
+== role Calling the practice|f2|You have been ill since the weekend. You call the practice of Dr. Winkler.
+< Ordination Doktor Winkler, guten Morgen! // Dr Winkler's practice, good morning!
+> Give your name. You'd like an appointment. => Guten Morgen! Hier ist Novák. Ich hätte gern einen Termin. || Guten Morgen, mein Name ist Novák. Ich hätte gern einen Termin.
+< Was fehlt Ihnen denn? // What's the matter?
+> Bad cough since Saturday, and fever since yesterday. => Ich habe seit Samstag starken Husten, und seit gestern habe ich auch Fieber.
+< Wie hoch ist das Fieber? // How high is the fever?
+> 38.7 this morning. => Heute früh waren es achtunddreißig Komma sieben. || Achtunddreißig Komma sieben.
+< Können Sie um elf Uhr kommen? // Can you come at eleven?
+> Yes. Ask what you should bring. => Ja, das geht. Was soll ich mitbringen?
+< Nur Ihre E-Card. Setzen Sie bitte eine Maske auf. // Just your insurance card. Please wear a mask.
+> Say of course, thank her and say goodbye on the phone. => Natürlich. Vielen Dank! Auf Wiederhören! || Ja, natürlich. Danke, auf Wiederhören!
+
+== test
+=1 Seit gestern {tut} {mir} der Hals weh. (wehtun, ich)
+?1 *Was fehlt Ihnen?* asks | what is wrong with you | what you have lost | what you want to buy
+?2 *Auf nüchternen Magen* means you take it | before you have eaten anything | with a big meal | only with water in the evening
+=3 Sie {sollten} mehr Sport machen. (sollen, advice, Sie)
+~3 An deiner Stelle würde ich im Bett bleiben. | Ich würde an deiner Stelle im Bett bleiben.
+?4 Ich habe Zahnschmerzen, ___ gehe ich zum Zahnarzt. | deshalb | trotzdem | sonst
+>4 Say it with *trotzdem*: Obwohl er krank ist, arbeitet er. => Er ist krank, trotzdem arbeitet er.
+?5 *Ofen* and *offen* differ in | the length of the o | the ending | nothing
+?2 In Austria *die Ordination* is | a doctor's practice | an order in a restaurant | a hospital bed
+
+== write
+Liebe Frau Berger,
+leider kann ich diese Woche nicht in den Kurs kommen. Ich habe seit gestern Fieber und starke Halsschmerzen. Die Ärztin hat gesagt, dass ich bis Freitag im Bett bleiben soll. Könnten Sie mir bitte die Hausübung schicken? Am Montag bin ich hoffentlich wieder gesund.
+Viele Grüße
+Pavel Novák
+-- What, why, how long, request, when you'll be back: the five points of every sick note.
+-- *Soll* reports what the doctor says. *Könnten Sie … bitte* asks politely.
+-- *Hausübung* is Austrian for *Hausaufgabe*. Both are correct.
+
+== speak
+Guten Morgen, mein Name ist Novák. Ich brauche bitte so bald wie möglich einen Termin. Ich habe seit vier Tagen starke Rückenschmerzen, und seit heute kann ich nicht mehr gut gehen. Nein, ich bin nicht gefallen. Am schlimmsten ist es am Morgen. Ginge es vielleicht noch heute? Um halb drei? Das passt sehr gut. Muss ich etwas mitbringen? Gut, vielen Dank, auf Wiederhören!
+-- Name, wish, reason: the receptionist knows everything after ten seconds.
+-- *So bald wie möglich* = as soon as possible. *Ginge es …?* is a very polite "would it be possible?"
+-- On the phone you say *Auf Wiederhören*, "until we hear each other again".
+
+== home
+- Write your emergency card and learn it by heart.
+- Give an imaginary friend five pieces of advice against stress, each with a different pattern.
+- Read the leaflet of a medicine you have at home and find *täglich, Nebenwirkungen* and *Erwachsene*.
