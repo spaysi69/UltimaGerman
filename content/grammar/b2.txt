@@ -705,9 +705,9 @@ Use two or three in the oral exam. Don't use them in a formal letter.
 | infinitive | das | das Lernen, das Treffen |
 | -ung | die | die Entwicklung, die Lösung |
 | stem, often with vowel change | der | der Anstieg, der Verlust, der Anbau, der Zugang |
-| stem + -e | die | die Suche, die Ernte, die Zunahme → *nehmen: die Teilnahme, die Aufnahme* |
+| stem + -e | die | die Suche, die Ernte, die Zunahme, die Teilnahme |
 | stem + -t | die | die Sicht, die Ankunft, die Tat, die Zukunft |
-| Ge- + stem (+ -e) | das | das Getränk, das Gespräch, *der Geschmack, der Gebrauch* |
+| Ge- + stem (+ -e) | das | das Getränk, das Gespräch (but **der** Geschmack, **der** Gebrauch) |
 | -er (person, tool) | der | der Hersteller, der Verbraucher |
 | adjective + -heit / -keit / -e / -nis | die (-nis: das) | die Sicherheit, die Möglichkeit, die Größe |
 **Linking -s-** always after *-heit, -keit, -ung, -ion, -schaft, -tät, -ling, -tum*: *Gesundheit**s**system, Zeitung**s**artikel, Universität**s**stadt*.
