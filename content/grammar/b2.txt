@@ -554,12 +554,14 @@ A few verbs and phrases also take the genitive: *sich einer Sache **bewusst** se
 | in which process | **wobei**, **wodurch** | | |
 | as far as | **soweit, soviel** | | |
 | in such a way that | **so, dass** | | |
+***stattdessen*** links two main clauses, with the verb straight after it: *Er lernt nicht. **Stattdessen** sieht er fern.*
 @ Means and same person: *indem*. Different person or thing: *dadurch, dass*.
 @ Same subject: the infinitive is shorter and better style.
 + Er verließ den Raum, ohne dass es jemand bemerkte. // He left the room without anyone noticing.
 + Anstatt zu jammern, solltest du etwas unternehmen. // Instead of moaning you should do something.
 + Soviel ich weiß, ist das Museum montags geschlossen. // As far as I know the museum is closed on Mondays.
 + Sie hat sich verletzt, wobei der Unfall noch glimpflich ausging. // She got hurt, although the accident ended comparatively well.
++ Er kam nicht selbst. Stattdessen schickte er seinen Bruder. // He didn't come himself. He sent his brother instead.
 ! *ohne dass* already contains the negative: not *ohne dass **niemand** es bemerkte*.
 & indem-sodass infinitiv2 konnektoren-b2
 ? Man spart Energie, ___ man das Licht ausmacht. | indem | sodass | ohne dass
@@ -570,6 +572,7 @@ A few verbs and phrases also take the genitive: *sich einer Sache **bewusst** se
 > Durch die Verwendung einer App lernt man schneller. (indem) => Man lernt schneller, indem man eine App verwendet. || Indem man eine App verwendet, lernt man schneller.
 = Der Erfolg kam {dadurch}, dass alle zusammengearbeitet haben.
 = Statt {des} Autos nehmen wir den Zug. (das Auto, Genitiv)
+? Sie fuhr nicht weg. ___ blieb sie zu Hause und lernte. | Stattdessen | Anstatt | Ohne dass
 # konj2-vergangenheit|B2|38|Regrets and missed chances
 > Ich hätte früher anfangen sollen.
 - Wenn ich früher **angefangen hätte**, **hätte** ich die Prüfung **bestanden**.

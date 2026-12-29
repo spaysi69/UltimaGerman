@@ -22,7 +22,7 @@ def bare(s): return re.sub(r'\s*\([^)]*\)','',s).strip()
 out=[];seen=set()
 MORE={l.strip() for l in open(R+'/content/vocab/more.txt',encoding='utf8') if l[0]!='#'}
 inline={}
-for f in ['a1','a2','b1','b2','extra','extra2','extra3','extra4','extra5','extra6']:
+for f in ['a1','a2','b1','b2','extra','extra2','extra3','extra4','extra5','extra6','extra7']:
     u=0
     for ln in open(f'{R}/content/vocab/{f}.txt',encoding='utf8'):
         ln=ln.rstrip('\n')
@@ -40,7 +40,7 @@ for f in ['a1','a2','b1','b2','extra','extra2','extra3','extra4','extra5','extra
             assert len(p)==2,(f,ln)
             e.update(k='x',de=h,en=p[1])
         if at:e['at']=1
-        if h in MORE and f in('extra5','extra6'):e['m']=1
+        if h in MORE and f in('extra5','extra6','extra7'):e['m']=1
         key=e['k']+':'+e['de'].lower()+(':'+e['art'] if e['k']=='n' else '')
         # a word met in an earlier unit stays there; identical headword+kind only once
         if key in seen:

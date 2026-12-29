@@ -93,6 +93,7 @@ How sure are you? *bestimmt, sicher* (very), *wahrscheinlich, wohl* (quite), *ve
 | zwar …, aber | admittedly … but |
 | einerseits …, andererseits | on the one hand … on the other |
 | je + comp. …, desto/umso + comp. | the … the … |
+| teils …, teils | partly … partly |
 *je* sends the verb to the end, *desto* is followed directly by the comparative and the verb: **Je** länger ich hier **lebe**, **desto** besser **gefällt** es mir.
 = Er spricht {sowohl} Deutsch als auch Englisch.
 = Ich trinke weder Kaffee {noch} Tee.

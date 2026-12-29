@@ -3,9 +3,9 @@
 import { dayKey, hash } from './ui.js';
 const KEY = 'ug.state', CK = 'ug.cards', SHARDS = 24;
 const fresh = () => ({
-  v: 1, ts: 0,
+  v: 2, ts: 0,
   set: { ready: false, target: 'B2', date: '', minutes: 60, newWords: 15, start: 1, retention: .9, rate: 1, ts: 0 },
-  st: {},      // station -> {talk, words, grammar, write, speak, q}
+  st: {},      // station -> {talk, words, grammar, real, write, speak, rl}
   gr: {},      // grammar topic -> {best, n, last}
   days: {},    // day -> {sec, rev, neu, ok, all, in, out, stu, flu}
   dr: {},      // drill -> [ok, all]
@@ -15,11 +15,13 @@ const fresh = () => ({
   drafts: {}, run: null, plan: null
 });
 export let S = fresh(), C = {};
+// Version 2 added a sixth part to each station. Stations finished before that stay finished.
+function v2(s) { if (s && (s.v || 1) < 2) { for (const k in s.st || {}) { const a = s.st[k]; if (a.talk && a.words && a.grammar && a.write && a.speak) a.real = 1; } s.v = 2; } return s; }
 let mem = null, storageOk = true;
 const read = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
 const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); storageOk = true; } catch { storageOk = false; } };
 export const canStore = () => storageOk;
-function adopt(s) { const f = fresh(); S = { ...f, ...s, set: { ...f.set, ...(s?.set || {}) } }; }
+function adopt(s) { v2(s); const f = fresh(); S = { ...f, ...s, set: { ...f.set, ...(s?.set || {}) } }; }
 export function boot(hot) {
   const s = hot?.s || read(KEY), c = hot?.c || read(CK);
   if (s) adopt(s); if (c) C = c;
@@ -56,7 +58,7 @@ export const cloud = { state: 'off', at: 0 };
 const mergeDays = (a, b) => { const o = { ...a }; for (const k in b) { if (!o[k]) o[k] = b[k]; else { o[k] = { ...o[k] }; for (const f in b[k]) o[k][f] = Math.max(o[k][f] || 0, b[k][f] || 0); } } return o; };
 const byId = (a, b) => { const m = new Map(); for (const x of [...(a || []), ...(b || [])]) { const y = m.get(x.id); if (!y || (x.ts || 0) >= (y.ts || 0)) m.set(x.id, x); } return [...m.values()].sort((x, y) => x.ts - y.ts); };
 export function mergeState(o) {
-  if (!o) return;
+  if (!v2(o)) return;
   if ((o.set?.ts || 0) > (S.set.ts || 0)) S.set = { ...S.set, ...o.set };
   for (const k in o.st || {}) { const a = S.st[k] ??= {}; for (const f in o.st[k]) a[f] = Math.max(a[f] || 0, o.st[k][f] || 0); }
   for (const k in o.gr || {}) { const a = S.gr[k], b = o.gr[k]; S.gr[k] = !a ? b : { best: Math.max(a.best, b.best), n: Math.max(a.n, b.n), last: Math.max(a.last, b.last) }; }

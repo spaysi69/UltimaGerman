@@ -1,10 +1,22 @@
 - group: Official exam material
   items:
-  - [ÖSD model tests and practice books, "https://osd.at/", "B1 B2", "Free PDFs for every level. Do one at the start and keep two unseen for the last three weeks.", key]
-  - [Testsam: audio for the ÖSD model tests, "https://www.testsam.at", "B1 B2", "Free recordings that go with the official papers. Few learners know it exists.", hidden]
-  - [Goethe B1 model tests, "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_erwachsene.pdf", "B1", "ÖSD B1 and Goethe B1 are the same joint exam, so every Goethe B1 paper is valid practice.", hidden]
-  - [Goethe online exercises, "https://www.goethe.de/ins/ro/de/spr/ueb.html", "A1 B2", "Free exercises, podcasts and model papers, sorted by level."]
-  - [LexDeutsch: ÖSD B2 task descriptions, "https://www.lexdeutsch.com/oesd-b2/horen", "B2", "Unofficial, but the clearest explanation of the listening table task."]
+  - [ÖSD test training, "https://test-training-digital.osd.at/", "A1 B2", "The official model tests online, with solutions and sample texts. Start here.", key]
+  - [ÖSD A1 model test, "https://osd.at/wp-content/uploads/2026/12/ZA1_Modellsatz-1.zip", "A1", "Paper and audio in one download."]
+  - [ÖSD A2 model test, "https://osd.at/wp-content/uploads/2026/12/ZA2_Modellsatz.zip", "A2", "Paper and audio in one download."]
+  - [ÖSD B1 model test, "https://osd.at/wp-content/uploads/2026/12/ZB1_Modellsatz.zip", "B1", "Paper and audio in one download. Do it four weeks before your exam.", key]
+  - [ÖSD B1 practice book 1, "https://osd.at/wp-content/uploads/2026/09/ZB1-Uebungsmaterialien-Band-1_WEB.pdf", "B1", "The whole book free: every task explained by the people who write the exam, plus one paper for adults and one for young people.", hidden]
+  - [ÖSD B1 speaking exam on video, "https://www.youtube.com/watch?v=CtYvctbOSO8", "B1", "A sample exam with two candidates. Watch it before you practise part 1.", hidden]
+  - [ÖSD B2 model test for adults, "https://osd.at/wp-content/uploads/2026/08/ZB2-Modellsatz-Homepage-LV.pdf", "B2", "The official paper. Do it four weeks before your exam. The audio is on the ÖSD downloads page.", key]
+  - [ÖSD B2 model test for young people, "https://osd.at/wp-content/uploads/2026/12/ZB2_Modellsatz.zip", "B2", "Same format, other texts: a second official paper that most people miss.", hidden]
+  - [ÖSD B2 listening for young people, "https://osd.at/wp-content/uploads/2026/12/ZB2_Jugendliche_Modellsatz_HV.zip", "B2", "The listening part of the same paper, with solutions and scoring.", hidden]
+  - [Goethe B1 practice papers, "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Erwachsene.pdf", "B1", "ÖSD B1 and Goethe B1 are the same joint exam, so every Goethe B1 paper is valid practice.", hidden]
+  - [Testsam, "https://www.testsam.at", "B1 B2", "Free recordings that go with the official papers.", hidden]
+  - [LexDeutsch, "https://www.lexdeutsch.com/oesd-b2/horen", "B2", "Unofficial, but the clearest explanation of the listening table task."]
+- group: Complete free courses
+  items:
+  - [vhs-Lernportal, "https://www.vhs-lernportal.de/", "A1 B2", "Free courses from the German adult education centres, with exercises marked online.", key]
+  - [DW Nicos Weg, "https://learngerman.dw.com/", "A1 B1", "A film series with exercises for every scene.", key]
+  - [Goethe-Institut free exercises, "https://www.goethe.de/en/spr/ueb/ele.html", "A1 B2", "Exercises, a vocabulary trainer for A1 to B1 and a learners’ community."]
 - group: Austrian German
   items:
   - [ÖIF Sprachportal, "https://sprachportal.at", "A1 B2", "Free courses, listening texts and exam practice from the Austrian Integration Fund.", key]
@@ -14,7 +26,6 @@
   - [Ö1 podcasts, "https://oe1.orf.at/podcast", "B2", "Interviews and features. This is what the B2 radio task sounds like."]
 - group: Listening
   items:
-  - [DW Nicos Weg, "https://learngerman.dw.com/", "A1 B1", "Free video series with exercises.", key]
   - [DW Top-Thema, "https://learngerman.dw.com/", "B1 B2", "Slow report with text and exercises, twice a week."]
   - [DW slowly spoken news, "https://learngerman.dw.com/", "B2", "Daily. Listen first, then read along, then repeat aloud."]
   - [Easy German, "https://www.easygerman.org/", "A2 B2", "Street interviews with subtitles. Good training for the survey voices in B2 listening."]
@@ -41,5 +52,6 @@
 - group: Books that fit
   items:
   - [DaF kompakt neu, "https://www.klett-sprachen.de/", "A1 B1", "Your course book. Its 30 lessons are stations 1–30 of the map. It ends at B1.", key]
-  - [Aspekte neu B2 or Mittelpunkt neu B2, "https://www.klett-sprachen.de/", "B2", "If you want a printed book after DaF kompakt neu."]
+  - [Kompass DaF B2, "https://www.klett-sprachen.de/", "B2", "The follow-up from the same publisher. Stations 31–42 cover its vocabulary.", key]
+  - [Aspekte neu B2 or Mittelpunkt neu B2, "https://www.klett-sprachen.de/", "B2", "Other good B2 books with free audio on the publisher’s site."]
   - [ÖSD practice books B1 and B2, "https://osd.at/", "B1 B2", "Printed collections of further papers with audio."]

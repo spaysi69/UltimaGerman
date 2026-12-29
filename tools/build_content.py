@@ -103,6 +103,29 @@ for L in lessons:
     if not (len(L['q']) == 4 and len(L['talk']) >= 4 and L['note'] and L['write'] and L['speak'] and len(L['goal']) >= 2): bad('lesson', L['n'], 'incomplete')
 if [L['n'] for L in lessons] != list(range(1, 43)): bad('lesson numbers')
 
+# A second dialogue and an everyday text for each station
+real, it = {}, None
+for i, l in enumerate((C/'lessons/more.txt').read_text(encoding='utf-8').splitlines(), 1):
+    w = f'lessons/more:{i}'
+    if not l.strip() or l.startswith('#'): continue
+    if l.startswith('@'):
+        c = l[1:].split('|')
+        if len(c) != (4 if c[1] == 'text' else 3): bad(w, 'header', l)
+        it = dict(k=c[1], t=c[2], body=[], q=[]); real.setdefault(c[0], []).append(it)
+        if c[1] == 'text': it['kind'] = c[3]
+    elif l.startswith('q: '):
+        c = [x.strip() for x in l[3:].split('||')]
+        if len(c) != 4 or len(set(c)) != 4: bad(w, 'q', l)
+        it['q'].append(c)
+    elif it['k'] == 'talk':
+        m = re.match(r'^([^@:]+)@([fm][123]|n): (.+)$', l)
+        if m: it['body'].append(list(m.groups()))
+        else: bad(w, 'unparsed', l[:80])
+    else: it['body'].append(l)
+for n in range(1, 43):
+    v = real.get(str(n), [])
+    if not any(x['k'] == 'text' for x in v) or n < 31 and not any(x['k'] == 'talk' for x in v) or any(len(x['q']) != 3 for x in v): bad('real life', n, 'incomplete')
+
 # ---------- exams
 INTRO = {
  ('B1','lesen',0):'Lesen Sie den Text und die Aufgaben. Sind die Aussagen richtig oder falsch?',
@@ -289,6 +312,6 @@ g = dict(info=yaml.safe_load((C/'examinfo.yaml').read_text(encoding='utf-8')), r
 for l in (C/'method.txt').read_text(encoding='utf-8').splitlines():
     if l.startswith('@'): g['method'].append([l[1:], ''])
     else: g['method'][-1][1] += l + '\n'
-dump('guide.json', g); dump('grammar.json', topics); dump('lessons.json', lessons)
+dump('guide.json', g); dump('grammar.json', topics); dump('lessons.json', lessons); dump('real.json', real)
 print(len(topics), 'topics', sum(len(t['ex']) for t in topics), 'exercises |', len(lessons), 'lessons |', len(exams), 'exams |', {k: len(v) for k, v in ref.items()})
 if errs: print(len(errs), 'PROBLEMS'); print('\n'.join(errs[:80])); sys.exit(1)

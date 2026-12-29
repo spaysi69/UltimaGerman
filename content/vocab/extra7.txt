@@ -1,0 +1,277 @@
+@2
+der Bäcker|Bäcker|baker||Der Bäcker steht um drei Uhr auf.||The baker gets up at three.
+die Schwägerin|Schwägerinnen|sister-in-law||Meine Schwägerin kommt aus Polen.||My sister-in-law comes from Poland.
+der Schwiegervater|Schwiegerväter|father-in-law||Mein Schwiegervater ist in Pension.||My father-in-law is retired.
+der Pilot|Piloten|pilot||Der Pilot begrüßt die Passagiere.||The pilot greets the passengers.
+der Elektriker|Elektriker|electrician||Der Elektriker repariert das Licht.||The electrician repairs the light.
+der Kursteilnehmer|Kursteilnehmer|course participant||Alle Kursteilnehmer bekommen ein Heft.||All course participants get an exercise book.
+@7
+der Pulli|Pullis|jumper, sweater||Zieh dir einen warmen Pulli an!||Put on a warm jumper!
+der Schlafanzug|Schlafanzüge|pyjamas||Er trägt noch seinen Schlafanzug.||He's still wearing his pyjamas.
+die Klamotten|pl|clothes (informal)||Deine Klamotten liegen auf dem Boden.||Your clothes are lying on the floor.
+@9
+der Weihnachtsbaum|Weihnachtsbäume|Christmas tree||Der Weihnachtsbaum steht im Wohnzimmer.||The Christmas tree is in the living room.
+der Ostersonntag|Ostersonntage|Easter Sunday||Am Ostersonntag suchen die Kinder Eier.||On Easter Sunday the children look for eggs.
+das Fondue|Fondues|fondue||Zu Silvester essen wir Fondue.||We eat fondue on New Year's Eve.
+das Büfett|Büfetts|buffet||Das Büfett ist eröffnet!||The buffet is open!
+das Abendkleid|Abendkleider|evening dress||Sie trägt ein langes Abendkleid.||She is wearing a long evening dress.
+@10
+der Kamin|Kamine|fireplace; chimney||Im Winter sitzen wir am Kamin.||In winter we sit by the fire.
+der Nachmieter|Nachmieter|next tenant||Wir suchen einen Nachmieter für die Wohnung.||We're looking for someone to take over the flat.
+das Geschoss|Geschosse|floor, storey||Das Haus hat vier Geschosse.||The house has four storeys.
+der Karton|Kartons|cardboard box||Die Bücher sind noch im Karton.||The books are still in the box.
+der Umzugskarton|Umzugskartons|removal box||Hast du genug Umzugskartons?||Have you got enough removal boxes?
+@11
+die Lesung|Lesungen|reading (event)||Nach der Lesung gab es Wein.||After the reading there was wine.
+das Porträt|Porträts|portrait||An der Wand hängt ein Porträt der Königin.||A portrait of the queen hangs on the wall.
+der Wahnsinn|-|madness||Der Verkehr hier ist Wahnsinn!||The traffic here is crazy!
+der Konsonant|Konsonanten|consonant||Nach dem Vokal kommen zwei Konsonanten.||Two consonants follow the vowel.
+übernächst-|the one after next||Übernächste Woche habe ich Urlaub.||I'm on holiday the week after next.
+@12
+die Filiale|Filialen|branch (of a bank or shop)||Die nächste Filiale ist am Hauptplatz.||The nearest branch is on the main square.
+die Polizeiwache|Polizeiwachen|police station||Er meldete den Diebstahl auf der Polizeiwache.||He reported the theft at the police station.
+das Festgeldkonto|Festgeldkonten|fixed-term deposit account||Auf dem Festgeldkonto bekommt man mehr Zinsen.||A fixed-term account pays more interest.
+die Transaktion|Transaktionen|transaction||Die Transaktion wurde abgebrochen.||The transaction was cancelled.
+der Verwendungszweck|-|payment reference||Schreib beim Verwendungszweck „Miete Mai“.||Put “Rent May” as the reference.
+der Kaufmann|Kaufleute|merchant, businessman||Es war einmal ein reicher Kaufmann.||Once upon a time there was a rich merchant.
+die Versteigerung|Versteigerungen|auction||Das Rad habe ich bei einer Versteigerung gekauft.||I bought the bike at an auction.
+v versteigern|to auction||Das Fundbüro versteigert alte Fahrräder.||The lost property office auctions old bikes.
+der Wächter|Wächter|guard||Der Wächter schließt um acht das Tor.||The guard closes the gate at eight.
+die Pfütze|Pfützen|puddle||Das Kind springt in die Pfütze.||The child jumps into the puddle.
+ärgerlich|annoying; annoyed||Es ist ärgerlich, dass der Zug zu spät kommt.||It's annoying that the train is late.
+@13
+die Arzthelferin|Arzthelferinnen|doctor's receptionist, medical assistant||Die Arzthelferin macht den Termin aus.||The receptionist arranges the appointment.
+die Packungsbeilage|Packungsbeilagen|package leaflet||Lesen Sie zuerst die Packungsbeilage.||Read the package leaflet first.
+der Facharzt|Fachärzte|specialist (doctor)||Der Hausarzt schickt mich zum Facharzt.||The GP is sending me to a specialist.
+der Orthopäde|Orthopäden|orthopaedist||Wegen meines Knies gehe ich zum Orthopäden.||I'm seeing an orthopaedist about my knee.
+der Darm|Därme|intestine, bowel||Vollkornbrot ist gut für den Darm.||Wholemeal bread is good for the gut.
+der Säugling|Säuglinge|infant, baby||Säuglinge schlafen sehr viel.||Infants sleep a great deal.
+der Pickel|Pickel|spot, pimple||Er hat einen Pickel auf der Nase.||He has a spot on his nose.
+das Rheuma|-|rheumatism||Meine Großmutter hat Rheuma.||My grandmother has rheumatism.
+v gurgeln|to gargle||Bei Halsschmerzen hilft es, mit Salzwasser zu gurgeln.||Gargling with salt water helps a sore throat.
+v schnarchen|to snore||Mein Mann schnarcht jede Nacht.||My husband snores every night.
+v kauen|to chew||Kau langsam und iss nicht so schnell!||Chew slowly and don't eat so fast!
+die Gemeinsamkeit|Gemeinsamkeiten|thing in common||Die Brüder haben wenige Gemeinsamkeiten.||The brothers have little in common.
+@14
+die Bekleidung|-|clothing||Die Bekleidung ist im ersten Stock.||Clothing is on the first floor.
+der Kleiderbügel|Kleiderbügel|coat hanger||Häng die Jacke auf den Kleiderbügel!||Put the jacket on the hanger!
+der Blazer|Blazer|blazer||Zum Vorstellungsgespräch trägt sie einen Blazer.||She wears a blazer to the interview.
+die Sandale|Sandalen|sandal||Im Sommer trage ich nur Sandalen.||In summer I only wear sandals.
+der Ohrring|Ohrringe|earring||Ich habe einen Ohrring verloren.||I've lost an earring.
+die Perle|Perlen|pearl, bead||Die Kette besteht aus echten Perlen.||The necklace is made of real pearls.
+das Outfit|Outfits|outfit||Dein Outfit gefällt mir!||I like your outfit!
+der Pferdeschwanz|Pferdeschwänze|ponytail||Beim Sport trägt sie einen Pferdeschwanz.||She wears a ponytail for sport.
+das Accessoire|Accessoires|accessory||Ein Schal ist ein schönes Accessoire.||A scarf is a nice accessory.
+die Bude|Buden|stall; digs (informal)||An der Bude gibt es gebrannte Mandeln.||The stall sells roasted almonds.
+die Abneigung|Abneigungen|dislike||Sie hat eine Abneigung gegen Volksmusik.||She has a dislike of folk music.
+langärmelig|long-sleeved||Bei Kälte trage ich langärmelige Hemden.||I wear long-sleeved shirts when it's cold.
+leger|casual||Im Büro ist die Kleidung leger.||Dress at the office is casual.
+dezent|discreet, subtle||Das Muster ist dezent und elegant.||The pattern is subtle and elegant.
+v schneidern|to tailor||Sie schneidert ihre Kleider selbst.||She makes her own clothes.
+@15
+der Dokumentarfilm|Dokumentarfilme|documentary||Der Dokumentarfilm zeigt das Leben der Bienen.||The documentary shows the life of bees.
+der Zeichentrickfilm|Zeichentrickfilme|cartoon (film)||Am Sonntag sehen wir einen Zeichentrickfilm.||On Sunday we watch a cartoon.
+der Western|Western|western||Mein Opa liebt alte Western.||My grandpa loves old westerns.
+der Pfarrer|Pfarrer|priest, vicar||Der Pfarrer führt uns durch die Kirche.||The priest shows us round the church.
+rasch|quick, quickly||Bitte antworten Sie rasch.||Please reply quickly.
+auswärts|away from home, out||Heute essen wir auswärts.||We're eating out today.
+@16
+v ausbilden|to train, to educate||Die Firma bildet jedes Jahr zehn Lehrlinge aus.||The company trains ten apprentices a year.
+die Berufsfachschule|Berufsfachschulen|full-time vocational school||Sie besucht eine Berufsfachschule für Mode.||She attends a vocational school for fashion.
+der Mechatroniker|Mechatroniker|mechatronics technician||Der Mechatroniker sucht den Fehler im Motor.||The technician is looking for the fault in the engine.
+der Konditor|Konditoren|pastry chef||Der Konditor macht die besten Torten der Stadt.||The pastry chef makes the best cakes in town.
+der Optiker|Optiker|optician||Der Optiker prüft meine Augen.||The optician checks my eyes.
+der Florist|Floristen|florist||Der Florist bindet einen Blumenstrauß.||The florist is arranging a bouquet.
+der Astronaut|Astronauten|astronaut||Als Kind wollte er Astronaut werden.||As a child he wanted to be an astronaut.
+der Einzelhandel|-|retail trade||Viele Jugendliche machen eine Lehre im Einzelhandel.||Many young people do an apprenticeship in retail.
+fähig|capable, able||Sie ist eine sehr fähige Mitarbeiterin.||She's a very capable employee.
+die Qual|Qualen|agony, torment||Wer die Wahl hat, hat die Qual.||Too much choice is a torment.
+v schmeißen|to throw; to chuck in (informal)||Er hat die Schule geschmissen.||He dropped out of school.
+krass|extreme, awesome (slang)||Das ist echt krass!||That's really wild!
+erstens|firstly||Erstens ist es zu teuer, zweitens zu weit weg.||Firstly it's too expensive, secondly too far away.
+zweitens|secondly||Zweitens habe ich keine Zeit.||Secondly, I don't have time.
+drittens|thirdly||Und drittens möchte ich das gar nicht.||And thirdly, I don't want to at all.
+@17
+die Vergütung|Vergütungen|payment, remuneration||Für das Praktikum gibt es eine kleine Vergütung.||There's a small payment for the internship.
+die Gründung|Gründungen|foundation||Die Gründung der Firma war 1912.||The company was founded in 1912.
+die Logistik|-|logistics||Die Logistik verschickt die Pakete.||Logistics sends out the parcels.
+die Lagerung|-|storage||Die Lagerung muss kühl und trocken sein.||Storage must be cool and dry.
+das Telefonat|Telefonate|phone call||Nach dem Telefonat schrieb sie eine Mail.||After the call she wrote an email.
+intern|internal||Das ist nur für den internen Gebrauch.||That's for internal use only.
+extern|external||Wir arbeiten mit externen Beratern.||We work with external consultants.
+chemisch|chemical||Das ist eine chemische Reaktion.||That's a chemical reaction.
+die Brühe|Brühen|broth||Eine heiße Brühe tut bei Erkältung gut.||Hot broth does you good when you have a cold.
+v erhitzen|to heat||Erhitzen Sie das Öl in der Pfanne.||Heat the oil in the pan.
+@18
+das Mehrbettzimmer|Mehrbettzimmer|shared room, dormitory||Im Hostel schlafen wir im Mehrbettzimmer.||At the hostel we sleep in a shared room.
+das Lunchpaket|Lunchpakete|packed lunch||Zum Ausflug bekommen alle ein Lunchpaket.||Everyone gets a packed lunch for the trip.
+der Hering|Heringe|herring; tent peg||Ohne Heringe fliegt das Zelt weg.||Without pegs the tent will blow away.
+die Stange|Stangen|pole, bar||Steck die Stange in den Boden!||Stick the pole in the ground!
+die Leine|Leinen|line, lead||Der Hund muss an die Leine.||The dog must be on a lead.
+der Luftballon|Luftballons|balloon||Das Kind hält einen roten Luftballon.||The child is holding a red balloon.
+der Schlitten|Schlitten|sledge||Im Winter fahren wir Schlitten.||We go sledging in winter.
+v befestigen|to fasten, to attach||Befestigen Sie das Schild an der Wand.||Attach the sign to the wall.
+v aufrichten|to put upright||Wir richten das Zelt auf.||We're putting the tent up.
+v chillen|to chill (slang)||Am Strand kann man gut chillen.||You can chill out nicely on the beach.
+reichhaltig|rich, plentiful||Das Frühstück ist reichhaltig.||The breakfast is plentiful.
+exotisch|exotic||Auf dem Markt gibt es exotische Früchte.||There are exotic fruits at the market.
+v umkehren|to turn back||Wegen des Gewitters kehrten wir um.||We turned back because of the storm.
+v ausrutschen|to slip||Pass auf, dass du nicht ausrutschst!||Be careful not to slip!
+@20
+die Vorstadt|Vorstädte|suburb||Viele Familien wohnen in der Vorstadt.||Many families live in the suburbs.
+der Übergang|Übergänge|crossing, transition||Der Übergang von der Schule in den Beruf ist nicht leicht.||The transition from school to work isn't easy.
+die Höchstgeschwindigkeit|Höchstgeschwindigkeiten|speed limit, top speed||Die Höchstgeschwindigkeit beträgt hier 30 km/h.||The speed limit here is 30 km/h.
+der Beifahrer|Beifahrer|passenger (front seat)||Der Beifahrer liest die Karte.||The passenger reads the map.
+der Augenzeuge|Augenzeugen|eyewitness||Ein Augenzeuge hat den Unfall beschrieben.||An eyewitness described the accident.
+die Spedition|Speditionen|haulage company||Eine Spedition bringt die Möbel.||A haulage company is bringing the furniture.
+der Verdienst|Verdienste|earnings||Mit meinem Verdienst komme ich gut aus.||I manage well on what I earn.
+anderthalb|one and a half||Die Fahrt dauert anderthalb Stunden.||The journey takes an hour and a half.
+@21
+das Gefäß|Gefäße|container, vessel||Das Gefäß ist aus Ton.||The vessel is made of clay.
+die Mischung|Mischungen|mixture||Die Mischung aus alt und neu gefällt mir.||I like the mix of old and new.
+v bemalen|to paint (a surface)||Die Kinder bemalen Steine.||The children are painting stones.
+v sprühen|to spray||Jemand hat Farbe an die Wand gesprüht.||Someone sprayed paint on the wall.
+pink|pink||Ihre Haare sind pink.||Her hair is pink.
+@22
+die Lautstärke|Lautstärken|volume||Kannst du die Lautstärke leiser stellen?||Can you turn the volume down?
+das Feedback|Feedbacks|feedback||Danke für dein ehrliches Feedback!||Thanks for your honest feedback!
+nervig|annoying||Diese Werbung ist wirklich nervig.||This advert is really annoying.
+drauf|on it (informal)||Drück einfach drauf!||Just press it!
+vorab|in advance||Schicken Sie mir die Unterlagen bitte vorab.||Please send me the documents in advance.
+die Neugierde|-|curiosity||Aus Neugierde habe ich den Brief geöffnet.||I opened the letter out of curiosity.
+@23
+die Haftung|-|liability||Für Garderobe übernehmen wir keine Haftung.||We accept no liability for coats.
+das Latein|-|Latin||In der Schule hatte ich sechs Jahre Latein.||I did six years of Latin at school.
+juristisch|legal||Ich brauche juristischen Rat.||I need legal advice.
+v nachlesen|to look up, to read up on||Das kannst du im Lexikon nachlesen.||You can look that up in the encyclopaedia.
+der Interessent|Interessenten|interested person||Es gibt viele Interessenten für den Kurs.||Many people are interested in the course.
+die Orientierung|-|orientation, bearings||Der Plan hilft bei der Orientierung.||The map helps you find your way.
+die Kategorie|Kategorien|category||In welche Kategorie gehört das Buch?||Which category does the book belong to?
+das Komma|Kommas|comma||Vor „weil“ steht ein Komma.||There's a comma before “weil”.
+@24
+die Mitwirkung|-|participation||Wir danken Ihnen für Ihre Mitwirkung.||Thank you for taking part.
+eifrig|eager, keen||Die Kinder helfen eifrig mit.||The children help eagerly.
+die Nonne|Nonnen|nun||Die Nonnen leben im Kloster.||The nuns live in the convent.
+der Zement|-|cement||Wir brauchen noch einen Sack Zement.||We need another bag of cement.
+@25
+die Begrüßung|Begrüßungen|greeting||Zur Begrüßung gibt man sich die Hand.||People shake hands as a greeting.
+der Idiot|Idioten|idiot||Ich Idiot habe den Schlüssel vergessen!||Like an idiot I forgot the key!
+v absprechen|to agree, to arrange||Sprecht euch bitte vorher ab!||Please agree it between yourselves beforehand!
+unproblematisch|unproblematic||Der Umtausch war ganz unproblematisch.||The exchange was no problem at all.
+@26
+die Chronik|Chroniken|chronicle||Die Chronik der Stadt beginnt im Jahr 1206.||The town's chronicle begins in 1206.
+die Platte|Platten|plate, slab; record||Er hört am liebsten alte Platten.||He likes listening to old records best.
+v erneuern|to renew||Das Dach muss erneuert werden.||The roof needs replacing.
+revolutionär|revolutionary||Das war damals eine revolutionäre Idee.||It was a revolutionary idea at the time.
+@27
+der Urenkel|Urenkel|great-grandchild||Sie hat schon drei Urenkel.||She already has three great-grandchildren.
+der Nobelpreisträger|Nobelpreisträger|Nobel laureate||Der Nobelpreisträger hielt einen Vortrag.||The Nobel laureate gave a lecture.
+der Buddhist|Buddhisten|Buddhist||Als Buddhist isst er kein Fleisch.||As a Buddhist he doesn't eat meat.
+der Protestant|Protestanten|Protestant||In Österreich leben weniger Protestanten als in Deutschland.||There are fewer Protestants in Austria than in Germany.
+@28
+v vervielfachen|to multiply||Die Zahl der Anträge hat sich vervielfacht.||The number of applications has multiplied.
+die Klarheit|-|clarity||Wir brauchen endlich Klarheit.||We need clarity at last.
+vorletzt-|last but one||Er wohnt im vorletzten Haus der Straße.||He lives in the last house but one on the street.
+@29
+die Zusammensetzung|Zusammensetzungen|composition||Die Zusammensetzung des Parlaments hat sich geändert.||The composition of parliament has changed.
+die Abgabe|Abgaben|handing in; tax||Die Abgabe der Arbeit ist am Freitag.||The paper is due on Friday.
+die Befragung|Befragungen|survey||Die Befragung dauert nur fünf Minuten.||The survey takes only five minutes.
+die Föderation|Föderationen|federation||Mehrere Länder bilden eine Föderation.||Several countries form a federation.
+v anweisen|to instruct||Der Chef hat mich angewiesen, sofort zu antworten.||The boss instructed me to reply at once.
+@30
+die Spalte|Spalten|column; gap||Tragen Sie die Wörter in die linke Spalte ein.||Write the words in the left column.
+die Vielzahl|-|large number||Es gibt eine Vielzahl von Dialekten.||There are a large number of dialects.
+die Umschreibung|Umschreibungen|paraphrase||Eine gute Umschreibung hilft, wenn das Wort fehlt.||A good paraphrase helps when you lack the word.
+@31
+ausgerechnet|of all things||Ausgerechnet heute ist der Lift kaputt!||Today of all days the lift is broken!
+v nachvollziehen|to understand, to follow||Ihre Entscheidung kann ich gut nachvollziehen.||I can well understand your decision.
+strikt|strict||Sie lehnt den Vorschlag strikt ab.||She strictly rejects the proposal.
+unsinnig|nonsensical||Ich halte diese Regel für unsinnig.||I think this rule is nonsensical.
+nichtssagend|meaningless, bland||Seine Antwort war höflich, aber nichtssagend.||His answer was polite but said nothing.
+die Floskel|Floskeln|empty phrase||Vermeiden Sie leere Floskeln.||Avoid empty phrases.
+glaubhaft|credible||Ihre Geschichte klingt glaubhaft.||Her story sounds credible.
+inhaltlich|in terms of content||Inhaltlich ist der Text gut, sprachlich nicht.||The text is good in content, but not in language.
+die Vorlage|Vorlagen|template; bill||Für den Brief gibt es eine Vorlage.||There's a template for the letter.
+@32
+die Jobsuche|-|job search||Bei der Jobsuche braucht man Geduld.||You need patience when looking for a job.
+die Ausschreibung|Ausschreibungen|advertisement (of a post), tender||In der Ausschreibung wird Erfahrung verlangt.||The advertisement asks for experience.
+stellvertretend|deputy, acting||Sie ist die stellvertretende Leiterin.||She is the deputy head.
+v erbringen|to provide, to produce||Sie müssen einen Nachweis erbringen.||You have to provide proof.
+die Erledigung|Erledigungen|completion; errand||Um die Erledigung kümmert sich mein Kollege.||My colleague is taking care of it.
+räumlich|spatial||Die Abteilungen sind räumlich getrennt.||The departments are physically separate.
+bestmöglich|best possible||Wir möchten Sie bestmöglich beraten.||We want to give you the best possible advice.
+das Honorar|Honorare|fee||Das Honorar wird nach dem Auftrag bezahlt.||The fee is paid after the job.
+@33
+die Herangehensweise|Herangehensweisen|approach||Ihre Herangehensweise ist sehr praktisch.||Her approach is very practical.
+ungeklärt|unresolved||Die Ursache ist bis heute ungeklärt.||The cause is still unresolved.
+bewährt|proven, tried and tested||Das ist eine bewährte Methode.||That's a proven method.
+v signalisieren|to signal||Die Firma signalisiert Interesse.||The company is signalling interest.
+nonverbal|non-verbal||Ein großer Teil der Kommunikation ist nonverbal.||A large part of communication is non-verbal.
+die Masse|Massen|mass; crowd||Die Masse des Planeten lässt sich berechnen.||The planet's mass can be calculated.
+@34
+v platzieren|to place||Die Werbung ist gut platziert.||The advert is well placed.
+v bündeln|to bundle, to pool||Wir müssen unsere Kräfte bündeln.||We need to pool our efforts.
+die Vision|Visionen|vision||Sie hat eine klare Vision für die Firma.||She has a clear vision for the company.
+kommerziell|commercial||Die Seite hat keine kommerziellen Interessen.||The site has no commercial interests.
+@35
+die Beschleunigung|-|acceleration||Die Beschleunigung des Klimawandels macht Sorgen.||The acceleration of climate change is worrying.
+v verlagern|to shift, to relocate||Der Verkehr soll auf die Schiene verlagert werden.||Traffic is to be shifted to rail.
+dreckig|dirty||Der Fluss war früher sehr dreckig.||The river used to be very dirty.
+überfüllt|overcrowded||Am Morgen ist der Bus überfüllt.||The bus is overcrowded in the morning.
+@36
+die Stressbewältigung|-|coping with stress||Sport hilft bei der Stressbewältigung.||Sport helps in coping with stress.
+v frustrieren|to frustrate||Langes Warten frustriert mich.||Long waits frustrate me.
+die Routine|Routinen|routine||Eine feste Routine hilft beim Einschlafen.||A fixed routine helps you fall asleep.
+die Versuchung|Versuchungen|temptation||Bei Schokolade ist die Versuchung groß.||With chocolate the temptation is great.
+lästig|tiresome||Die Mücken sind im Sommer lästig.||Mosquitoes are a nuisance in summer.
+v reiben|to rub||Er reibt sich müde die Augen.||He rubs his tired eyes.
+aufrecht|upright||Sitz bitte aufrecht!||Please sit up straight!
+v klarmachen|to make clear||Ich muss ihm klarmachen, wie ernst es ist.||I have to make clear to him how serious it is.
+intim|intimate||Das ist mir zu intim.||That's too personal for me.
+sexuell|sexual||Im Unterricht geht es auch um sexuelle Gesundheit.||The lessons also cover sexual health.
+@37
+die Anteilnahme|-|sympathy||Wir danken für die Anteilnahme.||Thank you for your sympathy.
+die Konvention|Konventionen|convention||Sie hält sich nicht an Konventionen.||She doesn't stick to conventions.
+dominant|dominant||In der Gruppe ist er sehr dominant.||He's very dominant in the group.
+die Fairness|-|fairness||Es geht mir um Fairness.||What matters to me is fairness.
+v drängen|to push, to urge||Die Eltern drängen ihn, zu studieren.||His parents are pushing him to study.
+@38
+verlockend|tempting||Das Angebot klingt verlockend.||The offer sounds tempting.
+die Tücke|Tücken|pitfall||Der Vertrag hat seine Tücken.||The contract has its pitfalls.
+zugleich|at the same time||Das Gerät ist billig und zugleich gut.||The device is cheap and good at the same time.
+v verbilligen|to reduce in price||Restplätze werden kurz vorher verbilligt.||Remaining places are reduced shortly before.
+v schiefgehen|to go wrong||Heute ist alles schiefgegangen.||Everything went wrong today.
+v mitkriegen|to notice, to catch (informal)||Hast du mitgekriegt, was er gesagt hat?||Did you catch what he said?
+v plädieren|to plead, to argue||Sie plädiert für höhere Löhne.||She argues for higher wages.
+grandios|terrific||Das war eine grandiose Leistung.||That was a terrific achievement.
+ausgebucht|fully booked||Der Flug ist leider ausgebucht.||The flight is fully booked, unfortunately.
+@39
+erstaunt|astonished||Er sah mich erstaunt an.||He looked at me in astonishment.
+v schlüpfen|to slip (into); to hatch||Sie schlüpft in ihre Hausschuhe.||She slips into her slippers.
+v knurren|to growl||Der Hund knurrt den Briefträger an.||The dog growls at the postman.
+ungestört|undisturbed||Hier können wir ungestört reden.||We can talk undisturbed here.
+das Gitter|Gitter|bars, grating||Vor dem Fenster ist ein Gitter.||There are bars on the window.
+unermüdlich|tireless||Sie arbeitet unermüdlich an ihrem Roman.||She's working tirelessly on her novel.
+enthusiastisch|enthusiastic||Das Publikum reagierte enthusiastisch.||The audience reacted enthusiastically.
+die Vorderseite|Vorderseiten|front||Auf der Vorderseite ist ein Foto.||There's a photo on the front.
+die Rückseite|Rückseiten|back, reverse||Bitte unterschreiben Sie auf der Rückseite.||Please sign on the back.
+v umfallen|to fall over||Die Vase ist umgefallen.||The vase has fallen over.
+@40
+anlässlich|on the occasion of||Anlässlich des Jubiläums gab es ein Fest.||There was a party to mark the anniversary.
+sofortig|immediate||Wir verlangen eine sofortige Antwort.||We demand an immediate reply.
+wahlweise|either … or, optionally||Sie können wahlweise bar oder mit Karte zahlen.||You can pay either in cash or by card.
+nachstehend|below, following||Beachten Sie die nachstehenden Hinweise.||Please note the following information.
+die Dringlichkeit|-|urgency||Anträge werden nach Dringlichkeit bearbeitet.||Applications are processed by urgency.
+die Verschiebung|Verschiebungen|postponement, shift||Die Verschiebung des Termins ist möglich.||The appointment can be postponed.
+die Wartezeit|Wartezeiten|waiting time||Rechnen Sie mit langen Wartezeiten.||Expect long waiting times.
+v zuwenden|to turn towards; to devote||Er wendet sich dem nächsten Thema zu.||He turns to the next topic.
+@41
+musisch|artistic||Die Schule hat einen musischen Schwerpunkt.||The school focuses on the arts.
+die Neuerung|Neuerungen|innovation, change||Nicht alle freuen sich über die Neuerungen.||Not everyone is happy about the changes.
+angehend|prospective||Angehende Lehrer brauchen viel Praxis.||Prospective teachers need plenty of practice.
+die Wichtigkeit|-|importance||Er betonte die Wichtigkeit des Übens.||He stressed the importance of practice.
+die Vertrautheit|-|familiarity||Mit der Vertrautheit wächst die Sicherheit.||Confidence grows with familiarity.
+elementar|elementary, fundamental||Lesen ist eine elementare Fähigkeit.||Reading is a fundamental skill.
+@42
+v einstecken|to put in, to pocket||Vergiss nicht, den Ausweis einzustecken!||Don't forget to take your ID with you!
+der Lösungsweg|Lösungswege|way to solve something||Erklären Sie Ihren Lösungsweg.||Explain how you solved it.

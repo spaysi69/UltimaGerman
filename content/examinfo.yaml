@@ -50,7 +50,7 @@ b1:
     Sprechen: |
       **Part 1:** it's a conversation. Make suggestions *and* react. Go through all four bullet points.
       **Part 2:** one or two sentences per slide are not enough: aim for 40 seconds per slide. Notes, not full sentences.
-      **Part 3:** prepare two universal questions and two sentences of praise. They always fit.
+      **Part 3:** have two flexible questions and two ways to praise ready, then adapt them to what you just heard.
       You are assessed on task, coherence, vocabulary, structures and pronunciation. Speaking freely beats speaking without mistakes.
 b2:
   name: ÖSD Zertifikat B2 (ZB2)
@@ -87,12 +87,36 @@ b2:
       **Task 2:** choice → overview → details → speculation → own experience. The part after the description earns the points.
       **Task 3:** give your view, a reason, an example, then return the question. Disagree politely at least once.
       **Formal correctness must not be zero**, otherwise the oral exam is failed regardless of the total. Speak in simpler sentences when you get lost.
+rules:
+- title: What to bring, and what stays outside
+  items:
+  - Bring valid photo **ID**. Without it you can't sit the exam.
+  - "**Hand in your phone**, even if it is switched off. The same goes for every wristwatch, smart glasses, headphones and earplugs, your jacket and your bag."
+  - You may keep a drink, tissues, medicine, glasses and a hearing aid. The staff can check them.
+  - "A dictionary is allowed from B2, not at A1, A2 or B1. The centre checks it first, so it must have no notes in it."
+- title: What can cost you points or the whole exam
+  items:
+  - "**Texts learned by heart count as plagiarism.** That task can get zero points, and in serious cases you can be excluded. Learn phrases and structures, never a complete model text, for writing and for speaking."
+  - Don't answer before the text begins. Listening answers written before the recording count as cheating.
+  - Don't talk to other people taking the exam, and don't copy or photograph any task.
+  - "Write clearly. An answer that the examiner can't read isn't marked."
+- title: Results, repeats and certificates
+  items:
+  - You can repeat the exam as often as you like. The ÖSD recommends waiting at least four weeks.
+  - "**B1:** pass all four modules within one year at the same centre and you get one full certificate. Otherwise you get one for each module."
+  - "**Grades:** 90 to 100 is *sehr gut*, 80 to 89 *gut*, 70 to 79 *befriedigend*, 60 to 69 *ausreichend*."
+  - The certificate doesn't expire. An office or university can still ask for a recent one, so check with them.
+  - You can ask to see your marked paper and appeal within four weeks.
+- title: Before you register
+  items:
+  - Some centres offer the exam on paper, some on a computer. Ask, then practise writing the same way.
+  - "If you need extra time or other support because of an illness or disability, tell the centre when you register and send a certificate."
 sources:
-- [ÖSD exam regulations (from 1 Aug 2026), "https://osd.at/"]
-- [ZB2 implementing rules (Durchführungsbestimmungen), "https://osd.at/"]
-- [ÖSD B2 free model test, "https://osd.at/wp-content/uploads/2026/08/ZB2-Modellsatz-Homepage-LV.pdf"]
-- [ÖSD B1 free model test, "https://osd.at/wp-content/uploads/2026/08/ZB1-Modellsatz-Homepage-MA.pdf"]
-- [ÖSD B1 practice book 1, "https://osd.at/wp-content/uploads/2026/09/ZB1-Uebungsmaterialien-Band-1_WEB.pdf"]
+- [ÖSD downloads with every model test, "https://osd.at/downloads/"]
+- [Free online test training with solutions, "https://test-training-digital.osd.at/"]
+- [ÖSD exam regulations from 1 August 2026, "https://osd.at/wp-content/uploads/2026/08/OSD-Prufungsordnung_gueltig-ab-01.08.2026.pdf"]
+- [ÖSD B1 exam in detail, "https://www.osd.at/wp-content/uploads/2023/09/ZB1-Durchfuhrungsbestimmungen_10_2023.pdf"]
+- [ÖSD B1 writing criteria, "https://osd.at/wp-content/uploads/2026/12/ZB1_Kriterien-SCHREIBEN.pdf"]
+- [ÖSD B2 exam in detail, "https://www.osd.at/wp-content/uploads/2023/09/ZB2-Durchfuhrungsbestimmungen_10_2023.pdf"]
 - [ÖSD frequently asked questions, "https://osd.at/en/faq-en/"]
-- [B2 listening task described, "https://www.lexdeutsch.com/oesd-b2/horen"]
 - [Free audio for the model tests, "https://www.testsam.at"]

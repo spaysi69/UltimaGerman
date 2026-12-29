@@ -90,3 +90,46 @@ Hund|und|dog|and
 hoffen|offen|to hope|open
 Hände|Ende|hands|end
 halt|alt|stop|old
+@ng|ng and nk|*ng* is one sound, as in "singer": you never hear a *g* (*Finger* is not like English "finger"). *nk* is that sound plus *k*: *Bank, danken*.
+singen|sinken|to sing|to sink
+Engel|Enkel|angel|grandchild
+sang|sank|sang|sank
+dringen|trinken|to penetrate|to drink
+Schlange|schlanke|snake|slim (f)
+Wange|Wanne|cheek|bathtub
+Ringe|Rinne|rings|gutter
+Finger|Finder|finger|finder
+@e|Long e, ä and short e|Long *e* is close to *ie*, with a wide smile: *See, lesen, zehn*. Short *e* and short *ä* sound the same: *Bett, Äpfel*. Long *ä* is more open: *wählen*. In Austria and northern Germany many people say it like long *e*, so don't worry about that one.
+beten|Betten|to pray|beds
+Beeren|Bären|berries|bears
+wen|wenn|whom|if
+den|denn|the (acc.)|because
+Wellen|wählen|waves|to choose
+fehlen|fällen|to be missing|to fell
+stehlen|stellen|to steal|to put
+@schwa|The weak e at the end|*-e* at the end is short and weak, never "ee": *Bitte*. In *-en* and *-el* you hardly hear the *e* at all: *haben* = habn, *Löffel* = Löffl. The same goes for *be-* and *ge-* at the start.
+Tasse|Tassen|cup|cups
+Straße|Straßen|street|streets
+lese|lesen|(I) read|to read
+schöne|schönen|beautiful (nom.)|beautiful (dat.)
+Karte|Karten|card|cards
+Lampe|Lampen|lamp|lamps
+@au|au, eu and ei|*au* = "ow" in "cow", *eu* and *äu* = "oy" in "boy", *ei* and *ai* = "eye". Plurals often go from *au* to *äu*.
+Haus|heiß|house|hot
+Baum|Bäume|tree|trees
+Frau|frei|woman|free
+Maus|Mäuse|mouse|mice
+auch|euch|also|you (pl.)
+Raum|Reim|room|rhyme
+Traum|Träume|dream|dreams
+Haut|heute|skin|today
+@kons|Consonants in a row|Say every consonant, but no vowel between them. *pf* and *zw* are two quick sounds, *kn* starts with a real *k*, *st* and *sp* at the start are *scht* and *schp*. Long words: split them where the parts meet, *Berufs·praktikum*.
+Pfund|Fund|pound|find
+Pflug|Flug|plough|flight
+Zweck|weg|purpose|away
+Knie|nie|knee|never
+Stein|Schein|stone|banknote
+Quelle|Welle|source|wave
+sprechen|brechen|to speak|to break
+Herbst|herb|autumn|bitter
+reichst|reist|(you) pass|travels

@@ -24,6 +24,9 @@ def add(pack, cid, parts, sp): J.append([pack, cid, [[v, norm(t)] for v, t in pa
 ref = json.load(open(R/'ref.json'))
 for L in json.load(open(R/'lessons.json')):
     add(f'l-{(L["n"]-1)//6+1}', f'l{L["n"]}', [[V[v], t] for _, v, t in L['talk']], SP[L['level']])
+for n, its in json.load(open(R/'real.json')).items():
+    for i, x in enumerate(its):
+        if x['k'] == 'talk': add(f'l-{(int(n)-1)//6+1}', f'r{n}-{i}', [[V[v], t] for _, v, t in x['body']], SP['A1' if int(n) < 9 else 'A2' if int(n) < 19 else 'B1'])
 for p in sorted(R.glob('exam-*.json')):
     e = json.load(open(p))
     for i, s in enumerate(e['hoeren'], 1):

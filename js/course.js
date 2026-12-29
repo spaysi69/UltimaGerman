@@ -3,7 +3,7 @@ import { S, C, save, today } from './store.js';
 import { load, vocab } from './data.js';
 import { due, has } from './srs.js';
 import { dayKey, levelOf } from './ui.js';
-export const PARTS = [['talk', 'Dialogue'], ['words', 'Words'], ['grammar', 'Grammar'], ['write', 'Writing'], ['speak', 'Speaking']];
+export const PARTS = [['talk', 'Dialogue'], ['words', 'Words'], ['grammar', 'Grammar'], ['real', 'Real life'], ['write', 'Writing'], ['speak', 'Speaking']];
 export const last = () => S.set.target === 'B1' ? 30 : 42;
 export const isDone = n => n < S.set.start || !!S.st[n]?.skip || PARTS.every(([k]) => S.st[n]?.[k]);
 export const partsDone = n => PARTS.filter(([k]) => S.st[n]?.[k]).length;
@@ -12,7 +12,7 @@ export const finished = () => { for (let n = S.set.start; n <= last(); n++) if (
 export function setPart(n, k) { const a = S.st[n] ??= {}; if (!a[k]) { a[k] = 1; save(); } mark('st'); }
 const HOURS = { A1: 8, A2: 10, B1: 13, B2: 18 };
 export function pace() {
-  let h = 0; for (let n = S.set.start; n <= last(); n++) if (!isDone(n)) h += HOURS[levelOf(n)] * (1 - partsDone(n) / 5);
+  let h = 0; for (let n = S.set.start; n <= last(); n++) if (!isDone(n)) h += HOURS[levelOf(n)] * (1 - partsDone(n) / PARTS.length);
   h += 30; const days = Math.ceil(h * 60 / S.set.minutes), f = new Date(); f.setDate(f.getDate() + days);
   let left = null, need = null; if (S.set.date) { left = daysTo(S.set.date); need = left > 0 ? Math.ceil(h * 60 / left / 5) * 5 : null; }
   return { hours: Math.round(h), days, finish: dayKey(f), left, need };
@@ -44,7 +44,7 @@ export async function plan() {
   const revMin = Math.max(3, Math.min(Math.round(M * .4), Math.round(d * .16)));
   if (d) add('rev', lv, 'Review', `${d} ${d === 1 ? 'card' : 'cards'} from earlier days`, revMin, 'words-review');
   if (fresh && !exam) add('new', lv, 'New words', `${Math.min(S.set.newWords, fresh)} from station ${n}`, Math.round(Math.min(S.set.newWords, fresh) * .6) + 1, 'words-new');
-  if (!exam) { const np = PARTS.find(([k]) => !S.st[n]?.[k] && k !== 'words') || PARTS.find(([k]) => !S.st[n]?.[k]) || PARTS[0]; add('st', lv, np[1], { talk: 'Listen, read and answer four questions', words: 'Learn the rest of the word list', grammar: 'Read the explanation, then try it out', write: 'Write a short text and get feedback', speak: 'Record yourself for one or two minutes' }[np[0]], Math.max(10, Math.round(M * .28)), `station-${n}-${np[0]}`); }
+  if (!exam) { const np = PARTS.find(([k]) => !S.st[n]?.[k] && k !== 'words') || PARTS.find(([k]) => !S.st[n]?.[k]) || PARTS[0]; add('st', lv, np[1], { talk: 'Listen, read and answer four questions', words: 'Learn the rest of the word list', grammar: 'Read the explanation, then try it out', real: 'Texts and talks from everyday life', write: 'Write a short text and get feedback', speak: 'Record yourself for one or two minutes' }[np[0]], Math.max(10, Math.round(M * .28)), `station-${n}-${np[0]}`); }
   const X = S.set.target.toLowerCase(), mods = ['lesen', 'hoeren', 'schreiben', 'sprechen'], MN = { lesen: 'Lesen', hoeren: 'Hören', schreiben: 'Schreiben', sprechen: 'Sprechen' };
   if (exam || (M >= 60 && dayNo % 7 === 6 && n >= 24)) {
     const cnt = m => S.ex.filter(e => e.exam.startsWith(X) && e.mod === m).length, m = [...mods].sort((a, b) => cnt(a) - cnt(b) || mods.indexOf(a) - mods.indexOf(b))[0], e = Math.min(3, cnt(m) + 1);

@@ -763,7 +763,7 @@ Short forms: *bei dem = beim, zu dem = zum, zu der = zur, von dem = vom*.
 | seit | since, for (still going on) | **seit einem** Jahr |
 | von | from, of, by | **vom** Bahnhof, ein Freund **von mir** |
 | zu | to (people, places, events) | **zum** Arzt, **zur** Post |
-Also: *ab* (from … on): **ab dem** 1. Mai, *gegenüber* (opposite): **gegenüber der** Kirche, *außer* (except): **außer mir**.
+Also: *ab* (from … on): **ab dem** 1. Mai, *gegenüber* (opposite): **gegenüber der** Kirche or **gegenüber von der** Kirche, *links/rechts von* (left/right of): **links vom** Eingang, *außer* (except): **außer mir**.
 @ See one of these words? Dative, always, even with movement.
 @ Join: *bei dem → beim, von dem → vom, zu dem → zum, zu der → zur*.
 @ Pronouns: *mir, dir, ihm, ihr, uns, euch, ihnen/Ihnen*.
@@ -866,14 +866,19 @@ In speech Austrians and southern Germans use the Perfekt almost exclusively.
 @ Sie-form: turn it round: *Kommen Sie!*
 @ *wir* for suggestions: *Gehen wir!* (Let's go!)
 Stems in *-t, -d, -ig* take an *-e* in the du-form: *Warte! Entschuldige!*
+**Suggestions and offers** are questions with *sollen* or *wollen*: ***Sollen** wir ins Kino gehen? **Wollen** wir kochen? **Soll** ich dir helfen?*
 + Ruf mich bitte an! // Please call me!
 + Nehmen Sie bitte Platz! // Please take a seat!
 + Hab keine Angst! // Don't be afraid!
 + Seid bitte leise! // Please be quiet!
++ Sollen wir morgen zusammen lernen? // Shall we study together tomorrow?
++ Soll ich dir helfen? // Shall I help you?
 & vokalwechsel modalverben
 = {Lies} den Text noch einmal! (du, lesen)
 = {Warte} bitte! (du, warten) // Stem in -t: add -e
 ? Kinder, ___ eure Zimmer auf! | räumt | räum | räumen
+? ___ wir heute Abend essen gehen? | Wollen | Willst | Wollt
+= {Soll} ich das Fenster aufmachen? (sollen)
 # partizip|A1|8|Participles: the ones you really need
 > Regular verbs end in -t, irregular ones in -en. Learn the irregular ones in families.
 | Pattern | Verbs |
