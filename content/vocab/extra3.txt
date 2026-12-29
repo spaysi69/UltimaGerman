@@ -1,0 +1,178 @@
+@1
+die Schweiz|-|Switzerland||Zürich liegt in der Schweiz.||Zurich is in Switzerland.
+die Türkei|-|Turkey||Meine Eltern kommen aus der Türkei.||My parents come from Turkey.
+der Österreicher|Österreicher|Austrian (man)||Mein Nachbar ist Österreicher.||My neighbour is Austrian.
+die Österreicherin|Österreicherinnen|Austrian (woman)||Eva ist Österreicherin und wohnt in Linz.||Eva is Austrian and lives in Linz.
+der Schweizer|Schweizer|Swiss (man)||Urs ist Schweizer.||Urs is Swiss.
+der Türke|Türken|Turk (man)||Mein Kollege ist Türke.||My colleague is Turkish.
+@2
+die Mappe|Mappen|folder||Die Blätter sind in der Mappe.||The sheets are in the folder.
+@3
+die Marmelade|Marmeladen|jam||Zum Frühstück esse ich Brot mit Marmelade.||I have bread and jam for breakfast.
+die Konfitüre|Konfitüren|jam (on labels, Switzerland)||Die Konfitüre ist aus Erdbeeren.||The jam is made of strawberries.
+die Margarine|-|margarine||Nimmst du Butter oder Margarine?||Do you take butter or margarine?
+die Möhre|Möhren|carrot (northern Germany)||Ich kaufe ein Kilo Möhren.||I'm buying a kilo of carrots.
+der Metzger|Metzger|butcher (southern Germany, Switzerland)||Das Fleisch kaufe ich beim Metzger.||I buy the meat at the butcher's.
+der Fleischhauer|Fleischhauer|butcher (Austria)||Der Fleischhauer hat gute Wurst.||The butcher has good sausage.
+der Mais|-|maize, sweetcorn||Ich mag Salat mit Mais.||I like salad with sweetcorn.
+der Spinat|-|spinach||Kinder essen Spinat nicht immer gern.||Children don't always like eating spinach.
+die Frucht|Früchte|fruit||Welche Frucht schmeckt dir am besten?||Which fruit do you like best?
+die Scheibe|Scheiben|slice; pane||Möchtest du eine Scheibe Brot?||Would you like a slice of bread?
+das Steak|Steaks|steak||Das Steak ist sehr gut.||The steak is very good.
+der Snack|Snacks|snack||In der Pause esse ich einen Snack.||I have a snack in the break.
+der Kloß|Klöße|dumpling (Germany)||Im Norden sagt man Kloß, in Wien Knödel.||In the north people say Kloß, in Vienna Knödel.
+@4
+die Sekunde|Sekunden|second||Eine Minute hat sechzig Sekunden.||A minute has sixty seconds.
+der Wochentag|Wochentage|day of the week; weekday||Welcher Wochentag ist heute?||What day of the week is it today?
+die Mitternacht|-|midnight||Der letzte Zug fährt um Mitternacht.||The last train leaves at midnight.
+die Messe|Messen|trade fair; mass||Die Messe dauert vier Tage.||The trade fair lasts four days.
+@5
+der Song|Songs|song||Kennst du diesen Song?||Do you know this song?
+der Hit|Hits|hit||Das Lied war ein großer Hit.||The song was a big hit.
+der Jazz|-|jazz||Mein Vater hört gern Jazz.||My father likes listening to jazz.
+die Show|Shows|show||Die Show beginnt um acht Uhr.||The show starts at eight.
+das Puzzle|Puzzles|jigsaw puzzle||Das Puzzle hat tausend Teile.||The jigsaw has a thousand pieces.
+das Hallenbad|Hallenbäder|indoor pool||Im Winter gehen wir ins Hallenbad.||In winter we go to the indoor pool.
+der Swimmingpool|Swimmingpools|swimming pool||Das Hotel hat einen Swimmingpool.||The hotel has a swimming pool.
+@6
+die Etage|Etagen|floor, storey||Die Wohnung ist in der dritten Etage.||The flat is on the third floor.
+das Obergeschoss|Obergeschosse|upper floor||Das Schlafzimmer ist im Obergeschoss.||The bedroom is on the upper floor.
+die Stiege|Stiegen|staircase, stairs (Austria)||Ich wohne auf Stiege zwei.||I live on staircase two.
+der Sitz|Sitze|seat||Der Sitz ist nicht bequem.||The seat isn't comfortable.
+der Fauteuil|Fauteuils|armchair (Austria, Switzerland)||Der Fauteuil steht neben dem Sofa.||The armchair is next to the sofa.
+die Matratze|Matratzen|mattress||Die Matratze ist mir zu weich.||The mattress is too soft for me.
+die Mikrowelle|Mikrowellen|microwave||Das Essen ist in der Mikrowelle.||The food is in the microwave.
+der Geschirrspüler|Geschirrspüler|dishwasher||Die Teller sind im Geschirrspüler.||The plates are in the dishwasher.
+der Staubsauger|Staubsauger|vacuum cleaner||Unser Staubsauger ist sehr laut.||Our vacuum cleaner is very loud.
+das Bügeleisen|Bügeleisen|iron||Achtung, das Bügeleisen ist heiß!||Careful, the iron is hot!
+der Mülleimer|Mülleimer|rubbish bin||Der Mülleimer ist schon voll.||The rubbish bin is already full.
+@7
+die Nadel|Nadeln|needle||Ich brauche eine Nadel für den Knopf.||I need a needle for the button.
+v sich schminken|to put on make-up||Sie schminkt sich nur am Wochenende.||She only wears make-up at the weekend.
+@8
+das Tram|Trams|tram (Switzerland)||In Zürich fahre ich mit dem Tram.||In Zurich I take the tram.
+das Brötli|Brötli|bread roll (Switzerland)||In Bern kauft man Brötli.||In Bern you buy Brötli.
+das Rüebli|Rüebli|carrot (Switzerland)||Rüebli ist das Schweizer Wort für Karotte.||Rüebli is the Swiss word for carrot.
+der Coiffeur|Coiffeure|hairdresser (Switzerland)||Der Coiffeur hat am Montag geschlossen.||The hairdresser is closed on Mondays.
+der Pöstler|Pöstler|postman (Switzerland)||Der Pöstler kommt um zehn Uhr.||The postman comes at ten o'clock.
+der Abwart|Abwarte|caretaker (Switzerland)||Der Abwart repariert die Tür.||The caretaker repairs the door.
+v grillieren|to barbecue (Switzerland)||Am Samstag grillieren wir am See.||On Saturday we're having a barbecue by the lake.
+der Kanton|Kantone|canton||Die Schweiz hat 26 Kantone.||Switzerland has 26 cantons.
+die Fußgängerzone|Fußgängerzonen|pedestrian zone||In der Fußgängerzone fahren keine Autos.||No cars drive in the pedestrian zone.
+@9
+das Kuvert|Kuverts|envelope (Austria)||Die Karte liegt im Kuvert.||The card is in the envelope.
+das Kreuz|Kreuze|cross||Machen Sie bitte hier ein Kreuz.||Please put a cross here.
+der Rest|Reste|rest, remainder||Den Rest essen wir morgen.||We'll eat the rest tomorrow.
+@10
+der Manager|Manager|manager||Der Manager hat selten Zeit.||The manager rarely has time.
+die Leitung|Leitungen|management; pipe, line||Frau Berger hat die Leitung der Abteilung.||Ms Berger is in charge of the department.
+die Reihe|Reihen|row; series||Wir sitzen in der ersten Reihe.||We're sitting in the first row.
+v mailen|to e-mail||Kannst du mir das Foto mailen?||Can you e-mail me the photo?
+v faxen|to fax||Heute faxt fast niemand mehr.||Hardly anybody sends faxes these days.
+@11
+die City|Citys|city centre||In der City sind die Mieten hoch.||Rents are high in the city centre.
+das Lokal|Lokale|restaurant, pub||In diesem Lokal isst man gut.||The food is good in this restaurant.
+die Gaststätte|Gaststätten|restaurant||Die Gaststätte ist bis elf Uhr offen.||The restaurant is open until eleven.
+der Start|Starts|start, take-off||Der Start in der neuen Stadt war nicht leicht.||The start in the new city wasn't easy.
+v googeln|to google||Ich google schnell die Adresse.||I'll quickly google the address.
+@12
+das Abo|Abos|subscription||Ich möchte mein Abo kündigen.||I'd like to cancel my subscription.
+v checken|to check||Hast du deine Mails schon gecheckt?||Have you checked your e-mails yet?
+der Chip|Chips|chip, crisp||Die Karte hat einen Chip.||The card has a chip.
+@13
+der Doktor|Doktoren|doctor||Der Doktor kommt gleich.||The doctor will be with you in a moment.
+der Kranke|Kranken|sick person (man)||Der Kranke braucht viel Ruhe.||The patient needs a lot of rest.
+die Notaufnahme|Notaufnahmen|accident and emergency||In der Nacht mussten wir in die Notaufnahme.||We had to go to A&E in the night.
+das Schmerzmittel|Schmerzmittel|painkiller||Haben Sie ein Schmerzmittel genommen?||Have you taken a painkiller?
+die Krankenversicherung|Krankenversicherungen|health insurance||Die Krankenversicherung bezahlt das Rezept.||The health insurance pays for the prescription.
+die Stirn|Stirnen|forehead||Deine Stirn ist ganz heiß.||Your forehead is very hot.
+die Wange|Wangen|cheek||Das Kind hat rote Wangen.||The child has red cheeks.
+das Kinn|Kinne|chin||Er hat eine Wunde am Kinn.||He has a cut on his chin.
+der Ellbogen|Ellbogen|elbow||Mein Ellbogen tut weh.||My elbow hurts.
+die Hüfte|Hüften|hip||Meine Oma hat eine neue Hüfte.||My grandma has a new hip.
+die Zehe|Zehen|toe||Ich habe mir die Zehe gestoßen.||I stubbed my toe.
+die Leber|Lebern|liver||Zu viel Alkohol schadet der Leber.||Too much alcohol harms the liver.
+die Niere|Nieren|kidney||Man kann mit einer Niere leben.||You can live with one kidney.
+die Rippe|Rippen|rib||Er hat sich eine Rippe gebrochen.||He broke a rib.
+die Halsschmerzen|pl|sore throat||Ich habe Halsschmerzen und Husten.||I have a sore throat and a cough.
+die Übelkeit|-|nausea||Gegen die Übelkeit hilft Tee.||Tea helps against nausea.
+der Atem|-|breath||Halten Sie kurz den Atem an!||Hold your breath for a moment!
+@14
+der Salon|Salons|salon, parlour||Der Salon öffnet um neun Uhr.||The salon opens at nine.
+v zugehen|to close, to shut||Die Tür geht nicht zu.||The door won't shut.
+die Decke|Decken|blanket; ceiling||Mir ist kalt, gib mir bitte die Decke.||I'm cold, please pass me the blanket.
+@15
+der Notausgang|Notausgänge|emergency exit||Der Notausgang ist links.||The emergency exit is on the left.
+das Terminal|Terminals|terminal||Der Flug startet von Terminal drei.||The flight leaves from terminal three.
+der Empfang|Empfänge|reception||Fragen Sie bitte am Empfang.||Please ask at reception.
+v campen|to camp||Im Sommer campen wir am Meer.||In summer we camp by the sea.
+@16
+die Klassenarbeit|Klassenarbeiten|class test (Germany)||Morgen schreiben wir eine Klassenarbeit.||We have a class test tomorrow.
+der Auszubildende|Auszubildenden|trainee, apprentice (man)||Der Auszubildende arbeitet drei Tage im Betrieb.||The trainee works at the company three days a week.
+die Auszubildende|Auszubildenden|trainee, apprentice (woman)||Die Auszubildende lernt schnell.||The trainee is a quick learner.
+das Modul|Module|module||Das erste Modul endet im März.||The first module ends in March.
+@17
+v jobben|to do a casual job||In den Ferien jobbt sie in einem Café.||In the holidays she works in a café.
+die Beschäftigung|Beschäftigungen|occupation, activity; employment||Sie sucht eine neue Beschäftigung.||She's looking for a new job.
+die Software|-|software||Die neue Software ist einfacher.||The new software is simpler.
+der User|User|user||Der User muss ein Passwort eingeben.||The user has to enter a password.
+das Laufwerk|Laufwerke|disk drive||Das Laufwerk ist kaputt.||The drive is broken.
+@18
+der Pinguin|Pinguine|penguin||Pinguine können nicht fliegen.||Penguins can't fly.
+die Ente|Enten|duck||Auf dem See schwimmt eine Ente.||A duck is swimming on the lake.
+die Gans|Gänse|goose||Im November isst man Gans.||In November people eat goose.
+die Ziege|Ziegen|goat||Der Käse ist von der Ziege.||The cheese is from a goat.
+das Krokodil|Krokodile|crocodile||Das Krokodil liegt in der Sonne.||The crocodile is lying in the sun.
+die Schildkröte|Schildkröten|tortoise, turtle||Die Schildkröte ist hundert Jahre alt.||The tortoise is a hundred years old.
+die Giraffe|Giraffen|giraffe||Die Giraffe hat einen langen Hals.||The giraffe has a long neck.
+der Tiger|Tiger|tiger||Im Zoo haben wir einen Tiger gesehen.||We saw a tiger at the zoo.
+der Hirsch|Hirsche|stag, deer||Am Waldrand steht ein Hirsch.||There's a stag at the edge of the forest.
+die Fliege|Fliegen|fly; bow tie||In meiner Suppe ist eine Fliege!||There's a fly in my soup!
+die Mücke|Mücken|mosquito||Die Mücken waren gestern schrecklich.||The mosquitoes were terrible yesterday.
+die Gelse|Gelsen|mosquito (Austria)||In Wien heißt die Mücke Gelse.||In Vienna a mosquito is called Gelse.
+das Zündholz|Zündhölzer|match||Hast du ein Zündholz für die Kerze?||Do you have a match for the candle?
+der Planet|Planeten|planet||Die Erde ist ein Planet.||The Earth is a planet.
+@20
+das Mittel|Mittel|means, remedy||Das ist ein gutes Mittel gegen Husten.||That's a good remedy for coughs.
+der Teil|Teile|part||Der zweite Teil der Reise war schöner.||The second part of the journey was nicer.
+die Änderung|Änderungen|change||Es gibt eine Änderung im Fahrplan.||There's a change to the timetable.
+@21
+der Auftritt|Auftritte|performance, appearance||Nach dem Auftritt gab es viel Applaus.||There was a lot of applause after the performance.
+der Moderator|Moderatoren|presenter, host||Der Moderator stellt die Gäste vor.||The presenter introduces the guests.
+die Eröffnung|Eröffnungen|opening||Zur Eröffnung kamen hundert Leute.||A hundred people came to the opening.
+@22
+der Ärger|-|anger, trouble||Mit dem Vermieter gibt es nur Ärger.||There's nothing but trouble with the landlord.
+die Ahnung|Ahnungen|idea, inkling||Ich habe keine Ahnung, wo er ist.||I have no idea where he is.
+das Mobiltelefon|Mobiltelefone|mobile phone||Bitte schalten Sie Ihr Mobiltelefon aus.||Please switch off your mobile phone.
+v bloggen|to blog||Sie bloggt über ihre Reisen.||She blogs about her travels.
+@23
+die Beschreibung|Beschreibungen|description||Die Beschreibung des Kurses steht online.||The course description is online.
+die Empfehlung|Empfehlungen|recommendation||Auf Empfehlung einer Freundin bin ich hier.||I'm here on the recommendation of a friend.
+v erstellen|to create, to draw up||Bitte erstellen Sie eine Liste.||Please draw up a list.
+@24
+v verpflegen|to feed, to cater for||Die Helfer wurden gut verpflegt.||The volunteers were well fed.
+die Tat|Taten|deed, act||Er ist ein Mann der Tat.||He's a man of action.
+@25
+das Pech|-|bad luck||So ein Pech, der Zug ist weg!||What bad luck, the train has gone!
+@26
+das Jahrzehnt|Jahrzehnte|decade||In den letzten Jahrzehnten hat sich viel verändert.||A lot has changed in recent decades.
+das Jahrtausend|Jahrtausende|millennium||Die Stadt ist ein Jahrtausend alt.||The city is a millennium old.
+@27
+der Tote|Toten|dead person (man)||Bei dem Brand gab es keine Toten.||Nobody died in the fire.
+die Kriminalpolizei|-|criminal investigation department||Die Kriminalpolizei untersucht den Fall.||The criminal investigation department is looking into the case.
+der Schmutz|-|dirt||Auf dem Boden war viel Schmutz.||There was a lot of dirt on the floor.
+@28
+der Grieche|Griechen|Greek (man)||Unser Nachbar ist Grieche.||Our neighbour is Greek.
+der Europäer|Europäer|European (man)||Viele Europäer sprechen zwei Sprachen.||Many Europeans speak two languages.
+die Ernte|Ernten|harvest||Die Ernte war dieses Jahr gut.||The harvest was good this year.
+@29
+die Bundeskanzlerin|Bundeskanzlerinnen|federal chancellor (woman)||Die Bundeskanzlerin hält eine Rede.||The chancellor is giving a speech.
+der Spot|Spots|advert, commercial||Der Spot läuft jeden Abend im Fernsehen.||The commercial is on TV every evening.
+v sichern|to secure; to save (data)||Vergiss nicht, die Daten zu sichern!||Don't forget to back up the data!
+@30
+der Ersatz|-|replacement, substitute||Für das kaputte Gerät bekam ich Ersatz.||I got a replacement for the broken device.
+@36
+der Schwindel|-|dizziness; swindle||Bei Schwindel sollte man sich hinsetzen.||If you feel dizzy you should sit down.
+@40
+der Anwalt|Anwälte|lawyer||Der Anwalt prüft den Vertrag.||The lawyer is checking the contract.
+die Anwältin|Anwältinnen|lawyer (woman)||Meine Anwältin rät mir zu einem Einspruch.||My lawyer advises me to appeal.

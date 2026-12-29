@@ -31,12 +31,22 @@ for lv in ('a1', 'a2', 'b1', 'b2'):
         if l.startswith('# '):
             c = [x.strip() for x in l[2:].split('|')]
             if len(c) != 4: bad(w, 'header', l)
-            t = dict(id=c[0], level=c[1], unit=int(c[2]), title=c[3], sum='', body=[], pit=[], ex=[]); topics.append(t); continue
+            t = dict(id=c[0], level=c[1], unit=int(c[2]), title=c[3], sum='', body=[], how=[], eg=[], pit=[], tip='', rel=[], ex=[]); topics.append(t); continue
         if t is None or not l.strip():
             if t is not None and t['body'] and t['body'][-1] != '': t['body'].append('')
             continue
-        m = l[:2]
-        if m == '> ' and '=>' not in l: t['sum'] += (' ' if t['sum'] else '') + l[2:].strip()
+        m, why = l[:2], ''
+        if m in ('= ', '? ', '~ ') or m == '> ' and '=>' in l:
+            l, _, why = l.partition(' // ')
+        k = len(t['ex'])
+        if m == '@ ': t['how'].append(l[2:].strip())
+        elif m == '+ ':
+            de, _, en = l[2:].partition(' // ')
+            if not en: bad(w, 'example without English', l)
+            t['eg'].append([de.strip(), en.strip()])
+        elif m == '% ': t['tip'] += (' ' if t['tip'] else '') + l[2:].strip()
+        elif m == '& ': t['rel'] += l[2:].split()
+        elif m == '> ' and '=>' not in l: t['sum'] += (' ' if t['sum'] else '') + l[2:].strip()
         elif m == '> ':
             q, a = l[2:].split('=>', 1)
             t['ex'].append(dict(t='x', q=q.strip(), a=[x.strip() for x in a.split('||')]))
@@ -54,11 +64,17 @@ for lv in ('a1', 'a2', 'b1', 'b2'):
             s = l[2:].strip()
             t['ex'].append(dict(t='o', q=[x.strip() for x in s.split('|')]))
         else: t['body'].append(l.rstrip())
-    
+        if why and len(t['ex']) > k: t['ex'][-1]['e'] = why.strip()
+gids = {t['id'] for t in topics}
 for t in topics:
     while t['body'] and not t['body'][-1]: t['body'].pop()
     t['body'] = '\n'.join(t['body'])
     if not t['sum'] or not t['body'] or len(t['ex']) < 5: bad('grammar', t['id'], 'incomplete', len(t['ex']))
+    if not t['how'] or len(t['eg']) < 3: bad('grammar', t['id'], 'needs steps and examples')
+    for x in t['rel']:
+        if x not in gids or x == t['id']: bad('grammar', t['id'], 'unknown related topic', x)
+    for x in ('tip', 'rel'):
+        if not t[x]: del t[x]
 if len({t['id'] for t in topics}) != len(topics): bad('dup grammar ids')
 
 # ---------- lessons

@@ -17,15 +17,15 @@ farmer: Bauer
 judge: Richter
 mechanic: Mechaniker, Handwerker
 scientist: Wissenschaftler, Forscher
-technologist: Informatiker
+technologist: Informatiker, User
 singer: Sänger
 firefighter: Feuerwehr
-detective: Detektiv
+detective: Detektiv, Kriminalpolizei
 office-worker: Chef
 prince: Prinz
 princess: Prinzessin
 person-getting-haircut: Friseur
-person-swimming: Schwimmbad, schwimmen, Schwimmbecken
+person-swimming: Schwimmbad, schwimmen, Schwimmbecken, Hallenbad, Swimmingpool
 person-running: laufen, joggen
 person-walking: Spaziergang, spazieren gehen, Fußgänger
 person-biking: Rad fahren, Radfahrer
@@ -46,7 +46,7 @@ house-with-garden: Garten
 houses: Dorf, Vorort
 derelict-house: Ruine
 office-building: Büro, Firma
-hospital: Krankenhaus, Spital, Klinik
+hospital: Krankenhaus, Spital, Klinik, Notaufnahme
 school: Schule, Volksschule, Grundschule
 bank: Bank
 post-office: Post
@@ -63,7 +63,7 @@ circus-tent: Zirkus
 performing-arts: Theater, Schauspieler
 hut: Hütte
 tent: Zelt
-camping: zelten
+camping: zelten, campen
 cityscape: Stadt, Stadtviertel, Innenstadt, Großstadt
 ferris-wheel: Riesenrad
 fountain: Brunnen
@@ -80,7 +80,7 @@ memo: Test, Prüfung, Aufsatz, Notiz
 writing-hand: schreiben, unterschreiben, Unterschrift
 pen: Kugelschreiber, Stift
 pencil: Bleistift
-envelope: Brief, Umschlag
+envelope: Brief, Umschlag, Kuvert
 e-mail: E-Mail
 love-letter: Einladung
 closed-mailbox-with-raised-flag: Briefkasten
@@ -90,7 +90,7 @@ spiral-calendar: Termin, Terminkalender
 alarm-clock: Wecker, aufwachen
 watch: Uhr
 hourglass-not-done: Zeit, warten, Dauer
-stopwatch: Minute
+stopwatch: Minute, Sekunde
 telephone: Telefon
 telephone-receiver: Anruf, telefonieren, anrufen
 laptop: Computer, Laptop
@@ -99,7 +99,7 @@ computer-mouse: Maus
 printer: Drucker, drucken
 camera: Kamera, Foto, fotografieren
 video-camera: Video
-clapper-board: Film, Regisseur
+clapper-board: Film, Regisseur, Show
 television: Fernseher, fernsehen
 radio: Radio
 studio-microphone: Mikrofon, Interview
@@ -116,7 +116,7 @@ key: Schlüssel
 locked: abschließen
 door: Tür
 window: Fenster
-bed: Bett, Schlafzimmer, Doppelzimmer, Einzelzimmer
+bed: Bett, Schlafzimmer, Doppelzimmer, Einzelzimmer, Matratze
 couch-and-lamp: Sofa, Couch, Wohnzimmer, Möbel
 chair: Stuhl
 bathtub: Badewanne, Bad
@@ -128,7 +128,7 @@ toothbrush: Zahnbürste
 sponge: Schwamm
 broom: Besen, putzen
 bucket: Eimer
-wastebasket: Mülltonne, Müll, Mist
+wastebasket: Mülltonne, Müll, Mist, Mülleimer
 recycling-symbol: Recycling, Mülltrennung
 teddy-bear: Spielzeug
 picture: Rahmen
@@ -161,19 +161,19 @@ clinking-glasses: anstoßen
 wine-glass: Wein, Heurige
 bottle-with-popping-cork: Sekt
 droplet: Wasser, Tropfen
-bread: Brot
+bread: Brot, Scheibe
 croissant: Croissant, Bäckerei
 bagel: Semmel, Brötchen
 baguette-bread: Baguette
 pretzel: Breze, Brezel
 cheese-wedge: Käse
-butter: Butter
+butter: Butter, Margarine
 egg: Ei
 honey-pot: Honig
-jar: Marmelade
+jar: Marmelade, Konfitüre
 bacon: Speck, Schinken
 hot-dog: Wurst, Würstel
-cut-of-meat: Fleisch, Metzgerei, Fleischhauerei
+cut-of-meat: Fleisch, Metzgerei, Fleischhauerei, Steak
 poultry-leg: Hähnchen, Hendl
 chicken: Huhn
 fish: Fisch
@@ -193,7 +193,7 @@ cherries: Kirsche
 grapes: Traube, Weintraube
 peach: Marille, Aprikose, Pfirsich
 watermelon: Melone
-carrot: Karotte
+carrot: Karotte, Möhre, Rüebli
 potato: Kartoffel, Erdapfel
 tomato: Tomate, Paradeiser
 onion: Zwiebel
@@ -223,7 +223,7 @@ money-bag: Vermögen
 money-with-wings: ausgeben, Ausgabe
 atm-sign: Bankomat, Geldautomat
 purse: Geldbörse
-balance-scale: Gerechtigkeit, abwägen
+balance-scale: Gerechtigkeit, abwägen, Anwalt, Anwältin
 t-shirt: T-Shirt
 necktie: Krawatte
 jeans: Jeans, Hose
@@ -246,7 +246,7 @@ backpack: Rucksack
 luggage: Koffer, Gepäck, packen
 ring: Ring, heiraten
 gem-stone: Schmuck
-lipstick: Lippenstift
+lipstick: Lippenstift, sich schminken
 yarn: Wolle
 sun: Sonne, Sommer
 cloud: Wolke
@@ -304,7 +304,7 @@ automobile: Auto, Autofahrer
 taxi: Taxi
 bus: Bus
 bus-stop: Haltestelle
-tram: Straßenbahn
+tram: Straßenbahn, Tram
 metro: U-Bahn
 light-rail: S-Bahn
 locomotive: Lokomotive
@@ -348,21 +348,21 @@ tooth: Zahn, Zahnarzt
 tongue: Zunge
 hand-with-fingers-splayed: Hand
 foot: Fuß
-leg: Bein
+leg: Bein, Hüfte
 flexed-biceps: Kraft, Muskel, Arm
 red-heart: Liebe, lieben, Herz
 anatomical-heart: Kreislauf
 brain: Gehirn
-bone: Knochen
+bone: Knochen, Rippe
 lungs: Lunge
 drop-of-blood: Blut
 person-beard: Bart
-face-with-thermometer: krank, Krankheit, Grippe
+face-with-thermometer: krank, Krankheit, Grippe, Kranke
 sneezing-face: Schnupfen, Erkältung, niesen
 face-with-head-bandage: Kopfschmerzen, Verletzung
 crutch: Krücke
-stethoscope: Untersuchung, untersuchen
-pill: Tablette, Medikament, Pille, Medizin
+stethoscope: Untersuchung, untersuchen, Doktor
+pill: Tablette, Medikament, Pille, Medizin, Schmerzmittel
 syringe: Spritze, Impfung, impfen
 adhesive-bandage: Pflaster
 microbe: Virus
@@ -410,7 +410,7 @@ chart-decreasing: sinken, abnehmen
 bar-chart: Statistik, Grafik
 clipboard: Liste, Formular
 page-facing-up: Dokument, Vertrag
-file-folder: Ordner
+file-folder: Ordner, Mappe
 paperclip: Anhang, Anlage
 bookmark-tabs: Unterlage
 briefcase: Beruf, Arbeit, Job
@@ -428,14 +428,14 @@ person-in-lotus-position: Yoga, sich entspannen
 video-game: Spiel
 chess-pawn: Schach
 game-die: würfeln
-puzzle-piece: Rätsel, Lösung
+puzzle-piece: Rätsel, Lösung, Puzzle
 guitar: Gitarre, Instrument
 musical-keyboard: Klavier
 violin: Geige
 trumpet: Trompete
 flute: Flöte
 drum: Trommel
-musical-notes: Musik, Lied, singen
+musical-notes: Musik, Lied, singen, Song
 microphone: Konzert
 woman-dancing: tanzen, Tanz
 crown: Krone, Kaiser, König
@@ -467,3 +467,26 @@ crayon: Buntstift
 input-latin-letters: Alphabet, Buchstabe
 input-numbers: Zahl, Nummer
 family: Familie
+penguin: Pinguin
+duck: Ente
+goose: Gans
+goat: Ziege
+crocodile: Krokodil
+turtle: Schildkröte
+giraffe: Giraffe
+tiger: Tiger
+deer: Hirsch
+fly: Fliege
+mosquito: Mücke, Gelse
+ear-of-corn: Mais
+leafy-green: Spinat
+ringed-planet: Planet
+sewing-needle: Nadel
+saxophone: Jazz
+barber-pole: Coiffeur
+sheaf-of-rice: Ernte
+floppy-disk: Laufwerk
+seat: Sitz
+postal-horn: Pöstler
+face-with-medical-mask: Übelkeit
+pie: Snack

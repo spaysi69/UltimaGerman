@@ -14,9 +14,22 @@ The umlaut disappears: können → k**o**nnte, müssen → m**u**sste. *möchte*
 = Ich {wollte} dich anrufen. (wollen)
 = Wir {durften} nicht fernsehen. (dürfen)
 ? Ich ___ gestern einen Kaffee, aber es gab keinen. | wollte | möchte | will
+@ *sein, haben* or a modal verb in the past? Use the Präteritum, also when you speak.
+@ Every other verb when you speak: Perfekt.
+@ *ich* and *er/sie/es* are always the same: *ich war, er war, ich konnte, er konnte*.
+Also common in speech: *es gab* (there was), *ich wusste* (I knew), *ich dachte* (I thought), *ich fand* (I thought it was).
++ Gestern war ich den ganzen Tag müde. // I was tired all day yesterday.
++ Wir hatten leider keine Zeit. // Unfortunately we didn't have time.
++ Als Kind konnte ich nicht schwimmen. // As a child I couldn't swim.
++ Warum wolltest du nicht mitkommen? // Why didn't you want to come along?
+! *Ich bin gewesen* is correct but heavy. Say *ich war*.
+& perfekt praeteritum
+= Wo {warst} du gestern? (sein)
+? Früher ___ man im Büro rauchen. | durfte | dürfte | darfte // No umlaut in the past
 # weil-dass|A2|9|Subordinate clauses: weil, dass, wenn, ob
 > The conjunction sends the verb to the end.
 Main clause: Ich lerne Deutsch. Subordinate: …, weil ich Deutsch **lerne**.
+|~|
 | weil | because | Ich bleibe da, weil ich krank **bin**. |
 | dass | that | Ich glaube, dass er morgen **kommt**. |
 | wenn | if / whenever | Wenn es **regnet**, bleibe ich zu Hause. |
@@ -33,6 +46,53 @@ Main clause: Ich lerne Deutsch. Subordinate: …, weil ich Deutsch **lerne**.
 > Ich hoffe. Du kommst bald. (dass) => Ich hoffe, dass du bald kommst.
 > Es ist schön. Wir gehen spazieren. (wenn, first) => Wenn es schön ist, gehen wir spazieren.
 ? Ich lerne Deutsch, ___ ich will in Wien arbeiten. | denn | weil | dass
+@ Write the connector, then the subject.
+@ Move the conjugated verb to the very end.
+@ Subordinate clause first? Comma, then the verb of the main clause: *verb, comma, verb*.
++ Ich komme später, weil ich noch arbeiten muss. // I'll come later because I still have to work.
++ Ich finde, dass Wien eine schöne Stadt ist. // I think Vienna is a beautiful city.
++ Wenn du Zeit hast, können wir uns treffen. // If you have time, we can meet.
++ Ich weiß nicht, ob das Geschäft offen ist. // I don't know whether the shop is open.
+! *wenn* = if/when, *ob* = whether. If you can say "whether" in English, it's *ob*.
+% *…, weil …* and *Ich finde, dass …* are the two sentences every examiner waits for at A2 and B1. Give a reason for every opinion.
+& konnektoren-a1 indirekte-frage folgen kausal
+? Ich lerne viel, ___ ich die Prüfung schaffen will. | weil | denn | deshalb // Verb at the end: weil
+~ Ich hoffe, dass du bald gesund wirst.
+~ Weil es regnet, bleiben wir zu Hause. | Wir bleiben zu Hause, weil es regnet.
+# genus2|A2|9|der, die, das 2: meaning groups and exceptions
+> Whole groups of things share one gender. Learn the group and you get dozens of words at once.
+Each line is one group. The groups are the rule, the words in italics go their own way.
+| der | die | das |
+| men and jobs: der Vater, der Koch | women and jobs: die Tante, die Köchin | babies and young animals: das Baby, das Kalb |
+| days, months, seasons, parts of the day: der Mai, der Abend | *die Nacht, die Woche, die Stunde* | *das Jahr, das Wochenende, das Frühjahr* |
+| weather and winds: der Regen, der Schnee, der Wind | *die Sonne, die Wolke* | *das Gewitter, das Eis, das Wetter* |
+| alcohol: der Wein, der Schnaps | *die Milch, die Limonade* | **das Bier**, *das Wasser* |
+| makes of car: der Audi, der VW | motorbikes and ships: die Vespa, die Titanic | hotels and cinemas: das Hilton |
+| mountains: der Großglockner | numbers and marks: die Eins, eine Zwei | colours: das Blau |
+| rivers outside Europe: der Nil, der Amazonas | most rivers in Austria: die Donau, die Mur | languages: das Deutsche |
+| points of the compass: der Norden | trees and most flowers: die Eiche, die Rose | verbs as nouns: das Lesen |
+| stones: der Diamant | fruit in *-e*: die Birne, die Banane | metals: das Gold, das Eisen |
+**Famous exceptions**: der **Apfel**, der **Pfirsich** (fruit), der **Stahl** (metal), der **Rhein**, der **Inn** (rivers), das **Mädchen**, die **Person**, das **Kind**, der **Käse**, der **Name**, das **Ende**, das **Auge**, die **Butter**, die **Nummer**, das **Fenster**, das **Messer**, das **Zimmer**.
+@ An exception is easier to remember than a rule. Say it in a contrast: *die Mutter, die Butter*, but *der Vater*.
+@ Learn cutlery as a trio: ***der** Löffel, **die** Gabel, **das** Messer*.
+@ Every time you look up a noun, ask which step of the plan would have told you.
++ Der Winter in den Alpen ist lang. // Winter in the Alps is long.
++ Die Donau fließt durch Wien. // The Danube flows through Vienna.
++ Das Bier ist kalt und der Wein ist warm. // The beer is cold and the wine is warm.
++ Hast du die Butter und das Messer? // Do you have the butter and the knife?
+! *-er* means *der* for people and machines (*der Lehrer, der Computer*). It isn't an ending in *die Butter, die Nummer, das Wasser, das Zimmer*.
+% ÖSD tasks use Austrian words with their Austrian gender: ***das** E-Mail* is normal in Austria, *die E-Mail* in Germany. Both are accepted.
+& artikel plural genus3
+? ___ Schnee | der | die | das // Weather
+? ___ Gold | das | der | die // Metals
+? ___ Käse | der | die | das // Exception: not every -e is die
+? ___ Donau | die | der | das
+? ___ Bier | das | der | die // The exception among the drinks
+? ___ Gabel | die | der | das // der Löffel, die Gabel, das Messer
+? ___ Ende | das | die | der // Exception with -e
+? ___ Butter | die | der | das // No person, no machine
+? ___ Rauchen ist hier verboten. | Das | Der | Die // Verb as a noun
+? ___ Osten | Der | Die | Das // Compass points
 # wechselpraep|A2|10|Two-way prepositions: wohin or wo?
 > Movement to a place: accusative. Being there: dative.
 *in, an, auf, unter, über, vor, hinter, neben, zwischen*
@@ -51,6 +111,20 @@ Main clause: Ich lerne Deutsch. Subordinate: …, weil ich Deutsch **lerne**.
 = Er legt sich {ins} Bett. (in)
 = Der Teppich liegt vor {dem} Sofa.
 ? Wo ist mein Handy? – Du hast es auf ___ Bett gelegt. | das | dem | den
+@ Ask: does somebody or something **get to a new place**? *Wohin?* Accusative.
+@ Does it all happen **in one place**? *Wo?* Dative.
+@ Not a place at all (time, feelings)? *vor, in, an* + dative (*vor **einem** Jahr, in **der** Nacht*), *über, auf* + accusative (*über **eine** Stunde, warten auf **den** Bus*).
+Short forms: *in das → ins, an das → ans, auf das → aufs* (spoken).
++ Ich hänge die Jacke in den Schrank. // I'm hanging the jacket in the wardrobe.
++ Die Jacke hängt im Schrank. // The jacket is hanging in the wardrobe.
++ Setz dich neben mich! // Sit down next to me!
++ Wir gehen heute ins Theater. // We're going to the theatre today.
+! *ankommen, landen, parken* look like movement but ask *wo?*: *Ich komme **am** Bahnhof an.*
+& ortspraep praep-ort faelle
+? Ich lege das Handy auf ___ Tisch. | den | dem | der // wohin? accusative
+? Das Handy liegt auf ___ Tisch. | dem | den | der // wo? dative
+? Wir sind gestern in ___ Stadt gefahren. | die | der | den
+= Vor {einem} Jahr war ich in Rom. (ein) // Time: vor + dative
 # dat-akk|A2|10|Two objects: dative and accusative
 > Person in the dative, thing in the accusative.
 *geben, schenken, zeigen, schicken, bringen, kaufen, erklären, empfehlen, leihen, sagen*
@@ -64,6 +138,42 @@ Main clause: Ich lerne Deutsch. Subordinate: …, weil ich Deutsch **lerne**.
 ~ Ich schicke dir das Foto.
 ~ Kannst du es mir erklären?
 ? Ich habe das Geld. Ich gebe ___ morgen. | es dir | dir es | dich es
+@ Mark the person (wem?) and the thing (was?).
+@ Both nouns: person first.
+@ Any pronoun jumps to the front.
+@ Two pronouns: thing first (*es dir, ihn mir, sie uns*).
++ Ich schicke dir morgen die Unterlagen. // I'll send you the documents tomorrow.
++ Kannst du es mir erklären? // Can you explain it to me?
++ Wir haben unseren Eltern eine Reise geschenkt. // We gave our parents a trip.
++ Der Kellner bringt den Gästen die Speisekarte. // The waiter brings the guests the menu.
+! *Ich erkläre dich das* is wrong. *erklären* + person in the dative: *Ich erkläre **dir** das.*
+& personalpronomen wortstellung-a2 faelle
+? Das Buch? Ich gebe ___ morgen. | es dir | dir es | dich es // Two pronouns: accusative first
+~ Ich zeige dir die Stadt. | Die Stadt zeige ich dir. | Dir zeige ich die Stadt.
+# wortstellung-a2|A2|10|Order in the middle: pronouns, time, manner, place
+> Pronouns first, then when, how, where. English does it the other way round.
+| Pos. 1 | Verb | pronouns | when? | how? | where? | Verb 2 |
+| Ich | bin | – | gestern | mit dem Bus | nach Graz | gefahren. |
+| Er | hat | mir | heute | schnell | zu Hause | geholfen. |
+@ Write position 1 and the verb.
+@ Short pronouns (*mich, dir, es, sich*) go straight behind the verb, or behind the subject if it stands there.
+@ Then **time**, then **manner**, then **place**.
+@ Finish with verb 2.
++ Ich fahre jeden Tag mit dem Rad zur Arbeit. // I cycle to work every day.
++ Gestern hat mich meine Schwester angerufen. // My sister called me yesterday.
++ Wir treffen uns morgen um acht vor dem Kino. // We're meeting tomorrow at eight in front of the cinema.
++ Sie hat sich lange mit dem Chef unterhalten. // She talked to the boss for a long time.
+! "I go to work by bus every day" → *Ich fahre **jeden Tag mit dem Bus zur Arbeit***. Exactly reversed.
+% This single rule fixes most of the word-order mistakes in A2 and B1 texts.
+& satzklammer satzbau satzstellung-b2
+~ Ich fahre morgen mit dem Zug nach Wien. | Morgen fahre ich mit dem Zug nach Wien.
+~ Wir gehen heute Abend zusammen ins Kino. | Heute Abend gehen wir zusammen ins Kino.
+~ Sie hat mir gestern geholfen. | Gestern hat sie mir geholfen.
+? Ich gehe ___. | am Abend gern in den Park | in den Park gern am Abend | gern in den Park am Abend
+? Gestern ___ getroffen. | habe ich ihn | ich habe ihn | habe ihn ich
+? Hast ___ schon gesagt? | du es ihm | du ihm es | es ihm du
+~ Er arbeitet seit Mai bei einer Bank. | Seit Mai arbeitet er bei einer Bank.
+~ Hast du dich gut erholt?
 # reflexiv|A2|11|Reflexive verbs
 > sich freuen: the pronoun matches the subject.
 | ich | du | er/sie/es | wir | ihr | sie/Sie |
@@ -78,6 +188,80 @@ If there is another accusative object, the pronoun is dative: Ich wasche **mir**
 = Ich putze {mir} die Zähne.
 ~ Ich habe mich sehr gefreut.
 ? Ich wasche ___ die Hände. | mir | mich | sich
+@ Does the action come back to the subject? Use the pronoun: *Ich ziehe **mich** an.*
+@ Is there already an accusative (a part of the body, a thing)? Then *mir, dir* in the dative: *Ich ziehe **mir** die Schuhe an.*
+@ Only *mich/mir* and *dich/dir* differ. All others look the same: *sich, uns, euch, sich*.
+**Each other**: *Wir sehen **uns** morgen. Sie lieben **sich**.* To be clear: *Sie helfen **einander**.*
+Real reflexive verbs always need it, even if English doesn't: *sich beeilen, sich erholen, sich verspäten, sich bedanken, sich kümmern*.
++ Ich freue mich sehr auf das Wochenende. // I'm really looking forward to the weekend.
++ Hast du dir die Hände gewaschen? // Have you washed your hands?
++ Wir haben uns im Urlaub kennengelernt. // We met on holiday.
++ Er fühlt sich heute nicht gut. // He doesn't feel well today.
+! *Ich fühle gut* is wrong: *Ich fühle **mich** gut.*
+& wortstellung-a2 verb-praep1
+? Ich muss ___ beeilen. | mich | mir | sich
+? Kauf ___ doch ein neues Handy! | dir | dich | sich // das Handy is already accusative.
+= Wir treffen {uns} um acht.
+# zeit2|A2|11|Time 2: vor, seit, nach, in, bis, ab, während
+> English says for, ago, since. German chooses by one question: is it finished or still going on?
+|~|
+| Finished, counted back from now | **vor** + D | **vor** zwei Jahren (two years ago) |
+| Still going on | **seit** + D + present | Ich wohne **seit** zwei Jahren hier. |
+| Finished, how long it lasted | accusative + (*lang*) | Ich war **zwei Jahre (lang)** dort. |
+| From now into the future | **in** + D | **in** zwei Wochen |
+| Planned length | **für** + A | Ich fahre **für** eine Woche weg. |
+| From a point on | **ab** + D, **von … an** | **ab** Montag, **von** heute **an** |
+| End point | **bis** (zum / zur) | **bis** Freitag, **bis zum** Sommer |
+| After / before | **nach** / **vor** + D | **nach dem** Essen, **vor dem** Kurs |
+| During | **während** + G | **während** des Urlaubs |
+| Between | **zwischen** + D | **zwischen** zehn und elf |
+| Over (more than) | **über** + A | **über** eine Stunde |
+How often: *immer, meistens, oft, manchmal, selten, nie. einmal, zweimal pro Woche, jeden Tag, alle zwei Wochen.*
+@ Finished? Point in time → *vor*. Length → just the accusative.
+@ Still going on? → *seit* with the present.
+@ In the future? → *in*.
++ Vor drei Jahren bin ich nach Österreich gekommen. // I came to Austria three years ago.
++ Ich lerne seit sechs Monaten Deutsch. // I've been learning German for six months.
++ Wir waren zwei Wochen in Kroatien. // We were in Croatia for two weeks.
++ Der Zug fährt in zehn Minuten ab. // The train leaves in ten minutes.
+! *seit drei Jahren* with the past is wrong for something that still continues: not *Ich habe seit drei Jahren gewohnt*, but *Ich **wohne** seit drei Jahren hier*.
+! *nach* is "after", *später* is "later": *nach zwei Stunden* or *zwei Stunden später*.
+% The listening parts love *vor*, *seit* and *in*. Note the time word, not just the number.
+& zeit temporal
+? ___ zwei Tagen hatte ich Fieber. | Vor | Seit | In // Finished point: vor
+? Ich warte schon ___ einer Stunde. | seit | vor | für // Still going on: seit
+? Der Kurs beginnt ___ zwei Wochen. | in | nach | seit // Future: in
+? ___ 1. September arbeite ich in Linz. | Ab | Seit dem | Bis // Starting point in the future
+? Ich war ___ in Berlin. | drei Tage | seit drei Tagen | vor drei Tagen lang // Finished length
+= Vor {einem} Monat bin ich umgezogen. (ein) // der Monat, dative
+= Nach {der} Schule spielt er Fußball. (die)
+= Ich {kenne} ihn seit zehn Jahren. (kennen) // seit + present
+= Ich gehe {jeden} Tag laufen. (jeder) // Time without preposition: accusative
+# indefinit|A2|11|einer, keiner, meiner, welche: words without their noun
+> When you drop the noun, ein, kein and mein take the full endings of der, die, das.
+| | m | f | n | pl |
+| Nom. | ein**er**, kein**er**, mein**er** | ein**e** | ein**s**, kein**s**, mein**s** | **welche**, kein**e**, mein**e** |
+| Acc. | ein**en** | ein**e** | ein**s** | **welche**, kein**e** |
+| Dat. | ein**em** | ein**er** | ein**em** | **welchen**, kein**en** |
+With the noun: *Das ist **mein** Schlüssel.* Without it: *Das ist **meiner**.*
+**jeder** (every, singular), **alle** (all, plural), **manche** (some), **beide** (both), **viele, einige, wenige**, **mehrere** (several): *Jed**er** weiß das. All**e** wissen das.*
+@ Is the noun still there? Normal article.
+@ Noun gone? Ask for its article and add that ending: der → *-er*, das → *-s*, die → *-e*.
+@ "Some" for plural or uncountable things: *welche*: *Haben wir noch Milch? Ja, es ist noch **welche** da.*
++ Ich habe keinen Stift. Hast du einen? // I don't have a pen. Do you have one?
++ Ist das dein Fahrrad? Nein, meins ist rot. // Is that your bike? No, mine is red.
++ Wir brauchen Eier. Sind noch welche im Kühlschrank? // We need eggs. Are there any left in the fridge?
++ Jeder von uns hat einen Schlüssel. // Each of us has a key.
+! *ein* on its own can't stand alone: not *Hast du ein?*, but *Hast du **eins**?*
+& ein-kein man-etwas irgend
+? Ich suche ein Taxi. Dort steht ___. | eins | ein | einer // das Taxi → eins
+? Hast du einen Regenschirm? Nein, ich habe ___. | keinen | keiner | kein // der Schirm, accusative
+? Wessen Mantel ist das? Das ist ___. | meiner | mein | meins // der Mantel, nominative
+? Es gibt keine Semmeln mehr. Ich kaufe ___. | welche | eine | einige von
+= {Jeder} Mensch macht Fehler. (jed-) // der Mensch
+= {Alle} Kinder bekommen ein Eis. (all-)
+= Ist das deine Tasche? Nein, {meine} ist schwarz. (mein-)
+= {Einer} meiner Freunde wohnt in Rom. (ein-) // der Freund → einer
 # komparativ|A2|12|Comparing: -er, am -sten
 > schnell – schneller – am schnellsten
 | | comparative | superlative |
@@ -99,6 +283,64 @@ If there is another accusative object, the pronoun is dative: Ich wasche **mir**
 = Sie ist so groß {wie} ich.
 = Der Großglockner ist der {höchste} Berg Österreichs. (hoch)
 ? Ich habe ___ Zeit als du. | mehr | vieler | meiste
+@ One syllable with *a, o, u*? Usually an umlaut: *alt – älter, groß – größer, jung – jünger, warm – wärmer*. Not *voll, bunt, schlank, klar, laut*.
+@ Ends in *-el, -er*: drop the *-e-*: *teuer – teurer, dunkel – dunkler*.
+@ Superlative after *-t, -d, -s, -ß, -z*: *-est*: *am ältesten, am heißesten*. But *am größten*.
++ Der Zug ist schneller als der Bus. // The train is faster than the bus.
++ Meine Wohnung ist nicht so groß wie deine. // My flat isn't as big as yours.
++ Im Sommer ist es hier am schönsten. // It's most beautiful here in summer.
++ Ich trinke lieber Tee als Kaffee. // I prefer tea to coffee.
+& gern komparativ2 vergleich
+= Heute ist es {wärmer} als gestern. (warm)
+= Das Hotel ist {teurer} als die Pension. (teuer) // The e drops out.
+? Er ist genauso alt ___ ich. | wie | als | so
+# welcher-wasfuer|A2|12|Welcher? or Was für ein?
+> welcher picks from a known group, was für ein asks what kind.
+|~|
+| **Welchen** Pullover nimmst du? | Den blauen. (choice: definite article) |
+| **Was für einen** Pullover suchst du? | Einen warmen. (kind: indefinite article) |
+*welch-* has the endings of *der*. In *was für ein* only *ein* changes, and *für* does **not** decide the case: *Mit **was für einem** Auto fährst du?* Plural: ***Was für** Bücher liest du?*
+@ Can you point at the possibilities? *welcher*, answer with *der, die, das*.
+@ Do you want a description? *was für ein*, answer with *ein*.
++ Welche Größe haben Sie? // What size are you?
++ Was für eine Wohnung suchen Sie? // What kind of flat are you looking for?
++ Welches Buch gefällt dir besser? // Which book do you like better?
++ Was für Musik hörst du gern? // What kind of music do you like?
+! *Was für ein Zufall!* also works as an exclamation: "What a coincidence!"
+& dieser adjektiv
+? ___ Film läuft heute? „Der dritte Mann“. | Welcher | Was für ein | Welchen
+? ___ Film ist das? Eine Komödie. | Was für ein | Welcher | Was für einen // Asking for the kind
+? ___ Hose nehmen Sie, die blaue oder die schwarze? | Welche | Was für eine | Welcher
+? Was für ___ Computer brauchst du? | einen | ein | einem // brauchen + accusative, der Computer
+= Was für {ein} Mensch ist er? // Nominative after sein
+= {Welchen} Tag haben wir heute? (welch-)
+= In {welchem} Stock wohnst du? (welch-) // der Stock, dative
+= Was für {eine} Farbe hat das Auto? // die Farbe
+# komparativ2|A2|12|Comparatives and superlatives before a noun
+> Comparative or superlative form, plus the normal adjective ending.
+| basic | comparative | superlative |
+| ein billig**er** Flug | ein billig**erer** Flug | der billig**ste** Flug |
+| eine schön**e** Stadt | eine schön**ere** Stadt | die schön**ste** Stadt |
+| ein gut**es** Hotel | ein bess**eres** Hotel | das be**ste** Hotel |
+*mehr* and *weniger* never take an ending: *mehr Zeit, weniger Stress*.
+**More patterns**: *immer* + comparative = more and more: *Es wird **immer kälter**.* *viel, etwas, noch* + comparative: *viel besser*. *einer der* + superlative: ***einer der** größt**en** Seen*.
+@ Build the comparative (*-er*) or superlative (*-st*).
+@ Then add the adjective ending as if it were a normal adjective.
+@ Superlative before a noun always needs *der/die/das* or a possessive.
++ Ich suche eine größere Wohnung. // I'm looking for a bigger flat.
++ Das ist der höchste Berg Österreichs. // That's the highest mountain in Austria.
++ Mein jüngerer Bruder studiert in Graz. // My younger brother is studying in Graz.
++ Die Mieten werden immer höher. // Rents are getting higher and higher.
+! With a noun behind it use *der schnellste*. Without one use *am schnellsten*: *Dieser Zug ist **am schnellsten**.*
+& komparativ adjektiv
+= Haben Sie ein {billigeres} Zimmer? (billig, comparative) // das Zimmer: -er + -es
+= Das ist die {schönste} Stadt der Welt. (schön)
+= Ich brauche einen {stärkeren} Computer. (stark, comparative) // der, accusative: -er + -en
+= Sie ist meine {beste} Freundin. (gut)
+? Es wird immer ___. | wärmer | am wärmsten | mehr warm
+? Ich habe ___ Zeit als du. | mehr | mehre | mehrere
+? Er wohnt in einem ___ Haus als wir. | größeren | größerem | größer // in einem + -en
+? Wien ist eine der ___ Städte Europas. | schönsten | schönste | schöneren
 # konj2-hoeflich|A2|13|Polite requests and advice: könnte, würde, sollte
 > könnten Sie …? sounds far better than können Sie …?
 | | ich/er | du | wir/sie/Sie |
@@ -116,6 +358,67 @@ If there is another accusative object, the pronoun is dative: Ich wasche **mir**
 = Das {wäre} sehr nett. (sein)
 = An deiner Stelle {würde} ich den Arzt anrufen.
 ? Ich ___ gern nach Japan reisen. | würde | hätte | wäre
+@ Request to somebody you don't know: *Könnten Sie …?* or *Würden Sie bitte …?*
+@ Ordering or wishing: *Ich hätte gern … / Ich möchte …*
+@ Suggestion: *Wir könnten … / Wie wäre es mit …?*
+@ Advice: *Du solltest … / Ich würde … / An deiner Stelle würde ich …*
++ Könnten Sie mir bitte helfen? // Could you please help me?
++ Dürfte ich Sie etwas fragen? // May I ask you something?
++ Du solltest mehr schlafen. // You should sleep more.
++ Wie wäre es mit einem Kaffee? // How about a coffee?
+% Speaking part "plan something together" (A2, B1): suggestions with *Wir könnten …*, answers with *Das wäre super* or *Ich würde lieber …*
+& modalverben konjunktiv-wunsch konj2-irreal
+= {Könnten} Sie das bitte wiederholen? (können)
+? An deiner Stelle ___ ich zum Arzt gehen. | würde | wurde | werde
+# folgen|A2|13|deshalb, darum, trotzdem, sonst
+> These words start a sentence, so the verb comes right after them.
+|~|
+| deshalb, deswegen, darum, daher | that's why (expected result) | Ich bin krank. **Deshalb bleibe** ich zu Hause. |
+| trotzdem | in spite of that (unexpected result) | Ich bin krank. **Trotzdem gehe** ich arbeiten. |
+| sonst | otherwise | Beeil dich, **sonst kommst** du zu spät! |
+| außerdem | besides | Das Zimmer ist klein. **Außerdem ist** es laut. |
+| also | so | Er war nicht da, **also bin** ich gegangen. |
+They can also stand after the verb: *Ich bleibe **deshalb** zu Hause.*
+@ Write the reason as a full sentence.
+@ New sentence: *deshalb* + verb + subject.
+@ Expected result: *deshalb*. Surprise: *trotzdem*.
++ Es regnet, deshalb nehme ich den Schirm mit. // It's raining, so I'm taking the umbrella.
++ Das Essen war teuer. Trotzdem hat es mir geschmeckt. // The food was expensive. I still liked it.
++ Schreib es auf, sonst vergisst du es. // Write it down, otherwise you'll forget it.
++ Ich habe morgen Prüfung, darum lerne ich heute. // I have an exam tomorrow, that's why I'm studying today.
+! *weil* gives the reason, *deshalb* gives the result: *Ich bleibe zu Hause, **weil** ich krank **bin**.* = *Ich bin krank, **deshalb bleibe** ich zu Hause.*
+& weil-dass konnektoren-b1 kausal konzessiv
+? Ich habe kein Geld. ___ kann ich nicht reisen. | Deshalb | Trotzdem | Weil
+? Er hat kein Geld. ___ kauft er ein neues Auto. | Trotzdem | Deshalb | Sonst
+? Nimm eine Jacke mit, ___ wird dir kalt. | sonst | deshalb | trotzdem
+? Der Bus kam nicht, deshalb ___ zu Fuß gegangen. | bin ich | ich bin | ich
+> Ich bin müde. Ich gehe schlafen. (deshalb) => Ich bin müde, deshalb gehe ich schlafen. || Ich bin müde. Deshalb gehe ich schlafen.
+> Es ist kalt. Sie trägt keine Jacke. (trotzdem) => Es ist kalt, trotzdem trägt sie keine Jacke. || Es ist kalt. Trotzdem trägt sie keine Jacke.
+~ Deshalb lerne ich jeden Tag. | Ich lerne deshalb jeden Tag. | Ich lerne jeden Tag deshalb.
+= Das Hotel war schmutzig. {Außerdem} war es laut. // One more point: außerdem
+# werden|A2|13|werden: one verb, three jobs
+> Become, will, and the passive. What stands at the end tells you which one it is.
+| Job | At the end of the sentence | Example |
+| **become, get** | noun or adjective | Es **wird** kalt. Sie **wird** Ärztin. |
+| **future, assumption** | infinitive | Ich **werde** dich **anrufen**. |
+| **passive** | participle | Das Haus **wird verkauft**. |
+Forms: ich werde, du **wirst**, er **wird**, wir werden, ihr werdet, sie werden. Präteritum: ich **wurde**. Perfekt: ich bin **geworden**. Konjunktiv II: ich **würde**.
+@ Look at the end. Infinitive? Future. Participle? Passive. Nothing? "become".
++ Mein Sohn wird morgen fünf. // My son turns five tomorrow.
++ Sie möchte Tierärztin werden. // She wants to become a vet.
++ Es wird bald dunkel. // It's getting dark soon.
++ Das Auto wird gerade repariert. // The car is being repaired right now.
+! *bekommen* is not "become": *Ich **bekomme** ein Paket* = I'm getting a parcel. *Ich **werde** Vater* = I'm becoming a father.
+! *wurde* (became, was) and *würde* (would) differ by two dots and by meaning.
+& futur passiv-a2 konj2-hoeflich
+? Er ___ nächste Woche dreißig. | wird | bekommt | ist worden
+? Es ist kalt ___. | geworden | worden | gewerdet // become: geworden
+? „Die Tür wird geöffnet.“ Das ist … | Passiv | Futur | „become“ // Participle at the end
+? „Es wird regnen.“ Das ist … | Futur | Passiv | „become“ // Infinitive at the end
+= Was willst du einmal {werden}? // become
+= Du {wirst} jeden Tag besser. (werden)
+= Gestern {wurde} ich sehr müde. (werden, Präteritum)
+= Sie ist Lehrerin {geworden}. (werden, Perfekt)
 # adjektiv|A2|14|Adjective endings
 > If the article shows the case, the adjective relaxes (-e/-en). If not, the adjective shows it.
 **After der/die/das, dieser, jeder**
@@ -124,6 +427,7 @@ If there is another accusative object, the pronoun is dative: Ich wasche **mir**
 | Acc. | den alt**en** Mann | die alt**e** Frau | das alt**e** Haus | die alt**en** Leute |
 | Dat. | dem alt**en** Mann | der alt**en** Frau | dem alt**en** Haus | den alt**en** Leuten |
 **After ein, kein, mein**
+|~|
 | Nom. | ein alt**er** Mann | eine alt**e** Frau | ein alt**es** Haus | keine alt**en** Leute |
 | Acc. | einen alt**en** Mann | eine alt**e** Frau | ein alt**es** Haus | keine alt**en** Leute |
 | Dat. | einem alt**en** Mann | einer alt**en** Frau | einem alt**en** Haus | keinen alt**en** Leuten |
@@ -140,8 +444,54 @@ Shortcut: in the dative after any article it's always *-en*.
 = Ich trinke gern {kalten} Kaffee. (kalt)
 ? Das ist die Jacke von meinem ___ Bruder. | kleinen | kleiner | klein
 ? Kennst du ___ Restaurants hier? | gute | guten | guter
+@ Is there an article in front? If not, the adjective takes the ending of *der/die/das*.
+@ Does the article already show the gender (*der, die, das, dieser, einen, einem, einer*)? Then it's *-e* or *-en*.
+@ Is it *ein, kein, mein* without an ending? The adjective steps in: *ein alt**er** Mann, ein alt**es** Haus*.
+@ Decide between *-e* and *-en*: *-e* only after *der* (nom.), *die* (singular), *das*. Everything else *-en*.
+So after *der/die/das* there are just five places with *-e*, the rest is *-en*. That's the whole table.
++ Ich suche eine helle Wohnung mit einem großen Balkon. // I'm looking for a bright flat with a big balcony.
++ Der neue Kollege ist sehr nett. // The new colleague is very nice.
++ Das ist ein interessantes Buch. // That's an interesting book.
++ Wir haben gutes Wetter und nette Nachbarn. // We have good weather and nice neighbours.
+! Colours like *rosa, lila, orange* have no ending. City names add *-er* and stay fixed: *die Wien**er** Straßen*.
+% At A2 nobody deducts much for endings. At B1 and B2 they count under *Korrektheit*. Learn whole phrases: *mit freundlich**en** Grüßen*.
+& adjektiv2 adjektiv3 welcher-wasfuer
+= Ich trage eine {schwarze} Hose. (schwarz)
+= Er hat {blaue} Augen. (blau) // Plural without article: -e
+? Mit ___ Grüßen | freundlichen | freundliche | freundlicher // Dative plural
+# verb-paare|A2|14|Verbs that learners mix up
+> Two German verbs, one English word. Learn them as pairs.
+|~|
+| kennen / wissen / können | Ich **kenne** Eva. (people, places) Ich **weiß**, wo sie wohnt. (facts, clauses) Ich **kann** schwimmen. (skills) |
+| wohnen / leben | Ich **wohne** im dritten Stock. (address) Ich **lebe** in Österreich. (life) |
+| sagen / sprechen / reden / erzählen | Er **sagt** „Hallo“. Sie **spricht** Deutsch. Wir **reden** viel. Oma **erzählt** eine Geschichte. |
+| lernen / studieren | Ich **lerne** Deutsch. Sie **studiert** Medizin. (at university) |
+| hören / zuhören | Ich **höre** Musik. **Hör** mir **zu**! |
+| sehen / schauen / anschauen | Ich **sehe** ihn. **Schau** mal! Wir **schauen** einen Film **an**. |
+| treffen / kennenlernen | Ich **treffe** Tom um acht. Ich habe ihn 2020 **kennengelernt**. (for the first time) |
+| fahren / gehen / fliegen | Ich **fahre** nach Rom. (vehicle) Ich **gehe** zu Fuß. |
+| bekommen / werden | Ich **bekomme** Post. Er **wird** Koch. |
+| bringen / holen / mitnehmen | **Bring** mir das Buch! Ich **hole** Brot. **Nimm** den Schirm **mit**! |
+| fragen / bitten / stellen | Ich **frage** ihn. Ich **bitte** ihn **um** Hilfe. Ich **stelle** eine Frage. |
+| vergessen / verlieren / lassen | Ich habe den Termin **vergessen**, den Schlüssel **verloren**, das Handy zu Hause **gelassen**. |
+@ Don't translate the English verb. Ask what follows: a person, a fact, a skill, a thing?
++ Kennst du ein gutes Restaurant? // Do you know a good restaurant?
++ Ich weiß nicht, wie spät es ist. // I don't know what time it is.
++ Kannst du Klavier spielen? // Can you play the piano?
++ Ich habe meine Frau im Kurs kennengelernt. // I met my wife in class.
+! *Ich weiß ihn* and *Ich kenne, dass …* are both wrong.
+& verben-dativ
+? ___ du, wo der Bahnhof ist? | Weißt | Kennst | Kannst // A fact in a clause: wissen
+? ___ Sie Frau Berger? | Kennen | Wissen | Können // A person: kennen
+? Meine Tochter ___ Physik an der Uni. | studiert | lernt | lehrt
+? Darf ich dich um etwas ___? | bitten | fragen | stellen // um etwas bitten
+? Ich habe leider meinen Regenschirm im Bus ___. | vergessen | verlassen | verpasst
+? Ich ___ Milch vom Supermarkt. | hole | bringe | nehme
+= Hör mir bitte {zu}! // zuhören + dative
+= Kannst du gut {kochen}? // A skill: können
 # praep-ort|A2|15|nach, zu, in, an, auf: going places
 > nach for cities and countries without article, in for countries with article, zu for people and goals.
+|~|
 | nach | Wien, Österreich, Hause, links |
 | in + acc. | die Schweiz, die Türkei, die USA, das Kino, die Stadt, die Berge |
 | zu + dat. | dem Arzt, der Post, Maria, dem Bahnhof |
@@ -157,6 +507,53 @@ Coming back: *aus* Wien (city), *vom* Arzt, *aus* der Schweiz.
 = Ich komme gerade {vom} Arzt.
 ? Wir fahren ___ Schweiz. | in die | nach | in der
 ? Er fährt ___ Hause. | nach | zu | in
+| Where from? | Where? | Where to? |
+| **aus** Wien / **aus der** Schweiz | **in** Wien / **in der** Schweiz | **nach** Wien / **in die** Schweiz |
+| **vom** Arzt / **von** Maria | **beim** Arzt / **bei** Maria | **zum** Arzt / **zu** Maria |
+| **aus dem** Kino | **im** Kino | **ins** Kino |
+| **vom** Meer | **am** Meer | **ans** Meer |
+| **von der** Insel | **auf der** Insel | **auf die** Insel |
+@ City or country without article → *nach*.
+@ Person or company → *zu / bei / von*.
+@ Building, you go inside → *in*.
+@ Water's edge → *an*.
+@ Island, mountain, event → *auf*.
+**On the way**: *über die Brücke* (across), *durch den Park* (through), *die Straße entlang* (along), *an der Kirche vorbei* (past), *um die Ecke* (around), *bis zur Ampel* (as far as), *gegenüber der Post* (opposite).
++ Im Sommer fahren wir ans Meer. // In summer we go to the seaside.
++ Gehen Sie geradeaus bis zur Kreuzung. // Go straight on as far as the junction.
++ Ich komme gerade vom Friseur. // I've just come from the hairdresser's.
++ Gehen Sie an der Kirche vorbei. // Go past the church.
+& wechselpraep hin-her nullartikel
+? Am Wochenende fahre ich ___ Berge. | in die | zu den | nach den
+? Ich muss heute noch ___ Zahnarzt. | zum | beim | nach dem
+= Gehen Sie die Straße {entlang}. // along: after the noun
+# hin-her|A2|15|hin, her, rein, raus, oben, nach oben
+> hin goes away from me, her comes towards me. In speech both become r-.
+| Place (wo?) | Direction (wohin?) | From (woher?) |
+| hier, da, dort | hierher, dahin, dorthin | von hier, von dort |
+| oben, unten | nach oben, nach unten / hinauf, hinunter | von oben |
+| drinnen, draußen | hinein, hinaus / nach draußen | von draußen |
+| links, rechts | nach links, nach rechts | von links |
+| vorne, hinten | nach vorne, nach hinten | von vorne |
+| irgendwo, überall, nirgends | irgendwohin, überallhin | irgendwoher |
+Spoken: *hinein/herein → **rein**, hinaus/heraus → **raus**, hinauf/herauf → **rauf**, hinunter/herunter → **runter***. In Austria you also hear *eini, aussi, aufi, obi*.
+Verbs: ***hin**fahren, **her**kommen, **hinein**gehen, **heraus**kommen* are separable.
+@ Movement away from the speaker: *hin*. Towards the speaker: *her*. *Komm **her**! Geh **hin**!*
+@ With *sein, wohnen, stehen*: no *nach*: *Die Küche ist **unten***. With *gehen, fahren*: *nach unten*.
++ Komm rein, es ist kalt draußen! // Come in, it's cold outside!
++ Das Bad ist oben links. // The bathroom is upstairs on the left.
++ Geh bitte nach oben und hol deine Schwester. // Please go upstairs and fetch your sister.
++ Wo gehst du hin? // Where are you going?
+! *zu Hause* (place), *nach Hause* (direction), *von zu Hause* (from).
+& praep-ort
+? Die Kinder spielen ___. | draußen | nach draußen | hinaus // Place: draußen
+? Gehen Sie bitte nach ___. | links | linke | links hin
+? Komm bitte ___! Ich muss dir etwas zeigen. | her | hin | dort
+? Das Schlafzimmer ist ___. | oben | nach oben | hinauf
+= Ich gehe jetzt {nach} Hause.
+= Ich bin heute {zu} Hause.
+= Woher kommst du? Ich komme gerade von {draußen}. // outside
+= Wo kommst du {her}? // Woher split in two
 # konjunktiv-wunsch|A2|16|Wishes: hätte gern, würde gern, wäre gern
 > Dreams and wishes use the Konjunktiv II.
 Ich **würde** gern in Wien **studieren**. Ich **hätte** gern mehr Zeit. Ich **wäre** gern Ärztin.
@@ -167,6 +564,68 @@ Ich **würde** gern in Wien **studieren**. Ich **hätte** gern mehr Zeit. Ich **
 = {Würdest} du gern in den Bergen wohnen? (du)
 ~ Ich hätte gern mehr Freizeit.
 > Ich möchte eine Weltreise machen. (würde gern) => Ich würde gern eine Weltreise machen.
+@ Something you would like to **do**: *würde gern* + infinitive.
+@ Something you would like to **have**: *hätte gern*.
+@ Something you would like to **be**: *wäre gern*.
+Dream with *wenn … doch/nur*: ***Wenn** ich **doch** mehr Zeit **hätte**!*
++ Ich würde gern einmal nach Japan reisen. // I'd like to travel to Japan one day.
++ Ich wäre jetzt gern am Meer. // I'd like to be at the seaside now.
++ Hättest du gern einen Hund? // Would you like to have a dog?
+& konj2-hoeflich konj2-irreal
+= Ich {wäre} gern reich. (sein)
+= Wir {hätten} gern ein Haus mit Garten. (haben)
+? Was ___ du gern machen? | würdest | wärst | hättest
+# adjektiv2|A2|16|Adjectives without an article, and after viele, alle, einige
+> No article: the adjective carries the ending of der, die, das itself.
+| | m | f | n | pl |
+| Nom. | heiß**er** Tee | frisch**e** Milch | kalt**es** Wasser | neu**e** Schuhe |
+| Acc. | heiß**en** Tee | frisch**e** Milch | kalt**es** Wasser | neu**e** Schuhe |
+| Dat. | mit heiß**em** Tee | mit frisch**er** Milch | mit kalt**em** Wasser | mit neu**en** Schuhen |
+After *viele, einige, wenige, mehrere, andere* and numbers: as without article: *viele neu**e** Ideen, zwei klein**e** Kinder*.
+After *alle, keine, beide, diese, meine*: *-en*: *alle neu**en** Ideen, meine klein**en** Kinder*.
+@ Cover the adjective: is there any word in front that shows the ending of *der/die/das*? No → the adjective shows it.
+@ Plural: *-e* after nothing, numbers, *viele, einige*. *-en* after *alle, keine, meine*.
++ Ich trinke gern schwarzen Kaffee. // I like drinking black coffee.
++ Bei schönem Wetter essen wir draußen. // In nice weather we eat outside.
++ Wir haben viele gute Freunde. // We have many good friends.
++ Alle neuen Mitarbeiter bekommen einen Computer. // All new employees get a computer.
+! Adverts are written like this: *Schön**e**, hell**e** Wohnung mit groß**em** Balkon zu vermieten.*
+% Reading task "match the adverts": you only need the meaning. In your own text about a flat or a job you need the endings.
+& adjektiv adjektiv3
+= {Frisches} Brot schmeckt am besten. (frisch) // das Brot
+= Ich mag {starken} Kaffee. (stark) // der Kaffee, accusative
+= Bei {schlechtem} Wetter bleiben wir hier. (schlecht) // das Wetter, dative
+= Er hat zwei {kleine} Kinder. (klein) // After a number: -e
+= Alle {kleinen} Kinder schlafen. (klein) // After alle: -en
+? Suppe mit ___ Gemüse | frischem | frischen | frisches
+? viele ___ Leute | nette | netten | netter
+? ___ Damen und Herren | Sehr geehrte | Sehr geehrten | Sehr geehrter // No article, plural: -e
+# verben-infinitiv|A2|16|Verbs with a second verb but no zu
+> Modal verbs aren't the only ones. gehen, lernen, bleiben, sehen, hören, helfen and lassen do it too.
+|~|
+| gehen | Ich **gehe** heute **schwimmen**. |
+| lernen | Meine Tochter **lernt lesen**. |
+| bleiben | **Bleiben** Sie bitte **sitzen**! |
+| sehen, hören | Ich **höre** ihn **singen**. |
+| helfen | Ich **helfe** dir **kochen**. |
+| lassen | Ich **lasse** mir die Haare **schneiden**. |
+| fahren, kommen | Wir **fahren einkaufen**. |
+Perfekt: *Ich bin schwimmen **gegangen**. Sie hat lesen **gelernt**. Er ist sitzen **geblieben**.* With *sehen, hören, lassen* two infinitives: *Ich habe ihn singen **hören**.*
+@ Conjugate the first verb, put the second one at the end as an infinitive, no *zu*.
++ Gehen wir morgen wandern? // Shall we go hiking tomorrow?
++ Er lernt gerade Auto fahren. // He's learning to drive at the moment.
++ Ich höre die Kinder lachen. // I can hear the children laughing.
++ Bleib doch noch ein bisschen sitzen! // Do stay seated a little longer!
+! *Ich gehe zu schwimmen* is wrong. So is *Ich gehe für schwimmen*.
+& satzklammer lassen infinitiv-zu
+~ Ich gehe heute Abend tanzen. | Heute Abend gehe ich tanzen.
+~ Wir gehen am Samstag einkaufen. | Am Samstag gehen wir einkaufen.
+? Ich lerne ___. | schwimmen | zu schwimmen | schwimme
+? Bitte bleiben Sie ___! | stehen | gestanden | zu stehen
+? Ich sehe ihn ___. | kommen | zu kommen | kommt
+= Er ist gestern joggen {gegangen}. (gehen)
+= Hast du ihn {kommen} hören? (kommen)
+= Ich habe mit sechs Jahren schwimmen {gelernt}. (lernen)
 # praeteritum|A2|17|The Präteritum of all verbs
 > The past tense of newspapers, stories and reports.
 | | regular: machen | irregular: gehen | mixed: denken |
@@ -185,6 +644,19 @@ Frequent: *kommen – kam, geben – gab, finden – fand, sprechen – sprach, 
 = 2015 {wurde} sie Lehrerin. (werden)
 = Die Kinder {spielten} im Garten. (spielen)
 ? Er ___ mir einen Brief. | schrieb | schriebt | schreibte
+@ Regular: stem + *-te* + ending (*ich machte, du machtest, wir machten*). Stem in *-t, -d*: *-ete* (*arbeitete*).
+@ Irregular: new vowel, no ending for *ich* and *er*: *ich ging, er kam*.
+@ Mixed: new vowel **and** *-te*: *brachte, dachte, kannte, wusste, nannte, rannte*.
+The three forms belong together. Learn them as a song: *gehen, ging, gegangen – finden, fand, gefunden – schreiben, schrieb, geschrieben*.
++ Er kam ins Zimmer und setzte sich. // He came into the room and sat down.
++ Es war einmal ein König. // Once upon a time there was a king.
++ Früher gab es hier ein Kino. // There used to be a cinema here.
++ Wir blieben drei Tage in Salzburg. // We stayed in Salzburg for three days.
+% You read it in every newspaper text. For your own B1 story you may use Perfekt or Präteritum. Don't jump back and forth without a reason.
+& partizip praeteritum-aux plusquam
+= Sie {schrieb} mir einen langen Brief. (schreiben)
+= Wir {arbeiteten} bis Mitternacht. (arbeiten)
+= Ich {dachte}, du kommst nicht. (denken)
 # als-wenn|A2|17|als or wenn?
 > One event in the past: als. Repeated, present or future: wenn.
 - **Als** ich klein war, wohnten wir in Graz. (one period in the past)
@@ -196,6 +668,43 @@ Frequent: *kommen – kam, geben – gab, finden – fand, sprechen – sprach, 
 = {Als} der Film zu Ende war, gingen wir nach Hause.
 ? ___ ich gestern nach Hause kam, war niemand da. | Als | Wenn | Wann
 ? ___ du kommst, essen wir. | Wenn | Als | Wann
+@ Past? Did it happen **once** (or was it one period)? *als*. **Several times**? *wenn*, often with *immer* or *jedes Mal*.
+@ Present or future? Always *wenn*.
+@ A question about time? Always *wann*: *Ich weiß nicht, **wann** er kommt.*
++ Als ich zehn war, zogen wir nach Wien. // When I was ten we moved to Vienna.
++ Immer wenn es schneite, waren wir draußen. // Whenever it snowed we were outside.
++ Wenn ich groß bin, werde ich Pilotin. // When I grow up I'll be a pilot.
+& temporal weil-dass
+? ___ ich ihn das erste Mal sah, war er noch Student. | Als | Wenn | Wann
+? Weißt du, ___ der Zug kommt? | wann | wenn | als // A question about time
+= {Wenn} ich krank war, kochte meine Oma immer Suppe. // Every time
+# wortbildung2|A2|17|Building words 2: adjectives and small forms
+> A handful of endings unlocks hundreds of adjectives.
+| Ending | Meaning | Examples |
+| -ig | has it | die Sonne → sonn**ig**, der Hunger → hungr**ig** |
+| -lich | in this way, typical | der Freund → freund**lich**, der Tag → täg**lich** |
+| -isch | origin, belonging | Österreich → österreich**isch**, die Politik → polit**isch** |
+| -los | without | die Pause → pausen**los** |
+| -voll | full of | der Wert → wert**voll** |
+| -bar | can be done | trinken → trink**bar** |
+| un- | not | **un**möglich, **un**gesund |
+**Small forms**: *-chen* and *-lein* make things small or cute, always **das**, usually with umlaut: der Hund → das H**ü**ndchen, das Brot → das Br**ö**tchen. In Austria *-erl* and *-l*: *das Sackerl, das Stück**erl**, das Mädel*.
+@ Unknown adjective? Take off the ending and look for the noun or verb inside.
+@ Unknown noun in *-chen, -erl, -l*? Look for the big one.
++ Das Wetter ist heute sonnig und windig. // The weather is sunny and windy today.
++ Ist das Wasser trinkbar? // Is the water drinkable?
++ Ich hätte gern ein Sackerl, bitte. // I'd like a bag, please. (Austria)
++ Die Zeitung erscheint täglich. // The newspaper comes out daily.
+! Nationality adjectives are lower case: *die österreichische Küche*.
+& wortbildung1 wortbildung adjektiv-suffixe
+? der Regen: Das Wetter ist ___. | regnerisch | regenlich | regenlos
+? der Freund: Sie ist sehr ___. | freundlich | freundisch | freundig
+? ohne Arbeit = ___ | arbeitslos | unarbeitlich | arbeitsvoll
+? das Haus, klein: das ___ | Häuschen | Hauschen | Hausling
+= jeden Monat = {monatlich} // der Monat + -lich
+= Das kann man essen. Es ist {essbar}.
+= Aus Italien: {italienischer} Käse // -isch + adjective ending
+= Er hat Hunger. Er ist {hungrig}.
 # relativ1|A2|18|Relative clauses 1: nominative and accusative
 > Gender from the noun, case from the clause, verb at the end.
 Das ist der Mann. **Er** wohnt nebenan. → Das ist der Mann, **der** nebenan wohnt.
@@ -210,8 +719,21 @@ Das ist der Mann. Ich kenne **ihn**. → Das ist der Mann, **den** ich kenne.
 = Das ist der Kollege, {der} mir geholfen hat.
 > Das ist das Buch. Ich habe es gelesen. => Das ist das Buch, das ich gelesen habe.
 ? Der Mann, ___ du suchst, ist nicht da. | den | der | dem
+@ Take gender and number from the noun before the comma.
+@ Ask for the job inside the relative clause: subject → nominative, object → accusative.
+@ Comma, pronoun, …, verb at the end. If the main clause continues, second comma.
++ Das ist die Kollegin, die mir geholfen hat. // That's the colleague who helped me.
++ Der Film, den wir gesehen haben, war toll. // The film we saw was great.
++ Kennst du ein Restaurant, das am Sonntag offen hat? // Do you know a restaurant that's open on Sundays?
+! German can never leave the pronoun out: "the film we saw" → *der Film, **den** wir gesehen haben*.
+% A relative clause is the quickest way to show B1 level in a description: *Auf dem Bild sieht man eine Frau, **die** …*
+& relativ2 relativ3
+= Wo ist der Schlüssel, {der} hier lag? // Subject: der
+= Die Leute, {die} hier wohnen, sind nett.
+? Das ist der Pullover, ___ ich gestern gekauft habe. | den | der | das // Object, der Pullover
 # verb-praep1|A2|18|Verbs with prepositions 1
 > Learn the preposition with the verb. It is almost never the English one.
+|~|
 | warten **auf** + A | sich freuen **auf** (future) / **über** (now) + A |
 | denken **an** + A | sich interessieren **für** + A |
 | sprechen **mit** + D **über** + A | teilnehmen **an** + D |
@@ -226,3 +748,39 @@ Questions: thing → **wo(r)** + preposition: **Worauf** wartest du? Person → 
 = {Worauf} wartest du? – Auf den Zug.
 = {Mit} wem sprichst du?
 ? ___ interessierst du dich? – Für Kunst. | Wofür | Für was | Worüber
+@ Learn three things together: verb, preposition, case: *warten auf + Akkusativ*.
+@ *auf* and *über* after verbs almost always take the accusative. *mit, von, nach, zu, bei, aus* always the dative, *für, um, gegen* always the accusative.
+@ Ask a question: thing → *worauf, wofür, womit*. Person → *auf wen, für wen, mit wem*.
++ Ich warte seit einer Stunde auf den Bus. // I've been waiting for the bus for an hour.
++ Interessierst du dich für Politik? // Are you interested in politics?
++ Woran denkst du gerade? // What are you thinking about right now?
++ Sie kümmert sich um ihre Eltern. // She takes care of her parents.
+! *Ich warte für dich* is wrong. "wait for" is *warten **auf***.
+% ÖSD reading and gap tasks at B1 and B2 ask for exactly these prepositions. The full list of 150 is in the library.
+& verb-praep2 adj-praep nomen-praep
+? Ich freue mich ___ deinen Besuch nächste Woche. | auf | über | für // Future: auf
+? ___ telefonierst du? Mit Anna. | Mit wem | Womit | Mit was
+= Ich habe von {dir} geträumt. (du) // von + dative
+# passiv-a2|A2|18|Das Auto wird repariert: first look at the passive
+> Nobody cares who does it. Only what happens matters.
+| | ich/es | sie (pl.) |
+| Present | Das Auto **wird repariert**. | Die Autos **werden repariert**. |
+| Past | Das Auto **wurde repariert**. | Die Autos **wurden repariert**. |
+| With modal | Das Auto **muss repariert werden**. | Die Autos **müssen repariert werden**. |
+In speech *man* is often easier: ***Man** repariert das Auto.*
+@ The object of the active sentence becomes the subject: *Jemand repariert **den** Wagen* → ***Der** Wagen wird repariert.*
+@ *werden* in position 2, participle at the end.
++ Hier wird Deutsch gesprochen. // German is spoken here.
++ Das Haus wurde 1890 gebaut. // The house was built in 1890.
++ Die Tür wird um acht Uhr geschlossen. // The door is closed at eight.
++ Das Formular muss unterschrieben werden. // The form has to be signed.
+% Signs, instructions and news are full of it: *Es wird gebeten …, Die Straße wird gesperrt.* At A2 understanding it is enough.
+& werden passiv
+? Der Brief ___ heute geschickt. | wird | ist | hat
+? Die Häuser ___ 1950 gebaut. | wurden | wurde | werden
+= In Österreich {wird} viel Kaffee getrunken. (werden)
+= Das Zimmer wird jeden Tag {geputzt}. (putzen)
+= Mein Fahrrad {wurde} gestern gestohlen. (werden, past)
+> Man öffnet das Geschäft um neun. (Passiv) => Das Geschäft wird um neun geöffnet. || Um neun wird das Geschäft geöffnet.
+> Man spricht hier Englisch. (Passiv) => Hier wird Englisch gesprochen. || Englisch wird hier gesprochen. || Es wird hier Englisch gesprochen.
+~ Das Auto muss repariert werden.

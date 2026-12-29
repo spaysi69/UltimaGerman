@@ -21,6 +21,23 @@ German verbs change with the person. The stem stays, the ending moves. The same 
 = Maria {studiert} in Wien. (studieren)
 ? Peter und Eva ___ in Linz. | wohnen | wohnt | wohne
 ? Wo ___ du? | arbeitest | arbeitst | arbeitet
+@ Take the infinitive and remove *-en* (or *-n*): *wohnen* becomes *wohn-*.
+@ Ask who does it: ich, du, er/sie/es, wir, ihr, sie/Sie.
+@ Add the ending: *-e, -st, -t, -en, -t, -en*.
+@ Hard to pronounce? Put an *-e-* in between: *du arbeitest, er findet, es regnet*.
+- Verbs in *-eln, -ern*: ich samm**le**, wir samm**eln**. They only take *-n* in the plural.
+- The present also covers the future when a time word makes it clear: *Morgen **komme** ich später.*
+- With *seit* German uses the present: *Ich **lerne** seit zwei Jahren Deutsch.* (I have been learning …)
++ Ich wohne seit einem Jahr in Graz. // I have been living in Graz for a year.
++ Arbeitest du heute? // Are you working today?
++ Wir lernen jeden Tag eine Stunde. // We study for an hour every day.
++ Was machst du am Wochenende? // What are you doing at the weekend?
+! Don't add *bin*: *Ich bin lerne* is wrong. "I am learning" is simply *ich lerne*.
+% In the A1 speaking part you introduce yourself with this form: *Ich heiße …, ich komme aus …, ich wohne in …, ich arbeite als …*
+& vokalwechsel sein-haben
+= Ich {lerne} seit einem Jahr Deutsch. (lernen) // With *seit* German uses the present tense.
+= Es {regnet} heute. (regnen) // The stem *regn-* needs an extra *-e-*.
+? Du ___ sehr gut. | tanzt | tanzst | tanzest // Stem in *-z*: only add *-t*.
 # sein-haben|A1|1|sein and haben
 > The two most important verbs. Both are irregular, so learn them by heart.
 | | sein | haben |
@@ -42,6 +59,46 @@ German verbs change with the person. The stem stays, the ending moves. The same 
 = Ihr {habt} ein schönes Haus. (haben)
 ? Ich ___ Hunger. | habe | bin | hat
 ? Meine Schwester ___ 19 Jahre alt. | ist | hat | bist
+@ Say who or what somebody is, how they are, where they are, how old they are: *sein*.
+@ Say what somebody owns, feels (hunger, thirst, fear) or has time for: *haben*.
++ Ich bin müde und habe Hunger. // I'm tired and hungry.
++ Seid ihr schon da? // Are you there yet?
++ Hast du morgen Zeit? // Do you have time tomorrow?
++ Meine Eltern sind Lehrer. // My parents are teachers.
+! *Ich bin kalt* sounds as if you had a cold personality. Say *Mir ist kalt.*
+! No article with jobs: *Sie ist Ärztin*, not *Sie ist eine Ärztin*.
+& praesens
+= {Sind} Sie Herr Moser? (sein)
+= Wie alt {bist} du? (sein) // Age takes *sein*.
+? ___ ihr Durst? | Habt | Seid | Hat
+# pronomen-nom|A1|1|ich, du, er, sie, Sie: who is who
+> er, sie or es can replace any noun. The article decides which one.
+| | singular | plural |
+| 1st person | ich (I) | wir (we) |
+| 2nd person | du (you, one friend) | ihr (you, several friends) |
+| 3rd person | er, sie, es (he, she, it) | sie (they) |
+| formal | Sie (you) | Sie (you) |
+Things have a gender too: **der** Tisch → **er**, **die** Lampe → **sie**, **das** Handy → **es**, **die** Schuhe → **sie**.
+@ Talking to one friend, a child or family? *du*. Several of them? *ihr*.
+@ Talking to a stranger, an office, a teacher or an examiner? *Sie*, always with a capital letter.
+@ Talking about a thing? Look at its article: der → er, die → sie, das → es.
++ Der Kaffee ist gut, aber er ist heiß. // The coffee is good, but it's hot.
++ Wo ist die Tasche? Sie ist im Auto. // Where is the bag? It's in the car.
++ Kommt ihr aus Italien? // Are you (all) from Italy?
++ Kommen Sie bitte herein! // Please come in!
+! *es* is not the word for every "it". *Der Schlüssel? **Er** ist weg.*
+! *man* means "people in general" and takes the er-form: *Hier **spricht man** Deutsch.*
+% Use *Sie* with the examiners. With your exam partner agree on *du* or *Sie* and stay with it.
+& artikel personalpronomen
+? Die Suppe ist kalt. ___ schmeckt nicht. | Sie | Es | Er // die Suppe → sie
+? Der Film ist toll. ___ dauert zwei Stunden. | Er | Es | Sie // der Film → er
+? Das Zimmer ist klein, aber ___ ist hell. | es | er | sie // das Zimmer → es
+? Frau Huber, wo arbeiten ___? | Sie | du | ihr // *Frau* plus surname means formal: Sie.
+? Tom und Eva, woher kommt ___? | ihr | Sie | wir // Two people you call by first name: ihr.
+? Die Schuhe sind schön. ___ kosten 80 Euro. | Sie | Es | Er // Plural is always *sie*.
+= Das ist mein Bruder. {Er} wohnt in Linz. // der Bruder → er
+= Meine Frau und ich, {wir} haben zwei Kinder. // me + somebody else = wir
+= In Österreich trinkt {man} viel Kaffee. // People in general: man
 # satzbau|A1|1|Verb second: statements and questions
 > In a statement the verb is always the second element. In a yes/no question it comes first.
 | Position 1 | Verb | Rest |
@@ -59,15 +116,58 @@ Position 1 can be the subject, a time, a place or a question word, but only **on
 ~ Wann beginnt der Kurs?
 ~ Morgen kommt mein Bruder.
 ? Welcher Satz ist richtig? | Morgen lerne ich Deutsch. | Morgen ich lerne Deutsch. | Ich morgen lerne Deutsch.
-# artikel|A1|2|der, die, das: gender and plural
-> Every noun has a gender. Learn article + noun + plural as one unit.
-Endings give strong hints:
+@ Statement: put one element first, then the verb, then the rest.
+@ Subject not first? It goes directly behind the verb.
+@ Question with a question word: question word, verb, subject.
+@ Yes/no question: verb first.
++ Am Samstag gehen wir ins Kino. // On Saturday we're going to the cinema.
++ In Wien wohnt mein Onkel. // My uncle lives in Vienna.
++ Was machst du heute Abend? // What are you doing tonight?
++ Trinken Sie Kaffee? // Do you drink coffee?
+! One element can be several words: *Am nächsten Montag um acht Uhr **beginnt** der Kurs.*
+% Start two or three sentences of every exam text with a time or a place instead of *ich*. It instantly reads better.
+& w-fragen satzklammer konnektoren-a1
+? Heute ___ keine Zeit. | habe ich | ich habe | habe // *Heute* is position 1, so the verb comes next.
+~ Nach dem Kurs trinken wir einen Kaffee. | Wir trinken nach dem Kurs einen Kaffee. | Wir trinken einen Kaffee nach dem Kurs. | Einen Kaffee trinken wir nach dem Kurs.
+# w-fragen|A1|1|Question words, ja, nein and doch
+> W-word first, verb second. If the question contains a negative, "yes" is doch.
+| Word | Asks for | Example |
+| wer / wen / wem | a person (nominative, accusative, dative) | **Wer** ist das? **Wen** suchst du? **Wem** hilfst du? |
+| was | a thing | **Was** ist das? |
+| wo / woher / wohin | place, origin, direction | **Wo** wohnst du? **Woher** kommst du? **Wohin** fährst du? |
+| wann / wie lange / wie oft | time, duration, frequency | **Wann** beginnt der Kurs? |
+| wie | how, what is … like | **Wie** heißt du? **Wie** ist das Wetter? |
+| wie viel / wie viele | quantity (not countable / countable) | **Wie viel** kostet das? **Wie viele** Kinder hast du? |
+| warum | reason | **Warum** lernst du Deutsch? |
+| welcher, welche, welches | a choice | **Welcher** Tag ist heute? |
+| wessen | whose | **Wessen** Jacke ist das? |
+@ Listen for the W-word. It tells you what kind of answer is needed.
+@ No W-word and the verb is first? Answer with *ja* or *nein*.
+@ Is there a *nicht* or *kein* in the question and you disagree? Answer with *doch*.
++ Wie lange dauert der Film? // How long is the film?
++ Kommst du nicht mit? Doch, natürlich! // Aren't you coming along? Yes, of course I am!
++ Wohin gehst du? Nach Hause. // Where are you going? Home.
++ Wie viele Geschwister haben Sie? // How many brothers and sisters do you have?
+! *wer* means who, *wo* means where. English speakers mix them up constantly.
+! "What is your name?" is *Wie heißen Sie?*, not *Was ist Ihr Name?*
+% A1 speaking, part 2 and 3: you get a word card and have to ask a question. Practise turning any word into one: *Beruf* → *Was sind Sie von Beruf?*
+& satzbau
+? ___ kommst du? Aus Spanien. | Woher | Wo | Wohin
+? ___ fährst du? Nach Salzburg. | Wohin | Woher | Wo
+? ___ Geld brauchst du? | Wie viel | Wie viele | Wie lange // Money can't be counted in pieces: wie viel.
+? Hast du kein Auto? ___, es steht dort. | Doch | Ja | Nein // The question is negative and you contradict it.
+? ___ besuchst du am Sonntag? Meine Oma. | Wen | Wer | Wem // You visit somebody: accusative.
+? ___ gehört das Handy? Mir. | Wem | Wen | Wer // *gehören* takes the dative.
+= {Wann} beginnt der Kurs? Um neun Uhr.
+= {Warum/Wieso/Weshalb} lernst du Deutsch? Weil ich in Wien arbeite.
+~ Wie lange wohnst du schon hier?
+# artikel|A1|2|der, die, das: how to know which one
+> Four out of five nouns in this course show you their gender. Check five things in the same order, and learn the rest with a picture.
 | der | die | das |
 | -er (Computer), -ling, -ismus | -ung, -heit, -keit, -schaft | -chen, -lein |
 | days, months, seasons | -ion, -tät, -ik, -ur | -um, -ment |
 | weather (der Regen) | -ei, -enz, -anz | verbs as nouns (das Essen) |
 | male persons | most nouns in -e | metals, colours |
-Plural patterns: *-e* (Tische), *-er* with umlaut (Häuser), *-(e)n* (Frauen), *-s* (Autos), no ending (Lehrer). The article is always *die*.
 ! *das Mädchen* is neuter because of *-chen*. Grammar beats biology.
 ? ___ Zeitung | die | der | das
 ? ___ Mädchen | das | die | der
@@ -81,6 +181,22 @@ Plural patterns: *-e* (Tische), *-er* with umlaut (Häuser), *-(e)n* (Frauen), *
 = drei {Frauen} (die Frau)
 = viele {Autos} (das Auto)
 = fünf {Tische} (der Tisch)
+@ **Compound?** The last part decides: der Kurs → **der** Deutschkurs, die Karte → **die** Fahrkarte.
+@ **Ending?** *-ung, -heit, -keit, -schaft, -ion, -tät, -ik* are **die**. *-chen, -lein, -ment, -um* are **das**. *-ling, -ismus, -or, -ig* are **der**.
+@ **Meaning?** Men, days, months, seasons, weather and points of the compass are **der**. Women, trees, most flowers and numbers are **die**. Verbs and colours used as nouns, languages and most metals are **das**.
+@ **Shape?** Ends in *-e* and isn't a man: usually **die**. Made from a verb without any ending (*der Anfang, der Schlaf*): **der**. Starts with *Ge-*: usually **das**.
+@ **None of these?** Then learn the word with a picture. Give each gender one strong image in its colour: *der* is under water (blue), *die* is on fire (red), *das* is overgrown with green plants. Picture a table at the bottom of the sea and you won’t forget *der Tisch*.
++ Die Wohnung hat drei Zimmer. // The flat has three rooms.
++ Der Montag ist immer lang. // Monday is always long.
++ Das Essen schmeckt sehr gut. // The food tastes very good.
++ Die Fahrkarte kostet zehn Euro. // The ticket costs ten euros.
+! Learn *der Tisch, die Tische*, never just *Tisch*. A word without its article is only half learned.
+% A wrong article costs little on its own. But it drags the endings of adjectives, pronouns and cases with it, so it pays off at every level.
+& plural genus2 pronomen-nom
+? ___ Bahnhof | der | die | das // der Hof → der Bahnhof. The last part decides.
+? ___ Gesundheit | die | der | das // *-heit* is always die.
+? ___ Dienstag | der | die | das // Days are der.
+? ___ Brötchen | das | der | die // *-chen* is always das.
 # ein-kein|A1|2|ein, kein and nicht
 > *ein* introduces something new. *kein* negates a noun, *nicht* negates everything else.
 | | der | die | das | plural |
@@ -97,6 +213,49 @@ Plural patterns: *-e* (Tische), *-er* with umlaut (Häuser), *-(e)n* (Frauen), *
 ? Er kommt ___ aus Spanien. | nicht | kein | keine
 ? Das ist ___ Lampe. | eine | ein | einen
 ? Ich habe ___ Hunger. | keinen | nicht | kein
+@ New in the conversation? *ein/eine*. Already known, or only one exists? *der/die/das*.
+@ Say no to a noun that has *ein* or nothing in front: *kein*.
+@ Say no to anything else: *nicht*.
++ Das ist ein Hotel. Das Hotel ist neu. // That's a hotel. The hotel is new.
++ Ich trinke keinen Alkohol. // I don't drink alcohol.
++ Das ist nicht mein Koffer. // That's not my suitcase.
+& nicht nullartikel akkusativ
+= Das ist {ein} Problem, aber kein großes. // das Problem → ein
+= Nein, ich habe {keinen} Bruder. // der Bruder, accusative: keinen
+# plural|A1|2|Plural: five patterns and how to guess them
+> The article is always die. The ending depends mostly on the gender.
+| Pattern | Typical for | Examples |
+| **-e** (often with umlaut) | half of all *der* words, many *das* words | der Tisch → Tisch**e**, der Stuhl → St**ü**hl**e** |
+| **-(e)n** | almost all *die* words | die Frau → Frau**en**, die Lampe → Lampe**n** |
+| **-er** (umlaut if possible) | short *das* words | das Kind → Kind**er**, das Haus → H**äu**s**er** |
+| **no ending** (sometimes umlaut) | *der/das* words in *-er, -el, -en, -chen* | der Lehrer → Lehrer, der Apfel → **Ä**pfel |
+| **-s** | foreign words, words ending in *-a, -i, -o, -u* | das Auto → Auto**s**, das Handy → Handy**s** |
+@ *die* word? Add *-n* or *-en*. That is right for 93 % of the *die* words in this course.
+@ Ends in *-er, -el, -en, -chen* and is *der* or *das*? Leave it as it is and check for an umlaut.
+@ Ends in a full vowel or comes from English? Add *-s*.
+@ Any other *der* or *das* word? Add *-e*. Only short everyday *das* words take *-er* (*Kind, Haus, Buch, Bild, Glas*).
+- *-in* doubles the n: die Freundin → Freundin**nen**. *-nis* doubles the s: das Zeugnis → Zeugnis**se**.
+- Short *die* words with umlaut: die Stadt → St**ä**dt**e**, die Hand → H**ä**nd**e**, die Nacht → N**ä**cht**e**, die Wurst → W**ü**rst**e**. Also die Mutter → M**ü**tter, die Tochter → T**ö**chter.
+- Only plural: *die Eltern, die Leute, die Geschwister, die Ferien, die Möbel, die Kosten*. Only singular: *das Obst, das Gemüse, das Geld, der Hunger, die Polizei*.
+- *-um* and *-us* change: das Museum → Muse**en**, das Zentrum → Zentr**en**, der Bus → Bus**se**.
++ Die Kinder spielen im Garten. // The children are playing in the garden.
++ Wir haben zwei Töchter. // We have two daughters.
++ Die Städte in Österreich sind schön. // The cities in Austria are beautiful.
++ Ich brauche drei Fahrkarten. // I need three tickets.
+! The dative plural adds *-n*: *mit den Kinder**n***. Not after *-s*: *mit den Autos*.
+! Amounts stay singular: *zwei **Kilo** Äpfel, drei **Stück** Kuchen, zwei **Glas** Wasser*.
+% Word lists in the exam and in DaF kompakt show the plural after the comma: *der Zug, ¨-e* means *die Züge*.
+& artikel
+= zwei {Stühle} (der Stuhl) // Most der words: umlaut + -e
+= drei {Kinder} (das Kind) // Short das word: -er
+= viele {Lampen} (die Lampe) // die word: -n
+= zwei {Brüder} (der Bruder) // -er stays, only the umlaut changes.
+= vier {Handys} (das Handy) // English word: -s
+= zwei {Freundinnen} (die Freundin) // -in doubles the n.
+= drei {Städte} (die Stadt) // Short die word: umlaut + -e
+= viele {Museen} (das Museum) // -um becomes -en.
+? zwei ___ | Mädchen | Mädchens | Mädchener // -chen never changes.
+? drei ___ Äpfel | Kilo | Kilos | Kilone // Amounts stay singular.
 # akkusativ|A1|3|The accusative: the direct object
 > Only masculine changes: der → den, ein → einen.
 The direct object answers *wen?* or *was?*
@@ -114,6 +273,18 @@ Accusative verbs: *haben, kaufen, essen, trinken, nehmen, sehen, brauchen, suche
 = Hast du {einen} Bruder?
 ? Das ist ___ Apfel. | ein | einen | eine
 ? Ich esse ___ Apfel. | einen | ein | einem
+@ Find the verb. Find who does it: that's the nominative.
+@ Ask *wen?* or *was?*: that's the accusative.
+@ Is the noun masculine? Change *der* to *den*, *ein* to *einen*. Everything else stays.
++ Ich suche einen Parkplatz. // I'm looking for a parking space.
++ Kennst du den neuen Kollegen? // Do you know the new colleague?
++ Hier gibt es keinen Bäcker. // There's no baker here.
++ Wir nehmen die Suppe und den Salat. // We'll have the soup and the salad.
+! After *sein, werden, bleiben, heißen* there is no object: *Er ist **ein** guter Koch.*
+& ein-kein praep-akk faelle dativ
+= Ich habe {einen} Termin beim Arzt. (ein) // der Termin → einen
+= Er isst {den} Apfel. (der)
+? Das ist ___ guter Film. | ein | einen | eine // After *sein*: nominative.
 # vokalwechsel|A1|3|Verbs that change their vowel
 > In the du- and er-forms, e becomes i/ie and a becomes ä.
 | | essen | sprechen | lesen | fahren | nehmen |
@@ -131,6 +302,76 @@ More: *geben → gibt, sehen → sieht, helfen → hilft, schlafen → schläft,
 = Er {schläft} lange. (schlafen)
 = Was {gibt} es zum Essen? (geben)
 = Ihr {sprecht} sehr gut Deutsch. (sprechen)
+@ Check the vowel in front of *-en*. Is it *e* or *a*? Then look the verb up once.
+@ Change it only for *du* and *er/sie/es*.
+@ The ending stays as usual: *-st* and *-t*.
+Special: *wissen*: ich **weiß**, du **weißt**, er **weiß**. *halten*: du **hältst**, er **hält**. *laden (einladen)*: er **lädt**. *werden*: du **wirst**, er **wird**.
++ Mein Sohn liest gern Comics. // My son likes reading comics.
++ Fährst du mit dem Bus? // Are you going by bus?
++ Sie spricht vier Sprachen. // She speaks four languages.
++ Was isst du zum Frühstück? // What do you have for breakfast?
+! Not every verb with *e* or *a* changes: *er geht, er lebt, er macht, er sagt*.
+& praesens imperativ
+= Maria {schläft} noch. (schlafen)
+= Der Bus {hält} hier nicht. (halten) // No extra -et: er hält
+? Ich ___ das nicht. | weiß | wisse | wisst // wissen: ich weiß, er weiß
+# gern|A1|3|gern, lieber, am liebsten and mögen
+> To say you like doing something, add gern to the verb. To say you like a thing, use mögen.
+|~|
+| like an activity | verb + **gern** | Ich koche **gern**. |
+| like a thing or person | **mögen** + accusative | Ich **mag** den Film. |
+| prefer | **lieber** | Ich trinke **lieber** Tee. |
+| like best | **am liebsten** | **Am liebsten** esse ich Pizza. |
+| would like (now) | **möchte** or **hätte gern** | Ich **möchte** einen Kaffee. |
+*mögen*: ich mag, du magst, er mag, wir mögen, ihr mögt, sie mögen.
+@ Is it an activity (a verb)? Put *gern* after the verb: *Ich lese gern.*
+@ Is it a noun? Use *mögen*: *Ich mag Musik.*
+@ Are you ordering or asking for something now? Use *möchte* or *hätte gern*.
++ Spielst du gern Tennis? // Do you like playing tennis?
++ Ich stehe nicht gern früh auf. // I don't like getting up early.
++ Ich hätte gern zwei Semmeln. // I'd like two rolls, please.
++ Was machst du am liebsten? // What do you like doing best?
+! *Ich mag schwimmen* is understood, but *Ich schwimme gern* is what people say.
+! *nicht gern* means you don't enjoy it. *lieber nicht* means "better not".
+% *Was machen Sie gern in der Freizeit?* comes up in almost every A1 and A2 oral exam. Prepare three answers with *gern, lieber, am liebsten*.
+& modalverben komparativ
+? Ich ___ Schokolade. | mag | gern | möge // A thing: mögen
+? Ich tanze ___. | gern | mag | lieb // An activity: verb + gern
+? Kaffee oder Tee? Ich trinke ___ Tee. | lieber | gern | am liebsten // Choosing between two: lieber
+= {Magst} du Katzen? (mögen)
+= Von allen Sportarten schwimme ich am {liebsten}. // best of all: am liebsten
+= Guten Tag, ich {hätte} gern ein Kilo Tomaten. // In a shop: ich hätte gern
+~ Ich gehe nicht gern ins Museum.
+~ Am liebsten höre ich Musik. | Ich höre am liebsten Musik. | Musik höre ich am liebsten.
+# nullartikel|A1|3|When there is no article
+> No article with names, jobs, most countries, materials and indefinite amounts.
+| No article | Example |
+| names, cities, most countries | Eva wohnt in **Wien**. Ich komme aus **Italien**. |
+| jobs, nationality after *sein, werden* | Er ist **Koch**. Sie ist **Österreicherin**. |
+| food, drinks, materials in general | Ich trinke **Wasser**. Das ist aus **Holz**. |
+| plural of *ein* | Ich kaufe **Äpfel**. (one: **einen** Apfel) |
+| after amounts | eine Tasse **Kaffee**, ein Kilo **Tomaten**, zwei Flaschen **Milch** |
+| languages, school subjects | Ich lerne **Deutsch**. |
+| fixed phrases | nach **Hause**, zu **Fuß**, **Zeit** haben, **Hunger** haben |
+Countries **with** article: **die** Schweiz, **die** Türkei, **die** Slowakei, **die** Ukraine, **der** Iran, **der** Irak, and in the plural **die** USA, **die** Niederlande. So: *aus **der** Türkei, in **die** Schweiz, in **den** USA*.
+@ One specific, known thing? *der/die/das*.
+@ One of several, not specific? *ein/eine*.
+@ Several unspecific things, or something you can't count? No article.
++ Meine Schwester ist Krankenpflegerin. // My sister is a nurse.
++ Ich hätte gern eine Tasse Tee. // I'd like a cup of tea.
++ Wir fahren im Sommer in die Türkei. // We're going to Turkey in summer.
++ Haben Sie Kinder? // Do you have children?
+! No *von* in amounts: *ein Glas Wasser*, not *ein Glas von Wasser*.
+! With an adjective the article comes back: *Sie ist **eine gute** Ärztin.* *das schöne Wien.*
+& ein-kein praep-ort
+? Mein Vater ist ___. | Arzt | ein Arzt | der Arzt // Jobs after *sein*: no article
+? Sie kommt aus ___ Schweiz. | der | die | – // die Schweiz, *aus* + dative: aus der Schweiz
+? Ich kaufe ein Kilo ___. | Kartoffeln | von Kartoffeln | die Kartoffeln
+? Er lebt in ___ USA. | den | die | – // Plural + dative: in den USA
+? Er ist ___ sehr guter Lehrer. | ein | – | der // With an adjective the article is back.
+? Ich trinke morgens ___. | Kaffee | den Kaffee | eines Kaffees
+= Wir gehen zu {Fuß}. // Fixed phrase: zu Fuß
+= Möchten Sie {eine} Tasse Kaffee? // die Tasse. The article belongs to the amount.
 # trennbar|A1|4|Separable verbs
 > The prefix jumps to the end of the sentence.
 *aufstehen → Ich stehe um sieben Uhr **auf**.*
@@ -146,6 +387,18 @@ With a modal verb the verb stays together at the end: Ich muss um sieben Uhr **a
 = Er sieht am Abend {fern}. (fernsehen)
 = Wann {fängt} der Film an? (anfangen)
 = Wir laden dich {ein}. (einladen)
+@ Is the prefix a little word of its own (*ab, an, auf, aus, ein, mit, vor, zu …*) and stressed? It separates.
+@ Main clause: verb in position 2, prefix at the very end.
+@ Modal verb, subordinate clause or infinitive: written as one word at the end.
+@ Perfekt: *ge* goes between: *auf**ge**standen*. With *zu*: *auf**zu**stehen*.
++ Der Zug fährt um acht Uhr ab. // The train leaves at eight.
++ Rufst du mich heute Abend an? // Will you call me tonight?
++ Ich muss morgen früh aufstehen. // I have to get up early tomorrow.
++ Machen Sie bitte das Fenster zu! // Please close the window!
+& satzklammer partizip vorsilben
+= Wann {fängt} der Film {an}? (anfangen) // a → ä, prefix at the end
+= Ich {kaufe} im Supermarkt {ein}. (einkaufen)
+? Ich möchte dich morgen ___. | anrufen | rufen an | an rufen // After a modal verb it stays together.
 # zeit|A1|4|Time: um, am, im, von … bis
 > um for clock times, am for days, im for months and seasons.
 | Preposition | Use | Example |
@@ -164,6 +417,77 @@ With a modal verb the verb stays together at the end: Ich muss um sieben Uhr **a
 ? halb neun = | 8:30 | 9:30 | 9:15
 ? viertel nach sechs = | 6:15 | 5:45 | 6:45
 ? Wir treffen uns ___ Abend. | am | im | um
+@ A clock time? *um*.
+@ A day, a date or a part of the day? *am*.
+@ A month, a season or longer? *im*.
+@ A year on its own? Nothing: *Ich bin 1998 geboren.* Never *in 1998*.
++ Der Kurs beginnt am Montag um neun Uhr. // The course starts on Monday at nine.
++ Im August habe ich Urlaub. // I'm on holiday in August.
++ Ich arbeite von acht bis fünf. // I work from eight to five.
++ In der Nacht ist es ruhig. // It's quiet at night.
+! Habits take an *-s* and no preposition: *montags, abends, morgens*. *am Montag* is one particular Monday or every Monday.
+& zeit2 zahlen-datum
+? Ich bin ___ 1995 geboren. | – | in | im // A year stands alone.
+? ___ Nacht schlafe ich. | In der | Am | Im
+? Der Film beginnt ___ 20 Uhr. | um | am | im
+# konnektoren-a1|A1|4|und, aber, oder, denn, sondern
+> These five little words join two sentences without changing the word order.
+|~|
+| und | and | Ich koche **und** du deckst den Tisch. |
+| aber | but | Das Hotel ist schön, **aber** es ist teuer. |
+| oder | or | Bleibst du hier **oder** kommst du mit? |
+| denn | because | Ich bleibe zu Hause, **denn** ich bin krank. |
+| sondern | but (instead) | Ich komme nicht heute, **sondern** morgen. |
+*dann, danach, später* are different. They are position 1, so the verb follows: *Ich dusche, **dann frühstücke ich**.*
+@ Write the first sentence. Add the connector. It counts as position 0.
+@ Start the second sentence as if nothing had happened: subject, verb.
+@ With *dann, danach, zuerst*: verb straight after it.
++ Ich möchte kommen, aber ich habe keine Zeit. // I'd like to come, but I don't have time.
++ Zuerst kaufe ich ein, dann koche ich. // First I go shopping, then I cook.
++ Das ist kein Bier, sondern Apfelsaft. // That's not beer, it's apple juice.
++ Wir gehen nicht spazieren, denn es regnet. // We're not going for a walk because it's raining.
+! *sondern* only after a negative that you correct. Otherwise it's *aber*.
+! Comma before *aber, denn, sondern*. None is needed before *und, oder*.
+% *und, aber, denn, dann* already make an A1 or A2 message sound connected. Use at least two of them.
+& satzbau weil-dass konnektoren-b1
+? Er ist nicht aus Wien, ___ aus Linz. | sondern | aber | denn // *nicht* + correction: sondern
+? Die Wohnung ist klein, ___ sie ist billig. | aber | sondern | oder
+? Ich gehe ins Bett, ___ ich bin müde. | denn | weil | dann // Verb in position 2, so it's *denn*.
+? Zuerst duschen wir, dann ___. | frühstücken wir | wir frühstücken | wir haben Frühstück // *dann* is position 1.
+= Möchten Sie Tee {oder} Kaffee?
+= Ich heiße Ana {und} ich komme aus Spanien.
+~ Ich lerne Deutsch, denn ich arbeite in Graz. | Ich arbeite in Graz, denn ich lerne Deutsch.
+~ Dann gehen wir nach Hause. | Wir gehen dann nach Hause.
+# zahlen-datum|A1|4|Numbers, dates and clock times
+> Numbers up to 100 are read backwards: 25 is five-and-twenty.
+|~|
+| 1–12 | eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf |
+| 13–19 | dreizehn, vierzehn, … **sech**zehn, **sieb**zehn |
+| tens | zwanzig, drei**ß**ig, vierzig, **sech**zig, **sieb**zig |
+| 21–99 | einundzwanzig, fünfunddreißig, achtundneunzig |
+| big | hundert, zweihundertzehn, tausend, eine Million |
+**Ordinals**: 1–19 add *-te* (der vier**te**), from 20 *-ste* (der zwanzig**ste**). Irregular: der **erste**, der **dritte**, der **siebte**, der **achte**.
+**Dates**: *Heute ist **der** erste Mai.* On a date: ***am** ersten Mai*. Letters: *Wien, **den** 1. Mai* or *Wien, 1. Mai*.
+**Years**: 1985 = neunzehnhundertfünfundachtzig, 2027 = zweitausendsiebenundzwanzig.
+**Clock**: 7:15 Viertel nach sieben, 7:30 **halb acht**, 7:45 Viertel vor acht. Official: sieben Uhr dreißig.
+@ For numbers with two digits say the last one first: 47 = sieben-und-vierzig.
+@ For a date ask yourself: "what is today?" → *der … -te*. "when?" → *am … -ten*.
++ Heute ist der dritte Oktober. // Today is the third of October.
++ Ich habe am elften März Geburtstag. // My birthday is on the eleventh of March.
++ Es ist halb neun. // It's half past eight.
++ Das macht vierundzwanzig Euro fünfzig. // That's twenty-four euros fifty.
+! *halb neun* is 8:30. If you miss a train in the listening part, this is why.
+! In German numbers the comma marks the decimals: *3,50 Euro*. The dot separates thousands: *1.000*.
+% Phone numbers, prices and times are asked in every A1 and A2 listening test. Drill them under **Practice, Numbers by ear**.
+& zeit
+? 8:30 Uhr = halb ___ | neun | acht | zehn // You count towards the next hour.
+? 73 = ___ | dreiundsiebzig | siebenunddreißig | siebzigdrei
+? Ich komme am ___ Juni. | zweiten | zweite | zwei // When? am + -ten
+? Heute ist der ___ Mai. | siebte | siebente Mai | sieben // der siebte
+= 7. Oktober: am {siebten/siebenten} Oktober
+= 16 = {sechzehn} // The s drops out: sechzehn
+= 30 = {dreißig} // ß, not z
+= 45 = {fünfundvierzig}
 # modalverben|A1|5|Modal verbs
 > Modal verb in position 2, second verb as an infinitive at the very end.
 | | können | müssen | wollen | dürfen | sollen | möchte |
@@ -183,6 +507,19 @@ With a modal verb the verb stays together at the end: Ich muss um sieben Uhr **a
 ~ Kannst du mir bitte helfen?
 ? Der Arzt sagt, ich ___ viel trinken. | soll | will | darf
 ? Du ___ hier nicht parken. Das ist verboten! | darfst | musst | sollst
+@ Conjugate the modal verb and put it in position 2 (yes/no question: position 1).
+@ Put the other verb at the very end, as an infinitive, without *zu*.
+@ *ich* and *er/sie/es* are the same and have no ending: *ich kann, er kann*.
+Without a second verb it's fine if the meaning is clear: *Ich **muss** nach Hause. **Kannst** du Deutsch?*
++ Kann ich hier mit Karte zahlen? // Can I pay by card here?
++ Du musst nicht warten. // You don't have to wait.
++ Hier darf man nicht rauchen. // You're not allowed to smoke here.
++ Der Arzt sagt, ich soll viel trinken. // The doctor says I should drink a lot.
+% Requests in the A1 oral exam: ***Können** Sie mir bitte … geben?* Rules on signs: *Hier **darf** man (nicht) …*
+& satzklammer gern konj2-hoeflich
+? Die Kinder sind krank und ___ nicht in die Schule gehen. | dürfen | darf | müssen
+? Im Museum ___ man nicht laut sprechen. | darf | muss | will // must not = nicht dürfen
+= Meine Mutter sagt, ich {soll} mehr schlafen. (sollen) // Somebody else wants it: sollen
 # possessiv|A1|5|mein, dein, sein, ihr
 > Possessives take the same endings as ein/kein.
 | ich | du | er/es | sie | wir | ihr | sie | Sie |
@@ -198,8 +535,75 @@ Masculine and neuter without ending, feminine and plural with *-e*: mein Vater, 
 = Ist das {Ihr} Auto, Herr Huber?
 ? Kinder, wo sind ___ Schuhe? | eure | euer | eures
 ? Maria fährt mit ___ Auto. | ihrem | seinem | ihren
+@ Who owns it? Choose the word: ich → mein, er → sein, sie → ihr.
+@ Look at the noun that is owned. Is it *die* or plural? Add *-e*.
+@ Accusative masculine: *-en*. Dative: *-em, -er, -em, -en* as with *ein*.
+**Names** simply take *-s*, without an apostrophe: *Annas Bruder, Peters Auto*. After *-s, -ß, -x, -z* write an apostrophe: *Hans' Auto*. Or say *der Bruder von Anna*.
++ Das ist mein Mann und das sind unsere Kinder. // This is my husband and these are our children.
++ Sie besucht ihren Bruder. // She's visiting her brother.
++ Wo ist Annas Tasche? // Where's Anna's bag?
++ Ist das Ihr Schlüssel? // Is this your key?
+& akkusativ dativ
+? Das ist Lisa und das ist ___ Vater. | ihr | sein | ihre // Lisa = sie → ihr; der Vater: no ending
+? Paul sucht ___ Brille. | seine | sein | ihre // Paul = er → sein; die Brille: -e
+= Wir verkaufen {unser} Auto. (wir)
+= Das ist {Peters} Fahrrad. (Peter) // Name + s, no apostrophe
+# satzklammer|A1|5|The sentence bracket: two verbs hold everything together
+> One part of the verb in position 2, the other at the very end. Everything else stands in between.
+| Position 1 | Verb 1 | middle | Verb 2 |
+| Ich | **muss** | heute lange | **arbeiten**. |
+| Der Kurs | **fängt** | am Montag um neun | **an**. |
+| Wir | **haben** | gestern einen Film | **gesehen**. |
+| Heute | **möchte** | ich mit dir ins Kino | **gehen**. |
+The same bracket appears with modal verbs, separable verbs, the Perfekt, the future and the passive. Learn it once and you have five topics.
+@ Write the conjugated verb in position 2.
+@ Jump to the end and write the second part immediately.
+@ Fill the middle: **when**, then **how**, then **where**.
++ Ich möchte morgen mit dem Zug nach Linz fahren. // I'd like to take the train to Linz tomorrow.
++ Wir haben gestern im Garten gegessen. // We ate in the garden yesterday.
++ Um sechs Uhr stehe ich auf. // I get up at six.
++ Kannst du mir bitte helfen? // Can you help me, please?
+! English keeps the verbs together: "I must work today". German never does: *Ich muss heute **arbeiten***.
+% In the listening test wait for the end of the sentence. The real information, and often the *nicht*, comes last.
+& modalverben trennbar perfekt wortstellung-a2
+? Ich kann heute nicht ___. | kommen | komme | zu kommen
+? Wir müssen ___. | Milch kaufen | kaufen Milch | kaufe Milch // The infinitive goes last.
+~ Ich will am Samstag meine Tante besuchen. | Am Samstag will ich meine Tante besuchen. | Meine Tante will ich am Samstag besuchen. | Ich will meine Tante am Samstag besuchen.
+~ Wann stehst du morgen auf?
+~ Kannst du mir das Salz geben?
+~ Heute möchte ich nicht kochen. | Ich möchte heute nicht kochen.
+= Ich {rufe} dich später {an}. (anrufen)
+= Er {hat} den Film schon {gesehen}. (sehen, Perfekt)
+# nicht|A1|5|Where does nicht go?
+> As far right as possible, but before the part it can't jump over: verb 2, adjectives, places and manner.
+| nicht stands … | Example |
+| at the end, if there is only a verb and an object | Ich kenne den Mann **nicht**. |
+| before the second verb | Ich kann heute **nicht** kommen. |
+| before a separated prefix | Er ruft **nicht** an. |
+| before an adjective or adverb of manner | Das ist **nicht** gut. Sie fährt **nicht** schnell. |
+| before a place, direction or preposition | Ich wohne **nicht** in Wien. Er wartet **nicht** auf mich. |
+| directly before the word you correct | **Nicht** heute, sondern morgen. |
+@ Is there a noun with *ein* or without article? Use *kein* and stop here.
+@ Otherwise go to the end of the sentence.
+@ Step back over: verb 2 or prefix, adjective, place, preposition phrase. Put *nicht* there.
++ Ich verstehe diesen Satz nicht. // I don't understand this sentence.
++ Wir fahren heute nicht nach Graz. // We're not going to Graz today.
++ Das Hotel war nicht teuer. // The hotel wasn't expensive.
++ Ich habe gestern nicht gearbeitet. // I didn't work yesterday.
+! Time words stand before *nicht*: *Ich komme **heute nicht***.
+! *nicht mehr* = no longer, *noch nicht* = not yet, *auch nicht* = not either, *gar nicht* = not at all.
+& ein-kein satzklammer nicht2
+~ Ich kann dich heute nicht besuchen. | Heute kann ich dich nicht besuchen.
+~ Er wohnt nicht in Salzburg.
+~ Das Essen ist nicht gut.
+~ Ich habe dich nicht verstanden. | Dich habe ich nicht verstanden.
+? Ich habe ___ Geld dabei. | kein | nicht | keinen // Noun without article: kein
+? Ich kenne deinen Bruder ___. | nicht | kein | nichts
+? Sie ist ___ zu Hause. Sie kommt um acht. | noch nicht | nicht mehr | kein // not yet
+? Er raucht ___. Er hat aufgehört. | nicht mehr | noch nicht | nichts // no longer
 # personalpronomen|A1|6|mich, dich, ihn: pronouns in the accusative
 > Replace a noun you already know.
+|~|
 | Nom. | ich | du | er | sie | es | wir | ihr | sie/Sie |
 | Acc. | mich | dich | ihn | sie | es | uns | euch | sie/Sie |
 | Dat. | mir | dir | ihm | ihr | ihm | uns | euch | ihnen/Ihnen |
@@ -211,23 +615,108 @@ The pronoun follows the gender of the noun: Der Tisch ist schön. Ich nehme **ih
 = Besuchst du {uns} morgen? (wir)
 = Kann ich {Sie} etwas fragen, Frau Klein?
 ? Der Schrank ist zu groß. Ich nehme ___ nicht. | ihn | es | er
-# imperativ|A1|8|Giving instructions: the imperative
-> du: stem only. ihr: like the present. Sie: verb + Sie.
-| du | ihr | Sie |
-| Komm! | Kommt! | Kommen Sie! |
-| Nimm! | Nehmt! | Nehmen Sie! |
-| Fahr! (no umlaut) | Fahrt! | Fahren Sie! |
-| Steh auf! | Steht auf! | Stehen Sie auf! |
-| Sei leise! | Seid leise! | Seien Sie leise! |
-*bitte, mal, doch* make it friendlier: Komm doch mal her!
-! e→i verbs keep the change (Gib! Lies! Iss!), a→ä verbs lose it (Fahr! Schlaf!).
-= {Gehen} Sie geradeaus! (gehen)
-= {Komm} bitte her! (kommen, du)
-= {Nimm} die U-Bahn! (nehmen, du)
-= {Wartet} einen Moment! (warten, ihr)
-= {Sei} bitte pünktlich! (sein, du)
-= {Fahr} langsam! (fahren, du)
-? ___ Sie bitte links ab! | Biegen | Biegt | Bieg
+@ Which gender does the noun have? der → er, die → sie, das → es.
+@ Which case does the verb or preposition want? Accusative: *ihn, sie, es*. Dative: *ihm, ihr, ihm*.
+@ Pronouns come early: right after the verb.
++ Der Pullover ist schön. Ich nehme ihn. // The jumper is nice. I'll take it.
++ Ich rufe dich morgen an. // I'll call you tomorrow.
++ Kannst du uns helfen? // Can you help us?
++ Das Geschenk ist für sie. // The present is for her.
+! *Ich liebe es* only for a *das* word or a whole situation. *Den Kaffee? Ich liebe **ihn**.*
+& pronomen-nom dat-akk praep-akk
+? Wo ist mein Schlüssel? Ich finde ___ nicht. | ihn | es | er // der Schlüssel → ihn
+? Die Tomaten sind gut. Ich nehme ___. | sie | ihnen | es
+= Kennst du Maria? Ja, ich kenne {sie}.
+# ortspraep|A1|6|Where? in, an, auf with the dative
+> For a location (*wo?*), these prepositions take the dative.
+*in, an, auf, unter, über, vor, hinter, neben, zwischen*
+| | m/n | f | pl |
+| in | im Park, im Zimmer | in der Küche | in den Zimmern |
+| an | am Tisch, am Fenster | an der Wand | an den Wänden |
+| auf | auf dem Tisch | auf der Straße | auf den Stühlen |
+*in + dem = im, an + dem = am*
+! *zu Hause* = at home, *nach Hause* = (going) home.
+= Das Buch liegt auf {dem} Tisch.
+= Das Bild hängt an {der} Wand.
+= Ich bin {im} Büro.
+= Der Hund schläft unter {dem} Bett.
+= Die Apotheke ist neben {der} Bank.
+= Ich bleibe heute {zu} Hause.
+? Die Lampe steht zwischen ___ Sesseln. | den | die | der
+|~|
+| in | inside | im Kühlschrank |
+| auf | on top (touching) | auf dem Tisch |
+| über | above (not touching) | über dem Tisch |
+| unter | under | unter dem Bett |
+| an | at, on (vertical, at the edge) | an der Wand, am Fenster, am Meer |
+| neben | next to | neben der Bank |
+| vor / hinter | in front of / behind | vor dem Haus |
+| zwischen | between | zwischen der Post und dem Park |
+@ Ask *wo?* The answer is dative: der/das → *dem*, die → *der*, plural → *den*.
+@ Shorten: *in dem → im*, *an dem → am*.
++ Die Schlüssel liegen auf dem Tisch. // The keys are on the table.
++ Das Bild hängt an der Wand. // The picture is hanging on the wall.
++ Die Apotheke ist neben dem Supermarkt. // The chemist's is next to the supermarket.
++ Wir treffen uns vor dem Kino. // We'll meet in front of the cinema.
+& wechselpraep praep-dat
+= Die Katze liegt unter {dem} Bett. (das Bett)
+= Der Park ist hinter {der} Schule. (die Schule)
+# praep-akk|A1|6|für, ohne, um, durch, gegen: always accusative
+> Five prepositions, one case. Remember them as FUDGO: für, um, durch, gegen, ohne.
+|~|
+| für | for | Das ist **für dich**. |
+| ohne | without | **Ohne** mein**en** Mann fahre ich nicht. |
+| um | around, at (time) | Wir sitzen **um den** Tisch. **Um** acht Uhr. |
+| durch | through | Wir gehen **durch den** Park. |
+| gegen | against, around (time) | Das ist **gegen die** Regeln. **Gegen** acht. |
+| bis | until, as far as | **Bis nächsten** Montag! |
+| entlang | along (after the noun) | **den** Fluss **entlang** |
+@ See one of these words? The next noun is accusative. No thinking about movement or place.
+@ Masculine changes: *den, einen, meinen, keinen*. Pronouns: *mich, dich, ihn, uns, euch*.
+@ Usually no article after *ohne*: *ohne Zucker, ohne Auto*.
++ Ich kaufe ein Geschenk für meinen Bruder. // I'm buying a present for my brother.
++ Kaffee ohne Milch, bitte. // Coffee without milk, please.
++ Wir spazieren durch den Wald. // We're walking through the forest.
++ Hast du etwas gegen Kopfschmerzen? // Do you have something for a headache?
+! *für ich* and *für mir* are wrong. It's *für **mich***.
+! "For" a length of time in the past isn't *für*: *Ich war **zwei Wochen** in Rom.*
+& akkusativ praep-dat faelle
+= Das Paket ist für {den} Nachbarn. (der)
+= Ohne {dich} gehe ich nicht. (du)
+= Wir laufen um {den} See. (der See)
+= Er geht durch {die} Tür. (die Tür)
+? Die Blumen sind für ___. | sie | ihr | ihnen // für + accusative: sie
+? Ich bin gegen ___ Plan. | diesen | diesem | dieser
+? Ohne ___ Brille sehe ich nichts. | meine | meiner | mein
+? Bis ___ Woche! | nächste | nächsten | nächster // die Woche, accusative: nächste
+# man-etwas|A1|6|man, etwas, nichts, alles, jemand, niemand
+> Little words for people and things you don't want to or can't name.
+| people | things |
+| **man**: one, people | **etwas**: something |
+| **jemand**: somebody | **nichts**: nothing |
+| **niemand**: nobody | **alles**: everything |
+| **alle**: everybody (plural!) | **viel / wenig / mehr**: a lot / little / more |
+*man* only exists as a subject and takes the er-form. The other cases are *einen* and *einem*: *Das macht **einen** müde.*
+*jemand* and *niemand* can take endings: *Ich kenne niemand**en** hier. Ich helfe jemand**em**.*
+@ General rule or habit? *man*.
+@ A person you can't name? *jemand* or *niemand*.
+@ A thing? *etwas* or *nichts*.
++ Hier kann man gut essen. // You can eat well here.
++ Möchten Sie etwas trinken? // Would you like something to drink?
++ Ist da jemand? Nein, niemand. // Is anybody there? No, nobody.
++ Alle sind schon da. // Everybody's here already.
+! *nichts* = nothing, *nicht* = not: *Ich verstehe **nichts*** (nothing at all). *Ich verstehe das **nicht**.*
+! *alle* takes a plural verb: *Alle **kommen***. *alles* takes singular: *Alles **ist** gut.*
+% *man* is the easiest way to sound natural in the oral exam: *In meinem Land isst **man** …*
+& nicht indefinit
+? In Österreich sagt ___ „Grüß Gott“. | man | Mann | jemand
+? Ich habe Hunger. Ich möchte ___ essen. | etwas | nichts | jemand
+? Es ist dunkel. Ich sehe ___. | nichts | nicht | niemand
+? ___ sind zufrieden. | Alle | Alles | Jemand // Plural verb: alle
+? Hat ___ meine Brille gesehen? | jemand | man | etwas
+= Hier {darf} man nicht parken. (dürfen) // man + er-form
+= Danke, das ist {alles}. // At the till: that's all.
+= {Niemand} hat mir geholfen, ich war ganz allein.
 # dativ|A1|7|The dative
 > der/das → dem, die → der, plural → den + n.
 | | m | f | n | pl |
@@ -246,6 +735,77 @@ Short forms: *bei dem = beim, zu dem = zum, zu der = zur, von dem = vom*.
 = Seit {einem} Jahr lerne ich Deutsch.
 ? Die Jacke gehört ___ Bruder. | meinem | meinen | mein
 ? Ich danke ___, Frau Berger. | Ihnen | Sie | Ihr
+@ Is there one of the prepositions *aus, bei, mit, nach, seit, von, zu*? Dative.
+@ Is it one of the dative verbs (*helfen, danken, gefallen, gehören …*)? Dative.
+@ Does the noun answer *wem?* (to whom)? Dative.
+@ Then change: der/das → *dem*, die → *der*, plural → *den* + *-n* on the noun.
++ Ich fahre mit dem Fahrrad zur Arbeit. // I cycle to work.
++ Das Kleid gefällt mir. // I like the dress.
++ Wir wohnen bei meinen Eltern. // We live with my parents.
++ Wem gehört diese Jacke? // Whose jacket is this?
+! Plural nouns add *-n*: *mit den Kinder**n**, mit Freunde**n***.
+& praep-dat verben-dativ faelle akkusativ
+= Ich spreche mit {den} Kindern. (die Kinder)
+= Er wohnt bei {seiner} Tante. (seine) // die Tante, dative: seiner
+? Der Film gefällt ___ sehr. | ihr | sie | ihn // gefallen + dative
+# praep-dat|A1|7|aus, bei, mit, nach, seit, von, zu: always dative
+> Seven prepositions, one case. Say them as a rhyme until they come by themselves.
+|~|
+| aus | out of, from (origin) | **aus dem** Haus, **aus** Polen, **aus** Holz |
+| bei | at somebody's, near | **beim** Arzt, **bei** meiner Oma, **bei** Siemens |
+| mit | with, by (transport) | **mit dem** Bus, **mit** Freunden |
+| nach | to (cities, countries), after | **nach** Rom, **nach dem** Essen |
+| seit | since, for (still going on) | **seit einem** Jahr |
+| von | from, of, by | **vom** Bahnhof, ein Freund **von mir** |
+| zu | to (people, places, events) | **zum** Arzt, **zur** Post |
+Also: *ab* (from … on): **ab dem** 1. Mai, *gegenüber* (opposite): **gegenüber der** Kirche, *außer* (except): **außer mir**.
+@ See one of these words? Dative, always, even with movement.
+@ Join: *bei dem → beim, von dem → vom, zu dem → zum, zu der → zur*.
+@ Pronouns: *mir, dir, ihm, ihr, uns, euch, ihnen/Ihnen*.
++ Ich gehe zum Arzt. // I'm going to the doctor's.
++ Nach dem Kurs treffe ich mich mit einer Freundin. // After class I'm meeting a friend.
++ Seit einem Monat arbeite ich bei der Post. // I've been working at the post office for a month.
++ Von wem ist der Brief? // Who is the letter from?
+! *zu meine Mutter* is wrong, although you are moving: *zu mein**er** Mutter*.
+! *seit* goes with the present: *Ich **wohne** seit 2020 hier.*
+& dativ praep-akk faelle praep-ort
+= Ich komme gerade {vom} Zahnarzt. (von + der) // von dem → vom
+= Wir fahren mit {dem} Zug. (der)
+= Sie wohnt seit {einem} Jahr in Linz. (ein) // das Jahr → einem
+= Kommst du {zur} Party? (zu + die)
+? Kommst du mit ___? | mir | mich | ich
+? Nach ___ Arbeit bin ich müde. | der | die | dem
+? Ich war gestern bei ___ Freund. | einem | einen | ein
+? Alle waren da, außer ___. | ihm | ihn | er
+# faelle|A1|7|Which case? The four-step decision
+> Case shows who does what to whom. Four questions, always in the same order.
+| Case | Question | Job | der | die | das | plural |
+| Nominative | wer? was? | does it, or *is* it | der | die | das | die |
+| Accusative | wen? was? | the direct target | **den** | die | das | die |
+| Dative | wem? | the receiver | **dem** | **der** | **dem** | **den** -n |
+| Genitive | wessen? | the owner | **des** -s | **der** | **des** -s | **der** |
+@ Is there a **preposition** in front? It decides alone. *für, ohne, um, durch, gegen* → accusative. *aus, bei, mit, nach, seit, von, zu* → dative. *in, an, auf …* → wohin? accusative, wo? dative.
+@ No preposition: is the verb ***sein, werden, bleiben, heißen***? Nominative on both sides.
+@ Is it a **dative verb** (*helfen, danken, gefallen, gehören, schmecken, passen, antworten …*)? Dative.
+@ Everything else: who does it is nominative, the thing is accusative, the person who gets it is dative: *Ich gebe **dem Kind den Ball**.*
+Memory line for the articles: *dem, dem, den, der*: whatever ends in **-m** is always dative.
++ Der Lehrer gibt der Schülerin das Buch. // The teacher gives the pupil the book.
++ Ich danke dem Arzt für die Hilfe. // I thank the doctor for the help.
++ Der Mann ist mein Nachbar. // The man is my neighbour.
++ Meinem Bruder schenke ich ein Buch. // I'm giving my brother a book.
+! Position tells you nothing: *Den Mann beißt der Hund.* The dog bites, because *der* is nominative.
+% In reading tasks *den* and *dem* tell you who did something and who it happened to. Mark them when a sentence is confusing.
+& akkusativ dativ praep-akk praep-dat wechselpraep verben-dativ
+? Ich helfe ___ Frau. | der | die | den // helfen + dative
+? ___ Hund schläft. | Der | Den | Dem // Who sleeps? Nominative
+? Ich sehe ___ Hund. | den | der | dem // Whom do I see? Accusative
+? Wir gehen ohne ___ Hund. | den | dem | der // ohne + accusative
+? Wir gehen mit ___ Hund spazieren. | dem | den | der // mit + dative
+? Das ist ___ neuer Kollege. | unser | unseren | unserem // After *sein*: nominative
+? Er schenkt ___ Kindern Bücher. | den | die | der // The receivers, plural: den
+? Der Chef dankt ___ Team. | dem | das | den // danken + dative
+= Die Mutter gibt {dem} Baby die Flasche. (das Baby)
+= {Den} Film kenne ich schon. (der Film) // Object in position 1 is still accusative.
 # perfekt|A1|7|Talking about the past: the Perfekt
 > haben or sein in position 2, participle at the end.
 | Type | Rule | Example |
@@ -266,19 +826,161 @@ In speech Austrians and southern Germans use the Perfekt almost exclusively.
 = Habt ihr in Wien {studiert}? (studieren)
 ~ Gestern habe ich lange gearbeitet.
 ? Er ___ zu Hause geblieben. | ist | hat | wird
-# ortspraep|A1|6|Where? in, an, auf with the dative
-> For a location (*wo?*), these prepositions take the dative.
-*in, an, auf, unter, über, vor, hinter, neben, zwischen*
-| | m/n | f | pl |
-| in | im Park, im Zimmer | in der Küche | in den Zimmern |
-| an | am Tisch, am Fenster | an der Wand | an den Wänden |
-| auf | auf dem Tisch | auf der Straße | auf den Stühlen |
-*in + dem = im, an + dem = am*
-! *zu Hause* = at home, *nach Hause* = (going) home.
-= Das Buch liegt auf {dem} Tisch.
-= Das Bild hängt an {der} Wand.
-= Ich bin {im} Büro.
-= Der Hund schläft unter {dem} Bett.
-= Die Apotheke ist neben {der} Bank.
-= Ich bleibe heute {zu} Hause.
-? Die Lampe steht zwischen ___ Sesseln. | den | die | der
+@ Is there movement from A to B or a change of state, and no accusative object? *sein*. Otherwise *haben*.
+@ Put *haben* or *sein* in position 2.
+@ Put the participle at the very end.
++ Ich habe gestern lange geschlafen. // I slept long yesterday.
++ Wir sind mit dem Zug gefahren. // We went by train.
++ Hast du schon gegessen? // Have you eaten yet?
++ Was ist passiert? // What happened?
+! With an accusative object even movement verbs take *haben*: *Ich **habe** das Auto in die Garage gefahren.*
+% In the A2 and B1 oral exam you talk about past experiences. Perfekt plus *war* and *hatte* is all you need.
+& partizip satzklammer praeteritum-aux
+= Wir {sind} gestern nach Linz gefahren. // Movement: sein
+= Ich {habe} einen Brief geschrieben. // Accusative object: haben
+? Der Zug ___ schon abgefahren. | ist | hat | war
+# imperativ|A1|8|Giving instructions: the imperative
+> du: stem only. ihr: like the present. Sie: verb + Sie.
+| du | ihr | Sie |
+| Komm! | Kommt! | Kommen Sie! |
+| Nimm! | Nehmt! | Nehmen Sie! |
+| Fahr! (no umlaut) | Fahrt! | Fahren Sie! |
+| Steh auf! | Steht auf! | Stehen Sie auf! |
+| Sei leise! | Seid leise! | Seien Sie leise! |
+*bitte, mal, doch* make it friendlier: Komm doch mal her!
+! e→i verbs keep the change (Gib! Lies! Iss!), a→ä verbs lose it (Fahr! Schlaf!).
+= {Gehen} Sie geradeaus! (gehen)
+= {Komm} bitte her! (kommen, du)
+= {Nimm} die U-Bahn! (nehmen, du)
+= {Wartet} einen Moment! (warten, ihr)
+= {Sei} bitte pünktlich! (sein, du)
+= {Fahr} langsam! (fahren, du)
+? ___ Sie bitte links ab! | Biegen | Biegt | Bieg
+@ du-form: take *du kommst*, remove *du* and *-st*: *Komm!*
+@ ihr-form: take *ihr kommt*, remove *ihr*: *Kommt!*
+@ Sie-form: turn it round: *Kommen Sie!*
+@ *wir* for suggestions: *Gehen wir!* (Let's go!)
+Stems in *-t, -d, -ig* take an *-e* in the du-form: *Warte! Entschuldige!*
++ Ruf mich bitte an! // Please call me!
++ Nehmen Sie bitte Platz! // Please take a seat!
++ Hab keine Angst! // Don't be afraid!
++ Seid bitte leise! // Please be quiet!
+& vokalwechsel modalverben
+= {Lies} den Text noch einmal! (du, lesen)
+= {Warte} bitte! (du, warten) // Stem in -t: add -e
+? Kinder, ___ eure Zimmer auf! | räumt | räum | räumen
+# partizip|A1|8|Participles: the ones you really need
+> Regular verbs end in -t, irregular ones in -en. Learn the irregular ones in families.
+| Pattern | Verbs |
+| ei → ie/i | bleiben – **geblieben**, schreiben – **geschrieben**, steigen – **gestiegen**, schneiden – **geschnitten** |
+| e → o | nehmen – **genommen**, helfen – **geholfen**, sprechen – **gesprochen**, treffen – **getroffen**, sterben – **gestorben** |
+| i → u | finden – **gefunden**, trinken – **getrunken**, singen – **gesungen** |
+| ie → o | fliegen – **geflogen**, schließen – **geschlossen**, verlieren – **verloren** |
+| same vowel | essen – **gegessen**, fahren – **gefahren**, geben – **gegeben**, kommen – **gekommen**, lesen – **gelesen**, schlafen – **geschlafen**, sehen – **gesehen**, waschen – **gewaschen** |
+| mixed (-t) | bringen – **gebracht**, denken – **gedacht**, kennen – **gekannt**, wissen – **gewusst** |
+| odd | gehen – **gegangen**, sein – **gewesen**, stehen – **gestanden**, sitzen – **gesessen**, tun – **getan**, werden – **geworden** |
+@ Verb in *-ieren*? No *ge-*, ends in *-t*: *telefoniert*.
+@ Starts with *be-, ge-, er-, ver-, zer-, ent-, emp-, miss-*? No *ge-*: *bezahlt, verstanden*.
+@ Separable? *ge* in the middle: *an**ge**rufen, mit**ge**bracht*.
+@ Everything else: *ge-…-t*, or the irregular form from the table.
++ Ich habe meinen Schlüssel verloren. // I've lost my key.
++ Sie hat mir ein Buch mitgebracht. // She brought me a book.
++ Hast du die Rechnung schon bezahlt? // Have you paid the bill yet?
++ Wir sind zu Hause geblieben. // We stayed at home.
+! *gehört* belongs to both *hören* and *gehören*. The context tells you which.
+% Train all 1,060 verbs of the course under **Practice, Perfekt**. Five minutes a day is enough.
+& perfekt trennbar praeteritum
+= Ich habe dich nicht {verstanden}. (verstehen) // ver-: no ge-
+= Er hat drei Stunden {telefoniert}. (telefonieren) // -ieren: no ge-
+= Wann bist du {aufgestanden}? (aufstehen) // ge in the middle
+= Wir haben Wasser {getrunken}. (trinken)
+= Hast du den Bus {genommen}? (nehmen)
+= Das habe ich nicht {gewusst}. (wissen)
+= Ich habe die Tür {geschlossen}. (schließen)
+? Sie hat mir sehr ___. | geholfen | gehelft | gehilft
+? Er ist um elf ___. | eingeschlafen | geeinschlafen | eingeschlaft
+# verben-dativ|A1|8|Verbs with the dative: Das gefällt mir
+> A small group of verbs wants the person in the dative. English gives you no warning.
+|~|
+| gefallen | like | Das Bild gefällt **mir**. |
+| schmecken | taste good | Schmeckt **dir** die Suppe? |
+| gehören | belong to | Das Rad gehört **meiner** Schwester. |
+| helfen | help | Kannst du **ihm** helfen? |
+| danken | thank | Ich danke **Ihnen**. |
+| antworten | answer | Antworte **mir**! |
+| passen | fit, suit (time) | Die Hose passt **mir** nicht. |
+| fehlen | miss, be missing | Du fehlst **mir**. |
+| wehtun | hurt | **Mir** tut der Kopf weh. |
+| glauben | believe (a person) | Ich glaube **dir**. |
+| gratulieren | congratulate | Ich gratuliere **euch**! |
+Phrases: *Wie geht es **Ihnen**? **Mir** ist kalt / schlecht / langweilig. Es tut **mir** leid.*
+@ With *gefallen, schmecken, gehören, fehlen* the **thing** is the subject. Turn the English sentence round: "I like the city" → *Die Stadt gefällt mir.*
+@ The verb agrees with the thing: *Die Schuhe gefall**en** mir.*
++ Wie gefällt dir die Stadt? // How do you like the city?
++ Mir tun die Füße weh. // My feet hurt.
++ Der Termin passt mir gut. // The appointment suits me.
++ Es tut mir leid, ich bin zu spät. // I'm sorry, I'm late.
+! *Ich gefalle die Stadt* says the opposite: that the city likes you, and in wrong German.
+! *fragen, anrufen, besuchen* take the **accusative**: *Ich frage **dich**, ich rufe **dich** an.*
+& dativ faelle personalpronomen
+? Die Pizza schmeckt ___ nicht. | mir | mich | ich
+? ___ dir meine neuen Schuhe? | Gefallen | Gefällt | Gefallst // die Schuhe = plural
+? Ich frage ___ Lehrerin. | die | der | den // fragen + accusative
+? Ich antworte ___ Lehrerin. | der | die | den // antworten + dative
+= Das Auto gehört {meinem} Vater. (mein)
+= Wie geht es {Ihnen}, Frau Moser? (Sie)
+= {Mir} ist kalt. (ich)
+~ Kannst du mir bitte helfen? | Kannst du bitte mir helfen?
+# dieser|A1|8|dieser, welcher, der da
+> dieser and welcher take the endings of der, die, das.
+| | m | f | n | pl |
+| Nom. | dies**er** / welch**er** | dies**e** | dies**es** | dies**e** |
+| Acc. | dies**en** | dies**e** | dies**es** | dies**e** |
+| Dat. | dies**em** | dies**er** | dies**em** | dies**en** |
+In conversation a stressed *der, die, das* replaces the noun: *Welcher Pullover? **Der** da! **Den** nehme ich.*
+*das* points to anything, whatever its gender or number: ***Das** ist mein Bruder. **Das** sind meine Eltern.*
+@ Take the article the noun would have. Move its last letters to *dies-* or *welch-*: de**r** → diese**r**, da**s** → diese**s**, de**m** → diese**m**.
+@ Pointing at something new with *sein*? Always *das*.
++ Welcher Bus fährt zum Bahnhof? // Which bus goes to the station?
++ Dieses Kleid ist mir zu teuer. // This dress is too expensive for me.
++ Welchen Film möchtest du sehen? // Which film would you like to see?
++ Das sind meine Kinder. // These are my children.
+& artikel welcher-wasfuer
+? ___ Rock gefällt mir. | Dieser | Diese | Dieses // der Rock → dieser
+? ___ Schuhe möchten Sie anprobieren? | Welche | Welcher | Welchen
+? In ___ Haus wohnt Anna. | diesem | dieses | dieser // in + dative, das Haus
+? ___ sind meine Freunde. | Das | Die | Diese // Introducing: das, even in the plural
+= Ich nehme {diesen} Mantel. (dies-) // der Mantel, accusative
+= {Welches} Zimmer ist frei? (welch-) // das Zimmer
+= Der Käse ist gut. {Den} nehme ich. (der, object)
+= Mit {welchem} Zug kommst du? (welch-) // mit + dative, der Zug
+# wortbildung1|A1|8|Building words 1: compounds, -in, -er, un-
+> German builds long words from short ones. Read them from the end.
+| Pattern | What it does | Examples |
+| noun + noun | last part = the thing and the gender | die Hand + **der** Schuh → **der** Handschuh |
+| verb + noun | what it's for | schlafen + das Zimmer → das Schlafzimmer |
+| adjective + noun | what it's like | groß + die Eltern → die Großeltern |
+| **-in** | the woman (umlaut possible) | der Arzt → die **Ä**rzt**in** |
+| **-er** | the person or device | lehren → der Lehr**er**, der Kühlschrank |
+| **-ung** | the noun for an action | wohnen → die Wohn**ung** |
+| **un-** | the opposite | freundlich → **un**freundlich |
+| **-los** | without | die Arbeit → arbeits**los** |
+| **-bar** | can be done | essen → ess**bar** |
+| hell-, dunkel- | light, dark | **hell**blau, **dunkel**rot |
+@ Long word? Cut off the last part first. That's what it is: *Haustür**schlüssel*** is a key.
+@ Take the article from the last part.
+@ Read the front to find out which kind: a key for the house door.
++ Wo ist die Bushaltestelle? // Where is the bus stop?
++ Unsere Nachbarin ist Lehrerin. // Our neighbour is a teacher.
++ Das Wohnzimmer ist hell und groß. // The living room is bright and big.
++ Der Verkäufer war sehr unfreundlich. // The shop assistant was very unfriendly.
+! Don't translate from left to right. *Kindergarten* isn't a child of a garden.
+& artikel wortbildung2 wortbildung
+? ___ Handtasche | die | der | das // die Tasche
+? ___ Wörterbuch | das | die | der // das Buch
+? ___ Regenschirm | der | das | die // der Schirm
+? der Kunde, die ___ | Kundin | Kunderin | Kunde
+= Er hat keine Arbeit. Er ist {arbeitslos}.
+= Das Gegenteil von „glücklich“: {unglücklich}
+= Hier wohnen: die {Wohnung}
+= der Koch, die {Köchin} // Umlaut + -in

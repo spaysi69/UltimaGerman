@@ -21,7 +21,7 @@ def level(u): return 'A1' if u<=8 else 'A2' if u<=18 else 'B1' if u<=30 else 'B2
 def bare(s): return re.sub(r'\s*\([^)]*\)','',s).strip()
 out=[];seen=set()
 inline={}
-for f in ['a1','a2','b1','b2','extra','extra2']:
+for f in ['a1','a2','b1','b2','extra','extra2','extra3']:
     u=0
     for ln in open(f'{R}/content/vocab/{f}.txt',encoding='utf8'):
         ln=ln.rstrip('\n')
