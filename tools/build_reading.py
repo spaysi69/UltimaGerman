@@ -17,6 +17,9 @@ SEL = {
  'Community': 'Feuerwehr Rotes_Kreuz Notruf Verein Ehrenamt Sport Olympische_Spiele Fußball'}
 art = {a['klexikon_url'].rsplit('/', 1)[1]: a for a in json.load(open(K/'articles.json'))}
 out = []
+def slips(t):
+    """Typing slips in the originals: "mit mit", a space before the full stop."""
+    return re.sub(r' +([.?!,;:])(?=\s|$)', r'\1', re.sub(r'\b(mit|sind|und|in|von|zu|auf|ist|war|ein|eine|nicht|auch|für) \1\b', r'\1', t))
 def clean(t):
     t = re.sub(r'[ \t]+', ' ', t.replace('\u00ad', '')).strip()
     return t
@@ -33,7 +36,7 @@ for topic, names in SEL.items():
         for q in ps:
             if words > 420: break
             keep.append(q); words += len(q.split())
-        txt = '\n'.join(keep); sents = [s for s in re.split(r'(?<=[.!?])\s+', txt) if s]
+        txt = slips('\n'.join(keep)); sents = [s for s in re.split(r'(?<=[.!?])\s+', txt) if s]
         if words < 90: continue
         asl = words/len(sents); long = sum(len(w) > 9 for w in re.findall(r'\w+', txt))/words
         sc = asl*.55 + long*38

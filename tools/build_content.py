@@ -5,8 +5,8 @@ R = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else '.').resolve()
 C, D = R/'content', R/'data'
 errs = []
 def quotes(o):
-    """German texts are typed with a straight closing quote. Make it the right one."""
-    if isinstance(o, str): return re.sub(r'„([^"“”„]*)"', r'„\1“', o)
+    """Texts are typed with straight quotes. German gets „…“, English gets “…”."""
+    if isinstance(o, str): return re.sub(r'(?<![\w=])"([^"“”„\n]+)"(?!\w)', r'“\1”', re.sub(r'„([^"“”„]*)"', r'„\1“', o))
     if isinstance(o, list): return [quotes(x) for x in o]
     return {k: quotes(v) for k, v in o.items()} if isinstance(o, dict) else o
 def bad(*a): errs.append(' '.join(map(str, a)))
