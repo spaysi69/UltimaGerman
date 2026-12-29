@@ -17,6 +17,11 @@ const fresh = () => ({
 export let S = fresh(), C = {};
 // Version 2 added a sixth part to each station. Stations finished before that stay finished.
 function v2(s) { if (s && (s.v || 1) < 2) { for (const k in s.st || {}) { const a = s.st[k]; if (a.talk && a.words && a.grammar && a.write && a.speak) a.real = 1; } s.v = 2; } return s; }
+// Words that were listed twice: progress on the second entry moves to the one that stayed.
+const MOVED = { 'v:ausruhen': 'v:sich ausruhen', 'v:ansiedeln (sich)': 'v:ansiedeln', 'v:auseinandersetzen': 'v:sich auseinandersetzen', 'v:beschweren': 'v:sich beschweren' };
+for (const w of ['jeder', 'dieser', 'nächster', 'letzter', 'besonderer', 'mittlerer', 'eigener', 'solcher']) MOVED['x:' + w] = `x:${w}, ${w.slice(0, -1)}, ${w.slice(0, -1)}s`;
+MOVED['x:derselbe'] = 'x:derselbe, dieselbe, dasselbe';
+const current = id => MOVED[id.slice(2)] ? id.slice(0, 2) + MOVED[id.slice(2)] : id;
 let mem = null, storageOk = true;
 const read = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
 const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); storageOk = true; } catch { storageOk = false; } };
@@ -24,7 +29,7 @@ export const canStore = () => storageOk;
 function adopt(s) { v2(s); const f = fresh(); S = { ...f, ...s, set: { ...f.set, ...(s?.set || {}) } }; }
 export function boot(hot) {
   const s = hot?.s || read(KEY), c = hot?.c || read(CK);
-  if (s) adopt(s); if (c) C = c;
+  if (s) adopt(s); if (c) { C = {}; mergeCards(c); }
   if (!s) write(KEY, S);
 }
 let t1, t2, dirty = new Set(), listeners = new Set();
@@ -65,7 +70,7 @@ export function mergeState(o) {
   for (const k in o.dr || {}) { const a = S.dr[k], b = o.dr[k]; if (!a || b[1] > a[1]) S.dr[k] = b; }
   S.days = mergeDays(S.days, o.days || {}); S.ex = byId(S.ex, o.ex); S.tx = byId(S.tx, o.tx); S.rd = { ...o.rd, ...S.rd };
 }
-export function mergeCards(o) { let n = 0; for (const id in o || {}) if (!C[id] || o[id][8] > C[id][8]) { C[id] = o[id]; n++; } return n; }
+export function mergeCards(o) { let n = 0; for (const old in o || {}) { const id = current(old); if (!C[id] || o[old][8] > C[id][8]) { C[id] = o[old]; n++; if (id !== old) dirty.add(shard(id)); } } return n; }
 export async function connect() {
   const cl = window.claude; if (!cl?.use) return;
   try {

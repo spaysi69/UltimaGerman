@@ -155,8 +155,11 @@ for e in out:
     if x:e['ex']=x
     else:no[level(e['u'])]+=1
 os.makedirs(R+'/data',exist_ok=True)
+# Second entries of a word that is already taught with the same meaning. Filtered here, so units and ids of the others stay as they are.
+TWICE={'x:jeder','x:dieser','x:nächster','x:letzter','x:besonderer','x:mittlerer','x:eigener','x:solcher','x:derselbe','v:ausruhen','v:ansiedeln (sich)','v:auseinandersetzen','v:beschweren'}
 for lv in ['A1','A2','B1','B2']:
     L=[{k:v for k,v in e.items() if k[0]!='_'} for e in out if level(e['u'])==lv]
+    L=[x for x in L if x['id'] not in TWICE]
     json.dump(L,open(f'{R}/data/vocab-{lv.lower()}.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 json.dump(verbs,open(R+'/data/verbs.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 # ---- graded sentence bank (dictation / word order / cloze / translation)
