@@ -125,7 +125,7 @@ Traum|Träume|dream|dreams
 Haut|heute|skin|today
 @kons|Consonants in a row|Say every consonant, but no vowel between them. *pf* and *zw* are two quick sounds, *kn* starts with a real *k*, *st* and *sp* at the start are *scht* and *schp*. Long words: split them where the parts meet, *Berufs·praktikum*.
 Pfund|Fund|pound|find
-Pflug|Flug|plough|flight
+Pfand|fand|deposit|found
 Zweck|weg|purpose|away
 Knie|nie|knee|never
 Stein|Schein|stone|banknote
