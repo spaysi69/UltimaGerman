@@ -1,0 +1,36 @@
+# Nouns with two articles. = two meanings, ~ both are right. noun | article: meaning or place | ...
+= See | der: lake | die: sea
+= Leiter | der: boss, head | die: ladder
+= Band | das: ribbon, tape | der: volume of a book | die: music group
+= Teil | der: part of a whole | das: single piece, component
+= Schild | das: sign | der: shield
+= Verdienst | der: income | das: merit
+= Steuer | die: tax | das: steering wheel
+= Tor | das: gate, goal | der: fool
+= Gehalt | das: salary | der: content
+= Moment | der: instant | das: factor
+= Kiefer | der: jaw | die: pine tree
+= Erbe | das: inheritance | der: heir
+= Tau | der: dew | das: rope
+= Bund | der: alliance | das: bunch
+= Golf | das: golf | der: gulf
+= Pony | das: pony | der: fringe
+= Messer | das: knife | der: measuring device
+= Otter | der: otter | die: viper
+= Heide | die: heath | der: pagan
+~ E-Mail | die: in Germany | das: in Austria and Switzerland
+~ SMS | die: in Germany | das: in Austria and Switzerland
+~ Joghurt | der: in Germany | das: in Austria and Switzerland
+~ Cola | die: in Germany | das: in Austria and Switzerland
+~ Keks | der: in Germany | das: in Austria
+~ Polster | das: in Germany | der: in Austria
+~ Tram | die: in Germany | das: in Switzerland
+~ Radio | das: everywhere | der: in spoken Austrian and southern German
+~ Virus | das: in medicine and IT | der: in everyday German
+~ Blog | der: everyday use | das: everyday use
+~ Laptop | der: more common | das: less common
+~ Ketchup | der: everyday use | das: everyday use
+~ Meter | der: everyday use | das: technical language
+~ Liter | der: everyday use | das: technical language
+~ Bonbon | das: everywhere | der: in parts of Germany
+~ Event | das: everyday use | der: everyday use

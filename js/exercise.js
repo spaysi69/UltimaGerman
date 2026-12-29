@@ -36,9 +36,16 @@ export function mount(host, ex, done) {
   };
   if (ex.t === 'm') {
     const o = ex.keep ? [ex.a, ...ex.w].sort((a, b) => ex.keep.indexOf(a) - ex.keep.indexOf(b)) : shuffle([ex.a, ...ex.w]);
-    put(host, html`<div class="qcard mid ${ex.big ? 'ctr' : ''}">${ex.pic ? picOf(ex.pic) : ''}<p class="q ${ex.big ? 'big' : ''}" lang="de">${ex.html ? raw(ex.html) : inline(ex.q)}</p>${ex.sub ? html`<p class="sub">${ex.sub}</p>` : ''}<div data-fb></div></div><div class="opts ${o.length === 3 && o.every(x => x.length < 8) ? 'three' : o.every(x => x.length < 16) ? 'two' : ''}" lang="de">${o.map((x, i) => html`<button type="button" class="opt" data-i="${i}"><kbd>${i + 1}</kbd><span>${x}</span></button>`)}</div>`);
+    put(host, html`<div class="qcard mid ${ex.big || ex.pic ? 'ctr' : ''}">${ex.pic ? picOf(ex.pic) : ''}<p class="q ${ex.big ? 'big' : ''}" lang="de">${ex.html ? raw(ex.html) : inline(ex.q)}</p>${ex.sub ? html`<p class="sub">${ex.sub}</p>` : ''}<div data-fb></div></div><div class="opts ${o.length === 3 && o.every(x => x.length < 8) ? 'three' : o.every(x => x.length < 16) ? 'two' : ''}" lang="de">${o.map((x, i) => html`<button type="button" class="opt" data-i="${i}"><kbd>${i + 1}</kbd><span>${x}</span></button>`)}</div>`);
     const bs = [...host.querySelectorAll('.opt')], go = i => { if (over || !bs[i]) return; bs.forEach((b, j) => { b.disabled = true; if (o[j] === ex.a) b.classList.add('right'); else if (j === i) b.classList.add('wrong'); }); finish(o[i] === ex.a, o[i]); };
     bs.forEach((b, i) => b.onclick = () => go(i)); return { key: k => { if (/^[1-9]$/.test(k)) go(+k - 1); }, check: null };
+  }
+  if (ex.t === 'p') { // hear a sentence with the noun missing, choose the picture that fits
+    const o = shuffle([ex.a, ...ex.w]);
+    put(host, html`<div class="qcard mid ctr hear"><button class="hearb" type="button" data-play aria-label="Play again">${icon('play')}</button><p class="q" lang="de" data-cue>${ex.show ? ex.cue : ''}</p>${ex.show ? '' : html`<button class="btn plain" type="button" data-txt2>Show the text</button>`}<div data-fb></div></div><div class="opts pics" lang="de">${o.map((x, i) => html`<button type="button" class="opt" data-i="${i}">${picOf(x.id)}<span>${x.de}</span><kbd>${i + 1}</kbd></button>`)}</div>`);
+    const tx = $('[data-txt2]', host), say = () => { $('[data-cue]', host).textContent = ex.cue; tx?.remove(); }; if (tx) tx.onclick = say; $('[data-play]', host).onclick = ex.play;
+    const bs = [...host.querySelectorAll('.opt')], go = i => { if (over || !bs[i]) return; say(); bs.forEach((b, j) => { b.disabled = true; if (o[j] === ex.a) b.classList.add('right'); else if (j === i) b.classList.add('wrong'); }); finish(o[i] === ex.a, o[i].de); };
+    bs.forEach((b, i) => b.onclick = () => go(i)); return { key: k => { if (/^[1-3]$/.test(k)) go(+k - 1); else if (k === ' ') ex.play(); }, check: null };
   }
   if (ex.t === 'o') {
     const words = shuffle(ex.q[0].replace(/[.!?]$/, '').split(/\s+/).map(w => w.replace(/,$/, ''))), end = ex.q[0].match(/[.!?]$/)?.[0] || '.'; let ans = [];

@@ -10,15 +10,15 @@ export const put = (el, x) => { el.innerHTML = String(x); return el; };
 export const on = (el, ev, sel, fn) => el.addEventListener(ev, e => { const t = e.target.closest(sel); if (t && el.contains(t)) fn(t, e); });
 
 // Mini markdown for the authored texts: **bold**, *italic*, bullets, | tables |
-const inl = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|[\s(„])\*(?!\s)(.+?)\*/g, '$1<i lang="de">$2</i>');
+const inl = s => esc(s).replace(/(^|[\s(*])-(?=[a-zäöü])/g, '$1-\u2060').replace(/\\\*/g, '&#42;').replace(/\*\*\*([^*]+)\*\*\*/g, '*<b>$1</b>*').replace(/(^|[\s(„])\*\*\*([^*]+)\*\*(?!\*)/g, '$1*<b>$2</b>').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|[\s(„])\*(?!\s)(.+?)\*/g, '$1<i lang="de">$2</i>');
 export const inline = s => raw(inl(s ?? ''));
 export function md(src) {
   const out = []; let list = [], tab = [];
   const fl = () => {
     if (list.length) { out.push('<ul>' + list.map(x => `<li>${inl(x)}</li>`).join('') + '</ul>'); list = []; }
     if (tab.length) {
-      const [head, ...rest] = tab;
-      out.push(`<div class="scroll"><table><thead><tr>${head.map(c => `<th>${inl(c)}</th>`).join('')}</tr></thead><tbody>${rest.map(r => `<tr>${r.map(c => `<td>${inl(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`); tab = [];
+      const bare = tab[0].length === 1 && tab[0][0] === '~', [head, ...rest] = bare ? [null, ...tab.slice(1)] : tab, G = { der: 'g-m', die: 'g-f', das: 'g-n' };
+      out.push(`<div class="scroll"><table>${head ? `<thead><tr>${head.map(c => `<th${G[c] ? ` class="${G[c]}" lang="de"` : ''}>${inl(c)}</th>`).join('')}</tr></thead>` : ''}<tbody>${rest.map(r => `<tr>${r.map((c, i) => bare && !i ? `<th scope="row">${inl(c)}</th>` : `<td>${inl(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`); tab = [];
     }
   };
   for (const l of String(src).split('\n')) {

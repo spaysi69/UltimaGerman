@@ -18,6 +18,6 @@ for l in (R/'content/vocab/pics.txt').read_text(encoding='utf-8').splitlines():
         for x in by[d]:
             if x['id'] not in w: w[x['id']] = k; svg[k] = re.sub(r'(\d\.\d\d)\d+', r'\1', body['body'])
 # pictures the menus use
-for k in 'input-latin-letters parrot ear stopwatch handshake puzzle-piece high-voltage headphone pencil speech-balloon books chart-increasing gear open-book studio-microphone memo'.split(): svg[k] = re.sub(r'(\d\.\d\d)\d+', r'\1', I[k]['body'])
+for k in 'input-latin-letters parrot ear stopwatch handshake puzzle-piece high-voltage headphone pencil speech-balloon books chart-increasing gear open-book studio-microphone memo tropical-fish spiral-shell fire herb potted-plant'.split(): svg[k] = re.sub(r'(\d\.\d\d)\d+', r'\1', I[k]['body'])
 (R/'data/pics.json').write_text(json.dumps(dict(svg=svg, w=w), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 print(len(w), 'words,', len(svg), 'pictures,', (R/'data/pics.json').stat().st_size, 'bytes'); print('no picture:', *no_pic); print('not course words:', *no_word, sep=' | ')

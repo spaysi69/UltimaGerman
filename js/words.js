@@ -9,6 +9,7 @@ import { newWords, producible, mark, setPart, unitWords, current } from './cours
 import { words as tap } from './gloss.js';
 import { onLeave, go } from './main.js';
 import { loadPics, picOf } from './pics.js';
+import { loadWhy, whyLine, why, G1, ARTS } from './why.js';
 export async function render(box, name, a) {
   const [k, x] = a;
   if (k === 'review') return session(box, 'rev'); if (k === 'new') return session(box, 'new'); if (k === 'unit') return session(box, 'new', +x);
@@ -26,12 +27,15 @@ let finding = '';
 const exs = x => x.ex?.[0];
 const face = x => { const g = genderOf(x), a = x.k === 'n' && x.art; return html`<div class="de ${g ? 'g-' + g : ''}" lang="de">${a ? html`<span class="art">${a}</span>` : ''}${x.de}</div>`; };
 const wordFace = x => html`<div class="face"><div>${face(x)}</div>${spk(wordPack(x), x.id, shown(x))}</div>`;
-function wordBack(x) { const e = exs(x); return html`${pluralOf(x) ? html`<p class="mute" lang="de" style="margin:0">${pluralOf(x)}</p>` : ''}${x.f ? html`<p class="mute" lang="de" style="margin:0">${x.f[0]}, ${x.f[1]}, ${x.f[3]} ${x.f[2]}</p>` : ''}${x.en ? html`<div class="face" style="align-items:center"><p class="en" style="margin:0"><b>${x.en}</b></p>${picOf(x.id)}</div>` : ''}${x.at ? html`<p class="small mute" style="margin:0">Austrian German</p>` : ''}${e ? html`<div class="ex"><p lang="de">${tap(e[0])}</p><p class="mute small">${e[1]}</p></div>` : ''}`; }
+function wordBack(x) { const e = exs(x); return html`${pluralOf(x) ? html`<p class="mute" lang="de" style="margin:0">${pluralOf(x)}</p>` : ''}${x.f ? html`<p class="mute" lang="de" style="margin:0">${x.f[0]}, ${x.f[1]}, ${x.f[3]} ${x.f[2]}</p>` : ''}${x.en ? html`<div class="face" style="align-items:center"><p class="en" style="margin:0"><b>${x.en}</b></p>${picOf(x.id)}</div>` : ''}${whyLine(x)}${x.at ? html`<p class="small mute" style="margin:0">Austrian German</p>` : ''}${e ? html`<div class="ex"><p lang="de">${tap(e[0])}</p><p class="mute small">${e[1]}</p></div>` : ''}`; }
 
+// "der, die or das?" for one noun, with the reason as feedback
+export const artItem = x => ({ t: 'm', q: x.de, big: 1, a: x.art, w: ARTS.filter(y => y !== x.art), keep: ARTS, sol: `**${x.art}** ${x.de}`, pic: x.id, sub: x.en, e: why(x)?.t || '', x, card: 'a:' + x.id, after: () => play(wordPack(x), x.id, { text: shown(x) }) });
 // Builds the card behind any scheduled id
 export async function cardOf(id) {
   const i = id.indexOf(':'), k = id.slice(0, i), r = id.slice(i + 1);
   if (k === 'r' || k === 'p') { const x = (await vocab()).by.get(r); return x && { k, x }; }
+  if (k === 'a') { const x = (await vocab()).by.get(r); await loadWhy(); return x && { k, a: x, ex: artItem(x) }; }
   if (k === 'g') { const [t, j] = r.split(':'), T = (await load('grammar')).find(y => y.id === t); return T?.ex[j] && { k, T, ex: T.ex[j] }; }
   const ref = await load('ref'), src = { vp: 'verbprep', ap: 'adjprep', nv: 'nvv', dt: 'dict' }[k], y = ref[src]?.[+r]; if (!y) return null;
   const cas = { A: 'accusative', D: 'dative' };
@@ -40,7 +44,7 @@ export async function cardOf(id) {
   return null;
 }
 async function session(box, mode, unit) {
-  await loadPics();
+  await Promise.all([loadPics(), loadWhy()]);
   document.body.classList.add('focus', 'narrow');
   let queue = [], done = 0, right = 0, miss = new Map(), cur = null, dead = false, seen = new Set(), t0 = Date.now(); onLeave(() => { dead = true; removeEventListener('keydown', key); });
   if (mode === 'rev') queue = due();
@@ -67,14 +71,14 @@ async function session(box, mode, unit) {
       const x = c.x, e = exs(x); put(box, html`${top}<div class="cardbox"><h1 class="fh">${x.k === 'n' ? 'In German, with article' : 'In German'}</h1><div class="wcard"><div class="face" style="align-items:center"><div class="en"><b>${x.en}</b></div>${picOf(x.id)}</div>${e ? html`<p class="mute" style="margin:0">${e[1]}</p>` : ''}<form data-f><label class="sr" for="ans">Your answer</label><input id="ans" lang="de" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" style="width:100%;font-size:20px">${keysRow()}</form><div data-b></div></div><div data-c class="row"><button class="btn pri xl" style="flex:1" data-show>Check</button></div></div>`);
       const i = $('#ans', box); i.focus(); $('[data-f]', box).onsubmit = ev => { ev.preventDefault(); if (!cur.open) reveal(); };
     } else {
-      put(box, html`${top}<div class="cardbox"><h1 class="fh">${c.k === 'g' ? c.T.title : { vp: 'Verb with preposition', ap: 'Adjective with preposition', nv: 'Fixed verb phrase' }[c.k]}</h1><div data-e></div><div class="row"><button class="btn pri" data-chk>Check answer</button></div></div>`);
-      const b = $('[data-chk]', box), m = mount($('[data-e]', box), c.ex, ok => { cur.open = 'ex'; b.hidden = false; b.textContent = 'Next'; b.focus({ preventScroll: true }); if (c.src) play('r-' + c.src, c.src + c.i, { text: c.txt }); cur.ok = ok; });
+      put(box, html`${top}<div class="cardbox"><h1 class="fh">${c.k === 'g' ? c.T.title : { vp: 'Verb with preposition', ap: 'Adjective with preposition', nv: 'Fixed verb phrase', a: 'der, die or das?' }[c.k]}</h1><div data-e></div><div class="row"><button class="btn pri" data-chk>Check answer</button></div></div>`);
+      const b = $('[data-chk]', box), m = mount($('[data-e]', box), c.ex, ok => { cur.open = 'ex'; b.hidden = false; b.textContent = 'Next'; b.focus({ preventScroll: true }); if (c.src) play('r-' + c.src, c.src + c.i, { text: c.txt }); if (c.a) play(wordPack(c.a), c.a.id, { text: shown(c.a) }); cur.ok = ok; });
       b.hidden = !m.check; cur.mount = m; b.onclick = () => cur.open ? rate(cur.ok ? 3 : 1) : m.check();
     }
   }
   function reveal() {
     const { c, id } = cur, x = c.x; let sug = 3; cur.open = true;
-    if (c.k === 'p') { const v = $('#ans', box).value, alts = [shown(x), ...shown(x).split(/\s*[,/|]\s*/)].concat(x.k === 'n' && x.art?.includes('/') ? x.art.split('/').map(a => a + ' ' + x.de) : []), j = judge(v, alts); $('#ans', box).disabled = true; $('#ans', box).classList.add(j === 'ok' ? 'right' : 'wrong'); sug = j === 'ok' ? 3 : j === 'case' || j === 'near' ? 2 : 1; const noArt = x.k === 'n' && norm(v) === norm(x.de); put($('[data-b]', box), html`<p style="margin:0" role="status"><b>${j === 'ok' ? 'Richtig!' : noArt ? 'The article is missing' : sug === 2 ? 'Almost. Check the spelling.' : 'The answer is:'}</b></p>${wordFace(x)}${wordBack({ ...x, en: '' })}`); play(wordPack(x), x.id, { text: shown(x) }); }
+    if (c.k === 'p') { const v = $('#ans', box).value, alts = [shown(x), ...shown(x).split(/\s*[,/|]\s*/)].concat(x.k === 'n' && x.art?.includes('/') ? x.art.split('/').map(a => a + ' ' + x.de) : []), j = judge(v, alts); $('#ans', box).disabled = true; $('#ans', box).classList.add(j === 'ok' ? 'right' : 'wrong'); sug = j === 'ok' ? 3 : j === 'case' || j === 'near' ? 2 : 1; const noArt = x.k === 'n' && norm(v) === norm(x.de), swap = x.k === 'n' && G1[x.art] && ARTS.some(a => a !== x.art && norm(v) === norm(a + ' ' + x.de)); if (swap || noArt) grade('a:' + x.id, 1); put($('[data-b]', box), html`<p style="margin:0" role="status"><b>${j === 'ok' ? 'Richtig!' : noArt ? 'The article is missing' : swap ? 'Right word, wrong article' : sug === 2 ? 'Almost. Check the spelling.' : 'The answer is:'}</b></p>${wordFace(x)}${wordBack({ ...x, en: '' })}`); play(wordPack(x), x.id, { text: shown(x) }); }
     else put($('[data-b]', box), wordBack(x));
     const p = preview(id); put($('[data-c]', box), html``).className = 'grades'; put($('[data-c]', box), html`${[['Didn’t know', 1], ['Got it', 3], ['Barely knew it', 2], ['Too easy', 4]].map(([l, r]) => html`<button class="btn ${r === sug ? 'pri' : r % 2 ? '' : 'sm'}" data-r="${r}" title="Comes back in ${p[r - 1]}">${l}<small>back in ${p[r - 1]}</small></button>`)}`); $(`[data-r="${sug}"]`, box).focus({ preventScroll: true });
   }

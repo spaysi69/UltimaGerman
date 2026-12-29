@@ -274,7 +274,11 @@ The same trio for reasons: *weil* (clause) – *deshalb/deswegen/daher* (main cl
 > Politer than a direct question. Verb at the end.
 *Wo ist der Bahnhof?* → Können Sie mir sagen, **wo der Bahnhof ist**?
 *Kommt er?* → Ich weiß nicht, **ob er kommt**.
-Starters: *Ich wüsste gern, … · Könnten Sie mir sagen, … · Ich möchte wissen, … · Weißt du, …*
+Starters:
+- *Ich wüsste gern, …*
+- *Könnten Sie mir sagen, …*
+- *Ich möchte wissen, …*
+- *Weißt du, …*
 ! These starters make formal emails in the B1 and B2 exam sound right immediately.
 > Wann beginnt der Kurs? (Können Sie mir sagen, …) => Können Sie mir sagen, wann der Kurs beginnt?
 > Gibt es noch freie Plätze? (Ich möchte wissen, …) => Ich möchte wissen, ob es noch freie Plätze gibt.

@@ -272,7 +272,8 @@ With the noun: *Das ist **mein** Schlüssel.* Without it: *Das ist **meiner**.*
 | gern | **lieber** | am **liebsten** |
 | hoch | **höher** | am **höchsten** |
 | nah | näher | am **nächsten** |
-- equal: **so** groß **wie** · unequal: größer **als**
+- equal: **so** groß **wie**
+- unequal: größer **als**
 - Before a noun it needs an adjective ending: der billig**ste** Flug, ein größer**es** Zimmer.
 ! Never *größer wie* in the exam (you'll hear it in the street). Never *mehr billig*.
 = Wien ist {größer} als Graz. (groß)
@@ -691,7 +692,7 @@ The three forms belong together. Learn them as a song: *gehen, ging, gegangen �
 **Small forms**: *-chen* and *-lein* make things small or cute, always **das**, usually with umlaut: der Hund → das H**ü**ndchen, das Brot → das Br**ö**tchen. In Austria *-erl* and *-l*: *das Sackerl, das Stück**erl**, das Mädel*.
 @ Unknown adjective? Take off the ending and look for the noun or verb inside.
 @ Unknown noun in *-chen, -erl, -l*? Look for the big one.
-+ Das Wetter ist heute sonnig und windig. // The weather is sunny and windy today.
++ Heute ist es sonnig, aber windig. // Today it’s sunny but windy.
 + Ist das Wasser trinkbar? // Is the water drinkable?
 + Ich hätte gern ein Sackerl, bitte. // I'd like a bag, please. (Austria)
 + Die Zeitung erscheint täglich. // The newspaper comes out daily.

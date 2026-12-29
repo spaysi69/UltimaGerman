@@ -496,7 +496,12 @@ With a modal verb the verb stays together at the end: Ich muss um sieben Uhr **a
 | er/sie | kann | muss | will | darf | soll | möchte |
 | wir | können | müssen | wollen | dürfen | sollen | möchten |
 | ihr | könnt | müsst | wollt | dürft | sollt | möchtet |
-- *können*: ability, possibility · *müssen*: necessity · *dürfen*: permission · *sollen*: someone else wants it · *wollen*: strong wish · *möchte*: polite wish
+- *können*: ability, possibility
+- *müssen*: necessity
+- *dürfen*: permission
+- *sollen*: someone else wants it
+- *wollen*: strong wish
+- *möchte*: polite wish
 ! *Du musst nicht* = you don't have to. *Du darfst nicht* = you must not.
 = Ich {kann} gut schwimmen. (können)
 = Du {musst} mehr lernen. (müssen)

@@ -32,7 +32,7 @@ for p in sorted(R.glob('exam-*.json')):
 GV = {'der': 8, 'die': 1, 'das': 4}
 def say(t): return re.sub(r'\s*\([^)]*\)', '', t).rstrip('-')   # dictionary notes are for the eye only
 # Foreign words the voice gets wrong, written the way they sound
-SOUNDS = {'Couch': 'Kautsch', 'Croissant': 'Kroassan', 'Stewardess': 'Stjuardess', 'Steward': 'Stjuard', 'Lkw': 'Elkawee', 'Dirndl': 'Dirndel', 'quer': 'kwer', 'Vignette': 'Winjette', 'Annonce': 'Anongse', 'Zivilcourage': 'Zivilkurasche', 'PIN': 'Pinn'}
+SOUNDS = {'Couch': 'Kautsch', 'Croissant': 'Kroassan', 'Stewardess': 'Stjuardess', 'Steward': 'Stjuard', 'Lkw': 'Elkawee', 'Dirndl': 'Dirndel', 'quer': 'kwer', 'Vignette': 'Winjette', 'Annonce': 'Anongse', 'Zivilcourage': 'Zivilkurasche', 'PIN': 'Pinn', 'Jazz': 'Dschäss', 'Coiffeur': 'Koaför', 'Fauteuil': 'Fotöj', 'Puzzle': 'Passel', 'camp': 'kämp', 'gecamp': 'gekämp', 'mail': 'mehl', 'gemail': 'gemehl', 'check': 'tscheck', 'gecheck': 'getscheck'}
 def word(x):
     v, t = plain(x)
     for a, b in SOUNDS.items(): t = re.sub(r'\b' + a, b, t)
@@ -62,6 +62,12 @@ for g in ref['pron']:
     for i, p in enumerate(g['pairs']):
         for w in (0, 1):
             for v in (1, 3, 5, 8): add('p-' + g['id'], f'{i}{"ab"[w]}{v}', [[v, p[w].rstrip('!') + '.']], .9)
+# Examples of the grammar lessons, one pack per station
+n = 0
+for t in json.load(open(R/'grammar.json')):
+    for i, (de, _) in enumerate(t['eg']): n += 1; add(f'e-{t["unit"]:02d}', f'{t["id"]}:{i}', [[(3, 8, 1, 5, 4, 7)[n % 6], de]], SP[t['level']])
+# Articles, pronouns and endings that tell you the gender of the next noun
+for i, (st, tx, g) in enumerate(json.load(open(R/'why.json'))['cues']): add('r-genus', f'c{i}', [[(3, 8, 1, 5)[i % 4], re.sub(r' ?…(?=[?!]?$)', '...', tx).replace(' … ', ' ')]], .95)
 json.dump(J, open(sys.argv[2], 'w'), ensure_ascii=False)
 from collections import Counter
 c = Counter(j[0].split('-')[0] for j in J); ch = Counter()

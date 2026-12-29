@@ -1,0 +1,49 @@
+# Heard before a noun: stage | what you hear | gender it tells you (mn = der or das, never die)
+1|Hier ist der …|m
+1|Hier ist die …|f
+1|Hier ist das …|n
+1|Wo ist der …?|m
+1|Wo ist die …?|f
+1|Wo ist das …?|n
+1|Da kommt der …|m
+1|Da kommt die …|f
+1|Da kommt das …|n
+1|Das ist eine …|f
+1|Welcher … ist das?|m
+1|Welche … ist das?|f
+1|Welches … ist das?|n
+2|Er ist neu.|m
+2|Sie ist neu.|f
+2|Es ist neu.|n
+2|Er ist nicht mehr da.|m
+2|Sie ist nicht mehr da.|f
+2|Es ist nicht mehr da.|n
+2|Ich mag ihn.|m
+2|Ich mag sie.|f
+2|Ich mag es.|n
+2|Hast du ihn gesehen?|m
+2|Hast du sie gesehen?|f
+2|Hast du es gesehen?|n
+3|Ich sehe den …|m
+3|Ich sehe die …|f
+3|Ich sehe das …|n
+3|Wir brauchen einen …|m
+3|Wir brauchen eine …|f
+3|Ich spreche von der …|f
+3|Ich spreche von dem …|mn
+3|Was machst du mit der …?|f
+3|Was machst du mit dem …?|mn
+3|Ich habe keinen …|m
+3|Ich habe keine …|f
+4|Das ist ein schöner …|m
+4|Das ist eine schöne …|f
+4|Das ist ein schönes …|n
+4|Mein neuer … ist weg!|m
+4|Meine neue … ist weg!|f
+4|Mein neues … ist weg!|n
+4|Dieser … gefällt mir.|m
+4|Diese … gefällt mir.|f
+4|Dieses … gefällt mir.|n
+4|So ein großer …!|m
+4|So eine große …!|f
+4|So ein großes …!|n

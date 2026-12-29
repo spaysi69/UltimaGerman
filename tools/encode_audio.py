@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Packs synthesized clips into audio/<pack>.mp3 plus audio/index.json {pack: {clip: [offset, length, seconds, [line starts]]}}.
-Usage: encode_audio.py <pcm dir> <jobs.json> <repo> [kbps]. Clips in fix-* packs replace the originals."""
+Usage: encode_audio.py <pcm dir> <jobs.json> <repo> [kbps] [changed]. Clips in fix-* packs replace the originals.
+With "changed", only packs with clips that aren't in index.json yet are made again."""
 import json, sys, pathlib, lameenc, numpy as np
 from concurrent.futures import ProcessPoolExecutor
 P, R = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[3]) / 'audio'; KB = int(sys.argv[4]) if len(sys.argv) > 4 else 24
@@ -15,19 +16,21 @@ def load(p):
 FIX = {}
 for f in sorted(P.glob('fix-*.json'), key=lambda f: int(''.join(filter(str.isdigit, f.stem)) or 0)): FIX.update(load(f.stem))  # the newest take wins
 def pack(p):
-    if not (P / f'{p}.json').exists() or not (P / f'{p}.npz').exists(): return p, None, 0
-    D = load(p); out = bytearray(); ix = {}; sec = 0
+    D = load(p) if (P / f'{p}.npz').exists() else {}
+    if not D and not any(k.startswith(p + '|') for k in FIX): return p, None, 0
+    out = bytearray(); ix = {}; sec = 0
     for c in want[p]:
         a, m = FIX.get(p + '|' + c) or D.get(c) or (None, None)
         if a is None: continue
         b = mp3(a); s = round(len(a) / 22050, 2); sec += s; ix[c] = [len(out), len(b), s] + ([m] if len(m) > 1 else []); out += b
     (R / f'{p}.mp3').write_bytes(out); return p, ix, sec
 if __name__ == '__main__':
-    R.mkdir(exist_ok=True); I = {}; T = 0
+    R.mkdir(exist_ok=True); I = {}; T = 0; todo = sorted(want)
+    if sys.argv[5:] == ['changed']: I = json.load(open(R / 'index.json')); redo = {k.split('|')[0] for f in P.glob('fix-4*.json') for k in json.load(open(f))[0]}; todo = [p for p in todo if p in redo or p not in I]
     with ProcessPoolExecutor(2) as ex:
-        for p, ix, s in ex.map(pack, sorted(want)):
+        for p, ix, s in ex.map(pack, todo):
             if ix is None: print('not ready:', p); continue
             I[p] = ix; T += s
     json.dump(I, open(R / 'index.json', 'w'), ensure_ascii=False, separators=(',', ':'))
-    miss = [(p, c) for p in I for c in want[p] if c not in I[p]]
+    miss = [(p, c) for p in I for c in want.get(p, []) if c not in I[p]]
     print(len(I), 'packs', sum(map(len, I.values())), 'clips', round(T / 60, 1), 'min', round(sum(f.stat().st_size for f in R.glob('*.mp3')) / 1e6, 1), 'MB; missing', len(miss), miss[:5])

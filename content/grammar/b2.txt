@@ -224,7 +224,8 @@ Participle phrases can also stand alone at the beginning: ***In Wien angekommen*
 *\*If Konjunktiv I looks like the indicative, use Konjunktiv II.*
 - Present: Er sagt, er **sei** krank.
 - Past: Er sagt, er **habe** nichts **gewusst** / er **sei** nach Wien **gefahren**.
-- Question: Sie fragt, ob er Zeit **habe**. · Command: …, er **solle** warten.
+- Question: Sie fragt, ob er Zeit **habe**.
+- Command: …, er **solle** warten.
 In speech, *dass* + indicative is fine. For B2 you must **recognise** Konjunktiv I in newspaper texts.
 = Der Minister sagte, die Lage {sei} ernst. (sein)
 = Sie behauptet, sie {habe} nichts gewusst. (haben)

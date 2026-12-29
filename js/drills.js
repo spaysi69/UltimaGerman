@@ -1,12 +1,15 @@
 // Fast, unlimited drills. Most items are generated from the course data.
 import { $, html, raw, put, head, icon, esc, badge, LV, levelOf, shuffle, sample, pick, inline, on, plural } from './ui.js';
 import { S, logDrill, save } from './store.js';
-import { load, vocab, shown } from './data.js';
+import { load, vocab } from './data.js';
 import { run, result, norm, loose, judge } from './exercise.js';
-import { play, spk, wordPack, preload, hasClip } from './audio.js';
+import { play, spk, preload, hasClip } from './audio.js';
 import { current, mark, DRILL_NAME } from './course.js';
 import { grade, has } from './srs.js';
 import { FRAMES, ADJ, RELS } from './frames.js';
+import { artItem } from './words.js';
+import { loadWhy } from './why.js';
+import { loadPics } from './pics.js';
 const GROUPS = [['Articles and verbs', ['articles', 'plurals', 'present', 'perfect', 'preterite', 'subjunctive']], ['Cases and endings', ['cases', 'endings', 'relative']], ['Fixed combinations', ['verbprep', 'adjprep', 'nvv', 'connectors']], ['ÖSD B2 exam skills', ['cut', 'gaps']], ['By ear', ['sounds', 'numbers', 'dictation']], ['Sentences', ['translate']]];
 const DESC = { articles: 'Gender of every noun, with the rule behind it', plurals: 'Type the plural', present: 'Verb forms with every pronoun', perfect: 'haben or sein, plus the participle', preterite: 'Written past forms', subjunctive: 'wäre, hätte, könnte, würde', cases: 'der, den or dem after prepositions', endings: 'ein neues Auto, dem alten Mann', relative: 'der Mann, den ich kenne', verbprep: 'warten auf, sich freuen über', adjprep: 'stolz auf, abhängig von', nvv: 'eine Entscheidung treffen', connectors: 'obwohl, trotzdem, dennoch, indem', cut: 'Rebuild the cut-off right margin', gaps: 'One missing word per gap', sounds: 'Hear the difference: Hüte or Hütte', numbers: 'Prices, years, times and phone numbers', dictation: 'Write what you hear', translate: 'From English to German word order' };
 const PR = ['ich', 'du', 'er', 'wir', 'ihr', 'sie (Pl.)'], PV = ['ich', 'du', pick(['er', 'sie', 'es']), 'wir', 'ihr', 'sie'];
@@ -20,7 +23,7 @@ export async function render(box, name, a) {
     const items = await GEN[k](a[1]); if (!items.length) { put(q, html`<p class="lead">This exercise needs material that hasn’t loaded. Reload the page and try again.</p>`); return; }
     run(q, items, { title: DRILL_NAME[k], quit: S.plan?.items?.some(i => i.href === 'drill-' + k) ? 'today' : 'drills',
       before: (ex, slot) => ex.play && setTimeout(ex.play, 60),
-      onItem: (ex, ok, g, i, first) => { if (!first) return; logDrill(k, ok); if (ex.card && (!has(ex.card) || !ok)) grade(ex.card, ok ? 3 : 1); if (ex.after) ex.after(); },
+      onItem: (ex, ok, g, i, first) => { if (!first) return; logDrill(k, ok); if (ex.card && (ex.x ? !ok || has(ex.card) : !has(ex.card) || !ok)) grade(ex.card, ok ? 3 : 1); if (ex.after) ex.after(); },
       onFix: () => { S.dr[k][0]++; save(); },
       onDone: r => { mark('drill'); put(q, html`${result(r, 'Another round', '#drills', 'Something else')}`); $('[data-again]', q).onclick = go; }
     });
@@ -29,8 +32,6 @@ export async function render(box, name, a) {
 }
 const cap = s => s[0].toUpperCase() + s.slice(1);
 async function pool(kind) { const v = await vocab(), c = Math.max(6, current()); const all = v.all.filter(x => x.k === kind && x.u <= c); const near = all.filter(x => x.u > c - 6); return shuffle([...sample(near, 40), ...sample(all, 60)]).filter((x, i, a) => a.indexOf(x) === i); }
-const HINT = [[/(ung|heit|keit|schaft|tät|ion|ik|ur|enz|anz|ei)$/, 'die', w => `Nouns in **-${w}** are almost always *die*.`], [/(chen|lein)$/, 'das', w => `Nouns in **-${w}** are always *das*.`], [/(ment|um)$/, 'das', w => `Nouns in **-${w}** are usually *das*.`], [/(ling|ismus|or|ant|ist)$/, 'der', w => `Nouns in **-${w}** are *der*.`], [/(er)$/, 'der', () => 'People and devices in **-er** are *der*.'], [/(e)$/, 'die', () => 'Most nouns in **-e** are *die*.']];
-const hint = x => { for (const [r, a, f] of HINT) { const m = x.de.match(r); if (m && a === x.art) return f(m[1]); } return ''; };
 const verbs = async () => { const V = await load('verbs'), c = Math.max(6, current()); return Object.entries(V).filter(([k, v]) => v.u <= c && v.p[0] && v.pp && !/^(regnen|schneien|passieren|stattfinden|geschehen|gelingen|betragen)$/.test(k)); };
 const PREP = /\b(an|am|ans|auf|aufs|aus|bei|beim|durch|für|gegen|hinter|in|im|ins|mit|nach|neben|ohne|über|um|unter|von|vom|vor|zu|zum|zur|zwischen|als)\b/i;
 const contr = { an: ['an', 'am', 'ans'], in: ['in', 'im', 'ins'], von: ['von', 'vom'], zu: ['zu', 'zum', 'zur'], bei: ['bei', 'beim'], auf: ['auf', 'aufs'], für: ['für', 'fürs'], um: ['um', 'ums'], über: ['über', 'übers'] };
@@ -39,7 +40,7 @@ const ART = { N: ['der', 'die', 'das'], A: ['den', 'die', 'das'], D: ['dem', 'de
 const FN = new Set('der die das den dem des ein eine einen einem einer eines und oder aber denn sondern dass weil wenn als ob obwohl damit während bevor nachdem in im an am auf aus bei beim mit nach seit von vom vor zu zum zur für gegen ohne um durch über unter zwischen neben hinter wegen trotz nicht kein keine keinen keiner sich er sie es wir man ihr ihre ihren ihrem sein seine seinen ist sind war waren wird werden wurde wurden hat haben hatte hatten kann können muss müssen soll sollen darf dürfen will wollen auch noch nur schon sehr mehr so wie was wer wo dort hier dann deshalb trotzdem jedoch allerdings außerdem zwar sowohl weder entweder viele vielen alle allen diese dieser dieses diesen diesem andere anderen gibt heute immer etwa'.split(' '));
 async function passage(lo = 'B1') { const R = await load('reading'), c = levelOf(current()), pref = R.filter(r => c === 'B2' ? r.lv !== 'A2' : r.lv !== 'B2'); const t = pick(pref), ps = t.x.split('\n').filter(p => p.length > 250); return ps.length ? { t, p: pick(ps) } : passage(); }
 const GEN = {
-  articles: async () => (await pool('n')).filter(x => /^(der|die|das)$/.test(x.art) && x.pl !== 'pl').slice(0, 20).map(x => ({ t: 'm', q: x.de, big: 1, a: x.art, w: ['der', 'die', 'das'].filter(y => y !== x.art), keep: ['der', 'die', 'das'], sol: `${x.art} ${x.de}`, pic: x.id, sub: x.en, e: hint(x), after: () => play(wordPack(x), x.id, { text: shown(x) }) })),
+  articles: async () => (await Promise.all([loadWhy(), loadPics()]), await pool('n')).filter(x => /^(der|die|das)$/.test(x.art) && x.pl !== 'pl').slice(0, 20).map(artItem),
   plurals: async () => (await pool('n')).filter(x => x.pl && !x.pl.startsWith('-') && x.pl !== 'pl' && /^(der|die|das)$/.test(x.art)).slice(0, 15).map(x => ({ t: 'g', q: `${x.art} ${x.de} → die {}`, a: [[x.pl]], sub: x.en })),
   present: async () => sample(await verbs(), 15).map(([v, f]) => { const i = pick([0, 1, 1, 2, 2, 3, 4, 5]); const [h, ...t] = f.p[i].split(' '); return { t: 'g', q: `${PV[i]} {}${t.length ? ' … ' + t.join(' ') : ''} (*${v}*)`, a: [[h]], e: f.en }; }),
   preterite: async () => { const V = await verbs(), irr = V.filter(([, f]) => !/te$/.test(f.t[0].split(' ')[0])); return shuffle([...sample(irr, 11), ...sample(V, 4)]).map(([v, f]) => { const i = pick([0, 2, 2, 3, 5]); const [h, ...t] = f.t[i].split(' '); return { t: 'g', q: `${PV[i]} {}${t.length ? ' … ' + t.join(' ') : ''} (*${v}*)`, a: [[h]], e: `${v} – ${f.t[2]} – ${f.a === 'sein' ? 'ist' : 'hat'} ${f.pp}: ${f.en}` }; }); },

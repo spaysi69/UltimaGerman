@@ -32,7 +32,7 @@ export function mark(k) { plan0(); if (!S.plan.did[k]) { S.plan.did[k] = 1; save
 const plan0 = () => { const d = dayKey(); if (S.plan?.day !== d) S.plan = { day: d, items: null, did: {} }; return S.plan; };
 export const replan = () => { if (S.plan) S.plan.items = null; };
 
-const DR = { A1: ['articles', 'plurals', 'present', 'cases', 'numbers'], A2: ['articles', 'perfect', 'cases', 'endings', 'numbers', 'dictation'], B1: ['endings', 'verbprep', 'preterite', 'connectors', 'gaps', 'dictation', 'relative'], B2: ['cut', 'gaps', 'nvv', 'verbprep', 'subjunctive', 'endings', 'adjprep', 'connectors'] };
+const DR = { A1: ['plurals', 'present', 'cases', 'numbers'], A2: ['perfect', 'cases', 'endings', 'numbers', 'dictation'], B1: ['endings', 'verbprep', 'preterite', 'connectors', 'gaps', 'dictation', 'relative'], B2: ['cut', 'gaps', 'nvv', 'verbprep', 'subjunctive', 'endings', 'adjprep', 'connectors'] };
 export function weakestDrill(lv) { const l = DR[lv]; return [...l].sort((a, b) => sc(a) - sc(b))[0]; function sc(k) { const a = S.dr[k]; return a ? a[0] / a[1] * .6 + Math.min(1, a[1] / 120) * .4 : (l.indexOf(k)) * .01; } }
 export const DRILL_NAME = { articles: 'der, die, das', plurals: 'Plurals', present: 'Present tense', preterite: 'Präteritum', perfect: 'Perfekt', subjunctive: 'Konjunktiv II', cases: 'Prepositions and cases', endings: 'Adjective endings', verbprep: 'Verbs with prepositions', adjprep: 'Adjectives with prepositions', nvv: 'Fixed verb phrases', connectors: 'Connectors', relative: 'Relative pronouns', cut: 'Cut-off text (B2 reading 3)', gaps: 'Missing words (B2 reading 4)', numbers: 'Numbers by ear', dictation: 'Dictation', sounds: 'Sound pairs', translate: 'Say it in German' };
 
@@ -50,6 +50,8 @@ export async function plan() {
     const cnt = m => S.ex.filter(e => e.exam.startsWith(X) && e.mod === m).length, m = [...mods].sort((a, b) => cnt(a) - cnt(b) || mods.indexOf(a) - mods.indexOf(b))[0], e = Math.min(3, cnt(m) + 1);
     add('exam', 'X', `Mock exam: ${MN[m]}`, `${S.set.target}, paper ${e}, under exam conditions`, { lesen: X === 'b2' ? 90 : 65, hoeren: 40, schreiben: X === 'b2' ? 90 : 60, sprechen: 30 }[m], `mock-${X}-${e}-${m}`);
   }
+  const early = lv === 'A1' || lv === 'A2';
+  if (M >= 25 && !exam && (early || dayNo % 2)) { const [k, s] = [['pics', 'Eight nouns that stick with a picture'], ['mix', 'Twenty nouns and the rule behind each'], ['hear', 'Hear the article, choose the noun'], ['sent', 'den, dem, er, es: articles in sentences']][(early ? dayNo : dayNo >> 1) % 4]; add('gen', lv, 'der, die, das', s, 4, 'genus-' + k); }
   if (M >= 25) { const k = weakestDrill(exam ? S.set.target : lv); add('drill', lv, DRILL_NAME[k], S.dr[k] ? 'Quick practice on your weak spot' : 'Quick practice until it’s automatic', Math.max(4, Math.round(M * .1)), `drill-${k}`); }
   if (M >= 45) { dayNo % 2 ? add('input', lv, 'Read an article', 'Real text at your level, tap any word', Math.round(M * .16), 'input-next') : add('input', lv, 'Echo a dialogue', 'Listen, repeat aloud, compare your voice', Math.round(M * .16), `speak-shadow-${Math.max(1, n - (dayNo % 5))}`); }
   if (M >= 75) dayNo % 2 ? add('out', lv, 'Speak freely', 'Two minutes on a topic, then again in 90 seconds', Math.round(M * .14), 'speak-free') : add('out', lv, 'Write', 'One exam-type text with correction', Math.round(M * .18), 'write-next');
