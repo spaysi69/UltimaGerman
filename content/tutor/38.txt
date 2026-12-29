@@ -1,0 +1,135 @@
+@38|80|Standing your ground: complaints with legal weight
+A customer finds 63 euros on the bill instead of 19. He stays polite, gives no ground, and gets everything back. You'll learn the *Konjunktiv II* of the past with modal verbs (*you should have told me*), the phrases with which you object formally, and in the workshop you'll build the complaint letter that is Aufgabe 1 of the B2 writing exam.
+
+== lines
+1 **Ich rufe wegen einer Rechnung an, die ich nicht nachvollziehen kann**: reason in the first sentence. **Laut Vertrag** = according to the contract. **Abgebucht wurden aber dreiundsechzig**: the participle in front creates contrast.
+2 **Ich sehe nach** = I'll check. **Da wurde … aktiviert**: the passive avoids saying who did it.
+3 **Das habe ich nie bestellt!** Object first, clear and short.
+4 **Es wurde bestätigt** = it was confirmed. **Möglicherweise** = possibly, she's careful. **Eine Werbung anklicken** = to click on an ad.
+5 **Selbst wenn** = even if (I had). **Man hätte mich … hinweisen müssen** = they should have pointed out. **Widersprechen** + dative = to object. **Ich möchte das schriftlich bestätigt haben** = I'd like to have this confirmed in writing.
+6 **Ich verstehe Ihren Ärger** is a standard phrase of customer service. **Jemandem etwas gutschreiben** = to credit.
+7 **Damit bin ich nicht einverstanden.** Not loud, but final. **Sich einigen** = to agree. **Sich wenden an** + accusative = to turn to. **Die Arbeiterkammer** advises consumers and employees in Austria.
+8 **Der Betrag** = the amount. **Sperren** = to block.
+9 **Ich hätte gleich so deutlich werden sollen!** = I should have been this clear right away.
+
+== What should have happened: *hätte … müssen*
+With this form you criticise something that can no longer be changed. **hätte + infinitive + modal infinitive**:
+| *Sie **hätten** mich **informieren müssen**.* | You should have informed me. (duty) |
+| *Ich **hätte** früher **anrufen sollen**.* | I ought to have called earlier. |
+| *Das **hätte** nicht **passieren dürfen**.* | That shouldn't have happened. |
+| *Man **hätte** das **vermeiden können**.* | That could have been avoided. |
+Always *hätte*, never *wäre*, because the modal verb decides. In a subordinate clause *hätte* stands before the two infinitives: *Ich finde, dass Sie mich **hätten** informieren müssen.*
+Without a modal verb it's the form from unit 19: *Ich **hätte** das nie **bestellt**. Ich **wäre** nicht **gekommen**.*
++ Sie hätten mir das vorher sagen müssen. // You should have told me that beforehand.
++ Dieser Fehler hätte nicht passieren dürfen. // This mistake shouldn't have happened.
++ Das hätte man leicht vermeiden können. // That could easily have been avoided.
+> Say what was necessary, with *hätten … müssen*: Sie haben mich nicht informiert. => Sie hätten mich informieren müssen.
+= Ich {hätte} die Rechnung genauer {lesen} {sollen}. (I should have read)
+? Das ___ nicht passieren dürfen! | hätte | wäre | würde
+~ Man hätte das vermeiden können. | Das hätte man vermeiden können.
+? *Sie hätten warten können* means | You could have waited (but didn't). | You had to wait. | You can wait.
+
+== Objecting formally
+| object | *Ich widerspreche der Rechnung vom … / Ich erhebe Einspruch gegen …* |
+| point out | *Ich weise darauf hin, dass … / Wie vereinbart, …* |
+| demand | *Ich fordere Sie auf, … zu … / Ich erwarte, dass Sie …* |
+| deadline | *… bis spätestens 30. April / innerhalb von 14 Tagen* |
+| consequence | *Andernfalls sehe ich mich gezwungen, …* |
+| confirm | *Bitte bestätigen Sie mir das schriftlich.* |
+The demand must be **one concrete thing**: money back, a repair, a new date. *Ich erwarte eine Lösung* gives the company the choice.
++ Ich fordere Sie auf, mir den Betrag zu überweisen. // I request that you transfer the amount to me.
++ Bitte bestätigen Sie mir das schriftlich. // Please confirm this to me in writing.
++ Andernfalls wende ich mich an die Arbeiterkammer. // Otherwise I'll turn to the Chamber of Labour.
+? Ich widerspreche ___ Rechnung. | der | die | gegen die // *Widersprechen* + dative.
+= Ich {weise} Sie darauf {hin}, dass der Vertrag gekündigt ist. (hinweisen)
+? *andernfalls* means | otherwise | in the other case on Monday | nevertheless
+~ Ich erwarte Ihre Antwort innerhalb von zwei Wochen.
+
+== Money and contracts
+| *der Vertrag, einen Vertrag abschließen / kündigen* | contract, sign / cancel |
+| *die Frist, die Kündigungsfrist* | deadline, notice period |
+| *abbuchen, überweisen, gutschreiben, zurückerstatten* | debit, transfer, credit, refund |
+| *die Mahnung* | reminder |
+| *der Mangel, mangelhaft* | defect, defective |
+| *die Gewährleistung, die Garantie* | statutory rights, voluntary guarantee |
+| *das Rücktrittsrecht (A) / Widerrufsrecht (D)* | right to withdraw |
+For online purchases in the EU you generally have **14 days** to withdraw without giving a reason. There are exceptions, for example goods made to measure.
++ Ich möchte den Vertrag fristgerecht kündigen. // I'd like to cancel the contract in due time.
++ Der Betrag wurde doppelt abgebucht. // The amount was debited twice.
++ Bitte erstatten Sie mir die Kosten zurück. // Please refund the costs to me.
+? *Eine Mahnung* is | a reminder to pay | a compliment | a new contract
+= Ich habe den Vertrag im März {gekündigt}. (cancel)
+? *zurückerstatten* is formal for | zurückgeben (money) | zurückkommen | zurückrufen
+
+== say Firm, but polite
+Anger makes the voice high and fast. Firmness is **low, slow and even**. The key sentence gets a pause before and after: *| Damit bin ich nicht einverstanden. |* And then: silence. Let the other person speak first.
+Stress **nicht** only once. *Damit bin ich **NICHT** einverstanden* is clear. If you stress three words, it sounds like a quarrel.
++ Damit bin ich nicht einverstanden. // I don't agree with that.
++ Das hätte nicht passieren dürfen. // That shouldn't have happened.
++ Ich möchte das bitte schriftlich haben. // I'd like that in writing, please.
+
+== exam B2 Schreiben Aufgabe 1: the formal complaint
+You read an ad with notes in the margin and write a formal email of **about 120 words** with **four content points**. 45 minutes, fifteen points. The same plan always works:
+| 1 subject + greeting | *Betreff: Beschwerde über …, Buchungsnummer …* / *Sehr geehrte Damen und Herren,* |
+| 2 reference | what, when, where: *am 3. Mai habe ich bei Ihnen …* |
+| 3 promise and reality | two or three defects: *In der Anzeige stand, dass … Tatsächlich war …* |
+| 4 what you did | *Ich habe mich sofort an … gewandt, leider ohne Erfolg.* |
+| 5 demand + deadline | *Deshalb fordere ich … bis spätestens …* |
+| 6 closing | *Mit freundlichen Grüßen* + full name |
+**Worked sentence**: Ad: *10 Minuten zum Strand*. Margin note: *40 Min. mit dem Bus!* You write: *Laut Anzeige sollte der Strand zu Fuß in zehn Minuten erreichbar sein, tatsächlich brauchten wir mit dem Bus vierzig.* One sentence, promise and reality together. Write three like that and the middle part is done.
+**Traps**: forgetting a point from the margin (tick them off!), insulting the company, mixing *Sie* and *sie*, inventing a drama. The raters look for tone as well.
+**Last ten minutes** with the dictionary: gender of every noun you're unsure about, prepositions of the verbs, *Ihnen/Ihre* with a capital letter.
+
+== mistakes
+Sie mussten mich informieren haben. => Sie hätten mich informieren müssen. // Criticism of the past: *hätte* + two infinitives.
+Das wäre nicht passieren dürfen. => Das hätte nicht passieren dürfen. // With modal verbs always *hätte*.
+Ich bin damit nicht einverstehen. => Ich bin damit nicht einverstanden. // *Einverstanden sein mit*.
+Ich fordere, dass Sie zahlen mir das Geld. => Ich fordere, dass Sie mir das Geld zahlen. // Verb last.
+Ich warte auf ihre Antwort, Frau Hofer. => Ich warte auf Ihre Antwort, Frau Hofer. // Formal *Ihre* with a capital letter.
+
+== role The wrong bill|f2|You ring your internet provider. You were charged 85 euros instead of 25.
+< Kundenservice, guten Tag! Was kann ich für Sie tun? // Customer service, hello! What can I do for you?
+> You're calling about a bill. According to the contract you pay 25 euros, but 85 were debited. => Guten Tag! Ich rufe wegen einer Rechnung an. Laut Vertrag zahle ich 25 Euro, abgebucht wurden aber 85.
+< Ich sehe nach … Da wurde ein Techniker verrechnet. // I'll check … A technician was charged.
+> No technician was at your place. You object to this bill. => Bei mir war kein Techniker. Ich widerspreche dieser Rechnung.
+< Hm, hier steht, er war am 5. Mai bei Ihnen. // Hm, it says here he was at your place on 5 May.
+> Even if he had come, you should have been told about the costs beforehand. => Selbst wenn er gekommen wäre, hätte man mich vorher auf die Kosten hinweisen müssen.
+< Ich könnte Ihnen dreißig Euro gutschreiben. // I could credit you thirty euros.
+> You don't agree. You expect the whole amount within 14 days. => Damit bin ich nicht einverstanden. Ich erwarte den ganzen Betrag innerhalb von 14 Tagen.
+< Einen Moment bitte … Gut, Sie bekommen sechzig Euro zurück. // One moment, please … All right, you'll get sixty euros back.
+> Thank her and ask for written confirmation. => Danke. Könnten Sie mir das bitte schriftlich bestätigen? || Vielen Dank. Bitte bestätigen Sie mir das schriftlich.
+
+== test
+>1 Use *hätte … sollen*: Ich habe nicht gefragt. (Ich …) => Ich hätte fragen sollen.
+=1 Man {hätte} uns früher {informieren} {müssen}. (informieren, müssen)
+?1 Without a modal verb: Ich ___ nie hingefahren, wenn ich das gewusst hätte. | wäre | hätte | würde
+?2 The clearest demand is | Bitte überweisen Sie mir 60 Euro bis 15. Mai. | Ich erwarte eine Lösung. | Tun Sie endlich etwas!
+=2 Ich {wende} mich {an} die Arbeiterkammer. (sich wenden)
+?3 *kündigen* means | cancel | announce | sign
+~3 Der Betrag wurde zweimal abgebucht.
+?5 In B2 Schreiben Aufgabe 1 the middle part shows | what was promised and what it was really like | your life story | how angry you are
+?5 *Tatsächlich* introduces | the reality | the promise | the greeting
+
+== write
+Betreff: Beschwerde über den Intensivkurs B2, Kursnummer 318
+Sehr geehrte Damen und Herren,
+von 2. bis 20. September habe ich an Ihrem Intensivkurs teilgenommen, war jedoch sehr enttäuscht.
+In Ihrer Anzeige versprechen Sie „kleine Gruppen mit maximal acht Personen“. Tatsächlich waren wir siebzehn. Außerdem hätte laut Programm jeden Freitag eine Exkursion stattfinden sollen, durchgeführt wurde keine einzige. Die Lehrerin war zwar engagiert, wechselte aber jede Woche, sodass wir dreimal dasselbe Kapitel wiederholten.
+Schon in der ersten Woche habe ich mich an Ihr Büro gewandt. Man hat mir einen Rückruf versprochen, auf den ich bis heute warte.
+Ich fordere Sie daher auf, mir die Hälfte der Kursgebühr, also 340 Euro, bis spätestens 15. Oktober zurückzuerstatten.
+Mit freundlichen Grüßen
+Irina Belova
+-- Three defects, each as promise and reality. *Tatsächlich, laut Programm, zwar … aber* vary the pattern.
+-- She admits that the teacher was committed. Fairness makes the rest more credible.
+-- The demand has an amount and a date. That's how a letter gets answered.
+
+== speak
+Guten Tag, mein Name ist Horvat. Ich rufe wegen meiner Buchung vom 12. Juni an. Ich hatte ein Zimmer mit Balkon reserviert, bekommen habe ich eines ohne Fenster zum Hof. Ein Gutschein über zwanzig Euro? Das ist nett gemeint, aber damit bin ich nicht einverstanden. Der Unterschied zwischen den beiden Zimmern beträgt laut Ihrer Homepage hundertvierzig Euro. Ich verstehe, dass das Hotel voll war. Man hätte mich aber vorher anrufen müssen. Hundert Euro und ein kostenloses Frühstück beim nächsten Mal? Gut, damit könnte ich leben. Wären Sie so freundlich, mir das per Mail zu bestätigen? Vielen Dank, und Ihnen noch einen schönen Tag!
+-- *Das ist nett gemeint, aber …* refuses without hurting anybody.
+-- She has the figure ready: 140 euros. Whoever knows the number leads the conversation.
+-- *Damit könnte ich leben* accepts a compromise gracefully.
+
+== home
+- Look at your last bill or contract and explain it aloud in German.
+- Say three things that you *hättest anders machen sollen* this year.
+- Write Schreiben Aufgabe 1 of a B2 practice exam in 45 minutes, and tick off every margin note.

@@ -1,0 +1,130 @@
+@36|80|Good advice: listening first, then helping
+Tobias can't sleep. The counsellor doesn't give him a tip at once, she lets him tell her about his evenings first. That's exactly the order the B2 oral exam wants to see in Aufgabe 1. You'll learn to ask before you advise, to use adjectives with fixed prepositions, and to express "even if" and "no matter how".
+
+== lines
+1 **Ständig müde** = constantly tired. **Obwohl ich acht Stunden im Bett liege**: a contradiction as a riddle. **Vielleicht sollte ich …?** He suggests something in order to hear her opinion.
+2 **Davon würde ich vorerst abraten**: *abraten von* + dative = to advise against. *Vorerst* = for the time being. The softest possible no. **Lieber** = rather.
+3 **Durchschauen** = to go through quickly here. **Abschalten** = to switch off, also mentally. **Dann fängt mein Kopf erst richtig … an**: *erst richtig* = only then does it really begin.
+4 **Und was tun Sie dann?** Short, open question. She doesn't judge.
+5 **Rechnen, wie viele Stunden mir noch bleiben**: *mir bleibt* = I have left.
+6 **Genau das macht Sie wach!** She has found the point. **Etwas Langweiliges**: adjective as a noun. **Dass das Bett zum Schlafen da ist**: *zum* + verb as a noun = purpose. **Grübeln** = to brood.
+7 **Und die Mails?** He already accepts the first tip and asks about the next.
+8 **Was auf dem Papier steht, muss nicht im Kopf bleiben.** A sentence you remember, with *was* as "whatever".
+
+== Adjectives with a fixed preposition
+| + accusative | + dative |
+| *stolz **auf**, böse **auf*** | *zufrieden **mit**, einverstanden **mit*** |
+| *verantwortlich **für**, dankbar **für*** | *abhängig **von**, begeistert **von*** |
+| *froh **über**, traurig **über*** | *interessiert **an**, schuld **an*** |
+| *gewöhnt **an**, verliebt **in*** | *fähig **zu**, bereit **zu*** |
+| *angewiesen **auf*** | *süchtig **nach**, reich **an**, arm **an*** |
+They usually stand with *sein*: *Ich bin **mit** meiner Arbeit zufrieden. Ich bin **zufrieden mit** meiner Arbeit.* Both orders are right.
+Before a clause use *da(r)-*: *Ich bin **stolz darauf, dass** ich nicht mehr rauche.*
++ Bist du mit deinem Leben zufrieden? // Are you satisfied with your life?
++ Er ist von seinem Handy abhängig. // He's dependent on his phone.
++ Ich bin stolz darauf, dass ich aufgehört habe. // I'm proud of having stopped.
+= Ich bin {an} den Lärm {gewöhnt}. (used to)
+? Sie ist sehr stolz ___ ihren Sohn. | auf | über | von
+? Wer ist ___ schuld? | daran | dafür | darüber
+= Bist du damit {einverstanden}, {dass} wir früher anfangen? (agree)
+~ Ich bin mit dem Ergebnis sehr zufrieden. | Mit dem Ergebnis bin ich sehr zufrieden.
+
+== Even if, no matter how
+| *auch wenn, selbst wenn* | even if | ***Auch wenn** du müde bist, geh spazieren.* |
+| *egal, wie / ob / was* | no matter | ***Egal, wie** spät es ist, er schaut Mails.* |
+| *so … auch* | however | ***So** müde ich **auch** bin, ich kann nicht schlafen.* |
+| *wer / was / wo auch immer* | whoever … | ***Was auch immer** passiert, ruf mich an.* |
+Word order is the special thing here. After *auch wenn* the main clause **usually** starts with the verb. After *egal …* and *so … auch* it keeps its **normal** order: *Egal, was du sagst, **ich glaube** dir.*
++ Selbst wenn du nicht schläfst, ruhst du dich aus. // Even if you don't sleep, you're resting.
++ Egal, wie spät es wird, ich warte auf dich. // No matter how late it gets, I'll wait for you.
++ So schwer es auch ist, gib nicht auf! // However hard it is, don't give up!
+? Egal, was er sagt, ___ | ich bleibe dabei. | bleibe ich dabei. | dass ich dabei bleibe.
+= {Selbst} {wenn} es regnet, gehe ich laufen. (even if)
+> Join with *auch wenn*: Du hast wenig Zeit. Du solltest Pausen machen. => Auch wenn du wenig Zeit hast, solltest du Pausen machen.
+? *Was auch immer passiert* means | whatever happens | what else happens | something always happens
+
+== Prefixes that stay and prefixes that go
+| always separate | never separate | both |
+| *ab-, an-, auf-, aus-, ein-, mit-, vor-, zu-, zurück-* | *be-, emp-, ent-, er-, ge-, miss-, ver-, zer-* | *durch-, über-, um-, unter-, wieder-* |
+With the "both" group, the stress decides: stressed → separate and usually literal; unstressed → stays and usually figurative.
+| *Ich **stelle** mich **um**.* | I adapt. | *Die Polizei **umstellt** das Haus.* | surrounds |
+| *Er **fährt** den Baum **um**.* | knocks down | *Er **umfährt** den Baum.* | drives round |
+| *Sie **holt** den Ball **wieder**.* | gets back | *Sie **wiederholt** den Satz.* | repeats |
+Meaning helps: *ver-* often says "wrong" or "away" (*sich verrechnen, verbrauchen*), *ent-* "away, un-" (*sich entspannen, entladen*), *er-* "reaching a result" (*erreichen, erfinden*).
++ Ich muss mich erst entspannen. // I need to relax first.
++ Wiederholen Sie die Übung jeden Abend. // Repeat the exercise every evening.
++ Ich habe mich verrechnet. // I've miscalculated.
+? Please repeat: | Wiederholen Sie bitte! | Holen Sie bitte wieder! | Wieder holen bitte Sie!
+= Ich {habe} den Satz dreimal {wiederholt}. (wiederholen)
+? *Sich verlaufen* means | get lost | run away | walk well
+
+== say The voice of understanding
+Advice works only if the person feels heard. The voice does most of the work: speak **lower and more slowly** than the other person, let the end of the sentence fall gently, and leave a second of silence before you answer.
+Small sounds count as listening: *Mhm. Ach so. Verstehe. Das klingt anstrengend.* Without them, a German speaker on the phone will ask: *Sind Sie noch da?*
++ Das klingt wirklich anstrengend. // That sounds really exhausting.
++ Verstehe. Und seit wann ist das so? // I see. And how long has it been like that?
++ Davon würde ich eher abraten. // I'd rather advise against that.
+
+== exam B2 Sprechen Aufgabe 1: the counselling conversation
+You meet your partner, find out something about them, and **advise** them on a problem: they are new in town, want to change jobs, sleep badly. About five minutes, ten of the thirty speaking points.
+**The typical mistake is giving advice after ten seconds.** The structure is a funnel:
+| 1 get to know | *Darf ich fragen, was Sie beruflich machen?* | 30 seconds |
+| 2 ask | at least **three open questions**: *Was haben Sie schon versucht? Was ist Ihnen wichtig? Wie viel Zeit hätten Sie?* | 90 seconds |
+| 3 suggest | with a reason that refers to an **answer**: *Sie haben gesagt, dass Sie gern draußen sind. Deshalb …* | 90 seconds |
+| 4 react to objections | *Das verstehe ich. In diesem Fall könnten Sie …* | 60 seconds |
+| 5 sum up | *Also, halten wir fest: …* | 20 seconds |
+**Worked example.** *– Ich finde hier keine Freunde. – Das ist am Anfang nicht leicht. Was haben Sie denn in Ihrer Heimat gern gemacht? – Ich habe Volleyball gespielt. – Dann hätte ich eine Idee: …*
+**If you're the one being advised**, you help your partner by having real objections: *Das ist mir zu teuer. Am Abend habe ich leider keine Zeit.* It gives both of you something to talk about.
+Prepare **five questions** that fit any problem. In the fifteen minutes before, note only these and three phrases for advice.
+
+== mistakes
+Ich bin zufrieden von meiner Arbeit. => Ich bin mit meiner Arbeit zufrieden. || Ich bin zufrieden mit meiner Arbeit. // *Zufrieden mit*.
+Ich rate dir von Tabletten zu nehmen. => Ich rate dir davon ab, Tabletten zu nehmen. // *Abraten von*, and *davon* before the infinitive.
+Egal was du machst, bin ich da. => Egal, was du machst, ich bin da. // After *egal …* normal word order.
+Auch wenn es ist spät, rufe ich an. => Auch wenn es spät ist, rufe ich an. // Verb last after *wenn*.
+Er ist abhängig an seinem Handy. => Er ist von seinem Handy abhängig. // *Abhängig von*.
+
+== role Counselling: too much work|f1|Exam situation. Your partner, Ms Novotna, is constantly tired. Ask first, then advise.
+< Ich bin seit Wochen nur noch müde. Ich weiß nicht, was ich tun soll. // I've been nothing but tired for weeks. I don't know what to do.
+> Show understanding and ask how her evenings look. => Das klingt anstrengend. Wie sehen denn Ihre Abende aus? || Das klingt wirklich anstrengend. Erzählen Sie mir, wie Ihre Abende aussehen.
+< Ich komme um sieben nach Hause, koche und arbeite dann noch bis elf. // I come home at seven, cook, and then work until eleven.
+> Ask if she has already talked to her boss about it. => Haben Sie schon mit Ihrer Chefin darüber gesprochen? || Haben Sie schon mit Ihrem Chef darüber gesprochen?
+< Nein, ich habe Angst, dass sie mich für schwach hält. // No, I'm afraid she'll think I'm weak.
+> You understand that. Still, you'd speak to her, even if it's difficult. => Das verstehe ich. Trotzdem würde ich mit ihr sprechen, auch wenn es schwierig ist.
+< Und was soll ich ihr sagen? // And what shall I say to her?
+> Suggest writing down for a week what she does in the evening. Then she has facts. => Schreiben Sie eine Woche lang auf, was Sie am Abend machen. Dann haben Sie Fakten. || Sie könnten eine Woche lang aufschreiben, was Sie am Abend arbeiten. Dann haben Sie Fakten.
+< Das ist eine gute Idee. Und was mache ich gegen die Müdigkeit? // That's a good idea. And what do I do against the tiredness?
+> Advise against working after nine. Sum up both points. => Nach neun Uhr würde ich vom Arbeiten abraten. Halten wir fest: eine Woche aufschreiben, dann mit der Chefin reden.
+
+== test
+=1 Er ist {für} den Unfall {verantwortlich}. (responsible)
+?1 Ich bin ___ interessiert, wie Sie das gelöst haben. | daran | dafür | darauf
+~2 Egal, was passiert, ich bleibe ruhig.
+?2 ___ wenn ich Zeit hätte, würde ich nicht hingehen. | Selbst | Egal | So
+?3 Which verb separates? | aufwachen | verschlafen | entspannen
+=3 Ich {verlasse} mich auf dich, {ruf} mich morgen {an}! (sich verlassen, anrufen)
+?4 While somebody tells you a problem, say | Mhm. Verstehe. | nothing at all | Beeilen Sie sich!
+?5 In B2 Sprechen Aufgabe 1 you first | ask at least three questions | give your best advice | describe a picture
+?5 The best advice refers to | what your partner has told you | a proverb | your own life only
+
+== write
+Liebe Mira,
+deine Nachricht hat mich nachdenklich gemacht. Dass du seit Wochen bis zehn Uhr am Abend arbeitest, klingt nicht nur nach viel Stress, es ist auch zu viel. Ich kann gut verstehen, dass du niemanden enttäuschen willst.
+Trotzdem möchte ich dir drei Dinge raten. Erstens: Schreib eine Woche lang auf, wofür du deine Zeit brauchst. Mir hat das damals die Augen geöffnet. Zweitens solltest du offen mit deiner Chefin reden, auch wenn dir das schwerfällt. Und drittens: Leg dein Handy ab neun Uhr in ein anderes Zimmer. Egal, wie wichtig eine Mail ist, sie kann bis morgen warten.
+Weißt du was? Am Samstag hole ich dich um neun ab, und wir gehen auf den Schneeberg. Den Proviant bringe ich mit. Keine Ausreden!
+Fühl dich gedrückt
+deine Agnes
+-- Understanding first, in its own paragraph. Advice without it sounds like criticism.
+-- Three pieces of advice in three different forms: *Schreib auf*, *solltest du*, *Leg … in*.
+-- The offer has a day, a time and a place. A vague *Melde dich, wenn du etwas brauchst* helps nobody.
+
+== speak
+Guten Tag, schön, dass wir uns kennenlernen! Sie möchten also mit dem Rauchen aufhören. Darf ich fragen, seit wann Sie rauchen? Seit fünfzehn Jahren, verstehe. Und in welchen Situationen fällt es Ihnen am schwersten, nicht zu rauchen? Nach dem Essen und bei Stress, aha. Haben Sie schon einmal versucht aufzuhören? Drei Tage, na, das ist doch ein Anfang! Sie haben gesagt, dass es nach dem Essen am schlimmsten ist. Wie wäre es, wenn Sie dann sofort einen kurzen Spaziergang machen? Wenn es regnet, könnten Sie sich stattdessen die Zähne putzen. Von Tabletten würde ich vorerst abraten. Also, halten wir fest: Sie beginnen am Montag, gehen nach jedem Essen zehn Minuten hinaus und rufen mich an, wenn es schwierig wird. Einverstanden?
+-- Three questions come before the first piece of advice.
+-- *Sie haben gesagt, dass …* proves that you listened. It's the strongest phrase of the whole task.
+-- The summary is short and names the first step with a day.
+
+== home
+- Prepare your five open questions for any counselling conversation and learn them.
+- Write to a friend who's under stress, real or imagined, in 120 words.
+- Collect ten adjectives with prepositions and say something true about yourself with each.

@@ -1,0 +1,136 @@
+@35|80|Climate: measured language for a serious topic
+A glacier researcher speaks about what she has measured for twenty years. She doesn't exaggerate and doesn't play down. You'll learn the fixed verb phrases of public debate (*Maßnahmen ergreifen, eine Rolle spielen*), the difference between a process and a state in the passive, and how to solve the gap letter of the exam with a system.
+
+== lines
+1 **Messen – maß – hat gemessen** = to measure. **Der Gletscher** = glacier. *Den größten Gletscher Österreichs* is an apposition: it explains *die Pasterze* and stands in the same case.
+2 **Vom Parkplatz aus** = from the car park: *von … aus* names the starting point. **Absteigen** = to climb down. **An Länge verlieren** = to lose in length: *verlieren an* + dative.
+3 **Überhaupt** = at all. **Eine Rolle spielen** = to matter.
+4 **Eine sehr große**: the noun *Rolle* is missing, the endings show it. **Es kommt zu Felsstürzen** = rockfalls occur. This pattern (*es kommt zu* + dative) is typical of news.
+5 **Der Einzelne** = the individual. **Verzichten auf** + accusative = to do without. **Sinnlos** = pointless.
+6 **Vor allem** = above all. **Maßnahmen ergreifen** = to take measures. **Für viele andere Dinge nicht**: a short sentence at the end, and the whole interview turns to hope.
+
+== Verbs that come with a noun
+In formal German many simple verbs are replaced by a noun with a pale verb. You need them for reading, and a few for writing.
+| phrase | simple verb |
+| *Maßnahmen **ergreifen*** | *handeln* |
+| *eine Rolle **spielen*** | *wichtig sein* |
+| *einen Beitrag **leisten** zu* | *beitragen zu* |
+| *Einfluss **haben** / **nehmen** auf* | *beeinflussen* |
+| *eine Entscheidung **treffen*** | *entscheiden* |
+| *Kritik **üben** an* | *kritisieren* |
+| *zur Verfügung **stehen** / **stellen*** | *da sein / geben* |
+| *in Kraft **treten*** | *gültig werden* |
+| *in Frage **stellen*** | *bezweifeln* |
+Always learn them **with verb and preposition**, because the verb can't be guessed: decisions are "met", measures are "seized", contributions are "performed".
++ Die Stadt muss endlich Maßnahmen ergreifen. // The city must finally take measures.
++ Jeder kann einen Beitrag zum Klimaschutz leisten. // Everybody can make a contribution to climate protection.
++ Das Gesetz tritt am 1. Jänner in Kraft. // The law comes into force on 1 January.
+= Geld {spielt} dabei keine {Rolle}. (matter)
+? Der Bürgermeister hat eine Entscheidung ___ . | getroffen | gemacht gehabt | ergriffen
+? Viele üben Kritik ___ dem Plan. | an | auf | über
+= Den Gästen {stehen} Fahrräder zur {Verfügung}. (be available)
+> Say it with a simple verb: Wir haben noch keine Entscheidung getroffen. => Wir haben noch nicht entschieden.
+
+== Process or state? *wird geschlossen* and *ist geschlossen*
+| process: something happens | *Die Tür **wird** um acht **geschlossen**.* |
+| state: the result | *Die Tür **ist geschlossen**.* |
+| past process | *Die Straße **wurde** gestern **gesperrt**.* |
+| past state | *Die Straße **war** zwei Tage lang **gesperrt**.* |
+Test: can you add "by somebody, now"? Then *werden*. Is it a description like an adjective? Then *sein*.
+The passive also works without a subject: *Über das Klima **wird** viel **gesprochen**. **Es wird** viel **diskutiert**.* If something else stands in position 1, *es* disappears: ***Hier** wird gearbeitet.*
++ Der Weg zum Gletscher ist seit Mai gesperrt. // The path to the glacier has been closed since May.
++ Gestern wurde der Weg gesperrt. // The path was closed yesterday.
++ In der Politik wird zu wenig gehandelt. // Too little is being done in politics.
+? Um 20 Uhr ___ das Museum geschlossen, dann gehen die Lichter aus. | wird | ist | hat
+? Leider zu spät: Das Museum ___ schon geschlossen. | ist | wird | hat
+= Über dieses Thema {wird} seit Jahren {diskutiert}. (diskutieren)
+~ Hier wird viel Energie verschwendet. | Viel Energie wird hier verschwendet.
+
+== Talking about change
+| up | *steigen, zunehmen, sich verdoppeln, wachsen* |
+| down | *sinken, abnehmen, zurückgehen, schmelzen* |
+| cause | *führen zu, verursachen, zur Folge haben* |
+| solution | *verringern, vermeiden, ersetzen durch, umsteigen auf* |
+*Zunehmen* also means "to put on weight". The context decides.
+**Steigen** has no object (*Die Temperatur steigt*). If somebody makes it rise, use **erhöhen**: *Die Stadt **erhöht** die Preise.* The same pair: *sinken – senken*.
++ Der Verkehr nimmt jedes Jahr zu. // Traffic increases every year.
++ Das führt zu höheren Temperaturen in der Stadt. // That leads to higher temperatures in the city.
++ Viele steigen vom Auto auf das Fahrrad um. // Many are switching from the car to the bicycle.
+? Die Firma will die Preise ___ . | senken | sinken | abnehmen
+? Die Temperatur ist um zwei Grad ___ . | gestiegen | erhöht | gestiegt
+= Weniger Regen hat trockene Böden zur {Folge}. (result in)
+
+== say Long compounds with one strong beat
+However long a compound is, it has **one** main stress, normally on the first part: ***KLI**maschutzmaßnahmen, **LAND**wirtschaft, **WAS**serspeicher, **GLET**scherforscherin*. The second part gets a light beat, the rest runs along quickly.
+Practise backwards: *maßnahmen – schutzmaßnahmen – Klimaschutzmaßnahmen*. Then say it in a sentence without slowing down.
++ Klimaschutzmaßnahmen kosten Geld. // Climate protection measures cost money.
++ Gletscher sind wichtige Wasserspeicher. // Glaciers are important water stores.
++ Die Landwirtschaft braucht mehr Regen. // Agriculture needs more rain.
+? Where is the main stress in *Umweltverschmutzung*? | Um- | -schmutz- | -ung
+
+== exam B2 Lesen Aufgabe 4: the letter with gaps
+A letter with **ten gaps**, and exactly **one word** fits in each. There are no options. Five points in total, half a point per gap. Plan fifteen minutes.
+Almost every gap belongs to one of six types. Ask in this order:
+| question | example | word |
+| 1 Is there a verb, adjective or noun with a **fixed preposition**? | *Wir freuen uns ___ Ihren Besuch.* | *auf* |
+| 2 Is a **reflexive pronoun** missing? | *Interessieren Sie ___ für …?* | *sich* |
+| 3 Where does the verb stand? A **connector**? | *…, ___ Sie Fragen haben, …* (verb last) | *wenn / falls* |
+| 4 Is an **article** or pronoun missing? | *mit ___ Angebot* | *diesem / unserem* |
+| 5 Is a part of a **verb** missing? | *Rufen Sie uns bitte ___!* | *an* |
+| 6 Is it **es, man, zu, nicht**? | *___ gibt noch freie Plätze.* | *Es* |
+**Worked example.** *Sollten Sie ___ dem Kurs teilnehmen wollen, melden Sie ___ bitte bis Freitag an.* First gap: *teilnehmen **an*** → **an**. Second: *sich anmelden*, with *Sie* → **sich**.
+**Procedure**: read the whole letter once, then fill in the easy ones, then read the letter aloud in your head. If it stumbles, something is wrong. **Spelling counts**, so check capital letters at the start of a sentence.
+The app can generate this task without limit in *Quick practice*.
+
+== mistakes
+Die Regierung muss Maßnahmen machen. => Die Regierung muss Maßnahmen ergreifen. // Fixed phrase: *Maßnahmen ergreifen*.
+Das spielt keine Role für mich, ich verzichte Fleisch. => Das spielt keine Rolle für mich, ich verzichte auf Fleisch. // *Verzichten auf* + accusative.
+Die Stadt steigt die Preise. => Die Stadt erhöht die Preise. // With an object: *erhöhen*.
+Der Shop wird seit gestern geschlossen. => Der Shop ist seit gestern geschlossen. // State with *seit*: *ist*.
+Es wird hier gearbeitet viel. => Hier wird viel gearbeitet. // Participle last.
+
+== role Does it make any sense?|m3|A friend says individual action is useless. You disagree, calmly.
+< Ich fliege nach Bali. Ob ich verzichte oder nicht, ändert doch nichts. // I'm flying to Bali. Whether I do without or not doesn't change anything.
+> You hear this argument often. Of course politics has to take measures above all. => Dieses Argument höre ich oft. Natürlich muss vor allem die Politik Maßnahmen ergreifen.
+< Eben! Dann soll sie das tun. // Exactly! Then let them do it.
+> But politics only changes when people change. => Aber Politik verändert sich nur, wenn sich Menschen verändern.
+< Und was machst du? Fährst du nie mit dem Auto? // And what do you do? Do you never drive?
+> You do, but you've switched to the train for long distances. => Doch, aber für lange Strecken bin ich auf den Zug umgestiegen.
+< Der Zug ist oft teurer als das Flugzeug! // The train is often more expensive than the plane!
+> That's true. That's why flying should become more expensive and the train cheaper. => Das stimmt. Deshalb sollte Fliegen teurer und Zugfahren billiger werden.
+< Damit könnte ich leben. Aber Bali ohne Flugzeug? // I could live with that. But Bali without a plane?
+> Perhaps he could fly less often and stay longer. => Vielleicht könntest du seltener fliegen und dafür länger bleiben.
+
+== test
+=1 Alle können einen {Beitrag} zum Umweltschutz {leisten}. (contribute)
+?1 Das neue Gesetz ___ im Juli in Kraft. | tritt | geht | kommt
+?2 Es ist kalt, das Fenster ___ offen gewesen, jetzt ___ es geschlossen. (state) | ist … ist | hat … wird | wird … hat
+>2 Passive without a subject: Man spricht viel über das Wetter. (Über das Wetter …) => Über das Wetter wird viel gesprochen.
+=3 Die Zahl der Radfahrer hat stark {zugenommen}. (zunehmen)
+?3 Der Staat will die Steuern ___ . | erhöhen | steigen | zunehmen
+?5 *Wir danken Ihnen ___ Ihr Vertrauen.* | für | über | an
+?5 *___ Sie noch Fragen haben, rufen Sie uns an.* | Falls | Trotzdem | Sondern
+?5 *Bitte melden Sie ___ bis Montag.* | sich | Ihnen | es
+
+== write
+Sehr geehrte Redaktion,
+in Ihrem Artikel „Hitze in der Stadt“ vom 3. Juli vermisse ich konkrete Vorschläge. Deshalb möchte ich einen machen: Unsere Stadt sollte jedes Jahr hundert Bäume pflanzen, und zwar dort, wo Menschen warten müssen, also an Haltestellen und vor Schulen.
+Gegen solche Pläne wird oft eingewendet, dass Bäume Parkplätze kosten. Das stimmt. Allerdings steigt die Temperatur auf einem leeren Parkplatz im Sommer schnell auf über fünfzig Grad, und davon hat niemand etwas.
+Dass es auch anders geht, sieht man in meiner Straße. Seit dort sechs Linden stehen, sitzen die Leute am Abend wieder draußen und reden miteinander.
+Maßnahmen gegen die Hitze sind keine Frage des Geschmacks mehr. Ich hoffe, dass der Gemeinderat bald eine Entscheidung trifft.
+Mit freundlichen Grüßen
+Theo Winkler
+-- A letter to the editor refers to an article in the first line: title and date.
+-- One proposal, one objection, one example from the writer's own street. That is all it needs.
+-- Fixed phrases (*einwenden, eine Entscheidung treffen, Maßnahmen*) appear three times, not in every line.
+
+== speak
+Sollte Fliegen viel teurer werden? Ich bin grundsätzlich dafür. Im Moment kostet ein Flug von Wien nach Rom oft weniger als die Zugfahrt, und das ist doch absurd. Wer viel Schaden verursacht, sollte auch mehr zahlen. Dagegen spricht natürlich, dass dann nur noch Reiche fliegen könnten. Diesen Einwand nehme ich ernst, denn viele Familien haben Verwandte im Ausland. Man könnte es so lösen: Der erste Flug im Jahr bleibt günstig, und jeder weitere wird teurer. Mit dem Geld könnte man Nachtzüge bezahlen. Ich selbst bin vor zwei Jahren umgestiegen und fahre jetzt nachts nach Florenz. Man schläft ein und wacht in Italien auf. Wie siehst du das?
+-- The position comes first, with *grundsätzlich*, which leaves room for exceptions.
+-- The counter-argument leads to a better proposal instead of just being mentioned.
+-- *Wie siehst du das?* returns the ball. In the exam's exchange of opinions that's part of the task.
+
+== home
+- Learn five noun-verb phrases as whole sentences about your own town.
+- Write a letter to the editor of 120 words about a topic that really annoys you.
+- Do three gap letters in *Quick practice* and write the question type (1–6) next to each gap.

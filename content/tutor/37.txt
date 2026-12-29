@@ -1,0 +1,124 @@
+@37|80|Living together: formal prepositions and the art of the headline
+In a Vienna housing project sixty people from nought to eighty-nine share a kitchen, a garden and their arguments. Herr Seidl calls them "wonderful problems". You'll learn the formal prepositions with the genitive, nouns with fixed prepositions, and how to express manner precisely. The workshop trains the task with five texts and ten headings.
+
+== lines
+1 **Unter einem Dach** = under one roof. **Das klingt nach früher**: *klingen nach* + dative = to sound like. **Miteinander verwandt sein** = to be related to each other.
+2 **Jeder hat seine eigene Wohnung**: *jeder … seine*. **Dazu gibt es** = in addition there is. **… setzen wir uns zusammen und streiten**: honest and funny, because you expect *reden*.
+3 **Worüber streitet man denn?** *Streiten über* + accusative.
+4 **Der Gang** = corridor (Austria), *der Flur* (Germany). **Die Frage, ob …**: an *ob* clause after a noun. **Angesichts dessen, was …** = in view of what: genitive *dessen* because of *angesichts*. **Herrlich** = wonderful.
+5 **Wie meinen Sie das?** The question that brings the best answers.
+6 **Ehemalig** = former. **Tagelang** = for days. **Standen drei Töpfe Suppe vor meiner Tür**: quantities without *von*. **Dafür repariere ich …** = in return. **Sich etwas anhören** = to listen to. **Liebeskummer** = heartache.
+
+== Formal prepositions with the genitive
+| *angesichts* | in view of | ***angesichts** der Kosten* |
+| *aufgrund* | because of | ***aufgrund** des Alters* |
+| *anstelle, statt* | instead of | ***statt** eines Heims* |
+| *innerhalb / außerhalb* | within / outside | ***außerhalb** der Stadt* |
+| *trotz, wegen, während* | in spite of, because of, during | |
+| *mithilfe* | with the help of | ***mithilfe** der Nachbarn* |
+| *hinsichtlich, bezüglich* | with regard to | ***hinsichtlich** der Miete* |
+| *mangels* | for lack of | ***mangels** Zeit* |
+Without an article in the plural you can't hear a genitive, so German uses *von*: *innerhalb **von** drei Jahren, aufgrund **von** Problemen*.
+In speech *wegen, trotz, während, statt* often take the dative. In writing, keep to the genitive.
++ Angesichts der hohen Mieten ziehen viele zusammen. // In view of the high rents many people move in together.
++ Statt eines Autos teilen sie sich drei Fahrräder. // Instead of a car they share three bicycles.
++ Mithilfe der Nachbarn wurde der Garten angelegt. // The garden was laid out with the neighbours' help.
+= Aufgrund {ihres} Alters braucht sie Hilfe. (ihr Alter)
+= Außerhalb {der} Stadt sind Wohnungen billiger. (die Stadt)
+? ___ von zwei Wochen hatte er neue Freunde. | Innerhalb | Während | Angesichts
+> Say it with *trotz*: Obwohl es große Unterschiede gibt, verstehen sie sich. (große Unterschiede) => Trotz großer Unterschiede verstehen sie sich.
+? *mangels Interesse* means | because there was no interest | out of great interest | with interest
+
+== Nouns that bring their preposition
+Many nouns keep the preposition of their verb: *teilnehmen an – die Teilnahme **an***, *sich interessieren für – das Interesse **an*** (different!).
+| + accusative | + dative |
+| *die Hoffnung **auf**, die Lust **auf*** | *die Angst **vor**, der Respekt **vor*** |
+| *der Einfluss **auf**, die Antwort **auf*** | *das Interesse **an**, der Mangel **an*** |
+| *die Verantwortung **für**, der Grund **für*** | *die Beziehung **zu**, die Einladung **zu*** |
+| *die Erinnerung **an**, der Gedanke **an*** | *die Erfahrung **mit**, die Suche **nach*** |
++ Aus Angst vor Einsamkeit zog er in das Projekt. // Out of fear of loneliness he moved into the project.
++ Kinder haben einen großen Einfluss auf ältere Menschen. // Children have a great influence on older people.
++ Hast du Erfahrung mit Wohngemeinschaften? // Do you have experience with shared flats?
+= Der Grund {für} den Umzug war die Miete.
+? die Suche ___ einer Wohnung | nach | für | auf
+? Mein Interesse ___ Politik ist groß. | an | für | auf
+= Es gibt einen Mangel {an} Pflegekräften.
+
+== How? As if? Without …? Precise manner
+| *indem* | *Er hilft, **indem** er Räder **repariert**.* |
+| *ohne dass* (different subjects) | *Sie half, **ohne dass** jemand sie **bat**.* |
+| *ohne … zu* (same subject) | *Sie half, **ohne** etwas **zu** sagen.* |
+| *(an)statt … zu / dass* | ***Statt zu** streiten, sollten wir reden.* |
+| *wie / als ob* | *Sie leben, **als ob** sie eine Familie **wären**.* |
+| *außer dass / außer wenn* | *Alles klappt, **außer wenn** gegrillt wird.* |
++ Sie wohnen zusammen, ohne verwandt zu sein. // They live together without being related.
++ Er bekam Hilfe, ohne dass er fragen musste. // He got help without having to ask.
++ Statt fernzusehen, sitzen sie im Garten. // Instead of watching TV they sit in the garden.
+> Join with *ohne … zu*: Er zog um. Er sagte es niemandem. (jemandem) => Er zog um, ohne es jemandem zu sagen.
+? Der Müll wurde weggebracht, ___ ich etwas sagen musste. | ohne dass | ohne zu | statt zu
+= {Statt} lange {zu} diskutieren, stimmten sie ab. (instead of)
+
+== say Genitive endings in clusters
+*Des Projekts, des Haushalts, des Herbstes, angesichts des Streits*: the genitive piles up consonants. Two tricks: the short form *-es* where it's allowed (*des Projekt**es***, *des Streit**es***) is easier to say; and hold the *s* a moment and go straight on to the next word: *des Projekts_in_Wien*.
+Never swallow the ending. *Wegen des Projekt* is audible as a mistake.
++ Der Leiter des Projekts wohnt selbst im Haus. // The head of the project lives in the building himself.
++ Angesichts des Streits schwieg er. // In view of the argument he kept silent.
++ Am Ende des Herbstes wird gemeinsam geputzt. // At the end of autumn everybody cleans together.
+
+== exam B2 Lesen Aufgabe 2: five texts, ten headings
+You match **five short texts** with **ten headings**; five headings are left over. Five points. Plan fifteen minutes.
+**The five wrong headings are not random.** For each text there is usually a decoy that repeats a word from it. So the rule is: **the heading that shares the most words with the text is suspicious.**
+**Procedure**: **1.** Cover the headings. **2.** Read text 1 and write your own heading of three to five words. **3.** Uncover the headings and look for the one that means the same. **4.** Check with the test question: "Does this cover the **whole** text, or only one sentence?"
+**Worked example.** Text: *Immer mehr Gemeinden stellen am Ortsrand Bänke auf, an denen man auf eine Mitfahrgelegenheit warten kann. Wer hier sitzt, zeigt mit einem Schild, wohin er möchte. Gerade ältere Leute nützen das Angebot, obwohl anfangs viele skeptisch waren.* Headings: a) *Ältere Leute bleiben skeptisch* b) *Per Bank ins nächste Dorf* c) *Neue Bänke für müde Wanderer*. My own heading: "Mitfahren vom Dorfrand". Right is **b**. In a) the words are right and the meaning is wrong, in c) only the bench is right.
+**Humorous headings** are allowed. Newspapers love wordplay, so think of the meaning behind it.
+If two are left for the last text, take the one that says something about its **ending**. The point of a short text is usually there.
+
+== mistakes
+Trotz dem Alter wohnt er allein. => Trotz seines Alters wohnt er allein. // Genitive in writing, plus possessive.
+Ich habe Interesse für die Wohnung. => Ich habe Interesse an der Wohnung. // *Interesse an* + dative.
+Er ging, ohne dass er sagt etwas. => Er ging, ohne etwas zu sagen. // Same subject: *ohne … zu*.
+Innerhalb drei Jahre hat sich viel geändert. => Innerhalb von drei Jahren hat sich viel geändert. // No article: *von* + dative.
+Jeder haben ihre eigene Wohnung. => Jeder hat seine eigene Wohnung. // *Jeder* is singular, *seine*.
+
+== role Moving into the project?|m3|You're thinking of moving into a multi-generation house. Herr Seidl shows you around and asks what you expect.
+< Na, was denken Sie? Haben Sie Erfahrung mit so etwas? // Well, what do you think? Do you have experience with something like this?
+> You've got experience with shared flats, but not with sixty people. => Ich habe Erfahrung mit Wohngemeinschaften, aber nicht mit sechzig Menschen.
+< Und warum interessieren Sie sich dafür? // And why are you interested in it?
+> In view of the high rents, and because you don't want to live alone. => Angesichts der hohen Mieten, und weil ich nicht allein leben möchte.
+< Verstehe. Einmal im Monat gibt es Streit, das sage ich gleich. // I see. Once a month there's an argument, I'll tell you right away.
+> Ask what they argue about. => Worüber streiten Sie denn? || Worüber wird denn gestritten?
+< Meistens über die Kinderwagen. Und was könnten Sie für die Gemeinschaft tun? // Mostly about the prams. And what could you do for the community?
+> You could help by giving the children German lessons. (Nachhilfe) => Ich könnte helfen, indem ich den Kindern Nachhilfe in Deutsch gebe.
+< Das wäre wunderbar! Kommen Sie doch am Sonntag zum Essen. // That would be wonderful! Do come for a meal on Sunday.
+> Accept. You're looking forward to getting to know the others. => Sehr gern! Ich freue mich darauf, die anderen kennenzulernen.
+
+== test
+=1 {Angesichts} der Situation müssen wir handeln. (in view of)
+?1 Wegen ___ Lärms zog sie aus. | des | dem | der
+?2 Seine Hoffnung ___ eine billige Wohnung war klein. | auf | an | für
+=2 Sie trägt die Verantwortung {für} das ganze Haus.
+>3 Join with *statt … zu*: Er ruft nicht an. Er schreibt eine Mail. => Statt anzurufen, schreibt er eine Mail. || Er schreibt eine Mail, statt anzurufen.
+~3 Sie wohnen zusammen, ohne verwandt zu sein.
+?5 In B2 Lesen Aufgabe 2 a heading that repeats many words of the text is | often a decoy | always right | the title of the newspaper
+?5 Before you look at the headings you should | write your own short heading | count the words | read all five texts aloud
+?5 How many headings are left over? | five | one | none
+
+== write
+„Kinder sollten im Alter für ihre Eltern sorgen.“ In meiner Heimat würde kaum jemand diesem Satz widersprechen. Aber ist es so einfach?
+Für die Aussage spricht die Dankbarkeit. Unsere Eltern haben jahrelang auf vieles verzichtet, und es wäre traurig, sie im Alter allein zu lassen.
+Dagegen spricht, dass Pflege ein Beruf ist, den man lernen muss. Wer arbeitet, selbst Kinder hat und nachts noch die Mutter pflegt, wird irgendwann krank. Meine Tante hat das erlebt. Erst mithilfe eines Pflegedienstes fand sie wieder Zeit, mit ihrer Mutter zu lachen, statt sie nur zu waschen.
+Ich bin daher der Meinung, dass Kinder Verantwortung für ihre Eltern tragen, die Arbeit aber nicht allein machen müssen. Sorgen heißt für mich, da zu sein, und nicht, alles selbst zu tun.
+-- The sentence from the task is taken literally at the end: what does *sorgen* actually mean?
+-- The aunt's story is told in two sentences and carries the whole text.
+-- Structures from this unit (*mithilfe, statt … zu, Verantwortung für*) appear once each.
+
+== speak
+In Georgien, wo ich aufgewachsen bin, leben oft drei Generationen in einem Haus. Meine Großmutter hat uns Kinder erzogen, während die Eltern gearbeitet haben. Es war nie ruhig, aber auch nie jemand allein. Junge Leute ziehen meistens erst aus, wenn sie heiraten. In Österreich ist das ganz anders. Hier wohnen viele schon mit zwanzig in einer WG, und ältere Menschen leben oft allein, nicht selten freiwillig. Das hat Vorteile: Man ist unabhängig und streitet weniger. Aufgrund der Entfernung sieht man sich dafür seltener. Mir gefällt die Mischung, die ich in Wien kennengelernt habe: eigene Wohnung, aber gemeinsame Küche im Haus. Vielleicht ist das die Familie der Zukunft, man sucht sie sich einfach aus.
+-- Two countries, the same three points each: who lives together, when people move out, what that means.
+-- *Aufgrund, dafür, während*: formal connectors, but the tone stays personal.
+-- The last thought goes beyond the comparison and looks ahead.
+
+== home
+- Describe the rules of living together in your flat or family, with *statt … zu* and *ohne … zu*.
+- Write your own headline for five short news items, then compare it with the real one.
+- Do B2 Lesen Aufgabe 2 of a practice exam in fifteen minutes.

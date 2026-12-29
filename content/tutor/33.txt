@@ -1,0 +1,125 @@
+@33|80|Reading science: dense sentences, unpacked
+"Study proves: chocolate makes you slim." A science journalist explains why that sounds good and is wrong. Texts about research are written in a dense style, with long nouns and information packed in front of the noun. You'll learn to unpack such sentences while reading and to build moderate ones yourself, and in the workshop you'll take on the long reading text of the B2 exam.
+
+== lines
+1 **Immer wieder liest man …** = you keep reading. **Beweist** = proves, a word serious scientists rarely use.
+2 **Absichtlich** = on purpose. **Eine Studie durchführen** = to carry out a study. **Sich täuschen lassen** = to be deceived. **Die Versuchsperson** = test subject. **Wurde zitiert** = was quoted.
+3 **Woran erkenne ich …?** *Erkennen an* + dative. **Seriös** = trustworthy, a false friend: not "serious" in the sense of *ernst*.
+4 **Achten auf** + accusative = to pay attention to. **Erstens, zweitens, drittens** build the answer. **Ein Zusammenhang ist noch keine Ursache** = a correlation is not yet a cause. This sentence is worth learning.
+5 **Das müssen Sie erklären.** Friendly pressure, normal in interviews.
+6 **Ertrinken** = to drown. **Schuld sein** = to be to blame. **Nicht das Eis, sondern der Sommer**.
+7 **Gar nichts mehr** = nothing at all any more. **Also** = so, she draws a conclusion on purpose too strongly.
+8 **Im Gegenteil!** = on the contrary. **Eben auch** = precisely also.
+
+== From verb to noun and back
+Formal texts turn actions into nouns. That makes them short, and hard to read.
+| verbal | nominal |
+| *Die Preise steigen.* | ***das Steigen / der Anstieg** der Preise* |
+| *Man untersucht die Daten.* | ***die Untersuchung** der Daten* |
+| *weil es regnet* | ***wegen** des Regens* |
+| *wenn man teilnimmt* | ***bei** der Teilnahme* |
+| *nachdem er angekommen war* | ***nach** seiner Ankunft* |
+| *bevor man beginnt* | ***vor** Beginn* |
+| *um das Problem zu lösen* | ***zur** Lösung des Problems* |
+| *obwohl er krank war* | ***trotz** seiner Krankheit* |
+The rule: **subject or object of the verb becomes a genitive** behind the noun; an adverb becomes an adjective (*schnell steigen – der schnelle Anstieg*).
+When reading, go back: ask *Who does what?* When writing, use one nominal phrase per paragraph, no more. Too many make a text sound like a tax form.
++ Zur Lösung des Problems braucht man mehr Daten. // To solve the problem you need more data.
++ Nach Abschluss der Untersuchung wurden die Ergebnisse veröffentlicht. // After completion of the study the results were published.
++ Bei der Auswertung wurde ein Fehler gemacht. // A mistake was made in the analysis.
+> Say it with a verb: vor Beginn des Versuchs => bevor der Versuch beginnt || bevor der Versuch beginnt.
+> Say it with *zur*: um die Qualität zu prüfen (die Prüfung) => zur Prüfung der Qualität
+= Die {Zahl} der Teilnehmer ist wegen {des} schlechten Wetters gesunken. (number; das Wetter)
+? *der starke Rückgang der Temperatur* | Die Temperatur ist stark gesunken. | Die Temperatur ist stark. | Man geht zurück.
+? *trotz mehrfacher Wiederholung* means | obwohl man es mehrmals wiederholt hat | weil man es wiederholt hat | wenn man es wiederholt
+
+== The long chain in front of the noun
+Written German can put a whole clause between article and noun:
+*die **im Jahr 2015 von einem Journalisten durchgeführte** Studie*
+Read it in three steps: **1.** Article – wait – find the noun it belongs to: *die … Studie*. **2.** Look at the word directly before the noun, usually a participle: *durchgeführte*. **3.** Read the rest as a relative clause: *die Studie, die 2015 von einem Journalisten durchgeführt wurde*.
+With *zu* + *Partizip I* the chain means "must" or "can": *die **zu lösenden** Probleme* = the problems that have to be solved.
+You needn't write such chains. A relative clause is always good German. But you must be able to read them, because Lesen Aufgabe 1 is full of them.
++ Die von der Firma bezahlte Studie ist umstritten. // The study paid for by the company is controversial.
++ Alle in der Klinik behandelten Personen wurden befragt. // All persons treated in the clinic were questioned.
+> Turn into a relative clause: der gestern veröffentlichte Bericht => der Bericht, der gestern veröffentlicht wurde || der Bericht, der gestern veröffentlicht worden ist
+> Turn into a relative clause: die steigenden Temperaturen => die Temperaturen, die steigen
+? In *die seit Jahren an der Universität Graz lehrende Forscherin* the main noun is | Forscherin | Universität | Jahre
+? *die noch zu klärenden Fragen* are questions that | still have to be answered | have already been answered | nobody asked
+
+== Talking about results without overselling
+| strength | phrase |
+| strong | *Die Daten zeigen eindeutig, dass …* |
+| medium | *Die Ergebnisse deuten darauf hin, dass …* |
+| weak | *Möglicherweise … / Es könnte sein, dass …* |
+| limit | *Daraus lässt sich nicht ableiten, dass …* |
+Two small tools: **dass** clauses can be the subject (*Dass Schlaf wichtig ist, **ist** bekannt*), and many can be shortened with *zu*: *Er behauptet, die Lösung **gefunden zu haben**.* (= that he has found it). The infinitive in the past is participle + *zu haben / zu sein*.
+Summaries follow a pattern: *Im Text geht es um … Der Autor erklärt, dass … Als Beispiel nennt er … Insgesamt wird deutlich, dass …*
++ Die Ergebnisse deuten darauf hin, dass Schlaf beim Lernen hilft. // The results suggest that sleep helps learning.
++ Er behauptet, die Studie gelesen zu haben. // He claims to have read the study.
++ Dass Bewegung gesund ist, ist unumstritten. // That exercise is healthy is undisputed.
+> Shorten with *zu*: Sie glaubt, dass sie einen Fehler gemacht hat. => Sie glaubt, einen Fehler gemacht zu haben.
+? The most careful sentence is | Möglicherweise hilft Musik beim Lernen. | Musik macht klug. | Es ist bewiesen, dass Musik klug macht.
+= Die Zahlen {deuten} darauf {hin}, dass die Methode wirkt. (hindeuten)
+
+== say Reading long numbers aloud
+Figures are read in one breath, with the stress on the last important part. *3.600* = *dreitausendsechshundert*. *1,5 Millionen* = *eins Komma fünf Millionen*. *12,5 %* = *zwölf Komma fünf Prozent*. *2/3* = *zwei Drittel*, *1/4* = *ein Viertel*, *1/2* = *die Hälfte*.
+German uses the comma for decimals and the point for thousands, exactly the opposite of English. *1.000* is a thousand.
+**Um** and **auf** are a listening trap: *gestiegen **um** 10 Prozent* (by), *gestiegen **auf** 10 Prozent* (to).
++ Der Anteil ist auf zwölf Komma fünf Prozent gestiegen. // The share has risen to 12.5 per cent.
++ Rund zwei Drittel der Befragten stimmten zu. // Around two thirds of those questioned agreed.
++ Die Zahl ist um ein Viertel gesunken. // The number has fallen by a quarter.
+? The price was 100 euros and *ist auf 120 Euro gestiegen*. Now it is | 120 | 220 | 20
+
+== exam B2 Lesen Aufgabe 1: the long article
+A newspaper article of about 600 words with **five questions** (multiple choice). It's worth five of the twenty reading points. You have 90 minutes for all four tasks, so plan **thirty** for this one.
+**1. Read only the questions**, not the answers. Underline the key word. **2. Read the article once in one go**, and write one keyword in the margin of each paragraph. **3. For each question, go to the paragraph**, read it slowly and form your own answer. **4.** Only then compare it with the options.
+**Worked example.** Text: *Dass die Firma nun mehr Bewerbungen bekommt, führt die Leiterin weniger auf die kürzere Woche zurück als auf die Berichte darüber in den Medien.* Question: *Warum bewerben sich mehr Menschen?* a) *Weil die Woche kürzer ist.* b) *Weil die Medien berichtet haben.* c) *Weil das Gehalt gestiegen ist.* Right is **b**. *Weniger auf … als auf …* = not so much because of A as because of B. The trap (a) stands even closer to the question.
+**How wrong options are built**: cause and result swapped; the opinion of person A given to person B; *einige* becomes *die meisten*; something true but not asked.
+**Dictionary**: allowed, but every look costs a minute. Look up at most five words, and only if a question depends on them.
+
+== mistakes
+Die Studie, die von Journalist durchgeführt. => Die Studie, die von einem Journalisten durchgeführt wurde. // The verb *wurde* is missing, and *Journalist* takes *-en*.
+Wegen es regnete, fiel der Versuch aus. => Weil es regnete, fiel der Versuch aus. || Wegen des Regens fiel der Versuch aus. // *Wegen* + noun, *weil* + clause.
+Der Preis ist auf 10 Prozent gestiegen, von 100 auf 110. => Der Preis ist um 10 Prozent gestiegen, von 100 auf 110. // *Um* = by, *auf* = to.
+Man muss sich achten auf die Quelle. => Man muss auf die Quelle achten. // *Achten auf* isn't reflexive, infinitive last.
+Er behauptet, das Buch zu lesen haben. => Er behauptet, das Buch gelesen zu haben. // Participle + *zu haben*.
+
+== role A doubtful headline|f1|Your neighbour shows you an article: "Study proves: people who drink red wine live longer."
+< Schau, da steht es! Wein ist gesund! // Look, here it is! Wine is healthy!
+> Ask how many people took part. => Wie viele Menschen haben denn an der Studie teilgenommen? || Wie viele Leute haben teilgenommen?
+< Zweiundzwanzig, steht hier. Ist das wenig? // Twenty-two, it says. Is that few?
+> Yes, very few. Ask who paid for the study. => Ja, sehr wenig. Und wer hat die Studie bezahlt?
+< Moment … ein Verband von Weinbauern. Oh! // One moment … a winegrowers' association. Oh!
+> Say that one should be careful then. Besides, a correlation is not yet a cause. => Dann sollte man vorsichtig sein. Außerdem ist ein Zusammenhang noch keine Ursache.
+< Wie meinst du das? // What do you mean?
+> Perhaps wine drinkers simply have more money and better doctors. => Vielleicht haben Weintrinker einfach mehr Geld und bessere Ärzte.
+< Also soll man gar nichts mehr glauben? // So one shouldn't believe anything any more?
+> On the contrary. Good studies also say what they don't know. => Im Gegenteil! Gute Studien sagen auch, was sie nicht wissen.
+
+== test
+>1 Say it with a noun: weil das Wetter schlecht war (wegen …) => wegen des schlechten Wetters
+?1 *nach Ablauf der Frist* means | when the deadline has passed | before the deadline | in order to run
+=2 die in Wien {lebende} Autorin (die Autorin, die in Wien lebt)
+?2 *die zu beachtenden Regeln* are rules that | must be followed | are being followed | were ignored
+?3 The most careful wording: | Die Daten deuten darauf hin, dass … | Damit ist bewiesen, dass … | Jeder weiß, dass …
+~3 Dass Schlaf wichtig ist, ist bekannt.
+?4 *Der Preis ist um 20 Euro gestiegen.* Before it was 100. Now it is | 120 | 20 | 100
+?5 In B2 Lesen Aufgabe 1, form your own answer | before you read the options | after reading all options twice | only for the last question
+?5 *weniger wegen A als wegen B* means the main reason is | B | A | both equally
+
+== write
+Der Wissenschaftsjournalist Peter Lang erklärt im Interview, wie man gute Studien erkennt. Als Beispiel nennt er eine Untersuchung über Schokolade, die ein Kollege absichtlich schlecht geplant hatte. Trotzdem berichteten Medien in vielen Ländern darüber. Lang empfiehlt, drei Fragen zu stellen: Wie groß war die Gruppe? Wer hat gezahlt? Und gibt es wirklich eine Ursache oder nur einen Zusammenhang? Besonders der letzte Punkt werde oft übersehen. Er rät aber nicht dazu, der Wissenschaft zu misstrauen. Seriöse Forschung erkenne man gerade daran, dass sie ihre Grenzen nennt.
+-- Eighty words in the writer's own language. Only names and technical terms are taken from the interview.
+-- *Erklärt, nennt, empfiehlt, rät*: verbs of saying structure a summary and avoid *er sagt … er sagt*.
+-- *Werde übersehen, erkenne man*: indirect speech shows that these are Lang's opinions, not yours. You'll learn it in the next unit.
+
+== speak
+Ich möchte dir erklären, warum der Himmel blau ist. Das Licht der Sonne sieht weiß aus, besteht aber aus allen Farben, wie man beim Regenbogen sieht. Wenn das Licht durch die Luft kommt, trifft es auf winzige Teilchen. Blaues Licht wird dabei viel stärker in alle Richtungen verteilt als rotes. Deshalb sehen wir überall am Himmel Blau. Am Abend steht die Sonne tief, und das Licht muss einen längeren Weg zurücklegen. Bis es bei uns ankommt, ist das Blau fast verschwunden, und es bleiben Rot und Orange. Das heißt: Der Sonnenuntergang ist sozusagen das Licht, das übrig geblieben ist. Hast du eine Frage dazu?
+-- One question, one process, one consequence. Two minutes aren't enough for more.
+-- Comparisons (*wie beim Regenbogen*) and *Das heißt: …* help listeners who don't know the topic.
+-- *Sozusagen* = so to speak. It marks a simplification honestly.
+
+== home
+- Take three sentences from a science article and unpack them into simple sentences.
+- Summarise a short article in 80 words without looking at it while you write.
+- Do B2 Lesen Aufgabe 1 of a practice exam in thirty minutes.

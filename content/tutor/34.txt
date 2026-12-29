@@ -1,0 +1,132 @@
+@34|80|True or false: reporting what others say
+Children in a Vienna school learn to recognise fake pictures. The radio reporter tells what the teacher said without claiming that it's true. German has its own verb form for this. You'll learn it, together with the fine shades of modal verbs with which German expresses doubt, and you'll train the longest listening text of the exam.
+
+== lines
+1 **Sollen … lernen**: here a plan: "are to learn". **Falschmeldungen** = false reports. **Der Tintenfisch** = squid. **Auf dem ein riesiger Tintenfisch sitzt**: relative clause with a preposition.
+2 **Echt oder nicht?** = real or not? **Da wird es plötzlich still**: *da* = at that moment.
+3 **War … erzeugt worden** = had been generated, *Plusquamperfekt* passive. **Laut Koch** = according to Koch. **Hätten … gesucht**: indirect speech in the past. **Habe entdeckt**: the same, singular.
+4 **Solche Fehler wird es bald nicht mehr geben**: *Futur I* for a prediction. **Jemandem etwas beibringen** = to teach. **Wem nützt es?** = who benefits from it? *Nützen* + dative. **Woanders** = elsewhere.
+5 **Hätten sich gewünscht, dass … anbiete**; **sei … ausgebucht gewesen**: three verbs in indirect speech in a row. That is how radio news sounds. The listener knows: the parents say so, the reporter is only passing it on.
+
+== Indirect speech: *er sagt, er habe …*
+With the **Konjunktiv I** you repeat what somebody said without taking responsibility for it. Take the infinitive stem and add *-e*:
+| | *haben* | *sein* | *können* | *kommen* |
+| er/sie/es | **habe** | **sei** | **könne** | **komme** |
+| sie (pl.) | *hätten* | **seien** | *könnten* | *kämen / würden kommen* |
+You only need the **third person**. If the form is the same as the normal present (*sie haben*), use the *Konjunktiv II* (*sie hätten*) or *würde*.
+| original | reported |
+| *„Ich bin müde.“* | *Er sagt, er **sei** müde.* |
+| *„Ich habe es gesehen.“* | *Sie sagt, sie **habe** es gesehen.* |
+| *„Wir kommen.“* | *Sie sagen, sie **würden kommen**.* |
+| *„Komm!“* | *Er sagt, ich **solle** kommen.* |
+| *„Hast du Zeit?“* | *Sie fragt, **ob** ich Zeit **habe / hätte**.* |
+There's only **one past**: *habe / sei* + participle, whatever tense the original had. Pronouns, places and times change with the speaker: *ich → er, hier → dort, heute → an diesem Tag*.
+In conversation *Er sagt, dass er müde **ist*** is completely normal. You need the *Konjunktiv I* for reading, for listening to the news, and once or twice in writing.
++ Die Lehrerin sagt, die Kinder seien sehr neugierig. // The teacher says the children are very curious.
++ Er behauptet, er habe nichts davon gewusst. // He claims he knew nothing about it.
++ Laut der Zeitung sei der Kurs schon ausgebucht. // According to the newspaper the course is already fully booked.
+= Er sagt, er {habe} keine Zeit. (haben)
+= Sie sagt, das Bild {sei} nicht echt. (sein)
+> Report with *Er sagt, er …*: „Ich kann nicht kommen.“ => Er sagt, er könne nicht kommen.
+? „Wir haben nichts gewusst.“ – Sie sagten, sie ___ nichts gewusst. | hätten | haben würden | seien
+? A newspaper writes: *Der Minister sei krank.* The paper | reports what somebody said | knows it for sure | hopes he is ill
+
+== *soll, will, dürfte, muss*: how sure is the speaker?
+Modal verbs have a second meaning: they judge how certain something is.
+| *Er **muss** krank sein.* | I'm almost certain (conclusion). |
+| *Er **dürfte** krank sein.* | Probably. |
+| *Er **könnte** krank sein.* | Possibly. |
+| *Er **kann nicht** krank sein.* | Impossible. |
+| *Er **soll** krank sein.* | People say so. |
+| *Er **will** krank gewesen sein.* | He claims so (and I doubt it). |
+For the past, the infinitive changes: *Er muss **krank gewesen sein**. Sie soll den Preis **gewonnen haben**.*
+*Futur* does the same job in conversation: *Er **wird** (wohl) im Stau **stehen*** = I suppose he's stuck in traffic. *Er **wird** es **vergessen haben*** = he'll have forgotten it.
++ Das Foto dürfte gefälscht sein. // The photo is probably faked.
++ Der Schauspieler soll nach Kanada gezogen sein. // The actor is said to have moved to Canada.
++ Sie will nichts davon gewusst haben. // She claims to have known nothing about it.
+? *Er soll sehr reich sein.* | Man sagt, er sei sehr reich. | Er muss reich werden. | Ich weiß, dass er reich ist.
+? *Sie will das Bild selbst gemacht haben.* The speaker | has doubts | is sure | wants to buy it
+= Es ist schon zehn, sie {dürfte} zu Hause sein. (probably)
+> Say it with *muss*: Ich bin sicher, dass das Bild falsch ist. => Das Bild muss falsch sein.
+? Kein Licht im Haus! Sie ___ schon schlafen. | müssen | wollen | sollen nicht
+
+== Talking about media and sources
+| *die Quelle prüfen* | check the source |
+| *eine Behauptung aufstellen / widerlegen* | make / disprove a claim |
+| *etwas verbreiten, teilen* | spread, share |
+| *auf etwas hereinfallen* | fall for something |
+| *seriös, unabhängig, glaubwürdig* | trustworthy, independent, credible |
+| *laut* + dat., *… zufolge* | according to |
+*Laut **dem** Bericht* and *dem Bericht **zufolge*** mean the same; *zufolge* stands behind the noun.
++ Prüf bitte die Quelle, bevor du das teilst. // Please check the source before you share that.
++ Auf diese Meldung bin ich auch hereingefallen. // I fell for that report too.
++ Dem Bericht zufolge nutzen Kinder täglich drei Stunden ihr Handy. // According to the report children use their phones for three hours a day.
+= {Laut} einer Umfrage lesen Jugendliche kaum noch Zeitung. (according to)
+? Ich bin ___ das Foto hereingefallen. | auf | in | über
+? Something *glaubwürdig* is | credible | valuable | worth a prayer
+
+== say The voice for quotations
+In speech you can mark a quotation with your voice: a short pause before it, then slightly higher, then back. *Koch sagt dazu: | „Zuerst lachen alle.“ |* When you quote something you don't believe, the voice adds distance: *Er will das **selbst** gemacht haben.*
+Newsreaders do the opposite: they keep the voice completely even, and only the verb form shows that it's a quotation. Listen for *sei, habe, solle, könne*.
++ Laut Koch hätten alle sofort gelacht. // According to Koch, everybody laughed at once.
++ Er will das Bild selbst gemacht haben. // He claims to have made the picture himself.
++ Der Kurs sei bereits ausgebucht. // The course is said to be fully booked already.
+
+== exam B2 Hören Aufgabe 1: the radio programme
+You hear a programme of about eight to ten minutes: a presenter, experts, people in the street. There are **ten statements, richtig oder falsch**, one point each, and you hear it **twice**.
+**Before**: read the ten statements and underline the word that could make each one false: a number, *alle, nie, nur, immer*, a cause, a person.
+**First listening**: decide every statement at once, with a question mark where you're unsure. They follow the order of the programme. **Second listening**: only the question marks. Don't change an answer unless you heard the proof.
+**Worked example.** Statement: *Alle Eltern waren gegen den Kurs.* You hear: *„Anfangs hatten einige Eltern Bedenken. Nach dem ersten Abend wollten die meisten selbst mitmachen.“* **Falsch**, for two reasons: *einige* isn't *alle*, and *Bedenken* (doubts) isn't *gegen*.
+**What helps**: the statement almost never uses the words of the recording. Train pairs: *kostenlos – man muss nichts zahlen, zunehmen – mehr werden, abgelehnt – Nein gesagt*.
+**Who says it?** If the statement begins with *Frau Koch meint*, the information must come from her. The presenter's opinion doesn't count.
+**Practise** with real programmes, such as Ö1 or the slowly spoken news of Deutsche Welle: listen, write three statements, listen again and check.
+
+== mistakes
+Er sagt, er ist krank gewesen sei. => Er sagt, er sei krank gewesen. // One helper verb: *sei*.
+Sie fragt, dass ich Zeit habe. => Sie fragt, ob ich Zeit habe. // Reported yes/no question: *ob*.
+Laut die Zeitung stimmt das nicht. => Laut der Zeitung stimmt das nicht. // *Laut* + dative (genitive also possible).
+Er muss gestern krank sein. => Er muss gestern krank gewesen sein. // Past: participle + *sein / haben*.
+Sie sagten, sie haben keine Zeit und sei krank. => Sie sagten, sie hätten keine Zeit und seien krank. // Plural: *hätten, seien*.
+
+== role Is that true?|m1|Your brother sends you a picture and is very excited. You have doubts.
+< Hast du das gesehen? In Graz soll ein Löwe durch die Stadt laufen! // Have you seen this? They say a lion is running through Graz!
+> Say the photo is probably fake. Ask who published it. => Das Foto dürfte gefälscht sein. Wer hat es denn veröffentlicht?
+< Keine Ahnung. Tante Renate hat es mir geschickt. Sie sagt, es sei echt. // No idea. Aunt Renate sent it to me. She says it's real.
+> Ask if it's also reported elsewhere, for example on the ORF website. => Steht es auch woanders, zum Beispiel auf der Seite des ORF?
+< Moment … nein, da steht nichts. // One moment … no, there's nothing there.
+> Then it can't be true. The police would have warned everybody. => Dann kann es nicht stimmen. Die Polizei hätte alle gewarnt.
+< Stimmt. Schau, der Löwe hat sogar fünf Beine! // Right. Look, the lion even has five legs!
+> Then it must have been made with artificial intelligence. => Dann muss das Bild mit künstlicher Intelligenz gemacht worden sein. || Dann muss es mit künstlicher Intelligenz erzeugt worden sein.
+< Und ich habe es schon an zwanzig Leute geschickt! // And I've already sent it to twenty people!
+> Suggest he should write to them that he fell for it. That can happen to anyone. => Schreib ihnen, dass du darauf hereingefallen bist. Das kann jedem passieren.
+
+== test
+=1 Der Zeuge sagt, er {habe} den Mann noch nie {gesehen}. (sehen)
+>1 Report with *Sie sagt, sie*: „Ich bin gestern angekommen.“ => Sie sagt, sie sei gestern angekommen.
+?1 „Ruf mich an!“ – Er sagt, ich ___ ihn anrufen. | solle | sei | habe
+?2 The least certain statement is | Er könnte zu Hause sein. | Er muss zu Hause sein. | Er dürfte zu Hause sein.
+?2 *Sie soll den Preis gewonnen haben* means | People say she won the prize. | She has to win the prize. | She claims she won it.
+=3 Dem Bericht {zufolge} ist die Zahl gestiegen. (according to)
+?4 In the news, *der Minister habe abgelehnt* shows | the paper is quoting | the paper is sure | a wish
+?5 The recording says *die meisten*. The statement says *alle*. The answer is | falsch | richtig
+?5 You hear B2 Hören Aufgabe 1 | twice | once | three times
+
+== write
+Seit es kostenlose Programme gibt, die in Sekunden einen Aufsatz schreiben, diskutieren Schulen über ein Verbot. Ist das der richtige Weg?
+Für ein Verbot spricht, dass man nur lernt, was man selbst tut. Wer seinen Text schreiben lässt, übt weder Grammatik noch das Denken. Hinzu kommt, dass die Note dann nichts mehr aussagt.
+Andererseits lässt sich ein Verbot zu Hause kaum kontrollieren. Außerdem werden die Schüler diese Werkzeuge später im Beruf brauchen. Meine Nichte lässt sich zum Beispiel Fehler erklären, statt sich den Text schreiben zu lassen. Dabei lernt sie mehr als früher.
+Ich bin deshalb der Ansicht, dass künstliche Intelligenz erlaubt sein sollte, allerdings unter klaren Bedingungen: Die Schüler müssen angeben, wofür sie sie benutzt haben, und in der Schule wird weiterhin mit der Hand geschrieben.
+-- The introduction ends in a question, the conclusion answers it.
+-- The niece shows a third way between a ban and permission. An example should carry the argument, not just decorate it.
+-- *Lässt sich … kontrollieren, schreiben lassen, statt … zu*: structures from earlier units, used where they belong.
+
+== speak
+Gestern habe ich um halb sieben zuerst den Wetterbericht gelesen, das war nützlich, weil es wirklich geregnet hat. In der Straßenbahn wollte ich nur kurz Nachrichten hören und habe mir dann zwanzig Minuten lang Videos von Katzen angesehen. Das war wohl verlorene Zeit, obwohl ich gelacht habe. Zu Mittag hat mir ein Freund einen Artikel geschickt, in dem stand, Kaffee sei plötzlich gefährlich. Ich habe die Quelle geprüft: Die Seite verkauft Tee! Am Abend habe ich eine Dokumentation über die Donau gesehen und dabei neue Wörter aufgeschrieben. Insgesamt waren es fast vier Stunden. Ehrlich gesagt hatte ich mit zwei gerechnet. Heute lege ich das Handy am Abend in die Küche.
+-- It goes through the day and judges each moment: *nützlich, verlorene Zeit, neue Wörter*.
+-- *Kaffee sei plötzlich gefährlich*: one *Konjunktiv I*, exactly where you want distance.
+-- The figure at the end surprises even the speaker, and a small decision follows.
+
+== home
+- Listen to five minutes of news in German and write down every *sei, habe, solle, könne* you hear.
+- Report a conversation you had today in five sentences: *Er sagt, … Sie meinte, …*
+- Do B2 Hören Aufgabe 1 of a practice exam and find the paraphrase for each statement in the transcript.
