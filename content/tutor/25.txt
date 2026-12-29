@@ -1,0 +1,118 @@
+@25|70|Misunderstandings: culture, politeness, and who says what
+A colleague asks only once whether you want more food. In China that would be impolite, in Vienna it's normal. Two people are friendly, and one goes home hungry. You'll learn to tell stories about misunderstandings, to hear what people really mean, and to pack information into adjectives as good writers do.
+
+== lines
+1 **Andere Länder, andere Sitten** = other countries, other customs. A saying that works as an opening for this topic in the exam. **Beginnen wir mit …** = let's begin with.
+2 **Hat mich zum Essen eingeladen**: *einladen zu* + dative. **Möchten Sie noch etwas?** = Would you like some more? **Beim dritten Mal** = the third time. **Etwas annehmen** = to accept. The story runs in the *Perfekt*, the rule in the present.
+3 **Umgekehrt** = the other way round. **„Das ist interessant“** is often a polite way of saying "I don't like it". **Erst später** = only later. **Furchtbar** = terrible.
+4 **Beide Seiten** = both sides. **Und trotzdem hat man sich missverstanden**: *missverstehen* doesn't split.
+5 **Nachfragen** = to ask again, to check. The best advice in the lesson. **Es gelten andere Regeln** = other rules apply. **Spannend** = exciting, interesting, and this time it's meant honestly.
+
+== Participles as adjectives: *das gekochte Ei*, *die kochende Suppe*
+Two participles can stand before a noun like any adjective.
+| **Partizip I** | infinitive + **d** | it is doing it now | *die lachend**en** Kinder, das kochend**e** Wasser* |
+| **Partizip II** | *gekocht, geschlossen* | it has been done, it's finished | *das gekocht**e** Ei, die geschlossen**e** Tür* |
+Both take the **normal adjective endings**.
+Read them as short relative clauses: *die wartenden Leute* = *die Leute, **die warten***; *der eingeladene Gast* = *der Gast, **der eingeladen wurde***.
+Newspapers love them. When you read, unpack them in your head.
++ Vorsicht mit dem kochenden Wasser! // Careful with the boiling water!
++ Die eingeladenen Gäste kamen zu spät. // The invited guests came late.
++ Sie zeigte auf die geschlossene Tür. // She pointed to the closed door.
++ Das war ein überraschendes Gespräch. // That was a surprising conversation.
+= die {spielenden} Kinder (die Kinder, die spielen)
+= der {gestohlene} Koffer (der Koffer, der gestohlen wurde)
+? *die steigenden Preise* are prices that | are going up | have been raised once | will fall
+> Shorten it: der Brief, der gestern geschrieben wurde => der gestern geschriebene Brief
+? Das Wasser kocht noch. Das ist ___ Wasser. | kochendes | gekochtes | kochende
+
+== Adjectives as nouns: *der Bekannte, etwas Neues*
+German can turn an adjective into a noun. It gets a capital letter but **keeps its adjective ending**:
+| *der Bekannt**e*** | *ein Bekannt**er*** | an acquaintance (m.) |
+| *die Bekannt**e*** | *eine Bekannt**e*** | (f.) |
+| *die Bekannt**en*** | *Bekannt**e*** | (pl.) |
+So: *Ich treffe **einen Bekannten**. Ich spreche mit **einem Deutschen**.* Common ones: *der/die Deutsche, Angestellte, Verwandte, Erwachsene, Jugendliche, Kranke, Reisende, Arbeitslose*.
+After *etwas, nichts, viel, wenig* they are neuter: *etwas Neu**es**, nichts Besonder**es**.* After *alles*: *alles Gut**e***.
++ Ein Bekannter von mir lebt in Shanghai. // An acquaintance of mine lives in Shanghai.
++ Für Jugendliche ist der Eintritt frei. // Admission is free for young people.
++ Gibt es etwas Neues? // Is there anything new?
+= Wir haben {Verwandte} in Wien. (verwandt, plural without article)
+= Er ist {Deutscher}. (deutsch, man)
+? Ich habe mit einer ___ gesprochen. | Angestellten | Angestellte | Angestellter
+? Es war nichts ___ . | Besonderes | besonders | Besonderer
+
+== What people really mean
+German speakers are often more direct than others, but not always. Learn to translate:
+| you hear | it often means |
+| *Das ist interessant.* | I'm not convinced. |
+| *Da müssen wir noch einmal darüber reden.* | No, not like this. |
+| *Nicht schlecht!* | Very good! |
+| *Man könnte vielleicht …* | Please do this. |
+| *Eigentlich ja.* | Something is wrong. |
+| *Schauen wir mal.* | Probably not. |
+To check politely: *Wie meinst du das genau? Habe ich das richtig verstanden, dass …? Heißt das, dass …?*
++ Wie meinen Sie das genau? // What exactly do you mean by that?
++ Habe ich das richtig verstanden, dass wir uns duzen? // Did I understand correctly that we use "du"?
++ Das war ein Missverständnis, tut mir leid. // That was a misunderstanding, I'm sorry.
+? Your boss says about your plan: *Na ja, man könnte vielleicht noch eine Tabelle machen.* You | make a table | do nothing, it was only an idea | look for a new job
+? *Nicht schlecht!* from an Austrian colleague is | a real compliment | harsh criticism | a question
+= Heißt das, {dass} ich noch einmal kommen {soll}? (sollen)
+
+== say The melody of politeness
+The same words can invite or push away. *Möchten Sie noch etwas?* with a voice that rises gently at the end means "please take some". Falling sharply, it means "surely you've had enough".
+Three rules: requests **rise** at the end; the polite word (*bitte, vielleicht, könnten*) is **not** stressed; and don't start too high, or you'll sound nervous.
+Criticism becomes softer with a slow start: *Naaa ja, ich weiß nicht …*
++ Möchten Sie noch etwas Suppe? // Would you like some more soup?
++ Könnten Sie das bitte noch einmal erklären? // Could you explain that once more, please?
++ Entschuldigung, wie meinen Sie das? // Excuse me, how do you mean that?
+
+== exam B1 Hören Teil 4: who says what?
+You hear a discussion on the radio with **three people**: a moderator and two guests. There are **eight statements**, and for each you decide who said it. You hear it **twice**.
+**Before**: the voices are introduced at the start. Write the initials at once and one sign for each: M = Moderator, a woman's voice, a young man's voice. Read the statements and underline the **opinion**, not the topic. All three talk about the same topic.
+**First listening**: put the initial next to every statement you're sure of. The statements follow the order of the discussion. **Second listening**: only the open ones.
+**Worked example.** Statement: *Kinder sollten früh andere Kulturen kennenlernen.* Moderator: *Frau Li, Sie sagen, dass Kinder früh reisen sollten?* Frau Li: *Reisen ist gar nicht nötig. Aber je eher sie andere Familien erleben, desto besser.* The answer is **Frau Li**, not the moderator. He only asks.
+**Three traps**: the moderator repeats what a guest thinks (*Sie meinen also …*). One guest quotes the other and disagrees. Somebody agrees with one word: *Genau!*, *Das sehe ich auch so* means that the opinion now belongs to both, but the statement repeats the words of only one of them.
+
+== mistakes
+Das ist ein kochtes Ei. => Das ist ein gekochtes Ei. // *Partizip II* with *ge-*.
+Ein Bekannte von mir kommt aus Peru. => Ein Bekannter von mir kommt aus Peru. // Same ending as after *ein*: *ein netter Mann*, *ein Bekannter*.
+Ich habe etwas neues gelernt. => Ich habe etwas Neues gelernt. // Capital letter after *etwas*.
+Wir haben uns missgeverstanden. => Wir haben uns missverstanden. // *Miss-* and *ver-*: no *ge-*.
+Sie hat mich für das Essen eingeladen. => Sie hat mich zum Essen eingeladen. // *Einladen zu*.
+
+== role Clearing up a misunderstanding|f3|Yesterday you said "no, thanks" to your colleague Frau Moser's cake. Today she seems hurt.
+< Guten Morgen. … Der Kuchen gestern hat Ihnen wohl nicht geschmeckt? // Good morning. … I suppose you didn't like the cake yesterday?
+> Say that's a misunderstanding. It looked very good. => Oh nein, das ist ein Missverständnis! Er hat sehr gut ausgesehen.
+< Aber Sie haben doch Nein gesagt. // But you said no.
+> In your country you first say no twice. That's polite. => Bei uns sagt man zuerst zweimal Nein. Das ist höflich. || In meiner Heimat sagt man zuerst zweimal Nein, das ist höflich.
+< Ach so! Und beim dritten Mal? // I see! And the third time?
+> The third time you accept. But you only asked once. => Beim dritten Mal nimmt man es an. Aber Sie haben nur einmal gefragt! || Beim dritten Mal sagt man Ja. Aber Sie haben nur einmal gefragt!
+< Das ist ja lustig! Dann frage ich jetzt noch einmal: Möchten Sie ein Stück? // That's funny! Then I'll ask again now: would you like a piece?
+> Yes, very much. From now on you'll simply say yes. => Ja, sehr gern! Ab jetzt sage ich einfach gleich Ja.
+
+== test
+=1 Bitte die Schuhe nicht auf den {geputzten} Boden stellen! (putzen, already done)
+?1 *der abfahrende Zug* is a train that | is leaving now | left yesterday | never leaves
+>1 Turn into a relative clause: die geschlossenen Geschäfte => die Geschäfte, die geschlossen sind || die Geschäfte, die geschlossen wurden
+=2 Kinder zahlen nichts, {Erwachsene} zahlen acht Euro. (erwachsen)
+?2 Wir wünschen dir alles ___ ! | Gute | Gutes | gut
+?3 A polite way to check is | Wie meinen Sie das genau? | Was? | Sie sprechen undeutlich.
+~3 Habe ich das richtig verstanden, dass du morgen nicht kommst?
+?5 The moderator says: *Sie meinen also, dass Regeln wichtig sind?* The opinion belongs to | the guest | the moderator | nobody
+?5 In Hören Teil 4 the statements | follow the order of the discussion | are mixed | are read aloud
+
+== write
+Ich finde nicht, dass man sich im Ausland immer anpassen muss, aber man sollte die Regeln kennen. Als ich nach Graz kam, habe ich am Sonntag Wäsche gewaschen, und eine verärgerte Nachbarin stand vor meiner Tür. Seitdem frage ich lieber nach. Beim Essen oder bei Festen dagegen bleibe ich, wie ich bin. Meine österreichischen Freunde lieben unser Neujahrsfest im Februar! Wer sich völlig anpasst, verliert etwas Wichtiges. Wer sich gar nicht anpasst, bleibt allein. Am besten lernen beide Seiten voneinander.
+-- The word *immer* in the statement is attacked first. In opinion tasks always look for such a word.
+-- *Beim Essen … dagegen* separates two areas: here adapt, there not. That is more intelligent than a yes or no.
+-- *Wer …, …* at the end: two short sentences with the same pattern stay in the memory.
+
+== speak
+Ich möchte von einem Missverständnis erzählen, über das ich heute noch lachen muss. In meiner ersten Woche in Österreich hat mein Chef gesagt: „Wir sehen uns um halb neun.“ In meiner Sprache klingt das wie halb nach neun, also bin ich um neun Uhr dreißig gekommen. Mein Chef stand mit verschränkten Armen da, und ich habe freundlich gegrüßt! Erst nach fünf Minuten haben wir gemerkt, was passiert war. Er hat gelacht, und ich habe mir die Uhrzeit auf einen Zettel geschrieben. Seitdem wiederhole ich jede Uhrzeit in Zahlen: „Also um 8 Uhr 30?“ Das kann ich allen empfehlen.
+-- Situation, problem, solution, lesson: four parts that fit any story in an exam.
+-- One sentence in direct speech brings the scene to life.
+-- The last sentence gives advice. So the story has a point.
+
+== home
+- Write down a misunderstanding from your own life in five sentences.
+- Find five participles used as adjectives in a news article and turn them into relative clauses.
+- Do Hören Teil 4 of a practice exam. While listening, write only initials.

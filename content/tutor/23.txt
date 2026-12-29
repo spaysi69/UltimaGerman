@@ -1,0 +1,137 @@
+@23|70|Applying to a university: formal language and your first presentation
+Herr Petrov wants to study engineering in Germany and has many questions about documents, deadlines and language level. You'll learn the vocabulary of applications, the small group of nouns that change in every case, and formal connectors.
+The exam workshop teaches the biggest task of the oral exam: a presentation with five slides.
+
+== lines
+1 **Setzen Sie sich, Herr Petrov.** With *Herr* there is no *-n* when you address somebody directly. In the letter you write *an Herr**n** Petrov*. **Maschinenbau** = mechanical engineering.
+2 **Ob mir das angerechnet wird**: passive in an indirect question. *Anrechnen* = to give credit for. *Mir* stays dative.
+3 **Die jeweilige Universität** = the university in question. **Sich bewerben**: *über* a portal, *um* a place, *bei* a company. **Beglaubigt** = certified. **Die Frist** = deadline.
+4 **Wird verlangt** = is required. Offices love the passive, because nobody has to say "I".
+5 **Deutschsprachig** = German-language. **Die Zulassung zu** + dative = admission to. **Reicht** = is enough. **Einen Nachweis, dass …** = proof that.
+6 **Neben dem Studium** = alongside one's studies. *Neben* isn't only for places.
+7 **Ohne Einschränkung** = without restriction. **Unterschätzen** = to underestimate, doesn't split. **Selbstständig lernen** = to learn independently.
+
+== The nouns that change: *Herrn, Studenten, Kollegen*
+A small group of **masculine** nouns takes **-(e)n** in every case except the nominative singular. It's called the *n-Deklination*.
+| Nom. | der Kollege | der Student | der Herr |
+| Acc. | den Kolleg**en** | den Student**en** | den Herr**n** |
+| Dat. | dem Kolleg**en** | dem Student**en** | dem Herr**n** |
+| Gen. | des Kolleg**en** | des Student**en** | des Herr**n** |
+You recognise them by three signs:
+**masculine people and animals in -e**: *Kunde, Kollege, Zeuge, Junge, Neffe, Franzose, Löwe*
+**foreign words for people in -ent, -ant, -ist, -at, -oge**: *Student, Praktikant, Polizist, Soldat, Psychologe*
+**a few short ones**: *Herr, Mensch, Nachbar, Bauer, Held, Bär*
+Four take *-n* and also *-s* in the genitive: *der Name – des Name**ns**, der Gedanke, der Glaube, der Buchstabe*.
++ Ich habe einen neuen Kollegen. // I have a new colleague.
++ Sprechen Sie bitte mit Herrn Petrov. // Please speak to Mr Petrov.
++ Der Brief ist an den Präsidenten der Universität. // The letter is to the president of the university.
++ Können Sie mir Ihren Namen buchstabieren? // Can you spell your name for me?
+= Kennst du den {Studenten} aus Bulgarien? (der Student)
+= Ich habe mit einem {Kunden} telefoniert. (der Kunde)
+? Wir haben einen ___ aus Frankreich eingeladen. | Praktikanten | Praktikant | Praktikants
+? Das ist das Auto meines ___ . | Nachbarn | Nachbars | Nachbar
+= Sehr geehrter {Herr} Petrov, … (address) An: {Herrn} Dimitar Petrov (envelope)
+
+== Formal connectors for exam texts
+| meaning | everyday | formal |
+| result | *deshalb* | *daher, aus diesem Grund, folglich* |
+| but | *aber* | *jedoch, allerdings* |
+| in addition | *und auch* | *außerdem, darüber hinaus, zudem* |
+| instead | | *stattdessen* |
+| first … finally | *zuerst … am Ende* | *zunächst … schließlich, abschließend* |
+All of them stand in position 1 or behind the verb: ***Jedoch** fehlt ein Zeugnis. Ein Zeugnis fehlt **jedoch**.* The second version sounds more elegant.
+Prepositions with a formal flavour: ***aufgrund** Ihrer Anzeige* (because of), ***innerhalb** von zwei Wochen* (within), ***bezüglich** Ihrer Anfrage* (regarding).
++ Ich habe bereits zwei Jahre studiert, allerdings in Bulgarien. // I have already studied for two years, though in Bulgaria.
++ Darüber hinaus spreche ich fließend Englisch. // In addition I speak fluent English.
++ Die Unterlagen fehlen noch. Daher bitte ich um etwas Geduld. // The documents are still missing. I therefore ask for a little patience.
+? Die Frist ist vorbei. ___ können wir Ihre Bewerbung nicht annehmen. | Daher | Jedoch | Zudem
+? More formal than *aber*: | jedoch | und | stattdessen
+~ Mir fehlt jedoch noch ein Zeugnis. | Jedoch fehlt mir noch ein Zeugnis.
+= {Aufgrund} Ihrer Anzeige schreibe ich Ihnen. (because of)
+
+== Asking an office: polite and complete
+An email with questions has a fixed form:
+**Betreff**: short and exact: *Frage zur Zulassung, Maschinenbau (Bachelor)*
+**1. Who I am**: *mein Name ist …, ich komme aus … und möchte …*
+**2. What I'd like to know**: *Ich hätte dazu einige Fragen: … Könnten Sie mir bitte mitteilen, ob … / bis wann …?*
+**3. Thanks**: *Für Ihre Hilfe danke ich Ihnen im Voraus.*
+In Austria and Germany nobody finds it impolite to number the questions. It helps the person who answers.
++ Könnten Sie mir bitte mitteilen, bis wann ich mich bewerben muss? // Could you please let me know by when I have to apply?
++ Ich bewerbe mich um einen Studienplatz. // I'm applying for a place at university.
++ Welche Unterlagen muss ich einreichen? // Which documents do I have to submit?
+> Make it formal with *Könnten Sie mir bitte mitteilen,*: Brauche ich C1? => Könnten Sie mir bitte mitteilen, ob ich C1 brauche?
+= Ich bewerbe mich {um} einen Studienplatz {an} der Universität Graz.
+? *Unterlagen einreichen* means | hand in documents | copy documents | lose documents
+
+== say Foreign endings carry the stress
+Words with international endings are stressed on the **ending**, not on the first syllable: *Universi**TÄT**, Informa**TION**, Stu**DENT***. In *-ismus* the stress is on the *is*: *Tou**RIS**mus*.
+**-tion** is said *tsi-OHN*: *Situation, Station, Tradition*. **-ieren** always stresses *ie*: *stu**DIE**ren, organi**SIE**ren*. **-ik** is mixed: *Mu**SIK**, Phy**SIK***, but ***TECH**nik* and *Gram**MA**tik*.
+Because the ending tells you the gender as well (*die -tion, die -tät, der -ismus*), it's worth hearing it clearly.
++ Die Universität hat eine Information für Studenten. // The university has a piece of information for students.
++ Ich möchte Medizin studieren. // I'd like to study medicine.
++ Der Tourismus bringt auch Probleme. // Tourism also brings problems.
+? Where is the stress in *Universität*? | on *-tät* | on *U-* | on *-ver-*
+
+== exam B1 Sprechen Teil 2: the presentation
+You choose one of two topics and get **five slides** on paper. You have prepared for all three speaking parts together in fifteen minutes, with notes, not full sentences. You speak for about three to four minutes.
+| slide | what you say | useful sentence |
+| 1 | topic and structure | *Ich möchte heute über … sprechen. Zuerst …, dann …, zum Schluss …* |
+| 2 | your own experience | *Ich selbst habe … / Eine Freundin von mir …* |
+| 3 | situation in your country | *Bei uns in … ist es üblich, dass …* |
+| 4 | advantages, disadvantages, opinion | *Ein Vorteil ist … Dagegen spricht … Ich persönlich finde …* |
+| 5 | ending and thanks | *Damit komme ich zum Schluss. Danke fürs Zuhören! Haben Sie Fragen?* |
+**The secret is the change of slides.** Say each time where you are: *Damit komme ich zu meinen Erfahrungen.* The examiners listen for that.
+**In the preparation**: five boxes on your sheet, three key words in each. Slides 2 to 4 need the most time, about 45 seconds each. Slides 1 and 5 are almost the same for every topic. Know the pattern, but don't recite a finished text: learned speeches count as plagiarism.
+**If you get stuck**: *Lassen Sie mich kurz überlegen. … Was ich noch sagen wollte: …* Silence costs more than a simple sentence.
+
+== mistakes
+Ich habe mit Herr Petrov gesprochen. => Ich habe mit Herrn Petrov gesprochen. // *Herr* takes *-n* in every case but the nominative.
+Ich kenne diesen Student. => Ich kenne diesen Studenten. // *-ent* words belong to the group.
+Ich bewerbe für einen Platz. => Ich bewerbe mich um einen Platz. // Reflexive, and *um* + accusative.
+Können Sie mir sagen die Frist? => Können Sie mir sagen, wann die Frist endet? // Say it as an indirect question.
+Mein name ist Petrov, ich möchte Studieren. => Mein Name ist Petrov, ich möchte studieren. // Nouns capital, verbs small.
+
+== role At the student office|f1|You want to study social work in Vienna. You have an appointment with an adviser.
+< Nehmen Sie Platz! Was kann ich für Sie tun? // Take a seat! What can I do for you?
+> You'd like to study social work and have a few questions. => Ich möchte Soziale Arbeit studieren und hätte einige Fragen.
+< Gern. Haben Sie schon einmal studiert? // Of course. Have you been to university before?
+> One year in your home country. You don't know if it will be credited. => Ein Jahr in meiner Heimat. Ich weiß aber nicht, ob mir das angerechnet wird. || Ja, ein Jahr in meiner Heimat. Ich weiß aber nicht, ob das angerechnet wird.
+< Das müssen wir prüfen. Bringen Sie bitte Ihre Zeugnisse übersetzt mit. // We'll have to check that. Please bring your certificates translated.
+> Ask by when you have to submit the documents. => Bis wann muss ich die Unterlagen einreichen?
+< Bis zum 31. März. Danach gibt es eine Aufnahmeprüfung. // By 31 March. After that there is an entrance exam.
+> Ask which level of German is required. => Welches Sprachniveau wird verlangt? || Und welches Deutschniveau wird verlangt?
+< Mindestens B2, besser C1. // At least B2, better C1.
+> Thank her. You're sitting the B2 exam in June. => Vielen Dank! Ich mache im Juni die B2-Prüfung. || Danke für die Auskunft. Im Juni mache ich die B2-Prüfung.
+
+== test
+=1 Haben Sie den {Namen} des {Kunden} notiert? (der Name, der Kunde)
+?1 Which noun is NOT in the group? | der Lehrer | der Polizist | der Junge
+=1 Ich gebe dem {Praktikanten} die Schlüssel. (der Praktikant)
+?2 *Darüber hinaus* means | in addition | over there | instead
+~2 Ich spreche allerdings noch kein Französisch. | Allerdings spreche ich noch kein Französisch.
+>3 Make it polite with *Könnten Sie mir bitte mitteilen,*: Wann beginnt das Semester? => Könnten Sie mir bitte mitteilen, wann das Semester beginnt?
+?4 The stress in *Information* is on | -tion | In- | -for-
+?5 On slide 3 you speak about | the situation in your country | your own experience | the structure of the talk
+?5 During the preparation you should write | key words | complete sentences | nothing
+
+== write
+Betreff: Zulassung zum Bachelorstudium Architektur
+Sehr geehrte Damen und Herren,
+mein Name ist Carla Ribeiro, ich komme aus Portugal und möchte ab Oktober an Ihrer Universität Architektur studieren. In Porto habe ich bereits zwei Semester abgeschlossen. Könnten Sie mir bitte mitteilen, ob mir diese Prüfungen angerechnet werden? Außerdem wüsste ich gern, welches Sprachniveau verlangt wird und bis wann ich meine Unterlagen einreichen muss.
+Für Ihre Hilfe danke ich Ihnen im Voraus.
+Mit freundlichen Grüßen
+Carla Ribeiro
+-- A clear subject line. An office sorts its mail by it.
+-- All three questions are indirect and polite, but each asks exactly one thing.
+-- *Wüsste ich gern* is the *Konjunktiv II* of *wissen*: "I'd like to know". It sounds very good.
+
+== speak
+Mein Thema heute ist „Studieren im Ausland“. Zuerst erzähle ich von meiner eigenen Erfahrung, dann von der Situation in meiner Heimat, und am Ende sage ich meine Meinung. Ich selbst habe ein Semester in Brünn studiert. Am Anfang war ich sehr allein, weil ich niemanden kannte. Damit komme ich zur Situation in Portugal: Bei uns gehen viele junge Leute für ein Jahr weg, meistens nach Spanien oder Deutschland. Ein Vorteil ist, dass man selbstständig wird und eine Sprache wirklich lernt. Dagegen spricht, dass es viel Geld kostet. Ich persönlich würde es jedem empfehlen, aber nicht im ersten Semester. Damit bin ich am Ende. Danke fürs Zuhören! Habt ihr Fragen?
+-- Every slide begins with a signpost: *Zuerst …, Damit komme ich zu …, Ein Vorteil ist …, Ich persönlich …*
+-- The experience is honest and has a problem in it. That is easier to talk about than pure success.
+-- The opinion has a condition (*aber nicht im ersten Semester*). It invites questions, and then you're prepared for them.
+
+== home
+- Prepare one presentation topic from the exam section in fifteen minutes, and speak with a timer.
+- Write the envelope and greeting for a letter to a man you know: *An Herrn …, Sehr geehrter Herr …*
+- Collect ten nouns of the n-group and use each in the dative.
