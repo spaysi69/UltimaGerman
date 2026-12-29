@@ -3,7 +3,7 @@ import { load } from './data.js';
 import { spk } from './audio.js';
 import { due, has, grade } from './srs.js';
 import { toast } from './ui.js';
-const REF = { verbprep: ['Verbs with prepositions', 'warten auf + accusative'], adjprep: ['Adjectives with prepositions', 'stolz auf + accusative'], nvv: ['Fixed verb phrases', 'eine Entscheidung treffen'], conn: ['Connectors', 'By meaning, with word order'], phrases: ['Phrases for writing and speaking', 'Openings, arguments, polite objections'], verbs: ['Verb tables', 'Every form of every course verb'], dach: ['Austria, Germany, Switzerland', 'das Sackerl, die Tüte, das Säckli'], idioms: ['Idioms', 'die Daumen drücken'] };
+const REF = { verbprep: ['Verbs with prepositions', 'warten auf + accusative'], adjprep: ['Adjectives with prepositions', 'stolz auf + accusative'], nvv: ['Fixed verb phrases', 'eine Entscheidung treffen'], conn: ['Connectors', 'By meaning, with word order'], phrases: ['Phrases for writing and speaking', 'Everyday situations, letters, discussions'], verbs: ['Verb tables', 'Every form of every course verb'], dach: ['Austria, Germany, Switzerland', 'das Sackerl, die Tüte, das Säckli'], idioms: ['Idioms', 'die Daumen drücken'] };
 const CODE = { verbprep: 'vp', adjprep: 'ap', nvv: 'nv' };
 export async function render(box, name, [k, x]) {
   const G = await load('guide'), R = await load('ref'), H = t => head(t[0], t[1], ['library', 'Library']);

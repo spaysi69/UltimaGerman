@@ -17,6 +17,7 @@ SEL = {
  'Community': 'Feuerwehr Rotes_Kreuz Notruf Verein Ehrenamt Sport Olympische_Spiele Fußball'}
 art = {a['klexikon_url'].rsplit('/', 1)[1]: a for a in json.load(open(K/'articles.json'))}
 out = []
+FIX = [l.split(' => ') for l in (R/'content/reading-fixes.txt').read_text(encoding='utf-8').splitlines() if l and l[0] != '#']; used = set()
 def slips(t):
     """Typing slips in the originals: "mit mit", a space before the full stop."""
     return re.sub(r' +([.?!,;:])(?=\s|$)', r'\1', re.sub(r'\b(mit|sind|und|in|von|zu|auf|ist|war|ein|eine|nicht|auch|für) \1\b', r'\1', t))
@@ -36,11 +37,16 @@ for topic, names in SEL.items():
         for q in ps:
             if words > 420: break
             keep.append(q); words += len(q.split())
-        txt = slips('\n'.join(keep)); sents = [s for s in re.split(r'(?<=[.!?])\s+', txt) if s]
+        txt = slips('\n'.join(keep))
+        for a, b in FIX:
+            if a in txt: txt = txt.replace(a, b); used.add(a)
+        sents = [s for s in re.split(r'(?<=[.!?])\s+', txt) if s]
         if words < 90: continue
         asl = words/len(sents); long = sum(len(w) > 9 for w in re.findall(r'\w+', txt))/words
         sc = asl*.55 + long*38
         out.append(dict(id=re.sub(r'[^a-z0-9]+', '-', n.lower().replace('ä','ae').replace('ö','oe').replace('ü','ue').replace('ß','ss')).strip('-'), t=art.get(n, {}).get('title', n.replace('_', ' ')), topic=topic, n=words, score=round(sc, 2), url='https://klexikon.zum.de/wiki/'+n, x=txt))
+for a, _ in FIX:
+    if a not in used: print('fix not used:', a)
 sc = sorted(a['score'] for a in out); lo, hi = sc[len(sc)//3], sc[len(sc)*2//3]
 for a in out: a['lv'] = 'A2' if a['score'] < lo else 'B1' if a['score'] < hi else 'B2'; del a['score']
 (D/'reading.json').write_text('[\n' + ',\n'.join(json.dumps(a, ensure_ascii=False, separators=(',', ':')) for a in out) + '\n]', encoding='utf-8')

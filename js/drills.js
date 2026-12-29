@@ -1,17 +1,17 @@
 // Fast, unlimited drills. Most items are generated from the course data.
 import { $, html, raw, put, head, icon, esc, badge, LV, levelOf, shuffle, sample, pick, inline, on, plural } from './ui.js';
 import { S, logDrill, save } from './store.js';
-import { load, vocab } from './data.js';
+import { load, vocab, shown } from './data.js';
 import { run, result, norm, loose, judge } from './exercise.js';
-import { play, spk, preload, hasClip } from './audio.js';
+import { play, spk, preload, hasClip, wordPack } from './audio.js';
 import { current, mark, DRILL_NAME } from './course.js';
 import { grade, has } from './srs.js';
 import { FRAMES, ADJ, RELS } from './frames.js';
 import { artItem } from './words.js';
 import { loadWhy } from './why.js';
 import { loadPics } from './pics.js';
-const GROUPS = [['Articles and verbs', ['articles', 'plurals', 'present', 'perfect', 'preterite', 'subjunctive']], ['Cases and endings', ['cases', 'endings', 'relative']], ['Fixed combinations', ['verbprep', 'adjprep', 'nvv', 'connectors']], ['ÖSD B2 exam skills', ['cut', 'gaps']], ['By ear', ['sounds', 'numbers', 'dictation']], ['Sentences', ['translate']]];
-const DESC = { articles: 'Gender of every noun, with the rule behind it', plurals: 'Type the plural', present: 'Verb forms with every pronoun', perfect: 'haben or sein, plus the participle', preterite: 'Written past forms', subjunctive: 'wäre, hätte, könnte, würde', cases: 'der, den or dem after prepositions', endings: 'ein neues Auto, dem alten Mann', relative: 'der Mann, den ich kenne', verbprep: 'warten auf, sich freuen über', adjprep: 'stolz auf, abhängig von', nvv: 'eine Entscheidung treffen', connectors: 'obwohl, trotzdem, dennoch, indem', cut: 'Rebuild the cut-off right margin', gaps: 'One missing word per gap', sounds: 'Hear the difference: Hüte or Hütte', numbers: 'Prices, years, times and phone numbers', dictation: 'Write what you hear', translate: 'From English to German word order' };
+const GROUPS = [['Articles and verbs', ['articles', 'plurals', 'present', 'perfect', 'preterite', 'subjunctive']], ['Cases and endings', ['cases', 'endings', 'relative']], ['Fixed combinations', ['verbprep', 'adjprep', 'nvv', 'connectors']], ['ÖSD B2 exam skills', ['cut', 'gaps']], ['By ear', ['sounds', 'stress', 'numbers', 'dictation']], ['Sentences', ['translate']]];
+const DESC = { articles: 'Gender of every noun, with the rule behind it', plurals: 'Type the plural', present: 'Verb forms with every pronoun', perfect: 'haben or sein, plus the participle', preterite: 'Written past forms', subjunctive: 'wäre, hätte, könnte, würde', cases: 'der, den or dem after prepositions', endings: 'ein neues Auto, dem alten Mann', relative: 'der Mann, den ich kenne', verbprep: 'warten auf, sich freuen über', adjprep: 'stolz auf, abhängig von', nvv: 'eine Entscheidung treffen', connectors: 'obwohl, trotzdem, dennoch, indem', cut: 'Rebuild the cut-off right margin', gaps: 'One missing word per gap', stress: 'Which syllable is loud? With the rule', sounds: 'Hear the difference: Hüte or Hütte', numbers: 'Prices, years, times and phone numbers', dictation: 'Write what you hear', translate: 'From English to German word order' };
 const PR = ['ich', 'du', 'er', 'wir', 'ihr', 'sie (Pl.)'], PV = ['ich', 'du', pick(['er', 'sie', 'es']), 'wir', 'ihr', 'sie'];
 export async function render(box, name, a) {
   if (name === 'drills' || !DRILL_NAME[a[0]]) {
@@ -39,7 +39,19 @@ const prepItems = async (src, code) => { const R = (await load('ref'))[src]; ret
 const ART = { N: ['der', 'die', 'das'], A: ['den', 'die', 'das'], D: ['dem', 'der', 'dem'], G: ['des', 'der', 'des'] }, GI = { der: 0, die: 1, das: 2 };
 const FN = new Set('der die das den dem des ein eine einen einem einer eines und oder aber denn sondern dass weil wenn als ob obwohl damit während bevor nachdem in im an am auf aus bei beim mit nach seit von vom vor zu zum zur für gegen ohne um durch über unter zwischen neben hinter wegen trotz nicht kein keine keinen keiner sich er sie es wir man ihr ihre ihren ihrem sein seine seinen ist sind war waren wird werden wurde wurden hat haben hatte hatten kann können muss müssen soll sollen darf dürfen will wollen auch noch nur schon sehr mehr so wie was wer wo dort hier dann deshalb trotzdem jedoch allerdings außerdem zwar sowohl weder entweder viele vielen alle allen diese dieser dieses diesen diesem andere anderen gibt heute immer etwa'.split(' '));
 async function passage(lo = 'B1') { const R = await load('reading'), c = levelOf(current()), pref = R.filter(r => c === 'B2' ? r.lv !== 'A2' : r.lv !== 'B2'); const t = pick(pref), ps = t.x.split('\n').filter(p => p.length > 250); return ps.length ? { t, p: pick(ps) } : passage(); }
+// data/stress.json: [word id, unit, syllables, stressed syllable, rule]
+const STRESS = {
+  end: 'Words from Latin, Greek or French that end in *-ent, -ist, -ur, -ik, -ie, -tät, -iv, -al* or *-ell*, and words in *-ei*, are stressed at the end.',
+  ieren: 'Verbs in *-ieren* are always stressed on *-ier-*.',
+  pre: '*be-, ge-, er-, ver-, zer-, ent-* and *emp-* are never stressed. The stress comes right after them.',
+  sep: 'A separable prefix always carries the stress, also when it stands at the end: *ich rufe dich **an***.',
+  comp: 'German nouns are stressed at the front. In a compound, the first word carries the main stress.',
+  first: 'Most German words are stressed on the first syllable.',
+  loan: 'No simple rule here. Many words from other languages, and words with *zu-, her-* or *hin-* in front, are stressed later. Listen and repeat it aloud.'
+};
 const GEN = {
+  stress: async () => { const v = await vocab(), c = Math.max(6, current()), L = (await load('stress')).filter(x => x[1] <= c && v.by.has(x[0])), up = (s, k) => s.map((y, i) => i === k ? y.toUpperCase() : y).join('·');
+    return sample(L, 15).map(([id, , s, k, r]) => { const x = v.by.get(id), p = [wordPack(x), id], o = s.map((_, i) => up(s, i)); return { t: 'm', q: x.de, big: 1, sub: x.en, a: o[k], w: shuffle(o.filter((_, i) => i !== k)).slice(0, 3), keep: o, sol: `**${o[k]}**`, e: STRESS[r], after: () => play(...p, { text: shown(x) }) }; }); },
   articles: async () => (await Promise.all([loadWhy(), loadPics()]), await pool('n')).filter(x => /^(der|die|das)$/.test(x.art) && x.pl !== 'pl').slice(0, 20).map(artItem),
   plurals: async () => (await pool('n')).filter(x => x.pl && !x.pl.startsWith('-') && x.pl !== 'pl' && /^(der|die|das)$/.test(x.art)).slice(0, 15).map(x => ({ t: 'g', q: `${x.art} ${x.de} → die {}`, a: [[x.pl]], sub: x.en })),
   present: async () => sample(await verbs(), 15).map(([v, f]) => { const i = pick([0, 1, 1, 2, 2, 3, 4, 5]); const [h, ...t] = f.p[i].split(' '); return { t: 'g', q: `${PV[i]} {}${t.length ? ' … ' + t.join(' ') : ''} (*${v}*)`, a: [[h]], e: f.en }; }),

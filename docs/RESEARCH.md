@@ -46,11 +46,15 @@ The grammar was compared with these lists. Every item in them has a lesson.
 - [Grammar overview of DaF kompakt neu](https://www.klett-sprachen.de/downloads/21733/daf-kompakt-neu-a1-b1-grammatikerklaerungen-auf-englisch/pdf), A1 to B1
 - [Grammar overview of Sicher aktuell B2](https://legacy.hueber.de/media/36/Sicher_aktuell_B2_Grammatikuebersicht.pdf)
 
-The words were compared with the Goethe-Institut lists for [A1](https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf), [A2](https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_A2_Wortliste.pdf) and [B1](https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_B1_Wortliste.pdf), and with the 7,000 most frequent word forms in German film subtitles. Left out on purpose: names, vulgar words, and regular female forms such as *Trainerin* (the rule for *-in* covers them). There is no official word list for B2.
+The words were compared with the Goethe-Institut lists for [A1](https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf), [A2](https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_A2_Wortliste.pdf) and [B1](https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_B1_Wortliste.pdf), and with the 7,000 most frequent word forms in German film subtitles. They were also compared with the publisher’s A–Z word lists for *DaF kompakt* A1 to B1, with the word lists at the end of each lesson in *DaF kompakt neu A2*, and with the word lists of three B2 textbooks. There is no official ÖSD or Goethe word list for B2, so words that at least two of those books teach were added first. All example sentences, dialogues and texts are this course’s own or come from the sources below. Nothing is copied from a textbook.
+
+Lessons 9 to 18 were compared with the full text of *DaF kompakt neu A2*: grammar, phrases, pronunciation and situations. For A1 and B1 only the publisher’s free material was available: word lists, transcripts, answer key, grammar overview and sample lessons.
+
+Left out on purpose: names, vulgar words, and regular female forms such as *Trainerin* (the rule for *-in* covers them). There is no official word list for B2.
 
 ## Genders
 
-The hit rates come from counting. For the 2,629 nouns of the course and about 75,000 nouns of [german-nouns](https://github.com/gambolputty/german-nouns), each rule was tested on every noun it applies to. For rare nouns the rules alone are right in four out of five cases. The nouns they get wrong are stored in the finder, so the finder gives the dictionary's answer for them.
+The hit rates come from counting. For the 4,017 nouns of the course and about 75,000 nouns of [german-nouns](https://github.com/gambolputty/german-nouns), each rule was tested on every noun it applies to. For rare nouns the rules alone are right in four out of five cases. The nouns they get wrong are stored in the finder, so the finder gives the dictionary's answer for them.
 
 ## Data and software
 

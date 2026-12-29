@@ -4,6 +4,14 @@ A complete German course from A1 to B2 for the ÖSD exams (ZA1, ZA2, ZB1, ZB2). 
 
 ## Run it
 
+**Without a server:** build a copy that opens with a double-click, on any computer and without internet.
+
+```bash
+npm i esbuild && node tools/build_offline.mjs UltimaGerman-offline
+```
+
+**With a server:**
+
 ```bash
 python3 -m http.server 8000
 ```
@@ -23,14 +31,15 @@ The look comes from the Vienna underground. Each level is a line, each lesson is
 | Part | Content |
 |---|---|
 | Course map | 42 stations: 1–30 follow DaF kompakt neu, 31–42 are the B2 track |
-| Words | 5,097 entries with gender, plural, principal parts, IPA, example and audio, 791 of them with a picture; FSRS spaced repetition |
-| Grammar | 121 topics with spoken examples, the rule, steps, typical mistakes, exam use and 1,114 exercises; mixed practice across topics |
-| der, die, das | 72 rules with hit rates and exceptions, the reason for 82 % of the 2,629 course nouns, a finder for any noun, memory pictures, seven trainers |
-| Quick practice | 19 generators: articles, endings, cases, verb forms, fixed prepositions, B2 cut-off text, B2 gap letter, dictation and more |
+| Real life | 73 more dialogues and texts from everyday life, one page for each station: bank, police, flat viewing, package leaflet, booking, contracts, festivals, dialects |
+| Words | 7,364 entries with gender, plural, principal parts, IPA, example and audio, 791 of them with a picture; FSRS spaced repetition. Rare words are marked as extra, so the core stays manageable |
+| Grammar | 121 topics with spoken examples, the rule, steps, typical mistakes, exam use and 1,117 exercises; mixed practice across topics |
+| der, die, das | 72 rules with hit rates and exceptions, the reason for 82 % of the 4,017 course nouns, a finder for any noun, memory pictures, seven trainers |
+| Quick practice | 20 generators: articles, endings, word stress, cases, verb forms, fixed prepositions, B2 cut-off text, B2 gap letter, dictation and more |
 | Exams | 8 mock papers in the ÖSD format (A1, A2, three B1, three B2) with timer, audio, and the official pass rules |
 | Reading | 135 texts with a tap-a-word dictionary |
 | Writing | Exam tasks, offline checker, model answers, criteria, examiner feedback from Claude |
-| Speaking | Echo (shadowing) with recording, minimal pairs, timed speaking, role plays |
+| Speaking | Echo (shadowing) with recording, 15 groups of similar sounds, timed speaking, role plays |
 | Reference | Verbs, adjectives and nouns with prepositions, connectors, phrases, Austrian German, idioms, verb tables |
 
 ## Limits
@@ -53,6 +62,7 @@ All content is in `content/` as plain text. The scripts in `tools/` turn it into
 | `build_numbers.py`, `audio_jobs.py`, `encode_audio.py` | number items, list of clips to record, packed MP3 files |
 | `build_pics.py` | pictures for words and menus, from `content/vocab/pics.txt` |
 | `check_vocab.py` | checks the word lists |
+| `build_offline.mjs` | a copy of the course that opens from your disk |
 | `checker/` | the offline grammar checker (Rust): `cargo build --release --target wasm32-unknown-unknown`, then `wasm-bindgen --target web` into `vendor/nlprule/` |
 
 If you change files in `audio/`, `img/`, `fonts/` or `vendor/`, raise the version in `sw.js`.

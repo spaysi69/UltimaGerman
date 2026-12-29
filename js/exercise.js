@@ -68,7 +68,7 @@ const inline0 = s => s.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(?!\s)(
 // Runs a list. onItem(ex, ok, given, index); onDone({right,total,wrong[]}). With `quit` (an address) it takes the whole screen.
 export function run(host, list, { onItem, onDone, onFix, retry = true, before, quit, title } = {}) {
   let i = 0, right = 0, wrong = [], q = list.map((ex, k) => [ex, k]), first = q.length, cur, answered = false, dead = false;
-  const focus = on => { if (!quit) return; document.body.classList.toggle('focus', on); document.body.classList.toggle('narrow', on); for (const c of host.parentElement?.children || []) if (c !== host) c.hidden = on; }; focus(true); scrollTo(0, 0);
+  const focus = on => { if (!quit) return; document.body.classList.toggle('focus', on); document.body.classList.toggle('narrow', on); for (const c of host.parentElement?.children || []) if (c !== host) c.hidden = on; }; focus(true); if (quit) scrollTo(0, 0);
   const finishAll = () => { dead = true; focus(false); removeEventListener('keydown', key); onDone?.({ right, total: first, wrong }); };
   function show() {
     if (i >= q.length) return finishAll();
@@ -86,6 +86,6 @@ export function run(host, list, { onItem, onDone, onFix, retry = true, before, q
     if (e.key === 'Enter' && !e.target.matches('button,a,textarea')) { e.preventDefault(); answered ? (i++, show()) : cur.check?.(); }
     else if (!e.target.matches('input,textarea,select') && cur.key && !answered) cur.key(e.key);
   }
-  addEventListener('keydown', key); show(); return { stop: () => { dead = true; removeEventListener('keydown', key); } };
+  addEventListener('keydown', key); show(); if (!quit) host.scrollIntoView({ block: 'center' }); return { stop: () => { dead = true; removeEventListener('keydown', key); } };
 }
 export const result = (r, again, nextHref, nextLabel) => html`<p class="score">${r.right} of ${r.total}</p><p class="lead">${r.right === r.total ? 'Everything right. Perfekt!' : r.right / r.total >= .8 ? 'Well done. The ones you missed come back in your reviews.' : 'Read the explanation again, then repeat. The ones you missed come back in your reviews.'}</p><div class="row">${nextHref ? html`<a class="btn pri" href="${nextHref}">${nextLabel}</a>` : ''}<button class="btn" type="button" data-again>${again}</button></div>`;
