@@ -3,9 +3,9 @@
 import { dayKey, hash } from './ui.js';
 const KEY = 'ug.state', CK = 'ug.cards', SHARDS = 24;
 const fresh = () => ({
-  v: 2, ts: 0,
+  v: 3, ts: 0,
   set: { ready: false, target: 'B2', date: '', minutes: 60, newWords: 15, start: 1, retention: .9, rate: 1, ts: 0 },
-  st: {},      // station -> {talk, words, grammar, real, write, speak, rl}
+  st: {},      // station -> {talk, lesson, words, grammar, real, write, speak, rl, ls, lt}
   gr: {},      // grammar topic -> {best, n, last}
   days: {},    // day -> {sec, rev, neu, ok, all, in, out, stu, flu}
   dr: {},      // drill -> [ok, all]
@@ -15,8 +15,9 @@ const fresh = () => ({
   drafts: {}, run: null, plan: null
 });
 export let S = fresh(), C = {};
-// Version 2 added a sixth part to each station. Stations finished before that stay finished.
-function v2(s) { if (s && (s.v || 1) < 2) { for (const k in s.st || {}) { const a = s.st[k]; if (a.talk && a.words && a.grammar && a.write && a.speak) a.real = 1; } s.v = 2; } return s; }
+// Version 2 added a sixth part to each unit, version 3 the taught lesson. Units finished before that stay finished.
+function v2(s) { if (s && (s.v || 1) < 2) { for (const k in s.st || {}) { const a = s.st[k]; if (a.talk && a.words && a.grammar && a.write && a.speak) a.real = 1; } s.v = 2; }
+  if (s && s.v < 3) { for (const k in s.st || {}) { const a = s.st[k]; if (a.talk && a.words && a.grammar && a.real && a.write && a.speak) a.lesson = 1; } s.v = 3; } return s; }
 // Words that were listed twice: progress on the second entry moves to the one that stayed.
 const MOVED = { 'v:ausruhen': 'v:sich ausruhen', 'v:ansiedeln (sich)': 'v:ansiedeln', 'v:auseinandersetzen': 'v:sich auseinandersetzen', 'v:beschweren': 'v:sich beschweren' };
 for (const w of ['jeder', 'dieser', 'nächster', 'letzter', 'besonderer', 'mittlerer', 'eigener', 'solcher']) MOVED['x:' + w] = `x:${w}, ${w.slice(0, -1)}, ${w.slice(0, -1)}s`;
@@ -65,7 +66,7 @@ const byId = (a, b) => { const m = new Map(); for (const x of [...(a || []), ...
 export function mergeState(o) {
   if (!v2(o)) return;
   if ((o.set?.ts || 0) > (S.set.ts || 0)) S.set = { ...S.set, ...o.set };
-  for (const k in o.st || {}) { const a = S.st[k] ??= {}; for (const f in o.st[k]) a[f] = f === 'rl' ? a.rl | o.st[k].rl : Math.max(a[f] || 0, o.st[k][f] || 0); }
+  for (const k in o.st || {}) { const a = S.st[k] ??= {}; for (const f in o.st[k]) a[f] = /^(rl|ls|lc)$/.test(f) ? a[f] | o.st[k][f] : Math.max(a[f] || 0, o.st[k][f] || 0); }
   for (const k in o.gr || {}) { const a = S.gr[k], b = o.gr[k]; S.gr[k] = !a ? b : { best: Math.max(a.best, b.best), n: Math.max(a.n, b.n), last: Math.max(a.last, b.last) }; }
   for (const k in o.dr || {}) { const a = S.dr[k], b = o.dr[k]; if (!a || b[1] > a[1]) S.dr[k] = b; }
   S.days = mergeDays(S.days, o.days || {}); S.ex = byId(S.ex, o.ex); S.tx = byId(S.tx, o.tx); S.rd = { ...o.rd, ...S.rd };

@@ -1,0 +1,135 @@
+@8|55|Finding your way: directions and tickets
+A tourist in Zurich needs the way to the art museum. She listens, repeats the way in her own words, and changes her plan because of the rain. That is exactly what you'll train: understand a chain of instructions, check it, and give directions yourself.
+This is also the last lesson of A1. At the end you'll find out if you are ready for A2.
+
+== lines
+1 **Wie komme ich zum Kunsthaus?** This is the question for directions. *Zum* = *zu dem*, because *das Kunsthaus* stands in the dative after *zu*. Don't ask *Wo ist …?* if you want to know the way.
+2 **Grüezi** is the Swiss German greeting for people you call *Sie*. **Gehen Sie geradeaus**: an instruction with *Sie*, verb first. **Bis zur Brücke** = as far as the bridge. **Die zweite Straße links** = the second street on the left.
+3 **Also über die Brücke und dann links.** She repeats the way. Copy this habit: it shows what you understood and gives the other person a chance to correct you.
+4 **Zu Fuß** = on foot. **Das Tram** is Swiss; in Austria and Germany it is *die Straßenbahn*. **Steigen Sie bei der dritten Haltestelle aus**: *aussteigen* splits in the imperative as well.
+5 **Da nehme ich lieber das Tram.** *Da* means "in that case". **Wo bekomme ich ein Ticket?** "Where can I get a ticket?"
+6 **Am Automaten**: *der Automat* gets an *-en* in the dative. A few masculine nouns do this. **Achtung** = watch out.
+7 **Sie haben mir sehr geholfen.** *Perfekt* of *helfen*, with the dative *mir*. The perfect way to say thank you.
+8 **Gern geschehen** = "you're welcome". **Ade** is a Swiss goodbye.
+
+== Asking the way and following it
+Always begin with *Entschuldigung*, and then one of these:
+| *Wie komme ich zum Bahnhof?* | How do I get to the station? |
+| *Wo ist hier die nächste Apotheke?* | Where is the nearest chemist's? |
+| *Ist es weit? Kann ich zu Fuß gehen?* | Is it far? Can I walk? |
+The answers are built from few pieces. Learn them as pictures:
+| *geradeaus* | straight on | *nach links / nach rechts* | to the left / right |
+| *die erste Straße rechts* | first street on the right | *an der Ampel* | at the traffic light |
+| *bis zur Kreuzung* | as far as the crossroads | *über die Brücke* | over the bridge |
+| *an der Post vorbei* | past the post office | *gegenüber* | opposite |
+For the goal use **zu** + dative: *zum* (der, das), *zur* (die). *Zum Bahnhof, zur Post.*
++ Gehen Sie geradeaus bis zur Ampel und dann nach rechts. // Go straight on to the traffic light and then right.
++ Die Apotheke ist gegenüber vom Bahnhof. // The chemist's is opposite the station.
++ Nehmen Sie die zweite Straße links. // Take the second street on the left.
+? Wie komme ich ___ Post? | zur | zum | nach // *Die Post*: *zu der* = *zur*.
+? Wie komme ich ___ Flughafen? | zum | zur | in den
+= Gehen Sie {über} die Brücke und dann {nach} links. (over, to the)
+~ Nehmen Sie die erste Straße rechts.
+
+== Telling people what to do: the imperative
+Three people, three forms:
+| to a *du* person | *Geh geradeaus! Nimm den Bus! Steig hier ein!* |
+| to several friends | *Geht geradeaus! Nehmt den Bus! Steigt hier ein!* |
+| to a *Sie* person | *Gehen Sie geradeaus! Nehmen Sie den Bus!* |
+For *du*: take the du-form, drop *-st* and drop *du*. *Du nimmst* → *Nimm!* *Du kommst* → *Komm!* The umlaut of *fahren* disappears: *du fährst* → *Fahr!*
+*Sein* is special: *Sei leise! Seid leise! Seien Sie leise!*
+An imperative alone can sound sharp. **Bitte**, **doch** and **mal** make it soft: *Komm doch mit! Warte mal! Nehmen Sie bitte Platz!*
++ Steigen Sie am Karlsplatz um! // Change at Karlsplatz!
++ Nimm doch die U-Bahn, das geht schneller. // Why don't you take the underground, it's faster.
++ Ruf mich bitte an! // Call me, please!
+= {Nimm} die Linie 3! (nehmen, du)
+= {Fahren} Sie mit dem Bus! (fahren, Sie)
+? To two friends: ___ hier! | Wartet | Warte | Warten // *Ihr* form without *ihr*.
+> Say it to a friend: Steigen Sie hier aus! => Steig hier aus!
+
+== Tickets, trains and platforms
+| *einfach oder hin und zurück?* | single or return? |
+| *Muss ich umsteigen?* | Do I have to change? |
+| *Von welchem Bahnsteig?* | From which platform? |
+| *Der Zug hat Verspätung.* | The train is late. |
+| *Der Zug fällt aus.* | The train is cancelled. |
+| *die Vorteilscard* | railcard in Austria |
+Announcements always follow the same order: train, direction, time, platform, change. Listen for the number after *Bahnsteig* and for the word *heute*. After *heute* comes the new information: *Der Zug fährt **heute** von Bahnsteig 7 ab.*
+By transport: *mit* + dative: *mit dem Zug, mit dem Bus, mit der Straßenbahn*. Only walking is different: *zu Fuß*.
++ Eine Fahrkarte nach Innsbruck, bitte. Einfach. // A ticket to Innsbruck, please. Single.
++ Der Zug nach Graz fährt heute von Bahnsteig neun ab. // The train to Graz leaves from platform nine today.
++ Ich fahre mit dem Rad zur Arbeit. // I cycle to work.
+? You are not coming back. You say | Einfach, bitte. | Hin und zurück, bitte. | Nur zurück, bitte.
+= Wir fahren {mit} {dem} Zug. (by train)
+? *Der Zug fällt heute aus.* The train | doesn't run today. | is ten minutes late. | leaves from another platform.
+
+== The weather in five sentences
+Weather uses **es**: *Es regnet. Es schneit. Es ist kalt. Es ist windig.* The sun is the exception: *Die Sonne scheint.*
+Temperature: *Es hat 25 Grad* (Austria, southern Germany), *Es sind 25 Grad* (everywhere).
+Small talk about the weather is the easiest start of any conversation: *Schönes Wetter heute! – Ja, endlich!*
++ Morgen regnet es im Westen. // Tomorrow it will rain in the west.
++ Heute scheint die Sonne, aber es ist kalt. // The sun is shining today, but it's cold.
++ Es hat nur drei Grad. Nimm eine Jacke mit! // It's only three degrees. Take a jacket!
+? ___ schneit. | Es | Das | Er
+? Heute ___ die Sonne. | scheint | ist | macht
+~ Morgen regnet es in Wien. | Es regnet morgen in Wien. | In Wien regnet es morgen.
+
+== say Long words and st/sp
+German builds long words, and the stress sits on the **first** part: ***HAL**testelle, **STRA**ßenbahn, **BAHN**steig, **FAHR**karte*. Say the first part strongly and let the rest fall.
+**St** and **sp** at the start of a word or word part sound like *scht* and *schp*: *Straße, Stadt, Bahnsteig, aussteigen, sprechen, Spital*. In the middle and at the end they stay as in English: *ist, Post, Fenster*.
++ Die Straßenbahn steht an der Haltestelle. // The tram is at the stop.
++ Steigen Sie am Stephansplatz aus! // Get off at Stephansplatz!
++ Das Spital ist in der Spitalgasse. // The hospital is in Spitalgasse.
+? In which word does *st* sound like "scht"? | aussteigen | Post | Fenster
+
+== exam The A1 exam and the step to A2
+The ÖSD Zertifikat A1 has four parts: reading (25 minutes), listening (about 10), writing (20) and speaking (about 10). In the oral part you introduce yourself, describe a picture and answer simple questions.
+You are ready for A2 when you can do these five things without notes: introduce yourself in one minute; ask and answer questions about time, place and price; say what you did yesterday in the *Perfekt*; use *der/den/dem* after common verbs and prepositions; write a five-sentence message.
+Take the A1 checkpoint in the exam section now. Above 70 % go on to unit 9. Below that, look at which part was weak and repeat only those lessons.
+
+== mistakes
+Wie komme ich nach Bahnhof? => Wie komme ich zum Bahnhof? // *Nach* is for cities and countries, *zu* for buildings.
+Gehen geradeaus! => Gehen Sie geradeaus! // The polite imperative keeps *Sie*.
+Ich fahre mit der Zug. => Ich fahre mit dem Zug. // *Mit* + dative: *der Zug* becomes *dem Zug*.
+Nehme den Bus! => Nimm den Bus! // *Du nimmst*, so *Nimm!*
+Nehmen Sie die zwei Straße links. => Nehmen Sie die zweite Straße links. // Order needs *zweite*, not *zwei*.
+
+== role At the tram stop|m1|You are visiting Graz and want to get to the opera house. You ask a man at the stop.
+< Ja bitte? // Yes?
+> Excuse yourself and ask how to get to the opera house. (die Oper) => Entschuldigung, wie komme ich zur Oper? || Entschuldigen Sie, wie komme ich zur Oper?
+< Gehen Sie geradeaus bis zur Ampel und dann die zweite Straße rechts. // Go straight on to the traffic light and then take the second street on the right.
+> Repeat the way to check it. => Also geradeaus bis zur Ampel und dann die zweite Straße rechts. || Also bis zur Ampel und dann die zweite Straße rechts?
+< Genau. Es sind etwa zwanzig Minuten zu Fuß. // Exactly. It's about twenty minutes on foot.
+> That's far. Ask if there is a tram. => Das ist weit. Gibt es auch eine Straßenbahn?
+< Ja, nehmen Sie die Linie 7 und steigen Sie am Kaiser-Josef-Platz aus. // Yes, take line 7 and get off at Kaiser-Josef-Platz.
+> Ask where you can get a ticket. => Und wo bekomme ich eine Fahrkarte? || Wo bekomme ich ein Ticket?
+< In der Straßenbahn, am Automaten. // In the tram, at the machine.
+> Thank him: he has helped you a lot. => Vielen Dank! Sie haben mir sehr geholfen.
+
+== test
+?1 Entschuldigung, wie komme ich ___ Museum? | zum | zur | nach
+?1 *An der Kirche vorbei* means you | walk past the church. | go into the church. | stop before the church.
+=2 {Steigen} Sie am Westbahnhof {um}! (umsteigen)
+=2 Lisa, {komm} doch {mit}! (mitkommen)
+=3 Fährst du mit {dem} Bus oder mit {der} Straßenbahn?
+?3 The announcement says: *heute von Bahnsteig 4*. Usually the train leaves from platform 2. You go to | 4 | 2 | 24
+?4 ___ regnet seit drei Tagen. | Es | Der Regen | Das Wetter
+~1 Nehmen Sie die dritte Straße links.
+?5 Which word is stressed on the first part? | Haltestelle | Verspätung | bekommen
+
+== write
+Hallo Marie! Vom Bahnhof zu mir ist es nicht weit. Geh aus dem Bahnhof hinaus und dann nach links. Nimm die Straßenbahn Linie 5 und steig bei der vierten Haltestelle aus, sie heißt Kaiserstraße. Dann gehst du geradeaus bis zur Apotheke. Mein Haus ist gegenüber, Nummer 12. Ruf mich an, wenn du da bist! Bis Samstag, Milan
+-- *Du* imperatives without an ending: *Geh, Nimm, steig, Ruf*. The message goes to a friend.
+-- One landmark (*bis zur Apotheke*) helps more than three street names.
+-- It ends with what to do on arrival, so nothing can go wrong.
+
+== speak
+Also, zum Supermarkt ist es nicht weit. Gehen Sie hier geradeaus bis zur Kreuzung. An der Kreuzung gehen Sie nach rechts. Dann kommen Sie an einer Schule vorbei. Nach der Schule nehmen Sie die erste Straße links. Der Supermarkt ist auf der rechten Seite, neben der Bank. Zu Fuß brauchen Sie etwa fünf Minuten.
+-- *Also* gives you a second to think and is typical at the start of an explanation.
+-- One step per sentence, in the right order. The listener can repeat it.
+-- It ends with the time. That is what people ask next anyway.
+
+== home
+- Describe the way from your home to three places aloud.
+- Listen to a real station announcement or a weather forecast in German and note three facts.
+- Take the A1 checkpoint in the exam section.

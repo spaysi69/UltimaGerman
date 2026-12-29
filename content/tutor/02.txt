@@ -1,0 +1,123 @@
+@2|55|People and things: der, die, das from day one
+A radio reporter visits a language school in Graz and asks people why they are learning German. You'll learn to answer the questions that every teacher, examiner and neighbour will ask you: your job, your age, your languages, your reasons.
+The second half is about things. Every German noun has a gender, and this lesson shows you how to live with that from the start.
+
+== lines
+1 **Warum lernen Sie Deutsch?** The reporter doesn't know these people, so she uses *Sie*. Compare the word order with English: no "do". German simply puts the verb before the person.
+2 **Ich bin Ingenieurin**, not *Ich bin eine Ingenieurin*. Jobs take no article. **Bei einer Firma** answers "where do you work?" Look at the end: *aber in der Pause sprechen **alle** Deutsch*. The time phrase is first, so the subject *alle* moves behind the verb.
+3 **Und Sie?** is the formal twin of *Und du?*
+4 **Ich bin 24 Jahre alt.** Age goes with *sein*. **Ich studiere** means "I'm at university". At school or in a course you say *ich lerne*. **Die Sprache gefällt mir** is "I like the language", literally "the language pleases me".
+5 **Haben Sie einen Tipp?** The *einen* shows that *Tipp* is masculine and the object of the sentence. More about that in unit 3.
+6 **Immer mit Artikel** is the best advice in this lesson. **Keine Angst vor Fehlern**: *kein* is the word for "no" in front of a noun. You don't say *nicht eine Angst*.
+
+== Your job, your studies, your age
+Three verbs, three jobs. Choose the verb first, then the sentence builds itself.
+| You want to say | German |
+| what you are | *Ich **bin** Ärztin. Ich **bin** Student.* |
+| what you do | *Ich **arbeite** bei Siemens / in einem Hotel / als Koch.* |
+| what you study | *Ich **studiere** Medizin. Ich **lerne** Deutsch.* |
+| how old you are | *Ich **bin** 24 Jahre alt.* |
+Women normally use the form with *-in*: *Arzt, Ärztin; Student, Studentin; Koch, Köchin*. A few pairs change the whole last part: *Kaufmann, Kauffrau*.
+*Bei* goes with a company or a person, *in* with a building or a room, *als* with the job itself. After *als* there is again no article: *Ich arbeite als Koch.*
++ Ich bin Krankenpfleger und arbeite in einem Spital. // I'm a nurse and work in a hospital.
++ Meine Schwester ist Architektin. // My sister is an architect.
++ Wie alt sind Sie? – Ich bin dreiunddreißig. // How old are you? – I'm thirty-three.
++ Ich arbeite als Kellnerin, aber ich studiere auch. // I work as a waitress, but I'm also studying.
+? Yuki arbeitet ___ einer Firma in Graz. | bei | als | zu // *Bei* + company.
+? Welcher Satz ist richtig? | Sie ist Lehrerin. | Sie ist eine Lehrerin. | Sie hat Lehrerin. // No article with jobs.
+= Omar {ist} 24 Jahre alt. // Age uses *sein*, never *haben*.
+= Ich {studiere} Medizin an der Universität Wien. (studieren)
+
+== Why are you learning German?
+You can answer *Warum?* with one simple sentence, long before you know how to say "because". Give a fact about your life:
+| *Ich wohne in Österreich.* | I live in Austria. |
+| *Ich möchte hier arbeiten.* | I'd like to work here. |
+| *Mein Freund kommt aus Graz.* | My boyfriend is from Graz. |
+| *Die Sprache gefällt mir.* | I like the language. |
+| *Ich brauche Deutsch für mein Studium.* | I need German for my studies. |
+Two linking words are enough for now: **und** adds something, **aber** contrasts it. After both, the word order stays as it was: *Deutsch ist nicht leicht, **aber** die Sprache **gefällt** mir.*
++ Ich brauche Deutsch für die Arbeit. // I need German for work.
++ Deutsch ist nicht leicht, aber es macht Spaß. // German isn't easy, but it's fun.
++ Ich möchte in Österreich studieren. // I'd like to study in Austria.
+~ Ich brauche Deutsch für mein Studium. | Für mein Studium brauche ich Deutsch.
+? Deutsch ist nicht leicht, ___ die Sprache gefällt mir. | aber | und | oder
+> Join the two sentences with *und*: Ich heiße Yuki. Ich komme aus Japan. => Ich heiße Yuki und komme aus Japan. || Ich heiße Yuki und ich komme aus Japan.
+
+== Things have a gender
+German has three words for "the": **der** (masculine), **die** (feminine), **das** (neuter). The gender belongs to the word, not to the thing. A spoon is *der Löffel*, a fork is *die Gabel*, a knife is *das Messer*. Nobody can see why.
+Learn a noun as a set of three: article, word, plural. *Der Tisch, die Tische.*
+Some endings do give the gender away, and three of them cover hundreds of words:
+| Ending | Article | Examples |
+| -er for people and tools | **der** | *der Lehrer, der Computer* |
+| -ung, -heit, -keit, -ion | **die** | *die Übung, die Freiheit, die Lektion* |
+| -chen, -um | **das** | *das Mädchen, das Museum* |
+"A" follows the same system: **ein** for *der* and *das*, **eine** for *die*. "Not a" is **kein, keine**: *Das ist kein Heft, das ist ein Buch.*
++ Das ist ein Kugelschreiber. Der Kugelschreiber ist neu. // This is a pen. The pen is new.
++ Ist das eine Übung für heute? // Is this an exercise for today?
++ Ich habe kein Wörterbuch. // I don't have a dictionary.
+? ___ Übung ist leicht. | Die | Der | Das // Words in *-ung* are always *die*.
+? ___ Museum ist heute offen. | Das | Der | Die // Words in *-um* are *das*.
+= Das ist {ein} Tisch. (der Tisch)
+= Ich habe {keine} Zeit. (die Zeit) // *Kein* takes the same ending as *ein*.
+
+== say Numbers without an accent
+Numbers from 13 to 99 are read from right to left: 24 is *vier-und-zwanzig*, "four and twenty". Say it as one word, with the stress on the first part: **VIER**undzwanzig.
+**z** is always *ts*, as in "cats": *zehn, zwei, zwanzig, Zeit*. English speakers tend to say a soft "z", and then *zehn* becomes hard to understand.
+**-zig** at the end sounds like *-tsich* in the north and *-tsik* in Austria. Both are correct. Only *dreißig* is written with ß.
+Two short forms to learn: *sech**zehn*** and *sech**zig*** lose the *-s*, *sieb**zehn*** and *sieb**zig*** lose the *-en*.
++ Ich bin siebenundzwanzig Jahre alt. // I'm twenty-seven years old.
++ Das kostet sechzehn Euro. // That costs sixteen euros.
++ Zwei, zwölf, zwanzig, zweiundzwanzig. // Two, twelve, twenty, twenty-two.
+? You hear *dreiundvierzig*. You write: | 43 | 34 | 403 // The small number comes first when you speak.
+
+== learn Colour, picture, sound: how to keep the articles
+Give each gender one colour and use it everywhere, in this course and on paper: blue for *der*, red for *die*, green for *das*.
+Put the word into a picture. For *der* words imagine the thing on fire, for *die* words in water, for *das* words in ice. A burning table is absurd, and that is why you will remember it.
+Say the article together with the noun ten times, as if it were one long word: *dertisch, dertisch, dertisch*. You are building a sound, not a rule.
+
+== mistakes
+Ich bin eine Studentin. => Ich bin Studentin. // Jobs and studies take no article.
+Ich habe 24 Jahre alt. => Ich bin 24 Jahre alt. // Age goes with *sein*.
+Ich habe nicht Zeit. => Ich habe keine Zeit. // In front of a noun without article or with *ein*, "not" is *kein*.
+In der Pause alle sprechen Deutsch. => In der Pause sprechen alle Deutsch. // The verb stays second, even when a time phrase opens the sentence.
+Das ist ein übung. => Das ist eine Übung. // *Die Übung* needs *eine*, and every noun has a capital letter.
+
+== role An interview at the language school|f2|A reporter from a local radio station stops you in the corridor. Answer as yourself.
+< Guten Tag! Darf ich Sie etwas fragen? Wie heißen Sie? // Hello! May I ask you something? What's your name?
+> Say hello and give your name. => Guten Tag! Ich heiße Omar Haddad. || Guten Tag, ich bin Omar Haddad.
+< Und woher kommen Sie? // And where do you come from?
+> Give your country and say how old you are. => Ich komme aus Syrien und bin 24 Jahre alt.
+< Was machen Sie in Graz? // What do you do in Graz?
+> Say that you study medicine and work in a café. => Ich studiere Medizin und arbeite in einem Café.
+< Warum lernen Sie Deutsch? // Why are you learning German?
+> Say you need German for your studies. => Ich brauche Deutsch für mein Studium.
+< Und ist Deutsch schwer? // And is German difficult?
+> Say it isn't easy, but you like the language. => Deutsch ist nicht leicht, aber die Sprache gefällt mir. || Es ist nicht leicht, aber die Sprache gefällt mir.
+
+== test
+=1 Ich {arbeite} {bei} einer Bank. (arbeiten, preposition)
+?1 Mein Bruder ___ . | ist Koch | ist ein Koch | hat Koch
+?1 Wie alt ___ du? | bist | hast | ist
+?2 Ich wohne in Wien, ___ ich komme aus Rom. | aber | oder | warum
+~2 Ich möchte hier arbeiten.
+?3 ___ Freiheit, ___ Lektion, ___ Übung | die | der | das
+=3 Das ist kein Tisch, das ist {ein} Stuhl. (der Stuhl)
+=3 Ich habe {kein} Heft. (das Heft)
+?4 *Achtundsechzig* is | 68 | 86 | 806
+
+== write
+Ich lerne Deutsch, denn ich wohne jetzt in Graz und möchte hier arbeiten. Ich spreche Arabisch und Französisch. Jeden Tag lerne ich zehn neue Wörter, immer mit Artikel. Deutsch ist nicht leicht, aber die Sprache gefällt mir. Am Abend höre ich oft Radio.
+-- The first sentence already gives the reason. *Denn* means "because" and keeps the normal word order, so it is safe for beginners.
+-- Two sentences open with a time phrase (*Jeden Tag, Am Abend*), and the verb stays in second position.
+-- *Aber* gives an honest little contrast. That sounds more natural than five positive sentences.
+
+== speak
+Ich heiße Omar und ich bin 24 Jahre alt. Ich studiere Medizin, und am Wochenende arbeite ich in einem Café. Ich spreche Arabisch, Französisch und jetzt auch Deutsch. Warum Deutsch? Ich lebe in Österreich, und ich möchte hier Arzt werden.
+-- Asking yourself the question (*Warum Deutsch?*) gives you a second to think and sounds lively.
+-- Pause after each fact. Nobody expects long sentences at A1, only clear ones.
+-- *Arzt werden* means "become a doctor", again without an article.
+
+== home
+- Write ten things from your bag on a list, each with article and plural. Check them in the word finder.
+- Say your age and the ages of three people in your family aloud.
+- Tell someone, or your phone, in four sentences why you are learning German.

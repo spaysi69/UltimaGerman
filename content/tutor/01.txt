@@ -1,0 +1,145 @@
+@1|60|Getting to know people: du or Sie?
+You are about to meet two people in a café in Vienna and their teacher. In three minutes of conversation they use almost everything you need for the first day of a German course: a greeting, a name, a country, a language, and the most Austrian of all decisions, *du* or *Sie*.
+Work through the steps in order. Say every example aloud, even if you feel silly. A sentence you have only read is not a sentence you can use.
+
+== lines
+1 **Ist hier noch frei?** is what you say before you sit down at somebody's table. Word for word: "Is here still free?" The verb comes first because it is a yes/no question. The answer *Ja, bitte* means "Yes, please sit down".
+2 **Ich bin Tomás** and **Ich heiße Tomás** mean the same. *Heißen* is a normal verb in German ("to be called"), so you ask *Wie heißt du?*, literally "How are you called?" Don't say *Was ist dein Name?* first; it is correct, but it sounds like a form.
+3 **Woher** asks for the place you come from, *wo* for the place where you are. Look at the word order: question word, then verb, then person. *Woher kommst du?*
+4 A short answer is fine: **Aus Chile, aus Santiago.** *Aus* works for countries and cities. **Und du?** throws the question back. It is the most useful two-word sentence in this lesson.
+5 **Was machst du in Wien?** can mean "What are you doing in Vienna?" and "What do you do in Vienna?" German has only one present tense, so you never need *bin* plus another verb.
+6 Languages take no article after *sprechen* and *lernen*: *Ich spreche Spanisch.* With *mein* they turn into a thing: *mein Deutsch*. **Noch nicht so gut** is modest and natural: "not so good yet".
+7 **Doch** contradicts something negative. Tomás says "not so good", Lena answers "Oh yes, it is!" English has no word for this. *Du sprichst*: the **e** of *sprechen* becomes **i**.
+8 **Grüß Gott** is the normal polite greeting in Austria and Bavaria. It has nothing to do with being religious. *Kursleiter**in***: the ending *-in* makes the female form.
+9 The register changes at once. Tomás says **Guten Tag** and **Wie geht es Ihnen?**, because Frau Berger is a *Sie* person. To Lena he would say *Wie geht es dir?* or just *Wie geht's?*
+10 **Danke, gut** is a complete answer. **Fangen wir an!** means "Let's begin". The verb *anfangen* splits into two parts. You'll meet that pattern in station 4.
+
+== *Du* or *Sie*: decide before you speak
+German has two words for "you", and choosing the wrong one is more noticeable than a grammar mistake.
+| | *du* | *Sie* |
+| Who? | friends, family, children, students among themselves | strangers over about 18, teachers, offices, shops, doctors |
+| Name | first name: *Lena* | *Frau* or *Herr* + surname: *Frau Berger* |
+| Greeting | *Hallo! Servus! Grüß dich!* | *Guten Tag! Grüß Gott!* |
+| Goodbye | *Tschüs! Servus! Baba!* | *Auf Wiedersehen!* |
+| Verb | ends in *-st*: *Woher kommst du?* | like *wir*, always *-en*: *Woher kommen Sie?* |
+In writing, *Sie*, *Ihnen* and *Ihr* always have a capital letter. That is how the reader knows it means "you" and not "they".
+When you are unsure, start with *Sie*. The older person, or the one with the higher position, offers the *du*: *Wir können gern du sagen.* You answer *Gern, ich bin Tomás.*
++ Entschuldigung, wie heißen Sie? // Excuse me, what is your name? (formal)
++ Und wie heißt du? // And what's your name? (informal)
++ Wie geht es Ihnen, Herr Moser? // How are you, Mr Moser?
++ Hallo Lena, wie geht's dir? // Hi Lena, how are you?
+? You meet your new boss, Frau Huber. You say: | Guten Tag, Frau Huber. Wie geht es Ihnen? | Hallo, wie geht's dir? | Servus Huber! // A boss is a *Sie* person: greeting, name and pronoun all have to fit.
+? A child at the playground asks your name. You ask back: | Und wie heißt du? | Und wie heißen Sie? | Und wie heißt Sie? // Children are always *du*.
+= Woher kommen {Sie}, Frau Rossi? // *Frau* + surname goes with *Sie*.
+= Was {machst} du in Graz? (machen) // The *du* form ends in *-st*.
+
+== Four sentences that introduce you
+Every introduction, in the café and in the oral exam, is built from the same four blocks. The verb always sits in **second position**.
+| 1 | 2: verb | rest |
+| Ich | **heiße** | Tomás Rojas. |
+| Ich | **komme** | aus Chile. |
+| Ich | **wohne** | jetzt in Wien. |
+| Ich | **spreche** | Spanisch und ein bisschen Deutsch. |
+Put something else in front and the verb still stays in place, so *ich* moves behind it: *Jetzt **wohne ich** in Wien.*
+Most countries have no article: *aus Chile, aus Österreich, aus Ägypten*. A few do, and you simply learn them: *aus **der** Türkei, aus **der** Schweiz, aus **dem** Iran, aus **den** USA*.
++ Ich heiße Amira und komme aus Marokko. // My name is Amira and I come from Morocco.
++ Ich wohne jetzt in Salzburg. // I live in Salzburg now.
++ Ich spreche Arabisch, Französisch und ein bisschen Deutsch. // I speak Arabic, French and a little German.
++ Jetzt lerne ich jeden Tag eine Stunde. // Now I study for an hour every day.
+~ Ich komme aus Österreich.
+~ Jetzt wohne ich in Linz. | Ich wohne jetzt in Linz.
+? Woher kommst du? Ich komme ___ Türkei. | aus der | aus | von // *Die Türkei* is one of the few countries with an article.
+? Welcher Satz ist richtig? | Ich lerne Deutsch. | Ich bin lerne Deutsch. | Ich lernen Deutsch. // One present tense, one verb. Never add *bin*.
+
+== Keep the conversation going
+A beginner answers and stops. A good conversation partner answers and asks back. You need five question words.
+| Wie? | how, what (name) | *Wie heißt du?* |
+| Woher? | where from | *Woher kommst du?* |
+| Wo? | where | *Wo wohnst du?* |
+| Was? | what | *Was machst du in Wien?* |
+| Welche? | which | *Welche Sprachen sprichst du?* |
+If you didn't understand, say so in German. These three sentences keep you in the language: *Wie bitte?* (Pardon?), *Langsam, bitte!* (Slowly, please), *Wie schreibt man das?* (How do you spell that?).
++ Wie bitte? Können Sie das bitte wiederholen? // Pardon? Could you repeat that, please?
++ Welche Sprachen sprichst du? // Which languages do you speak?
++ Wo wohnst du hier in Wien? // Where do you live here in Vienna?
+= {Woher} kommt Lena? – Aus Linz.
+= {Wo} wohnt Tomás? – In Wien.
+~ Welche Sprachen sprichst du?
+> Say it politely to a stranger: Wie heißt du? => Wie heißen Sie?
+
+== Spell your name, give your number
+On the phone and in the listening exam, names are spelled. German letters have their own names.
+| A ah | B beh | C tseh | D deh | E eh | F eff | G geh |
+| H hah | I ih | J yot | K kah | L ell | M emm | N enn |
+| O oh | P peh | Q kuh | R err | S ess | T teh | U uh |
+| V fow | W veh | X iks | Y üpsilon | Z tsett | ß scharfes S | ä, ö, ü |
+Three traps: **E** sounds like English "ay", **I** sounds like English "ee", and **V** is *fow*, not "vee". In Austria many people say *jeh* for J and *kweh* for Q.
+Phone numbers are read one by one or in pairs. *Zwei* is often said as *zwo* so that nobody hears *drei*.
++ Mein Familienname ist Rojas: R, O, J, A, S. // My surname is Rojas: R, O, J, A, S.
++ Meine Telefonnummer ist null sechs sechs vier, drei zwei eins. // My phone number is 0664 321.
+? You hear *fow, eh, err, ah*. The name is | Vera | Fera | Wera // *Fow* is the letter V.
+? The letter I sounds like | English "ee" | English "eye" | English "ay" // English "ay" is the German E. This pair causes most spelling mistakes on the phone.
+? On the phone you hear *zwo*. That is the number | 2 | 3 | 12 // People say *zwo* so that nobody hears *drei*.
+
+== say *ei* and *ie*, and the soft *ch*
+Two spellings decide whether people understand you today.
+**ei** sounds like English "eye": *heißen, mein, eins, frei*. **ie** sounds like English "ee": *wie, Wien, sieben, Sie*. Trick: read the **second** letter with its English name. e**i** = "eye", i**e** = "ee".
+**ch** after *i, e, ä, ö, ü* and consonants is the soft one: *ich, sprechen, sprichst, Österreich*. Say English "yes", freeze your tongue at the *y* and blow air through without voice. It is not *isch* and not *ik*.
++ Wie heißt die Kursleiterin? // What is the course teacher called?
++ Ich spreche nicht so viel. // I don't speak that much.
++ Wien ist eine schöne Stadt. // Vienna is a beautiful city.
+? Which word has the sound of English "eye"? | mein | Wien | sieben // **ei** = "eye".
+
+== learn How to study with this course
+Study every day, even if it is only 25 minutes. Ten short sessions beat one long Sunday, because your memory needs the nights in between.
+Do three things in every lesson. **Listen first**, before you read. **Speak every example aloud.** **Close the page and say it again** from memory. Searching for a word feels harder than reading it, and that effort is exactly what makes it stay.
+Learn each new noun together with its article: not *Tisch* but *der Tisch*. It costs nothing today and saves you months later.
+
+== mistakes
+Ich bin komme aus Chile. => Ich komme aus Chile. // One verb is enough. *Bin* is only for who or what you are.
+Wie du heißt? => Wie heißt du? // In a question with a question word the verb comes second, before the person.
+Wo kommst du? => Woher kommst du? // *Wo* asks where you are. *Woher* asks where you come from.
+Wie geht es dir, Frau Berger? => Wie geht es Ihnen, Frau Berger? || Wie geht es Ihnen, Frau Berger // *Frau* + surname needs *Ihnen*.
+Ich spreche ein bisschen deutsch. => Ich spreche ein bisschen Deutsch. // The name of a language is a noun here, so it has a capital letter.
+
+== role The first evening in the course|m1|You are new in a German course in Vienna. Another student sits down next to you.
+< Hallo! Ist hier noch frei? // Hi! Is this seat free?
+> Say yes, please, and tell him your name. => Ja, bitte. Ich bin Amira. || Ja, bitte. Ich heiße Amira.
+< Freut mich, ich bin David. Woher kommst du? // Nice to meet you, I'm David. Where are you from?
+> Say your country and ask back. => Ich komme aus Marokko. Und du? || Aus Marokko. Und du?
+< Aus Irland. Was machst du in Wien? // From Ireland. What are you doing in Vienna?
+> Say that you are learning German and working. => Ich lerne Deutsch und arbeite hier.
+< Welche Sprachen sprichst du? // Which languages do you speak?
+> Name two languages, and say your German is not so good yet. => Ich spreche Arabisch und Französisch. Mein Deutsch ist noch nicht so gut.
+< Doch, sehr gut! Ah, da kommt die Kursleiterin. // Oh yes, very good! Ah, here comes the teacher.
+> Greet the teacher, Frau Berger, and ask how she is. => Guten Abend, Frau Berger! Wie geht es Ihnen? || Grüß Gott, Frau Berger! Wie geht es Ihnen?
+
+== test
+?1 In a shop, to a man of about 60: ___ | Guten Tag, sprechen Sie Englisch? | Hallo, sprichst du Englisch? | Servus, sprechen du Englisch?
+?1 Your friend Paul arrives. | Hallo Paul, wie geht's dir? | Guten Tag, Paul, wie geht es Ihnen? | Grüß Gott, Herr Paul!
+=2 Ich {heiße} Tomás und {komme} aus Chile. (heißen, kommen)
+=2 Lena {spricht} Deutsch und Englisch. (sprechen) // *Sprechen* changes its vowel: du sprichst, er/sie spricht.
+~2 Heute lerne ich zwei Stunden. | Ich lerne heute zwei Stunden.
+=3 {Wie} heißt du? – {Woher} kommst du? – Aus Ghana.
+?3 You didn't understand. You say: | Wie bitte? | Was machst du? | Doch!
+?4 *Tseh, hah* are the letters | C, H | Z, H | S, A
+?5 In *Sie, wie, Wien* you hear | English "ee" | English "eye" | English "ay"
+
+== write
+Hallo!
+Ich heiße Amira Benali. Ich komme aus Marokko, aus Rabat. Jetzt wohne ich in Salzburg. Ich spreche Arabisch und Französisch, und ich lerne Deutsch. Ich arbeite in einem Hotel.
+-- Five sentences, five verbs, and every verb stands in second position.
+-- *Jetzt* opens one sentence, so *ich* moves behind the verb. One change like this already stops the text from sounding like a list.
+-- *Und ich lerne*: *und* does not count as position 1. The order after it stays the same.
+-- Keep the plan, change every fact. A text learned by heart scores nothing in the exam.
+
+== speak
+Guten Tag! Ich heiße Amira Benali. Ich komme aus Marokko und wohne jetzt in Salzburg. Ich spreche Arabisch, Französisch und ein bisschen Deutsch. Ich arbeite in einem Hotel. Mein Familienname ist Benali: B, E, N, A, L, I.
+-- Greeting first, then name, country, home, languages, job. The examiner can follow without effort.
+-- Speak in small groups with short pauses: *Ich komme aus Marokko | und wohne jetzt | in Salzburg.*
+-- Spell slowly, one letter per beat.
+
+== home
+- Say your four sentences aloud three times today, once in front of a mirror.
+- Label ten things in your room with article and noun.
+- Tomorrow: play the dialogue again without the text. You should understand every line.

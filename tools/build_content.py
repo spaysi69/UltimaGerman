@@ -103,6 +103,99 @@ for L in lessons:
     if not (len(L['q']) == 4 and len(L['talk']) >= 4 and L['note'] and L['write'] and L['speak'] and len(L['goal']) >= 2): bad('lesson', L['n'], 'incomplete')
 if [L['n'] for L in lessons] != list(range(1, 43)): bad('lesson numbers')
 
+# ---------- taught lessons: the dialogue explained, the language step by step, a conversation, a test and model answers
+def item(l, w):
+    """One exercise line: "= gap", "? choice", "~ order", "> rewrite => answer"; a digit after the sign names the step it belongs to."""
+    m = re.match(r'^([=?~>])(\d?) (.+)$', l)
+    if not m: bad(w, 'exercise', l[:80]); return None
+    k, st, x = m.groups(); x, _, why = x.partition(' // ')
+    if k == '=':
+        g = re.findall(r'\{([^}]*)\}', x)
+        if not g: bad(w, 'no gap', l)
+        o = dict(t='g', q=re.sub(r'\{[^}]*\}', '{}', x.strip()), a=[[y.strip() for y in z.split('/')] for z in g])
+    elif k == '?':
+        c = [y.strip() for y in x.split(' | ')]
+        if len(c) < 3 or len(set(c[1:])) != len(c[1:]): bad(w, 'choice', l)
+        o = dict(t='m', q=c[0], a=c[1], w=c[2:])
+    elif k == '~': o = dict(t='o', q=[y.strip() for y in x.split('|')])
+    else:
+        q, sep, a = x.partition('=>')
+        if not sep: bad(w, 'rewrite without answer', l)
+        o = dict(t='x', q=q.strip(), a=[y.strip() for y in a.split('||')])
+    if why: o['e'] = why.strip()
+    if st: o['b'] = int(st)
+    return o
+tutor = []
+for f in sorted((C/'tutor').glob('[0-9]*.txt')):
+    L = None; sec = None
+    for i, l in enumerate(f.read_text(encoding='utf-8').splitlines(), 1):
+        w = f'tutor/{f.name}:{i}'
+        if l.startswith('@'):
+            n, mn, t = l[1:].split('|')
+            L = dict(n=int(n), min=int(mn), t=t, intro=[], lines=[], blocks=[], bad=[], role=None, test=[], write=dict(m=[], n=[]), speak=dict(m=[], n=[]), home=[]); sec = 'intro'; tutor.append(L); continue
+        if l.startswith('== '):
+            h = l[3:].strip(); k, _, rest = h.partition(' ')
+            if h in ('lines', 'mistakes', 'test', 'write', 'speak', 'home'): sec = h
+            elif k == 'role':
+                a = [y.strip() for y in rest.split('|')]
+                if len(a) != 3 or a[1] not in ('f1','f2','f3','m1','m2','m3'): bad(w, 'role header', l)
+                L['role'] = dict(t=a[0], v=a[1], s=a[2], turns=[]); sec = 'role'
+            else:
+                kind = k if k in ('say', 'learn', 'exam') and rest else ''
+                L['blocks'].append(dict(k=kind, t=rest if kind else h, body=[], eg=[], ex=[])); sec = 'block'
+            continue
+        if sec in ('write', 'speak'):
+            if l.startswith('-- '): L[sec]['n'].append(l[3:].strip())
+            elif not L[sec]['n']: L[sec]['m'].append(l)
+            elif l.strip(): bad(w, 'text after the notes', l[:60])
+            continue
+        if not l.strip():
+            if sec == 'block' and L['blocks'][-1]['body'] and L['blocks'][-1]['body'][-1]: L['blocks'][-1]['body'].append('')
+            continue
+        if sec == 'intro': L['intro'].append(l.strip())
+        elif sec == 'lines':
+            k, _, t = l.partition(' '); L['lines'].append([int(k), t.strip()])
+        elif sec == 'mistakes':
+            x, _, why = l.partition(' // '); q, sep, a = x.partition('=>')
+            if not sep or not why: bad(w, 'mistake', l[:80])
+            L['bad'].append(dict(t='x', q=q.strip(), a=[y.strip() for y in a.split('||')], e=why.strip()))
+        elif sec == 'role':
+            if l.startswith('< '):
+                de, sep, en = l[2:].partition(' // ')
+                if not sep: bad(w, 'role line without English', l[:80])
+                L['role']['turns'].append([de.strip(), en.strip()])
+            elif l.startswith('> '):
+                q, sep, a = l[2:].partition('=>')
+                if not sep: bad(w, 'role reply', l[:80])
+                L['role']['turns'].append(dict(q=q.strip(), a=[y.strip() for y in a.split('||')]))
+            else: bad(w, 'role', l[:80])
+        elif sec == 'test': L['test'].append(item(l, w))
+        elif sec == 'home': L['home'].append(l.removeprefix('- ').strip())
+        else:
+            B = L['blocks'][-1]
+            if l.startswith('+ '):
+                de, sep, en = l[2:].partition(' // ')
+                if not sep: bad(w, 'example without English', l[:80])
+                B['eg'].append([de.strip(), en.strip()])
+            elif re.match(r'^[=?~>] ', l): B['ex'].append(item(l, w))
+            else: B['body'].append(l.rstrip())
+for L in tutor:
+    n = L['n']; T = lessons[n - 1]
+    for B in L['blocks']:
+        while B['body'] and not B['body'][-1]: B['body'].pop()
+        B['body'] = '\n'.join(B['body'])
+        if not B['k']: del B['k']
+        if not B['body']: bad('tutor', n, 'empty step', B['t'])
+        if 'k' not in B and (len(B['eg']) < 2 or len(B['ex']) < 3): bad('tutor', n, 'step needs examples and exercises', B['t'])
+    for x in ('write', 'speak'): L[x]['m'] = '\n'.join(L[x]['m']).strip()
+    nb = len(L['blocks'])
+    if [k for k, _ in L['lines'] if not 0 < k <= len(T['talk'])]: bad('tutor', n, 'line number')
+    if len(L['lines']) < min(4, len(T['talk'])) or nb < 4 or len(L['bad']) < 4 or not L['role'] or len(L['role']['turns']) < 6 or len(L['test']) < 8 or len(L['home']) < 2: bad('tutor', n, 'incomplete')
+    if not L['write']['m'] or not L['speak']['m'] or len(L['write']['n']) < 2 or len(L['speak']['n']) < 2: bad('tutor', n, 'model answers')
+    if any(not 0 < x.get('b', 0) <= nb for x in L['test'] if x): bad('tutor', n, 'test item without a step')
+    if len(L['role']['turns']) % 2 or any(isinstance(x, dict) != (i % 2 == 1) for i, x in enumerate(L['role']['turns'])): bad('tutor', n, 'role turns must alternate')
+if [L['n'] for L in tutor] != list(range(1, len(tutor) + 1)): bad('tutor numbers')
+
 # A second dialogue and an everyday text for each station
 real, it = {}, None
 for i, l in enumerate((C/'lessons/more.txt').read_text(encoding='utf-8').splitlines(), 1):
@@ -335,5 +428,6 @@ for l in (C/'method.txt').read_text(encoding='utf-8').splitlines():
     if l.startswith('@'): g['method'].append([l[1:], ''])
     else: g['method'][-1][1] += l + '\n'
 dump('guide.json', g); dump('grammar.json', topics); dump('lessons.json', lessons); dump('real.json', real)
+for k in range(0, len(tutor), 6): dump(f'tutor-{k//6+1}.json', tutor[k:k+6])
 print(len(topics), 'topics', sum(len(t['ex']) for t in topics), 'exercises |', len(lessons), 'lessons |', len(exams), 'exams |', {k: len(v) for k, v in ref.items()})
 if errs: print(len(errs), 'PROBLEMS'); print('\n'.join(errs[:200])); sys.exit(1)

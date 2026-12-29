@@ -1,0 +1,131 @@
+@6|55|A room of your own: where things are
+Samira looks at a room in a shared flat. She has to understand size, price and rules, and she wants to know what is where. You'll learn to read an Austrian flat ad, to describe a room so that others can picture it, and to use the dative after *in, an, auf*.
+Finding a flat is a real exam topic at A1, A2 and B1, and a real problem in Vienna.
+
+== lines
+1 **Kommen Sie herein!** An invitation with *Sie*: verb first, then *Sie*. **Das Vorzimmer** is the hall, in Germany *der Flur*. **Links ist die Küche**: place first, verb second.
+2 **Und wo ist mein Zimmer?** She already says *mein*. *Zimmer* is neuter, so no ending.
+3 **Neben dem Bad.** *Das Bad* becomes *dem Bad*, because the sentence says where something is. **Achtzehn Quadratmeter** is written *18 m²*.
+4 **Es gibt nur einen Kasten.** Austrian *Kasten* = German *Schrank*. *Es gibt* always takes the accusative. **Hell** = bright, the opposite is *dunkel*.
+5 **Der Schreibtisch steht im Keller.** German says *stehen* for things that stand on legs, not *ist*. **Den können Sie gern haben**: *den* = the desk, moved to the front.
+6 **Wie hoch ist die Miete?** Rent is "high", not "much". The short form *Was kostet das Zimmer?* is fine too.
+7 **Mit Heizung, Strom kostet extra.** This is the point to ask about. *Kalt* means without heating costs, *warm* means with them. **Die Kaution** is the deposit.
+8 **Einziehen** is "to move in", a verb that splits. After *kann* it stays together at the end.
+9 **Am ersten März**: dates take *am* and the ending *-en*. **Rauchen dürfen Sie hier nicht**: the forbidden thing stands first, for emphasis.
+
+== Reading a flat ad
+Ads save words. Once you know the twenty short forms, you can read any of them.
+| *Zi.* | Zimmer | *m²* | Quadratmeter |
+| *Kü.* | Küche | *Bd.* | Bad |
+| *Whg.* | Wohnung | *WG* | shared flat |
+| *BK* | running costs | *HK* | heating costs |
+| *möbl.* | furnished | *unbefr.* | for an unlimited time |
+| *Prov.* | agent's fee | *KT* | deposit |
+| *2. St.* | second floor | *ab sof.* | from now |
+**Miete inkl. BK** means the running costs are in the price. Heating and electricity often come on top, so ask: *Ist die Heizung inklusive?*
+Austrian ads count rooms without the kitchen. *2-Zimmer-Wohnung* has a living room and a bedroom.
++ Zimmer in WG, 18 m², möbliert, 420 Euro inklusive Heizung. // Room in shared flat, 18 m², furnished, 420 euros including heating.
++ Wie hoch sind die Betriebskosten? // How high are the running costs?
++ Ist das Zimmer noch frei? // Is the room still available?
+? *Möbl. Zi., 15 m², 380 € inkl. BK, ab sof.* The room | has furniture. | is empty and has no furniture. | is free from next year.
+? *Exkl. HK* means that you pay for heating | extra | together with the rent | never
+? You want to know the price. | Wie hoch ist die Miete? | Wie viel ist die Miete hoch? | Wie groß ist die Miete?
+
+== Where is it? *in, an, auf, neben* with the dative
+The question **Wo?** brings the dative after these words. Learn the three little changes:
+| | *der* | *das* | *die* | plural |
+| Wo? | **dem** | **dem** | **der** | **den** … -n |
+| example | auf **dem** Tisch | neben **dem** Bett | in **der** Küche | neben **den** Stühlen |
+| *in* | inside | *im Schrank* |
+| *an* | touching the side, at the edge | *an der Wand, am Fenster* |
+| *auf* | on top | *auf dem Tisch* |
+| *unter / über* | under / above | *unter dem Bett, über dem Sofa* |
+| *neben* | next to | *neben der Tür* |
+| *vor / hinter* | in front of / behind | *vor dem Haus, hinter dem Haus* |
+| *zwischen* | between | *zwischen dem Bett und der Tür* |
+Two short forms are normal: *in dem = **im***, *an dem = **am***.
++ Die Lampe steht neben dem Bett. // The lamp is next to the bed.
++ Das Bild hängt an der Wand. // The picture hangs on the wall.
++ Meine Schlüssel liegen auf dem Tisch. // My keys are on the table.
++ Der Tisch steht zwischen dem Fenster und der Tür. // The table is between the window and the door.
+= Der Teppich liegt unter {dem} Tisch. (der Tisch)
+= Das Fahrrad steht im Keller, nicht in {der} Wohnung. (die Wohnung)
+? Das Poster hängt ___ Wand. | an der | auf der | am // On a vertical surface it's *an*.
+= Die Bücher sind {im} Regal. (in + das Regal)
+
+== stehen, liegen, hängen, sitzen
+English is happy with "is". German looks at the position:
+| *stehen* | upright, on legs or a base | *Der Tisch steht, die Flasche steht.* |
+| *liegen* | flat | *Der Teppich liegt, das Buch liegt.* |
+| *hängen* | hanging | *Das Bild hängt.* |
+| *sein* | always possible | *Das Buch ist im Regal.* |
+A book on the table *liegt*, a book on the shelf *steht*. A plate *steht* on the table, although it is flat, because it stands on its base.
+When you describe a room, move in one direction, for example from the door to the left: *Links steht …, daneben …, in der Mitte …, am Fenster …*
++ In der Mitte liegt ein roter Teppich. // In the middle there is a red carpet.
++ Links steht ein Regal, daneben ein Sofa. // On the left there's a shelf, next to it a sofa.
++ Über dem Schreibtisch hängt ein Kalender. // A calendar hangs above the desk.
+? Der Teppich ___ auf dem Boden. | liegt | steht | hängt
+? Die Lampe ___ über dem Tisch. | hängt | liegt | sitzt
+~ In der Mitte steht ein Tisch. | Ein Tisch steht in der Mitte.
+= Das Bett {steht} am Fenster. (it stands)
+
+== say Ich and ach: two kinds of ch
+You know the soft *ch* from *ich*. The other one is dark and comes from the throat, as in Scottish "loch". The vowel before it decides:
+**dark** after *a, o, u, au*: *machen, noch, Buch, auch, acht*. **soft** after everything else: *ich, Küche, Bücher, München, rechts, möchte*.
+So one word can change its sound in the plural: *das Buch* (dark), *die Bücher* (soft).
+**-chs** is simply *ks*: *sechs, wechseln*. **-ig** at the end sounds like *-ich* in the north and *-ik* in Austria: *billig, ruhig*.
++ Die Küche ist noch nicht fertig. // The kitchen isn't finished yet.
++ Ich suche acht Bücher. // I'm looking for eight books.
++ Rechts ist auch noch ein Dach. // On the right there's also a roof.
+? Which word has the dark *ch*? | suchen | Bücher | Küche // After *u* it is dark, after *ü* soft.
+
+== learn Turn your flat into a textbook
+Write small notes and stick them on twenty things at home, with article and colour. Every time you open the fridge, read the note aloud. Take a note away when the word comes without thinking.
+In the evening walk through one room and say where everything is: *Die Tasse steht auf dem Tisch.* It takes two minutes and trains the dative better than any table.
+
+== mistakes
+Das Bild ist auf der Wand. => Das Bild ist an der Wand. || Das Bild hängt an der Wand. // Vertical surface: *an*.
+Es gibt ein Schrank im Zimmer. => Es gibt einen Schrank im Zimmer. // *Es gibt* takes the accusative.
+Der Tisch steht in die Küche. => Der Tisch steht in der Küche. // *Wo?* needs the dative: *die* becomes *der*.
+Wie viel ist die Miete hoch? => Wie hoch ist die Miete? // *Wie hoch* stays together.
+Kann ich einziehe am Montag? => Kann ich am Montag einziehen? // The infinitive goes to the end and stays in one piece.
+
+== role Viewing a room|m3|You are looking at a room in a shared flat in Linz. Herr Aigner shows you around.
+< Grüß Gott, kommen Sie herein! Hier ist das Zimmer. // Hello, come in! Here is the room.
+> Thank him. Say it's bright, and ask how big it is. => Danke! Das Zimmer ist sehr hell. Wie groß ist es? || Vielen Dank! Es ist sehr hell. Wie groß ist das Zimmer?
+< Zwanzig Quadratmeter. Das Bett und der Kasten bleiben hier. // Twenty square metres. The bed and the wardrobe stay here.
+> Ask how high the rent is. => Und wie hoch ist die Miete?
+< 390 Euro mit Betriebskosten. Strom kostet extra. // 390 euros with running costs. Electricity is extra.
+> Ask if the heating is included. => Ist die Heizung inklusive? || Ist die Heizung auch inklusive?
+< Ja, die Heizung ist inklusive. Haben Sie Haustiere? // Yes, heating is included. Do you have pets?
+> No. Ask if there is a washing machine. => Nein. Gibt es eine Waschmaschine? || Nein, ich habe keine Haustiere. Gibt es eine Waschmaschine?
+< Ja, die Waschmaschine steht im Bad. // Yes, the washing machine is in the bathroom.
+> Say you like the room. Ask when you can move in. => Das Zimmer gefällt mir. Wann kann ich einziehen?
+
+== test
+?1 *Whg., 2 Zi., 55 m², unbefr.* You can stay | as long as you like. | for two years. | only in summer.
+?1 "How high is the deposit?" | Wie hoch ist die Kaution? | Wie hoch ist die Heizung? | Wie teuer ist die Provision hoch?
+=2 Die Katze schläft unter {dem} Bett. (das Bett)
+=2 Das Sofa steht neben {der} Lampe. (die Lampe)
+?2 Der Kalender hängt ___ Tür. | an der | auf der | an die
+=2 {Am} Fenster steht ein Sessel. (an + dem)
+?3 Das Buch ___ offen auf dem Tisch. | liegt | steht | hängt
+~3 Neben dem Bett steht eine Lampe. | Eine Lampe steht neben dem Bett.
+?4 Soft *ch* is in | Milch | Buch | Nacht
+
+== write
+Schönes Zimmer in Dreier-WG in Graz, 16 m², hell und ruhig. Bett, Schreibtisch und Kasten sind da. Große Küche, Bad mit Waschmaschine. Miete: 360 Euro inklusive Heizung, Strom kostet extra. Ab 1. Oktober. Haustiere sind kein Problem. Bitte schreiben Sie eine E-Mail an Samira.
+-- Ads may drop articles and verbs. Outside an ad, write full sentences.
+-- All facts a reader needs: size, furniture, costs, date, contact.
+-- *Hell und ruhig* are the two words that sell a room.
+
+== speak
+Mein Zimmer ist nicht groß, aber gemütlich. Links neben der Tür steht mein Bett. Über dem Bett hängen Fotos von meiner Familie. Der Schreibtisch steht am Fenster, dort lerne ich. Zwischen dem Schreibtisch und dem Schrank steht ein kleines Regal mit Büchern. In der Mitte liegt ein blauer Teppich. Das Zimmer gefällt mir, aber ich möchte noch eine Pflanze kaufen.
+-- It moves in one direction, so the listener can draw the room.
+-- Three different verbs: *steht, hängen, liegt*.
+-- The last sentence adds a wish. A personal ending makes a description memorable.
+
+== home
+- Describe your room aloud in six sentences, starting at the door.
+- Find one real flat ad on an Austrian website and write out all short forms.
+- Put three things in a new place and say where they are now.

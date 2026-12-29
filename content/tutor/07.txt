@@ -1,0 +1,140 @@
+@7|60|Clothes and yesterday: the Perfekt
+Elif bought a jacket online and it doesn't fit. To explain that, she needs two new tools at once: the past tense of spoken German, and the dative pronouns *mir, dir, ihm*. Both are used in every conversation from today on.
+Take two days for this lesson if you need to. The *Perfekt* is the biggest step of A1.
+
+== lines
+1 **Kann ich Ihnen helfen?** *Helfen* takes the dative, so it is *Ihnen*, not *Sie*. You already know the form from *Wie geht es Ihnen?*
+2 **Ich habe gestern diese Jacke gekauft.** Your first full *Perfekt*: *habe* in second position, *gekauft* at the end. **Sie passt mir nicht**: "It doesn't fit me." *Mir* is the dative of *ich*.
+3 **Haben Sie sie nicht anprobiert?** *Sie … sie*: first "you", then "it" (*die Jacke*). *Anprobieren* ends in *-ieren*, so the participle has no *ge-*.
+4 **Bestellt … abgeholt**: two typical participles. *Be-* takes no *ge-*; *abholen* puts *ge* in the middle: *ab**ge**holt*. **Zu eng** = too tight.
+5 **In Größe vierzig**, **in Blau**: sizes and colours with *in*, and the colour gets a capital letter there.
+6 **Blau gefällt mir sogar besser.** The colour is the subject: "Blue pleases me even more." **Wie steht sie mir?** "How does it look on me?"
+7 **Reduziert** = at a lower price. **Sie bekommen zehn Euro zurück**: *zurückbekommen* splits.
+
+== Talking about yesterday: *haben* + participle
+Spoken German uses one past tense for almost everything: a form of **haben** in second position and the **participle** at the end. It covers "I bought" and "I have bought".
+| *kaufen* | ich habe **ge**kauf**t** | regular: ge- + -t |
+| *arbeiten* | ich habe **ge**arbeit**et** | stem in -t: ge- + -et |
+| *sehen* | ich habe **ge**seh**en** | irregular: ge- + -en |
+| *trinken* | ich habe **ge**trunk**en** | irregular, new vowel |
+| *einkaufen* | ich habe ein**ge**kauf**t** | splits: ge in the middle |
+| *bestellen* | ich habe bestell**t** | be-, ver-, er-, ge-: no ge- |
+| *probieren* | ich habe probier**t** | -ieren: no ge- |
+About two hundred irregular participles have to be learned. Start with the thirty you use daily: *gegessen, getrunken, gesehen, gelesen, geschrieben, gesprochen, gefunden, genommen, geschlafen, geholfen*.
++ Was hast du am Wochenende gemacht? // What did you do at the weekend?
++ Ich habe gestern einen Film gesehen. // I saw a film yesterday.
++ Wir haben auf dem Markt eingekauft. // We went shopping at the market.
++ Hast du die Hose anprobiert? // Did you try on the trousers?
+= Ich habe eine Jacke {gekauft}. (kaufen)
+= Hast du gut {geschlafen}? (schlafen)
+? Ich habe die Schuhe online ___ . | bestellt | gebestellt | bestellen // *Be-* takes no *ge-*.
+~ Gestern habe ich lange gearbeitet. | Ich habe gestern lange gearbeitet.
+
+== *haben* or *sein*?
+Most verbs take *haben*. Take **sein** when the verb has **no object** and shows
+**1. movement from A to B**: *gehen, fahren, fliegen, laufen, kommen, reisen* → *ich bin gefahren*
+**2. a change**: *aufstehen, einschlafen, aufwachen, werden, sterben* → *ich bin aufgestanden*
+**3. two exceptions**: *sein* and *bleiben* → *ich bin gewesen, ich bin geblieben*
+Test it: Did I end up in another place or another state? *Ich bin nach Wien gefahren* (yes). *Ich habe getanzt* (no, still in the club).
+In Austria *stehen, sitzen, liegen* also take *sein*: *Ich bin gesessen.* In Germany it is *ich habe gesessen*. The ÖSD accepts both.
++ Ich bin am Samstag nach Salzburg gefahren. // On Saturday I went to Salzburg.
++ Wann bist du aufgestanden? // When did you get up?
++ Wir sind zu Hause geblieben. // We stayed at home.
++ Er ist um elf eingeschlafen. // He fell asleep at eleven.
+= Ich {bin} mit dem Zug {gefahren}. (fahren)
+= Wir {haben} viel {gelacht}. (lachen) // No new place, no new state: *haben*.
+? Gestern ___ ich spät aufgestanden. | bin | habe | war
+? Am Sonntag ___ wir Freunde besucht. | haben | sind | waren // *Besuchen* has an object, so *haben*.
+
+== It suits me, it fits me: verbs with the dative
+With some verbs the person stands in the dative. In German the **thing** does something to **you**.
+| ich | du | er | sie | wir | ihr | sie/Sie |
+| **mir** | **dir** | **ihm** | **ihr** | **uns** | **euch** | **ihnen/Ihnen** |
+| *gefallen* | *Die Hose **gefällt mir**.* | I like the trousers. |
+| *passen* | *Der Mantel **passt dir**.* | The coat fits you (size). |
+| *stehen* | *Rot **steht ihr** gut.* | Red suits her (looks). |
+| *gehören* | *Die Tasche **gehört ihm**.* | The bag belongs to him. |
+| *helfen, danken* | *Ich **danke Ihnen**.* | Thank you. |
+Watch the verb: it follows the thing. *Die Schuhe gefall**en** mir.*
++ Wie gefällt dir das Kleid? // How do you like the dress?
++ Die Schuhe passen mir nicht, sie sind zu klein. // The shoes don't fit me, they are too small.
++ Kannst du mir bitte helfen? // Can you help me, please?
+= Die Farbe {gefällt} mir sehr gut. (gefallen)
+? Dieser Hut steht ___ wirklich gut! | dir | dich | du
+? ___ die Schuhe dir? | Gefallen | Gefällt | Gefällst // *Die Schuhe* is plural.
+> Say it with *gefallen*: Ich mag das Hemd. => Das Hemd gefällt mir. || Mir gefällt das Hemd.
+
+== In the shop
+You need five questions and one good sentence for leaving.
+| *Haben Sie das auch in Größe 38?* | Do you have this in size 38? |
+| *Kann ich das anprobieren?* | Can I try this on? |
+| *Wo sind die Umkleidekabinen?* | Where are the changing rooms? |
+| *Kann ich das umtauschen?* | Can I exchange this? |
+| *Ich habe den Kassenbon noch.* | I still have the receipt. |
+To leave without buying: *Danke, ich schaue nur.* or *Danke, ich überlege es mir noch.*
+Too much of something is **zu**: *zu groß, zu klein, zu eng, zu weit, zu teuer*.
++ Haben Sie die Hose auch in Schwarz? // Do you have the trousers in black too?
++ Der Pullover ist mir zu weit. // The jumper is too loose for me.
++ Danke, ich überlege es mir noch. // Thanks, I'll think about it.
+? You only want to look around. | Danke, ich schaue nur. | Danke, ich sehe. | Danke, ich bin nur.
+? The jacket is too small. You say: | Sie ist mir zu eng. | Sie ist mir zu weit. | Sie ist zu mir klein.
+= Kann ich das Hemd in {Größe} 40 {anprobieren}? (size, try on)
+
+== say The ends of words: hard, never soft
+At the end of a word German **b, d, g** become **p, t, k**: *und* = *unt*, *Hemd* = *Hemt*, *gelb* = *gelp*, *Tag* = *Tak*. The spelling keeps the soft letter, because it comes back in the plural: *Hemden, Tage*.
+Participles live from their endings: *gekauft, gemacht, gesehen*. The *ge-* is always unstressed and short: *g'KAUFT, g'SEHen*. The final *-en* is almost only an *n*: *geseh'n*.
++ Das Hemd ist gelb. // The shirt is yellow.
++ Ich habe den ganzen Tag gearbeitet. // I worked all day.
++ Und wie hat dir der Abend gefallen? // And how did you like the evening?
+? *Hund* ends in the sound | t | d | nt with a soft d
+
+== learn The evening minute
+Every evening, say what you did that day in six sentences in the *Perfekt*. Nobody needs to hear it. You'll use the same verbs over and over: *aufgestanden, gefrühstückt, gefahren, gearbeitet, gekocht, telefoniert*. After three weeks they come out by themselves.
+Learn irregular verbs only in this form: *trinken, **hat getrunken***; *gehen, **ist gegangen***. Never the participle alone, always with *hat* or *ist*.
+
+== mistakes
+Ich habe nach Wien gefahren. => Ich bin nach Wien gefahren. // Movement from A to B: *sein*.
+Ich habe gestern gekauft eine Hose. => Ich habe gestern eine Hose gekauft. // The participle closes the sentence.
+Die Schuhe gefällt mir. => Die Schuhe gefallen mir. // The verb follows the thing: plural.
+Ich habe geeinkauft. => Ich habe eingekauft. // Verbs that split put *ge* in the middle.
+Kannst du mich helfen? => Kannst du mir helfen? // *Helfen* takes the dative.
+
+== role Bringing something back|m2|You bought a jumper on Saturday. It's too small. You go back to the shop.
+< Guten Tag! Kann ich Ihnen helfen? // Hello! Can I help you?
+> You bought this jumper on Saturday. => Guten Tag! Ja, ich habe am Samstag diesen Pullover gekauft. || Ja, ich habe diesen Pullover am Samstag gekauft.
+< Und was ist das Problem? // And what's the problem?
+> It doesn't fit you. It's too small. => Er passt mir nicht. Er ist zu klein.
+< Haben Sie ihn nicht anprobiert? // Didn't you try it on?
+> No, you had no time. (Use *Perfekt*, or *hatte*.) => Nein, ich hatte keine Zeit. || Nein, ich habe keine Zeit gehabt.
+< Kein Problem. In Größe 42 haben wir ihn noch in Grün. // No problem. In size 42 we still have it in green.
+> You like green. Ask if you can try it on. => Grün gefällt mir. Kann ich ihn anprobieren? || Grün gefällt mir gut. Kann ich den Pullover anprobieren?
+< Natürlich, dort hinten. … Und, passt er? // Of course, at the back. … Well, does it fit?
+> Yes, it fits. You'll take it. => Ja, er passt mir. Ich nehme ihn. || Ja, der passt! Den nehme ich.
+
+== test
+=1 Was hast du gestern {gemacht}? – Ich habe ein Buch {gelesen}. (machen, lesen)
+?1 Das richtige Partizip von *telefonieren*: | telefoniert | getelefoniert | telefonieren
+=2 Wann {seid} ihr nach Hause {gekommen}? (kommen)
+?2 Ich ___ das ganze Wochenende zu Hause geblieben. | bin | habe | war
+~1 Am Samstag haben wir Freunde getroffen. | Wir haben am Samstag Freunde getroffen.
+=3 Wie {gefallen} {dir} die neuen Schuhe? (gefallen, du)
+?3 Der Mantel ___ : er ist nicht zu groß und nicht zu klein. | passt mir | gefällt mir | steht mir
+?4 *Der Rock ist mir zu eng* means it is too | tight | long | expensive
+?5 *Gelb* ends in the sound | p | b | f
+
+== write
+Am Samstag bin ich spät aufgestanden. Ich habe mit meiner Mitbewohnerin gefrühstückt. Dann sind wir in die Stadt gefahren und haben Schuhe gekauft. Am Abend haben Freunde gekocht, und wir haben viel gelacht. Am Sonntag bin ich zu Hause geblieben und habe Deutsch gelernt.
+-- Three verbs with *sein* (*aufgestanden, gefahren, geblieben*) and five with *haben*. That mix shows that you know the rule.
+-- Time words (*am Samstag, dann, am Abend, am Sonntag*) put the story in order.
+-- *Sind … gefahren und haben … gekauft*: two different helpers in one sentence, so both are written.
+
+== speak
+Guten Tag! Ich habe letzte Woche diese Hose bei Ihnen gekauft, aber sie passt mir leider nicht. Sie ist zu lang und ein bisschen zu weit. Haben Sie die Hose auch in Größe sechsunddreißig? Und vielleicht in Dunkelblau? Den Kassenbon habe ich dabei. Kann ich sie gleich anprobieren?
+-- First what happened (*Perfekt*), then the problem, then the wish.
+-- *Leider* keeps the complaint friendly.
+-- *Dabeihaben* means "to have with you". It answers the question before the shop assistant asks it.
+
+== home
+- Say six sentences about today in the *Perfekt* before you go to sleep.
+- Write a list: ten verbs with *haben*, five with *sein*, each with a short sentence about you.
+- Describe what you are wearing today and how you like it.

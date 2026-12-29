@@ -1,5 +1,6 @@
 // Vocabulary: review sessions, new words, sorting known words, search.
 import { $, html, put, head, icon, badge, bar, genderOf, levelOf, LV, inline, on, shuffle, plural, toast, raw } from './ui.js';
+import { tutor, exOf } from './tutor.js';
 import { S, C, today } from './store.js';
 import { load, vocab, shown, pluralOf } from './data.js';
 import { due, grade, preview, has, known, markKnown } from './srs.js';
@@ -37,6 +38,7 @@ export async function cardOf(id) {
   if (k === 'r' || k === 'p') { const x = (await vocab()).by.get(r); return x && { k, x }; }
   if (k === 'a') { const x = (await vocab()).by.get(r); await loadWhy(); return x && { k, a: x, ex: artItem(x) }; }
   if (k === 'g') { const [t, j] = r.split(':'), T = (await load('grammar')).find(y => y.id === t); return T?.ex[j] && { k, T, ex: T.ex[j] }; }
+  if (k === 't') { const p = r.indexOf(':'), T = await tutor(+r.slice(0, p)), ex = T && exOf(T, r.slice(p + 1)); return ex && { k, T, ex }; }
   const ref = await load('ref'), src = { vp: 'verbprep', ap: 'adjprep', nv: 'nvv', dt: 'dict' }[k], y = ref[src]?.[+r]; if (!y) return null;
   const cas = { A: 'accusative', D: 'dative' };
   if (k === 'vp' || k === 'ap') return { k, src, i: +r, ex: { t: 't', q: `**${y[0]}** ___ + ${cas[y[2]] || y[2]} (${y[3]})`, a: [y[1]], hint: 'Type the preposition.', e: y[4] }, txt: y[4] };
@@ -71,7 +73,7 @@ async function session(box, mode, unit) {
       const x = c.x, e = exs(x); put(box, html`${top}<div class="cardbox"><h1 class="fh">${x.k === 'n' ? 'In German, with article' : 'In German'}</h1><div class="wcard"><div class="face" style="align-items:center"><div class="en"><b>${x.en}</b></div>${picOf(x.id)}</div>${e ? html`<p class="mute" style="margin:0">${e[1]}</p>` : ''}<form data-f><label class="sr" for="ans">Your answer</label><input id="ans" lang="de" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" style="width:100%;font-size:20px">${keysRow()}</form><div data-b></div></div><div data-c class="row"><button class="btn pri xl" style="flex:1" data-show>Check</button></div></div>`);
       const i = $('#ans', box); i.focus(); $('[data-f]', box).onsubmit = ev => { ev.preventDefault(); if (!cur.open) reveal(); };
     } else {
-      put(box, html`${top}<div class="cardbox"><h1 class="fh">${c.k === 'g' ? c.T.title : { vp: 'Verb with preposition', ap: 'Adjective with preposition', nv: 'Fixed verb phrase', a: 'der, die or das?' }[c.k]}</h1><div data-e></div><div class="row"><button class="btn pri" data-chk>Check answer</button></div></div>`);
+      put(box, html`${top}<div class="cardbox"><h1 class="fh">${c.k === 't' ? c.T.t : c.k === 'g' ? c.T.title : { vp: 'Verb with preposition', ap: 'Adjective with preposition', nv: 'Fixed verb phrase', a: 'der, die or das?' }[c.k]}</h1><div data-e></div><div class="row"><button class="btn pri" data-chk>Check answer</button></div></div>`);
       const b = $('[data-chk]', box), m = mount($('[data-e]', box), c.ex, ok => { cur.open = 'ex'; b.hidden = false; b.textContent = 'Next'; b.focus({ preventScroll: true }); if (c.src) play('r-' + c.src, c.src + c.i, { text: c.txt }); if (c.a) play(wordPack(c.a), c.a.id, { text: shown(c.a) }); cur.ok = ok; });
       b.hidden = !m.check; cur.mount = m; b.onclick = () => cur.open ? rate(cur.ok ? 3 : 1) : m.check();
     }

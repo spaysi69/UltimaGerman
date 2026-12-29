@@ -1,0 +1,138 @@
+@5|55|Family and free time: can, must, may, want
+Nina shows her grandmother a photo of her new boyfriend, and Oma wants to know what he can do. You'll learn to talk about the people in your life and to use the six verbs that Germans put into almost every second sentence: the modal verbs.
+They look small, but they rebuild the whole sentence.
+
+== lines
+1 **Wer ist denn das?** *Denn* in a question is not "because". It makes the question friendly and curious. Leave it out and Oma sounds like the police.
+2 **Mein Freund** with a possessive is usually "my boyfriend". For "a friend of mine" say *ein Freund von mir*. Notice **seine Eltern, seine Schwestern**: Marco is a man, so everything that belongs to him starts with *sein-*.
+3 **Der ist aber fesch!** *Aber* shows surprise: "Isn't he good-looking!" **Kann er tanzen?** With *kann*, the second verb goes to the end as an infinitive.
+4 **Tanzen kann er gar nicht.** The infinitive can move to the front for emphasis: "Dancing? No way." **Gar nicht** = "not at all". **Er spielt Gitarre**: instruments take no article.
+5 **Dein Großvater konnte nur Eier kochen!** *Konnte* is the past of *kann*. **Wann darf ich ihn kennenlernen?** *Darf* asks for permission, *ihn* is "him".
+6 **Er muss am Samstag arbeiten.** The verb *arbeiten* waits until the very end. **Er hat frei**: he has the day off.
+7 **Dann backe ich einen Apfelstrudel.** *Dann* takes position 1. **Mag er Apfelstrudel?** *Mögen* works here without a second verb.
+8 **Alle mögen deinen Apfelstrudel.** *Deinen*: masculine object, the same *-en* as in *einen*.
+
+== The six modal verbs and what they really mean
+| | *können* | *müssen* | *dürfen* | *wollen* | *sollen* | *mögen* |
+| ich, er/sie/es | **kann** | **muss** | **darf** | **will** | **soll** | **mag** |
+| du | kannst | musst | darfst | willst | sollst | magst |
+| wir, sie/Sie | können | müssen | dürfen | wollen | sollen | mögen |
+| ihr | könnt | müsst | dürft | wollt | sollt | mögt |
+| meaning | be able to | have to | be allowed to | want | be supposed to | like |
+Two things are special: *ich* and *er* have the same form **without an ending**, and the vowel changes in the singular (not in *sollen*).
+The trap for English speakers: **ich muss nicht** means "I don't have to". "You mustn't" is **du darfst nicht**.
+**Ich will** is strong. When you ask for something, say *ich möchte*.
++ Kannst du Gitarre spielen? // Can you play the guitar?
++ Hier darf man nicht rauchen. // You mustn't smoke here.
++ Du musst nicht kommen, aber du kannst. // You don't have to come, but you can.
++ Ich soll jeden Tag Vokabeln lernen. // I'm supposed to learn vocabulary every day.
+? "You mustn't park here." | Hier dürfen Sie nicht parken. | Hier müssen Sie nicht parken. | Hier wollen Sie nicht parken. // *Nicht müssen* only means "not have to".
+= Er {muss} am Samstag arbeiten. (müssen) // No ending on *er*: *er muss*.
+= Ich {kann} sehr gut kochen. (können)
+? Der Arzt sagt: Mehr Sport! Also: Ich ___ mehr Sport machen. | soll | darf | mag // *Sollen* passes on what somebody else wants from you.
+
+== The bracket: second verb last
+A modal verb pushes the main verb to the end, as an infinitive without *zu*.
+| 1 | 2 | middle | end |
+| Marco | **muss** | am Samstag | **arbeiten**. |
+| Am Sonntag | **kann** | er zu uns | **kommen**. |
+| | **Darf** | ich ihn | **kennenlernen**? |
+It is the same bracket you know from verbs that split. When you listen, wait for the last word. Before it comes, you don't know whether Marco has to work, sleep or go shopping.
+Verbs that split come back together at the end: *Ich muss früh **aufstehen**.*
++ Am Sonntag will ich nur schlafen. // On Sunday I just want to sleep.
++ Wir müssen heute noch einkaufen. // We still have to go shopping today.
++ Möchtest du mit uns Fußball spielen? // Would you like to play football with us?
+~ Am Samstag muss Marco arbeiten. | Marco muss am Samstag arbeiten.
+~ Ich kann heute nicht mitkommen. | Heute kann ich nicht mitkommen.
+> Add *müssen*: Ich stehe um sechs auf. => Ich muss um sechs aufstehen.
+? Welcher Satz ist richtig? | Kannst du gut schwimmen? | Kannst du schwimmen gut? | Kannst du gut zu schwimmen?
+
+== My, your, his, her
+The possessive has two ends. The **front** says who owns it, the **ending** follows the thing that is owned.
+| ich | du | er / es | sie | wir | ihr | sie | Sie |
+| *mein* | *dein* | *sein* | *ihr* | *unser* | *euer* | *ihr* | *Ihr* |
+The endings are the ones from *ein*: *mein Bruder, meine Schwester, mein Kind, meine Eltern*. In the accusative: *meinen Bruder*.
+So think in two steps. **Nina's brother**: owner is *sie*, so *ihr-*. Brother is masculine: *ihr Bruder*. **Marco's sister**: owner is *er*, so *sein-*. Sister is feminine: *seine Schwester*.
+*Euer* loses an *e* when an ending follows: *euer Vater*, but *eure Mutter*.
++ Das ist Nina mit ihrem Bruder und ihrer Oma. // That's Nina with her brother and her grandma.
++ Seine Schwester heißt Giulia. // His sister is called Giulia.
++ Wo wohnen eure Eltern? // Where do your parents live?
+? Marco und ___ Eltern | seine | ihre | sein
+? Nina und ___ Freund | ihr | sein | ihre // Owner *sie*, thing masculine: *ihr Freund*.
+= Ich besuche am Sonntag {meinen} Bruder. (mein) // Masculine object: *-en*.
+= Ist das {deine} Mutter? (dein)
+
+== Describing people
+Describe a person in this order: who, looks, character, what they like doing. A handful of adjectives is enough if you know their opposites.
+| *groß / klein* | tall / short | *jung / alt* | young / old |
+| *nett, sympathisch* | nice | *lustig / ernst* | funny / serious |
+| *ruhig / laut* | quiet / loud | *fleißig / faul* | hard-working / lazy |
+After *sein* the adjective never changes: *Er ist groß. Sie ist groß. Sie sind groß.* Hair and eyes go with *haben*: *Sie hat lange braune Haare.*
+**Sehr, ziemlich, nicht besonders** make a description precise: *Er ist sehr nett, aber nicht besonders fleißig.*
++ Mein Bruder ist ziemlich groß und sehr lustig. // My brother is quite tall and very funny.
++ Sie hat kurze schwarze Haare und braune Augen. // She has short black hair and brown eyes.
++ Meine Oma ist achtzig, aber noch sehr aktiv. // My grandma is eighty, but still very active.
+? Meine Schwestern sind sehr ___ . | nett | nette | netten // After *sein*, no ending.
+= Sie {hat} blaue Augen. // Eyes and hair go with *haben*.
+? The opposite of *fleißig* is | faul | ruhig | klein
+
+== say -er at the end is an "a"
+*Vater, Mutter, Bruder, Schwester, aber, immer*: at the end of a word, **-er** is not an *r*. It is a short, dark "uh", as in British "butter". *Mutta, Bruda, imma*.
+The same happens after long vowels: *er* sounds like *eh-a*, *vier* like *fia*, *Uhr* like *ua*.
+The real **r**, before a vowel, comes from the back of the throat, like gentle gargling: *Reise, Bruder, frei*. An Austrian or Bavarian rolled *r* with the tip of the tongue is equally correct.
++ Mein Vater und meine Mutter kommen morgen. // My father and my mother are coming tomorrow.
++ Mein Bruder spielt sehr gut Klavier. // My brother plays the piano very well.
++ Er ist immer sehr nett. // He is always very nice.
+? In which word do you hear a real r-sound at the start of a syllable? | Bruder | immer | Vater
+
+== learn One photo a day
+Take a photo from your phone and describe it aloud for thirty seconds. Who is that? How old? What does the person like doing? What can they do well?
+Do it once, look up the two words that were missing, and do it again at once. The second round is where you learn. In the ÖSD exams describing pictures comes back again and again, so you are training for a real task.
+
+== mistakes
+Er kannt gut tanzen. => Er kann gut tanzen. // Modal verbs have no ending with *ich* and *er*.
+Ich muss lernen Deutsch. => Ich muss Deutsch lernen. // The infinitive goes to the end.
+Nina liebt seinen Freund. => Nina liebt ihren Freund. // Nina is *sie*, so it is *ihr-*.
+Du musst nicht hier rauchen, es ist verboten. => Du darfst hier nicht rauchen, es ist verboten. || Du darfst nicht hier rauchen, es ist verboten. // Forbidden = *nicht dürfen*.
+Ich spiele die Gitarre gern. => Ich spiele gern Gitarre. // Instruments and sports without an article.
+
+== role Looking at a photo|f3|You show your neighbour, Frau Winter, a photo of your family. You say *Sie* to each other.
+< Ein schönes Foto! Wer ist denn das? // What a nice photo! Who is that?
+> That's your brother and his wife. => Das ist mein Bruder und das ist seine Frau. || Das sind mein Bruder und seine Frau.
+< Ihr Bruder ist aber groß! Was macht er beruflich? // Your brother is tall! What does he do for a living?
+> He's a cook and works in a hotel. => Er ist Koch und arbeitet in einem Hotel.
+< Kann er zu Hause auch so gut kochen? // Can he cook that well at home too?
+> Yes, but at home his wife has to cook. => Ja, aber zu Hause muss seine Frau kochen.
+< Und was machen Sie gern am Wochenende? // And what do you like doing at the weekend?
+> Say two things you like doing. => Ich spiele gern Fußball und ich koche gern. || Ich lese gern und gehe gern wandern.
+< Mögen Sie Apfelstrudel? Kommen Sie doch am Sonntag! // Do you like apple strudel? Do come on Sunday!
+> Accept: with pleasure, on Sunday you have the day off. => Ja, sehr gern! Am Sonntag habe ich frei. || Gern! Am Sonntag habe ich frei.
+
+== test
+=1 Du {darfst} hier nicht telefonieren. Das ist verboten. (dürfen)
+?1 Morgen ist Sonntag, ich ___ nicht früh aufstehen. | muss | darf | soll // Not necessary: *nicht müssen*.
+=1 Meine Kinder {wollen} heute schwimmen gehen. (wollen)
+~2 Ich muss morgen früh aufstehen. | Morgen muss ich früh aufstehen.
+>2 Add *können*: Ich komme am Sonntag nicht. => Ich kann am Sonntag nicht kommen.
+?3 Frau Moser und ___ Mann | ihr | sein | ihre
+=3 Kennst du {meine} Schwester und {meinen} Bruder? (mein)
+?4 Mein Vater ist ___ . | alt | alte | alter
+?4 Er ___ kurze Haare. | hat | ist | habt
+?5 *Mutter* ends in | a dark "uh" | a rolled r | a clear "er"
+
+== write
+Meine Familie ist nicht sehr groß. Meine Eltern heißen Paolo und Marta, sie wohnen in Porto. Mein Vater ist Busfahrer. Er kann sehr gut kochen und singt gern. Meine Mutter ist Lehrerin und muss viel arbeiten. Ich habe auch einen Bruder. Er ist achtzehn, ziemlich faul, aber sehr lustig. Am Wochenende will er immer lange schlafen. Seine Freundin mag das nicht!
+-- Each person gets two or three facts: job, character, something they like or can do.
+-- Two modal verbs with the infinitive at the end: *kann … kochen, muss … arbeiten*. *Will … schlafen* makes three.
+-- *Ziemlich faul, aber sehr lustig* is more interesting than two nice adjectives.
+
+== speak
+Mein Hobby ist Klettern. Ich klettere seit zwei Jahren, meistens am Mittwoch und am Samstag. Ich gehe mit meiner Freundin Sofia in eine Kletterhalle. Sie kann schon sehr gut klettern, ich muss noch viel lernen. Im Sommer wollen wir in die Berge fahren. Und du, was machst du gern?
+-- It answers four questions in order: what, since when, how often, with whom.
+-- *Seit zwei Jahren* goes with the present tense: *ich klettere seit …*
+-- The question at the end invites the other person in.
+
+== home
+- Describe three people in your family aloud, three sentences each.
+- Write five sentences about your week: two with *müssen*, one with *können*, one with *dürfen*, one with *wollen*.
+- Look at any sign with a rule today and say it with *Hier darf man (nicht) …*

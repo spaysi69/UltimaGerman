@@ -1,0 +1,137 @@
+@4|55|Appointments: time, verbs that split, a polite no
+Sara wants to go to a concert, Jonas has to work. In seven lines they find a day, a time and a place. Making an appointment is the most common speaking task at A1 and A2, and it comes back in the B1 exam.
+You'll learn the clock the way people really say it, and the verbs that fall into two parts.
+
+== lines
+1 **Am Donnerstag**: days take *am*. **Es gibt** + accusative means "there is": *es gibt ein Konzert*. **Hast du Zeit?** is the standard way to start any arrangement.
+2 **Da arbeite ich bis sechs.** *Da* picks up "on Thursday" and stands in position 1, so the verb follows and then *ich*. **Wann fängt das Konzert an?** The verb is *anfangen*. The small part *an* goes to the very end.
+3 **Halb acht is 7:30**, not 8:30. German looks forward to the next hour: half of the eighth hour is over.
+4 **Das geht!** "That works!" The verb here is *aufstehen* (get up): *ich stehe … auf*. Everything else sits between the two parts. **Das macht nichts**: "never mind".
+5 **Treffen wir uns um sieben?** Verb first, then *wir*: this is a suggestion, "Shall we meet?" **Vor dem Eingang**: in front of the entrance.
+6 **Lieber um Viertel nach sieben**: a polite correction in two words. *Lieber* alone turns down the first idea and offers a better one.
+7 **Ich rufe dich morgen noch einmal an.** *Anrufen* takes the accusative: *dich*, not *dir*. **Noch einmal** is "again".
+
+== Telling the time
+On the train and on the radio you hear official time: *19:30 Uhr* is *neunzehn Uhr dreißig*. Among friends the clock works differently.
+| 7:00 | *sieben (Uhr)* | |
+| 7:05 | *fünf nach sieben* | |
+| 7:15 | *Viertel nach sieben* | eastern Austria: *viertel acht* |
+| 7:25 | *fünf vor halb acht* | |
+| 7:30 | ***halb acht*** | half of the eighth hour |
+| 7:35 | *fünf nach halb acht* | |
+| 7:45 | *Viertel vor acht* | eastern Austria: *drei viertel acht* |
+| 7:55 | *fünf vor acht* | |
+The rule for *halb*: think of the hour that is coming, and say that one.
+Two questions, two answers: **Wie spät ist es? – Es ist halb acht.** **Um wie viel Uhr? – Um halb acht.**
++ Entschuldigung, wie spät ist es? – Es ist zehn nach drei. // Excuse me, what time is it? – It's ten past three.
++ Der Film beginnt um halb neun. // The film starts at half past eight.
++ Der Zug fährt um siebzehn Uhr zweiundvierzig ab. // The train leaves at 17:42.
+? *Halb zehn* is | 9:30 | 10:30 | 10:00
+? *Fünf vor halb drei* is | 2:25 | 2:35 | 3:25 // First find *halb drei* (2:30), then go back five minutes.
+= Der Kurs beginnt {um} neun Uhr. // Clock times take *um*.
+? In Vienna someone says *drei viertel acht*. You come at | 7:45 | 8:45 | 8:15
+
+== um, am, im, von … bis
+| **um** | clock time | *um acht, um halb neun* |
+| **am** | day, part of the day, date | *am Montag, am Abend, am 3. Mai* |
+| **im** | month, season | *im Mai, im Sommer* |
+| **von … bis** | from … to | *von neun bis fünf, von Montag bis Freitag* |
+| **ab** | starting from | *ab 18 Uhr* |
+Exceptions you need every day: **in der Nacht** (not *am*), **zu Mittag** in Austria or *am Mittag*, and years stand alone: *2026 komme ich nach Wien.*
+Two different *morgen*: *am Morgen* or *in der Früh* is "in the morning", *morgen* is "tomorrow". Tomorrow morning is *morgen früh*.
++ Am Samstag schlafe ich bis zehn. // On Saturday I sleep until ten.
++ Im Juli habe ich Urlaub. // I'm on holiday in July.
++ Ich arbeite von Montag bis Donnerstag. // I work from Monday to Thursday.
+= {Am} Freitag gehe ich {um} acht ins Kino.
+= {Im} Winter fahre ich oft Ski.
+? Ich arbeite manchmal ___ Nacht. | in der | am | um
+~ Am Montag beginnt der Kurs um neun. | Der Kurs beginnt am Montag um neun. | Um neun beginnt am Montag der Kurs.
+
+== Verbs that split
+Many everyday verbs have a small stressed word in front: *AUFstehen, ANfangen, EINkaufen, ANrufen, MITkommen, FERNsehen*. In a normal sentence that small word jumps to the end.
+| *aufstehen* | Ich **stehe** um sieben **auf**. |
+| *einkaufen* | Am Samstag **kaufen** wir auf dem Markt **ein**. |
+| *mitkommen* | **Kommst** du heute Abend **mit**? |
+Think of a bracket: the verb opens it in second position, the prefix closes it. Time, place and people go inside.
+With *möchte* or *kann* the verb stays in one piece at the end: *Ich **möchte** heute lange **fernsehen**.*
+How do you know if a verb splits? Listen to the stress. If the first part is stressed, it splits (*ÁNrufen*). *Be-, ge-, er-, ver-, zer-, ent-* are never stressed and never split (*verstéhen, beginnen*).
++ Ich rufe dich morgen an. // I'll call you tomorrow.
++ Wann fängt der Film an? // When does the film start?
++ Kommst du am Samstag mit? // Are you coming along on Saturday?
++ Ich möchte heute nicht einkaufen. // I don't want to go shopping today.
+= Ich {stehe} jeden Tag um sechs {auf}. (aufstehen)
+= Wann {fängt} der Kurs {an}? (anfangen)
+~ Am Samstag kaufe ich ein. | Ich kaufe am Samstag ein.
+? Welcher Satz ist richtig? | Ich rufe dich heute Abend an. | Ich anrufe dich heute Abend. | Ich rufe an dich heute Abend.
+
+== Suggest, accept, turn down
+A polite no in German has three parts: regret, reason, new suggestion. If one is missing, it sounds cold.
+| Suggest | *Hast du am Freitag Zeit? Treffen wir uns um acht? Wollen wir ins Kino gehen?* |
+| Accept | *Gern! Das geht. Gute Idee! Ja, das passt mir gut.* |
+| Turn down | *Leider kann ich da nicht. Tut mir leid, da arbeite ich.* |
+| New idea | *Geht es auch am Samstag? Lieber um neun.* |
++ Tut mir leid, am Freitag habe ich keine Zeit. Geht es auch am Samstag? // I'm sorry, I have no time on Friday. Is Saturday possible?
++ Das passt mir gut. Bis dann! // That suits me. See you then!
++ Wollen wir am Sonntag wandern gehen? // Shall we go hiking on Sunday?
+? Which answer is a polite no? | Tut mir leid, da arbeite ich. Geht es am Sonntag? | Nein. | Ich will nicht.
+? Treffen wir uns um acht? – ___ , ich komme erst um acht aus dem Büro. | Lieber um neun | Gern um acht | Das passt mir gut
+~ Leider habe ich am Freitag keine Zeit. | Am Freitag habe ich leider keine Zeit.
+
+== say Hear the stress, see the split
+The stress tells you which verbs split. Say the first part loud and long, the rest short: **AN**-rufen, **AUF**-stehen, **EIN**-kaufen.
+In a sentence the prefix at the end is stressed too: *Ich rufe dich morgen **AN**.* Don't let your voice drop before that last word. A German listener is waiting for it, because it carries the meaning: *Ich höre **auf*** (I stop) and *Ich höre **zu*** (I'm listening) differ only there.
++ Ich stehe um sieben Uhr auf. // I get up at seven.
++ Hör bitte zu! – Ich höre ja zu. // Please listen! – I am listening.
++ Der Film fängt gleich an. // The film is about to start.
+? Which verb does not split? | verstehen | aufstehen | ankommen // *Ver-* is never stressed.
+
+== learn Learn verbs as whole pictures
+Don't write *anrufen = to call*. Write a sentence from your own life: *Ich rufe am Sonntag meine Mutter an.* It teaches you four things at once: the meaning, the split, the case (*meine Mutter*, accusative) and the word order.
+Collect twenty such sentences and read them aloud every morning for a week. After that you won't have to think about the prefix again.
+
+== mistakes
+Der Film anfängt um acht. => Der Film fängt um acht an. // *Anfangen* splits: *fängt … an*.
+Ich komme um Montag. => Ich komme am Montag. // Days take *am*, clock times *um*.
+Wir treffen uns in Abend. => Wir treffen uns am Abend. // Parts of the day take *am*. Only the night is *in der Nacht*.
+Ich möchte stehe früh auf. => Ich möchte früh aufstehen. // After *möchte* the second verb is an infinitive at the end, in one piece.
+Am Freitag ich habe keine Zeit. => Am Freitag habe ich keine Zeit. // Verb in second position.
+
+== role Finding a time|f1|Your friend Sara calls. You work until five on weekdays.
+< Hallo! Hast du am Mittwoch Zeit? Ich möchte ins Kino gehen. // Hi! Are you free on Wednesday? I'd like to go to the cinema.
+> Good idea. Ask when the film starts. => Gute Idee! Wann fängt der Film an? || Gute Idee! Wann beginnt der Film?
+< Um halb sechs. // At half past five.
+> Turn it down politely: you work until five. => Tut mir leid, das ist zu früh. Ich arbeite bis fünf. || Das geht leider nicht. Ich arbeite bis fünf.
+< Schade! Es gibt noch einen Film um Viertel nach acht. // What a pity! There's another film at quarter past eight.
+> Say that suits you. Suggest meeting at eight. => Das passt mir gut! Treffen wir uns um acht? || Das geht! Treffen wir uns um acht?
+< Lieber um Viertel vor acht. Wo treffen wir uns? // Better at quarter to eight. Where shall we meet?
+> Suggest: in front of the cinema. (vor dem Kino) => Treffen wir uns vor dem Kino! || Vor dem Kino?
+< Gut. Kaufst du die Karten? // Good. Will you buy the tickets?
+> Say yes, and that you'll call tomorrow. => Ja, gern. Ich rufe dich morgen an. || Ja, ich kaufe die Karten. Ich rufe dich morgen an.
+
+== test
+?1 *Viertel vor elf* is | 10:45 | 11:15 | 11:45
+?1 It's 3:30. You say: | Es ist halb vier. | Es ist halb drei. | Es ist um halb vier.
+=2 {Im} August, {am} Samstag, {um} zehn Uhr
+?2 Das Geschäft ist ___ neun ___ achtzehn Uhr offen. | von … bis | am … um | ab … im
+=3 Ich {kaufe} heute auf dem Markt {ein}. (einkaufen)
+~3 Kommst du heute Abend mit?
+=3 Ich möchte morgen lange {schlafen} und nicht früh {aufstehen}. (schlafen, aufstehen)
+?4 A polite no has regret, a reason and | a new suggestion | the word *nein* three times | no explanation
+?5 Which one is stressed on the first part? | einkaufen | bekommen | verkaufen
+
+== write
+Ich stehe um halb sieben auf und frühstücke. Um Viertel nach acht fährt mein Bus ab. Ich arbeite von neun bis fünf. Am Mittag esse ich mit meinen Kollegen. Nach der Arbeit kaufe ich ein, und um acht rufe ich oft meine Schwester an. Am Abend sehe ich fern. Um elf gehe ich schlafen.
+-- Six clock times, and five different verbs that split: *aufstehen, abfahren, einkaufen, anrufen, fernsehen*.
+-- Most sentences open with the time, so the verb comes before *ich*.
+-- *Und* links two actions. More linking is not needed at A1.
+
+== speak
+Hallo Jonas! Hast du am Freitag Zeit? Ich möchte ins Museum gehen. – Am Freitag kannst du nicht? Schade. Geht es auch am Samstag? – Gut, dann treffen wir uns am Samstag um halb drei. – Vor dem Eingang? Ja, das passt mir gut. Ich rufe dich am Samstag in der Früh noch einmal an. Bis dann!
+-- All the steps of an arrangement: ask, react, new suggestion, time, place, goodbye.
+-- Repeating the last word as a question (*Am Freitag kannst du nicht?*) shows that you are listening.
+-- *Bis dann* is the natural ending once a time is fixed.
+
+== home
+- Write tomorrow's timetable in German with six times and three verbs that split.
+- Every time you look at your phone today, say the time in German, once officially and once informally.
+- Invite somebody in a short message: day, time, place.

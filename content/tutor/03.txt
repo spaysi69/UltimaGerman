@@ -1,0 +1,133 @@
+@3|55|Shopping and eating: how to ask for things
+Milan stands in front of a counter in an Austrian shop. He has to understand prices at full speed, name quantities and stay polite. This is also the moment when the accusative arrives, the first case that changes the article.
+Here you learn it where you really need it: *Ich möchte **einen** Kaffee.*
+
+== lines
+1 **Was darf es sein?** is what shop assistants say instead of "Can I help you?" You'll also hear *Bitte schön?* or simply *Bitte?* All three mean: tell me what you want.
+2 **Ich möchte** is the polite "I'd like". Then come quantity and thing with nothing in between: *ein Kilo Paradeiser*, not *ein Kilo von*. **Paradeiser** is Austrian for *Tomaten*, **zehn Deka** is 100 grams.
+3 **Gern** means "with pleasure". **Sonst noch etwas?** "Anything else?" If that was all: *Nein danke, das ist alles.*
+4 Numbers with plural nouns need no article: *vier Semmeln*. **Marillenmarmelade** is one word: *Marillen* + *Marmelade*. The last part gives the article, so it is *die*.
+5 **Das Glas kostet drei Euro neunzig.** The word *Cent* is normally left out. *Euro* never gets a plural *-s*.
+6 **Die nehme ich.** *Die* stands for *die Marmelade* and moves to the front, because it is what you are talking about. The verb stays second. Very natural spoken German.
+7 **Das sind zwölf Euro sechzig**, or *Das macht …* **Ein Sackerl** is an Austrian carrier bag. In Germany it's *eine Tüte*.
+8 **Ich habe eine Tasche.** *Tasche* is feminine, and *eine* doesn't change in the accusative.
+
+== Asking for things: ich möchte, ich hätte gern, ich nehme
+Three ways, all polite, in the order in which you'll use them:
+| *Ich möchte …* | I'd like … | always right |
+| *Ich hätte gern …* | I'd like … | a little more elegant, typical at a counter |
+| *Ich nehme …* | I'll have … | when you have decided, in a café |
+*Ich will …* is grammatically fine and sounds like a child. Leave it out in shops.
+**Bitte** has four jobs. It means "please" (*Einen Kaffee, bitte*), "you're welcome" (*Danke! – Bitte!*), "here you are" (*Bitte schön*) and "pardon?" (*Wie bitte?*).
++ Ich hätte gern zweihundert Gramm Käse. // I'd like two hundred grams of cheese.
++ Ich nehme eine Melange und ein Glas Wasser. // I'll have a Melange and a glass of water.
++ Zahlen, bitte! – Zusammen oder getrennt? // The bill, please! – Together or separately?
++ Das ist alles, danke. // That's all, thank you.
+? You order in a café. The best sentence is | Ich hätte gern einen Tee. | Ich will einen Tee. | Gib mir Tee. 
+? The shop assistant says: Sonst noch etwas? You need nothing more. | Nein danke, das ist alles. | Ja bitte, das ist alles. | Bitte schön.
+> Say it politely with *hätte gern*: Ich will ein Kilo Äpfel. => Ich hätte gern ein Kilo Äpfel. || Ich hätte gern ein Kilo Äpfel, bitte.
+
+== The accusative: only *der* moves
+The thing you buy, eat, need or see is the **object**. In German the object stands in the accusative. The good news: only the masculine changes.
+| | *der Kaffee* | *die Semmel* | *das Brot* | *die Äpfel* |
+| subject | **der**, ein | die, eine | das, ein | die |
+| object | **den, einen, keinen** | die, eine | das, ein | die |
+A simple test: put *ich* in front. *Ich möchte …* What follows is an object. If the word is a *der* word, say **einen** or **den**.
+These verbs always bring an object: *haben, brauchen, möchten, nehmen, kaufen, essen, trinken, suchen, finden, es gibt*. Yes, *es gibt* too: *Hier gibt es **einen** Markt.*
++ Ich brauche einen Löffel und eine Gabel. // I need a spoon and a fork.
++ Der Kaffee ist gut. Ich nehme noch einen Kaffee. // The coffee is good. I'll have another coffee.
++ Gibt es hier einen Supermarkt? // Is there a supermarket here?
++ Ich habe keinen Hunger. // I'm not hungry.
+= Ich möchte {einen} Apfelsaft. (der Apfelsaft)
+= Wir brauchen noch {eine} Flasche Wasser. (die Flasche)
+= Kaufst du {das} Brot? (das Brot)
+? ___ Kaffee kostet drei Euro. | Der | Den | Einen // Here the coffee is the subject. It does something: it costs.
+? Ich trinke ___ Kaffee ohne Milch. | den | der | das // Here the coffee is the object.
+
+== Quantities and prices
+After a quantity comes the noun, without *von* and without an article. The quantity itself has no plural for masculine and neuter words: *zwei Kilo, drei Glas Wein, zwei Stück*. Feminine ones do have one: *zwei Flasche**n**, drei Packung**en***.
+| *ein Kilo* | *ein halbes Kilo* | *ein Liter* | *zehn Deka* (100 g) |
+| *eine Flasche* | *eine Packung* | *eine Dose* | *ein Becher* |
+| *ein Stück* | *ein Bund* | *ein Glas* | *eine Scheibe* |
+Prices: €3.90 is *drei Euro neunzig*, €0.80 is *achtzig Cent*, €12.05 is *zwölf Euro fünf*. In writing German uses a comma: **3,90 €**.
++ Was kostet ein Kilo Erdäpfel? // How much is a kilo of potatoes?
++ Zwei Packungen Reis und eine Dose Mais, bitte. // Two packets of rice and a tin of corn, please.
++ Das macht zusammen vierzehn Euro fünfundzwanzig. // That's fourteen twenty-five altogether.
+? You hear *neun Euro dreiundsechzig*. You pay | 9,63 € | 9,36 € | 63,09 €
+? Ich hätte gern zwei ___ Mineralwasser. | Flaschen | Flasche | Flaschen von // Feminine quantities take a plural, and there is no *von*.
+= Was {kostet} ein Kilo Äpfel? (kosten)
+
+== What do you like? *gern, lieber, am liebsten*
+English changes the verb ("I like drinking tea"). German keeps the verb and adds one small word behind it: *Ich trinke **gern** Tee.*
+| like | *Ich trinke **gern** Tee.* | I like tea. |
+| prefer | *Ich trinke **lieber** Kaffee.* | I prefer coffee. |
+| like best | *Ich trinke **am liebsten** Kakao.* | I like cocoa best. |
+For things without an action use **mögen**: *Ich mag Käse. Magst du Fisch?* "Not" goes before *gern*: *Ich esse **nicht gern** Fisch.*
++ Was isst du gern zum Frühstück? // What do you like for breakfast?
++ Ich esse lieber Gemüse als Fleisch. // I prefer vegetables to meat.
++ Am liebsten trinke ich Wasser. // I like water best.
+~ Ich esse nicht gern Fisch.
+= Magst du Kaffee? – Ja, aber ich trinke {lieber} Tee. (I prefer)
+? ___ du gern Käse? | Isst | Esst | Essen // *Essen*: ich esse, du isst, er isst.
+
+== say The umlauts ö and ü
+Your order depends on them: *Brötchen, Käse, Gemüse, fünf, zwölf*.
+**ü**: say *ee* as in "see", hold it, and slowly round your lips as if to whistle. Don't move your tongue. That is *ü* in *Gemüse, Tür, müde*.
+**ö**: say *ay* as in "day" without the glide, hold it, and round your lips. That is *ö* in *möchte, zwölf, Österreich*.
+**ä** is the easy one, like "e" in "bed": *Käse, Äpfel*.
+The difference matters: *schon* (already) and *schön* (beautiful), *Kuchen* (cake) and *Küchen* (kitchens).
++ Ich möchte fünf Äpfel und zwölf Nüsse. // I'd like five apples and twelve nuts.
++ Das Gemüse ist schon schön. // The vegetables already look nice.
++ Natürlich, bitte schön! // Of course, here you are!
+? You want to say "beautiful". The vowel is | ö | o | ü // *Schön* is beautiful, *schon* is already.
+
+== learn The shopping list method
+Write every real shopping list in German from today on, with the article in the accusative: *einen Salat, eine Gurke, ein Brot*. You repeat the same thirty words every week without feeling that you are studying.
+In the shop, read the price tags silently in German. Numbers become automatic only when you use them at speed, and a supermarket gives you a hundred of them for free.
+
+== mistakes
+Ich möchte ein Kaffee, bitte. => Ich möchte einen Kaffee, bitte. // *Der Kaffee* is the object here, so *ein* becomes *einen*.
+Ich möchte ein Kilo von Tomaten. => Ich möchte ein Kilo Tomaten. || Ich möchte ein Kilo Paradeiser. // No *von* after a quantity.
+Der Käse kostet vier Euros. => Der Käse kostet vier Euro. // *Euro* stays the same after a number.
+Ich gern trinke Tee. => Ich trinke gern Tee. // The verb is second, *gern* comes after it.
+Ich habe nicht einen Löffel. => Ich habe keinen Löffel. // *Nicht* + *ein* melts into *kein*.
+
+== role At the market|f3|You are at the Naschmarkt in Vienna. It's your turn.
+< Grüß Gott! Was darf es sein? // Hello! What can I get you?
+> Ask politely for a kilo of tomatoes. => Grüß Gott! Ich hätte gern ein Kilo Paradeiser, bitte. || Grüß Gott! Ich hätte gern ein Kilo Tomaten, bitte. || Ich möchte ein Kilo Tomaten, bitte.
+< Gern. Sonst noch etwas? // Of course. Anything else?
+> Ask for a lettuce and three lemons. (der Salat, die Zitrone) => Ja, einen Salat und drei Zitronen, bitte. || Ja, ich möchte einen Salat und drei Zitronen.
+< Der Salat ist heute sehr gut. Möchten Sie auch Erdbeeren? // The lettuce is very good today. Would you like some strawberries too?
+> Ask how much they cost. => Was kosten die Erdbeeren? || Was kosten sie?
+< Ein halbes Kilo kostet drei Euro fünfzig. // Half a kilo is three euros fifty.
+> Say: good, I'll take them. That's all. => Gut, die nehme ich. Das ist alles, danke. || Gut, ich nehme sie. Das ist alles.
+< Das macht zusammen neun Euro achtzig. Brauchen Sie ein Sackerl? // That's nine eighty altogether. Do you need a bag?
+> Say no thank you, you have a bag. => Nein danke, ich habe eine Tasche.
+
+== test
+?1 The most natural sentence at a counter is | Ich hätte gern ein Brot. | Ich will ein Brot. | Ich habe ein Brot gern.
+=2 Ich kaufe {einen} Salat, {eine} Gurke und {ein} Brot. (der, die, das)
+=2 Hast du Hunger? – Nein, ich habe {keinen} Hunger. (der Hunger)
+?2 ___ Apfel ist sehr süß. | Der | Den | Einen // The apple is the subject here.
+?3 €2.45 is read | zwei Euro fünfundvierzig | zwei Euros vierundfünfzig | zwei Komma Euro 45
+?3 Ich brauche drei ___ Milch. | Packungen | Packung | Packungen von
+~4 Ich trinke lieber Tee. | Lieber trinke ich Tee.
+=4 Ich esse {am} {liebsten} Schokolade. (I like it best)
+?5 *ü* is made with the tongue of *ee* and | rounded lips | an open mouth | the tongue between the teeth
+
+== write
+Für das Wochenende brauche ich: einen Salat, einen Bund Karotten, eine Gurke, ein Kilo Erdäpfel, ein Brot, eine Packung Butter, zwei Flaschen Mineralwasser und zehn Deka Käse. Ich möchte auch einen Kuchen kaufen. Wein brauchen wir nicht.
+-- Masculine words show the accusative (*einen Salat, einen Bund, einen Kuchen*), all others stay as they are.
+-- No *von* after quantities, and *zwei Flaschen* in the plural.
+-- The last sentence starts with the object, *Wein*. That puts the stress on it, and the verb still comes second.
+
+== speak
+Guten Tag! Ich hätte gern ein Kilo Äpfel und einen Salat. Haben Sie auch Marillen? Gut, dann nehme ich ein halbes Kilo. Und zehn Deka Käse, bitte. Das ist alles. Was macht das zusammen?
+-- It opens with a greeting and closes with a question, like a real conversation.
+-- *Dann nehme ich …* links the order to what the seller said.
+-- Short pauses after each item give the seller time. You control the speed.
+
+== home
+- Write your next shopping list in German, with articles.
+- Read ten prices from a flyer or a website aloud.
+- Say three sentences about breakfast with *gern, lieber* and *am liebsten*.
