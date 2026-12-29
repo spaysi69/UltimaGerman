@@ -1,0 +1,146 @@
+@40|80|Official letters: translating German into German
+Frau Kovács gets a letter from an authority and understands half of it. The social worker translates it, from German into German. You'll learn to do that yourself: to read official language, to use the little particles that make a conversation human, and to solve the exam task in which the right edge of a text is missing.
+
+== lines
+1 **Ehrlich gesagt nur die Hälfte** = to be honest, only half. **Sie werden ersucht** = you're requested (*ersuchen* = *bitten*). **Binnen vierzehn Tagen** = within fourteen days. **Nachreichen** = to submit later. **Widrigenfalls** = otherwise. **Zurückweisen** = to reject.
+2 **Das klingt schlimmer, als es ist.** And then the same thing in normal German. Compare the two sentences word by word. That is the best exercise in this lesson.
+3 **Und welche fehlen denn?** *Denn* makes the question sound interested, not annoyed.
+4 **Der Einkommensnachweis** = proof of income. **Der Meldezettel** you know from unit 10.
+5 **Den Lohnzettel bekomme ich aber erst …**: *der Lohnzettel* = payslip. *Erst* = not until.
+6 **Um eine Fristverlängerung ersuchen** = to ask for an extension. **Lassen Sie sich das bestätigen** = have it confirmed for you. **Der Bescheid** = official decision. **Beschwerde einlegen gegen** = to lodge an appeal against. The time limit is always written at the end of the letter, under *Rechtsmittelbelehrung*.
+7 **Die** = the people there, colloquial.
+8 **Das fragt sich halb Österreich** = half of Austria wonders that.
+
+== Officialese and what it means
+| official | normal |
+| *Sie werden ersucht / gebeten, …* | *Bitte …* |
+| *binnen / innerhalb von 14 Tagen* | *in den nächsten 14 Tagen* |
+| *widrigenfalls, andernfalls* | *sonst* |
+| *Ihrem Antrag wird stattgegeben.* | *Sie bekommen es.* |
+| *Ihr Antrag wird abgewiesen.* | *Sie bekommen es nicht.* |
+| *persönlich vorzusprechen* | *selbst hingehen* |
+| *in Kenntnis setzen* | *informieren* |
+| *die Obsorge, der Bezug, die Gebühr* | *care of children, benefit, fee* |
+Read such a letter in three steps: **1. What do they want?** Look for *ersucht, vorzulegen, einzureichen*. **2. By when?** Look for a date or *binnen*. **3. What happens otherwise?** Look for *widrigenfalls, andernfalls*. Everything else can wait.
++ Sie werden gebeten, das Formular vollständig auszufüllen. // You're asked to fill in the form completely.
++ Ihrem Antrag wird stattgegeben. // Your application is granted.
++ Bitte bringen Sie einen Nachweis über Ihr Einkommen mit. // Please bring proof of your income.
+> Say it in normal German with *Bitte … Sie*: Sie werden ersucht, den Meldezettel vorzulegen. (zeigen) => Bitte zeigen Sie den Meldezettel. || Bitte zeigen Sie Ihren Meldezettel.
+? *Ihr Antrag wurde abgewiesen.* You | don't get what you applied for | get it | must apply next week
+? *Sie haben persönlich vorzusprechen* means you | must go there yourself | should ring up | may send somebody
+= {Binnen} vier Wochen kann Beschwerde {eingelegt} werden. (within; einlegen)
+
+== *doch, ja, mal, halt, eben, denn, wohl, eigentlich*
+These **particles** don't change the facts. They show how the speaker feels about them.
+| *ja* | we both know that | *Du weißt **ja**, wie er ist.* |
+| *doch* | you know that, or: come on! | *Komm **doch** mit!* |
+| *mal* | casual, quick | *Schau **mal**!* |
+| *halt / eben* | can't be changed | *Das ist **halt** so.* |
+| *denn* | friendly curiosity, only in questions | *Was machst du **denn**?* |
+| *eigentlich* | by the way / actually | *Wie heißt du **eigentlich**?* |
+| *wohl* | I suppose | *Er ist **wohl** krank.* |
+| *schon* | reassuring | *Das wird **schon** gut gehen.* |
+| *ruhig* | go ahead | *Fragen Sie **ruhig**!* |
+They stand in the middle of the sentence and are unstressed. In a formal letter they have no place. In the oral exam two or three of them make you sound at home in the language.
++ Das wird schon klappen. // It'll work out, don't worry.
++ Setzen Sie sich ruhig, es dauert noch. // Do sit down, it will take a while.
++ Er hat wohl den Termin vergessen. // He's probably forgotten the appointment.
+? You want to calm somebody: *Das wird ___ gut gehen.* | schon | denn | mal
+? Which question sounds friendliest? | Was suchen Sie denn? | Was suchen Sie? | Sie suchen was?
+? *Da kann man halt nichts machen.* The speaker | accepts it | is surprised | asks for help
+~ Du weißt ja, wie lange das dauert.
+? Particles don't fit | in a formal letter | in a conversation with friends | in an interview for the radio
+
+== Dealing with authorities in Austria
+| *die Bezirkshauptmannschaft (BH), das Magistrat* | district authority, city administration |
+| *die Österreichische Gesundheitskasse (ÖGK)* | health insurance |
+| *das Arbeitsmarktservice (AMS)* | job centre |
+| *das Finanzamt* | tax office |
+| *einen Antrag stellen / einreichen* | apply |
+| *einen Bescheid erhalten* | receive a decision |
+| *Einspruch erheben, Beschwerde einlegen* | object, appeal |
+| *um eine Fristverlängerung ersuchen* | ask for an extension |
+Note the reference number (*Geschäftszahl, GZ*) in every letter and every call. Without it nobody finds your file.
++ Ich möchte einen Antrag auf Familienbeihilfe stellen. // I'd like to apply for family allowance.
++ Meine Geschäftszahl lautet 4471 aus 2026. // My reference number is 4471 of 2026.
++ Gegen den Bescheid habe ich Beschwerde eingelegt. // I have lodged an appeal against the decision.
+= Ich möchte einen Antrag {auf} Verlängerung {stellen}. (apply)
+? Your doctor's bill is refunded by the | ÖGK | AMS | BH
+? *der Bescheid* is | an official decision | a modest person | an application form
+
+== say Abbreviations out loud
+Germans spell abbreviations letter by letter, with the stress on the **last** one: *AM**S**, ÖG**K**, B**H**, OR**F**, EU, WG*. The names of the letters decide the article: *das AMS* (a *Service*), *die ÖGK* (a *Kasse*), *die WG* (*Gemeinschaft*).
+A few are said as words: *die NATO, der TÜV*. When you **listen**, write the letters down first and think later.
+Your own spelling must be automatic: *K wie Konrad, O wie Otto, V wie Viktor*.
++ Ich rufe beim AMS an. // I'm calling the job centre.
++ Die ÖGK hat mir noch nicht geantwortet. // The health insurance hasn't answered me yet.
++ Ich buchstabiere: K, O, V, A, C, S. // I'll spell it: K, O, V, A, C, S.
+
+== exam B2 Lesen Aufgabe 3: the missing margin
+A newspaper text has been copied badly: **on the right edge something is missing in ten lines**. You reconstruct it. Half a point per line, five in total. Plan twenty minutes. Spelling counts.
+Something is missing at the **end of the line**: a whole short word, or the end of a word.
+**Method, line by line**: **1.** Read the sentence **to its end**, beyond the line break. **2.** Decide: is a word broken off, or is a word missing completely? **3.** Ask what grammar needs.
+| type | example (line end → next line) | missing |
+| end of a word | *Viele Gemein … / haben kein Geld.* | *-den* |
+| article | *Sie wartet auf … / nächsten Bus.* | *den* |
+| preposition | *Er interessiert sich … / Politik.* | *für* |
+| conjunction | *Niemand wusste, … / das Büro zu war.* | *dass* |
+| part of a verb | *Der Kurs fällt heute … / .* | *aus* |
+| pronoun | *Er freut … / auf Montag.* | *sich* |
+**Worked example.** *Wer einen Antrag stel… / möchte, muss warten.* A verb is broken off. After it comes *möchte*, so it's an infinitive: *stel**len***.
+**Checks**: Does the ending fit case and gender? Is the noun plural because the verb is plural? Read the complete sentence again with your answer.
+Do the clear lines first. The app generates this task without limit in *Quick practice*. Ten minutes a day for two weeks makes a visible difference, because it's pure grammar.
+
+== mistakes
+Ich ersuche für eine Verlängerung. => Ich ersuche um eine Verlängerung. // *Ersuchen um* + accusative.
+Bitte lassen Sie mir das bestätigen. => Bitte bestätigen Sie mir das. // *Lassen* + infinitive means somebody else does it. Ask directly.
+Binnen zwei Woche muss ich antworten. => Binnen zwei Wochen muss ich antworten. // *Binnen* + dative plural.
+Ich habe ein Antrag gestellt für Beihilfe. => Ich habe einen Antrag auf Beihilfe gestellt. // *Antrag auf*, participle last.
+Sehr geehrte Damen und Herren, ich schicke halt mal die Unterlagen. => Sehr geehrte Damen und Herren, anbei übermittle ich Ihnen die Unterlagen. // No particles in a formal letter. *Anbei* = enclosed.
+
+== role A call to the authority|m2|You received a letter: two documents are missing, the deadline is 14 days. You need more time.
+< Magistrat, Abteilung 40, guten Tag. // City administration, department 40, hello.
+> Give your name and the reference number 2291. You've received a letter. => Guten Tag, mein Name ist Kovács, Geschäftszahl 2291. Ich habe einen Brief von Ihnen bekommen.
+< Einen Moment … Ja, es fehlen der Lohnzettel und der Mietvertrag. // One moment … Yes, the payslip and the rental contract are missing.
+> You can send the contract today, but you won't get the payslip until the end of the month. => Den Mietvertrag kann ich heute schicken, aber den Lohnzettel bekomme ich erst Ende des Monats.
+< Die Frist läuft aber am 20. ab. // But the deadline expires on the 20th.
+> Ask for an extension until 5 May. => Ich möchte um eine Fristverlängerung bis 5. Mai ersuchen. || Könnte ich eine Fristverlängerung bis zum 5. Mai bekommen?
+< Das ist möglich. Ich vermerke es im Akt. // That's possible. I'll note it in the file.
+> Ask her to confirm that by email. => Könnten Sie mir das bitte per Mail bestätigen?
+< Selbstverständlich. Sonst noch etwas? // Of course. Anything else?
+> No, that was all. Thank him for his help. => Nein, das war alles. Vielen Dank für Ihre Hilfe!
+
+== test
+?1 *widrigenfalls* means | sonst | trotzdem | vielleicht
+>1 Normal German with *innerhalb von*: binnen drei Tagen => innerhalb von drei Tagen
+?2 *Komm ___ mit, es wird sicher lustig!* | doch | denn | wohl
+?2 *Er ist wohl schon weg.* The speaker | supposes so | knows it for sure | asks
+=3 Sie hat gegen den Bescheid Beschwerde {eingelegt}. (einlegen)
+?3 In every call to an authority you need | the reference number | a lawyer | a photo
+?5 Line end: *Sie verzichtet …* / next line: *Zucker.* Missing: | auf | mit | an
+?5 Line end: *Er ging nach Hause, ob…* / next line: *es noch früh war.* Missing: | -wohl | -en | -gleich weil
+?5 Line end: *Die meisten Kin…* / next line: *spielen draußen.* Missing: | -der | -d | -o
+
+== write
+Betreff: Ersuchen um Fristverlängerung, GZ 2291/2026
+Sehr geehrte Damen und Herren,
+mit Schreiben vom 6. April haben Sie mich ersucht, binnen vierzehn Tagen den Mietvertrag sowie den Lohnzettel für März nachzureichen.
+Den Mietvertrag finden Sie im Anhang. Den Lohnzettel erhalte ich von meinem Arbeitgeber allerdings erst Ende April, da ich die Stelle vor Kurzem gewechselt habe und die Abrechnung noch nicht erstellt wurde. Eine Bestätigung der Firma lege ich bei.
+Ich ersuche Sie daher, die Frist bis 5. Mai zu verlängern. Sobald ich den Lohnzettel habe, schicke ich ihn unverzüglich per Mail.
+Bitte bestätigen Sie mir die Verlängerung kurz schriftlich. Für Ihr Verständnis danke ich Ihnen.
+Mit freundlichen Grüßen
+Zsófia Kovács
+-- Reference with number, date and request: the clerk doesn't have to search.
+-- What can be sent is sent. That shows good will and makes the request easier to grant.
+-- *Daher, sobald, unverzüglich*: official enough, but every sentence can be understood.
+
+== speak
+Also, pass auf, das Wichtigste zuerst: In Österreich musst du dich innerhalb von drei Tagen anmelden, nachdem du eingezogen bist. Du gehst aufs Magistrat oder aufs Gemeindeamt und nimmst deinen Pass und den Meldezettel mit. Den muss dein Vermieter unterschreiben, das vergessen viele! Die Anmeldung kostet nichts. Den Zettel brauchst du dann für fast alles, zum Beispiel für das Bankkonto. Für das Konto reichen meistens Pass und Meldezettel. Und die Versicherung? Sobald du arbeitest, meldet dich deine Firma an. Du bekommst dann eine E-Card, und mit der gehst du zum Arzt. Klingt nach viel Papier, ist aber halb so schlimm. Wenn du willst, komme ich beim ersten Mal mit.
+-- *Das Wichtigste zuerst*, then one office after another. An explanation needs an order, not completeness.
+-- *Das vergessen viele!* warns about the typical mistake. Good explanations always contain one.
+-- *Pass auf, halb so schlimm*: spoken, warm, for a friend. To an examiner you'd say *Sie*.
+
+== home
+- Take a real official letter (or one from the internet) and answer: What do they want? By when? What otherwise?
+- Listen to a conversation in a series and note five particles. What do they do?
+- Do one text with a missing margin every day this week in *Quick practice*.

@@ -1,0 +1,133 @@
+@41|80|Learning for life: talks, objections, and a real exchange of opinions
+A speaker begins with bad news: you'll have forgotten most of his talk by tomorrow. Then he explains what helps. The two methods he describes, testing yourself and spacing, are exactly what this course does with you every day. You'll learn to hold an audience, to choose the right adjective ending in *-lich, -ig, -isch, -bar*, and to lead a discussion in the exam instead of just answering.
+
+== lines
+1 **Ich beginne mit einer schlechten Nachricht**: an opening that wakes everybody up. **Das meiste von dem, was ich erzähle** = most of what I tell you. **Werden Sie vergessen haben** = will have forgotten, *Futur II*. **Das liegt nicht an Ihnen** = it isn't your fault.
+2 **Die gute Nachricht lautet** = the good news is. **Gut belegt** = well proven. **Sich selbst abfragen** = to test oneself. **Mühsam** = laborious. **Fühlt sich schlechter an, wirkt aber viel besser**: the core of learning research in one sentence.
+3 **Verteilen, aufteilen auf** + accusative = to spread, to divide. **Kurz bevor man etwas vergisst** = just before you forget something. **Der Zeitpunkt** = the moment.
+4 **Darf ich etwas einwenden?** = may I object? Polite and useful.
+5 **Und die Prüfung haben Sie wahrscheinlich bestanden.** He agrees first. **Sehen Sie.** Two words, point won. **Es kommt darauf an, ob …** = it depends on whether. **Eben** = precisely.
+
+== Adjective endings that change the meaning
+| suffix | typical meaning | examples |
+| *-lich* | manner, relation | *freundlich, beruflich, täglich* |
+| *-ig* | having something | *mutig, ruhig, dreijährig* |
+| *-isch* | origin, belonging, sometimes negative | *politisch, kindisch* |
+| *-bar* | can be done | *machbar, lesbar* |
+| *-sam* | tendency | *sparsam, aufmerksam* |
+| *-haft* | like, in the manner of | *fehlerhaft, traumhaft* |
+| *-los, -frei* | without (bad / good) | *arbeitslos, fehlerfrei* |
+| *-wert* | worth doing | *lesenswert* |
+Pairs you shouldn't confuse:
+| *kind**lich*** | childlike (nice) | *kind**isch*** | childish (silly) |
+| *dreimonat**ig*** | lasting three months | *dreimonat**lich*** | every three months |
+| *verständ**lich*** | easy to understand | *verständnis**voll*** | understanding, kind |
+| *schein**bar*** | only apparently (not really) | *anschein**end*** | apparently (probably) |
++ Der Kurs dauert vier Wochen, es ist ein vierwöchiger Kurs. // The course lasts four weeks, it's a four-week course.
++ Seine Erklärung war leicht verständlich. // His explanation was easy to understand.
++ Anscheinend hat er die Prüfung bestanden. // Apparently he has passed the exam.
+? A meeting every month is | monatlich | monatig | monatisch
+? A course that lasts two years is | zweijährig | zweijährlich | zweijahrig
+? She reacted with understanding. She was | verständnisvoll | verständlich | verstanden
+= Man kann den Text gut lesen: Er ist gut {lesbar}. (-bar)
+= Ein Text ohne Fehler ist {fehlerfrei}. (-frei)
+
+== Verb style or noun style?
+You know the phrases with nouns (*eine Entscheidung treffen*) and the plain verbs (*entscheiden*). At B2 you're judged on choosing **the right one for the occasion**.
+| occasion | style |
+| speaking, private email | verbs: *Wir haben entschieden, dass …* |
+| Stellungnahme | mixed: mostly verbs, two or three noun phrases |
+| official letter, report | more nouns: *Die Entscheidung wurde … getroffen.* |
+A test: read the sentence aloud. If you'd never say it to a friend and the text isn't official, make it simpler.
+And the other direction: avoid the empty verbs *machen* and *sein* in formal texts. *Ich habe eine Prüfung gemacht* → *Ich habe eine Prüfung **abgelegt***. *Es ist ein Problem mit …* → *Ein Problem **besteht darin, dass** …*
++ Ein Problem besteht darin, dass viele zu spät beginnen. // One problem is that many people start too late.
++ Die Schule legt Wert auf selbstständiges Lernen. // The school attaches importance to independent learning.
++ Noten geben Auskunft über Leistungen. // Marks provide information about performance.
+? The best formal version of *Noten machen Stress* is | Noten setzen viele Kinder unter Druck. | Noten sind Stress. | Noten machen halt Stress.
+= Ein Vorteil {besteht} {darin}, dass man Fehler sofort sieht. (consist in)
+> Say it with a verb: Wir haben ein Gespräch über Noten geführt. => Wir haben über Noten gesprochen.
+? *Wert legen auf* means | attach importance to | put a price on | lay something down
+
+== Speaking to an audience
+| open | *Stellen Sie sich vor, … / Wer von Ihnen hat schon einmal …?* |
+| structure | *Ich möchte auf drei Punkte eingehen.* |
+| change point | *Damit komme ich zu … / So viel zu …, nun zu …* |
+| emphasise | *Was ich damit sagen will: …* |
+| handle an objection | *Ein guter Einwand. Allerdings … / Darauf komme ich gleich zurück.* |
+| close | *Zusammenfassend lässt sich sagen, dass …* |
++ Stellen Sie sich vor, Sie hätten nur zehn Minuten am Tag. // Imagine you had only ten minutes a day.
++ So viel zur Theorie, nun zur Praxis. // So much for theory, now for practice.
++ Zusammenfassend lässt sich sagen, dass Pausen wichtig sind. // To sum up, one can say that breaks are important.
+? You'll answer an objection later: | Darauf komme ich gleich zurück. | Seien Sie bitte still. | Das ist kein Einwand.
+~ Damit komme ich zum zweiten Punkt.
+= {Zusammenfassend} lässt {sich} sagen, dass beides nötig ist. (in summary)
+
+== say Rhetorical questions and pauses
+A rhetorical question gets **no** answer, so the voice falls at the end: *Und wer hat heute noch Zeit zum Lesen? ↘* Then a pause of one full second. The audience answers silently, and you've got them.
+Pauses are the strongest tool of a speaker: **before** an important word they create tension, **after** it they give it weight. *Die erste Methode ist: | sich selbst abfragen. |* Whoever talks through never gets heard.
++ Aber könnten Sie die Prüfung heute noch einmal bestehen? // But could you pass the exam again today?
++ Die gute Nachricht lautet: Man kann es lernen. // The good news is: it can be learnt.
++ Es kommt darauf an, wofür man lernt. // It depends on what you're learning for.
+
+== exam B2 Sprechen Aufgabe 3: the exchange of opinions
+You and your partner (or the examiner) get a **controversial statement** and discuss it for about four to five minutes. Ten of thirty points.
+It isn't a debate you have to win. The raters listen for whether you **respond** to each other. A good turn has four parts, about 30 seconds:
+**1. pick up** what was said: *Du hast gesagt, dass …* **2. position**: *Da stimme ich dir nur zum Teil zu.* **3. reason + example**. **4. return the ball**: *Wie siehst du das? Was würdest du sagen, wenn …?*
+| agree partly | *Bis zu einem gewissen Punkt stimmt das.* |
+| disagree politely | *Das sehe ich etwas anders. / Dem möchte ich widersprechen.* |
+| ask for precision | *Was meinst du mit „immer“?* |
+| new aspect | *Einen Punkt haben wir noch nicht erwähnt: …* |
+| give in | *Da hast du mich überzeugt.* |
+**Worked example.** *– Noten sind unfair. – Bis zu einem gewissen Punkt stimmt das. Aber ohne Noten weiß man oft nicht, wo man steht. Mein Sohn hatte zwei Jahre lang keine und war dann überrascht. Was könnte man denn stattdessen machen?*
+**Go to the word in the statement** that's too strong: *immer, nur, alle, glücklicher*. It's always worth a question.
+**If you get lost** in a sentence, stop and begin a simpler one. Formal correctness mustn't be zero, otherwise the whole oral exam is failed. Short and right beats long and broken.
+
+== mistakes
+Es kommt an, ob man Zeit hat. => Es kommt darauf an, ob man Zeit hat. // *Es kommt darauf an*, with *darauf*.
+Ich bin mit dir nicht einverstanden dass Noten schlecht sind. => Ich bin nicht damit einverstanden, dass Noten schlecht sein sollen. || Ich stimme dir nicht zu, dass Noten schlecht sind. // *Einverstanden* needs *damit* before a clause.
+Der Kurs ist dreimonatlich, von Mai bis Juli. => Der Kurs ist dreimonatig, von Mai bis Juli. // Duration: *-ig*.
+Er benimmt sich sehr kindlich, das nervt! => Er benimmt sich sehr kindisch, das nervt! // Negative: *kindisch*.
+Meine Meinung nach sind Noten wichtig. => Meiner Meinung nach sind Noten wichtig. // *Nach* + dative: *meiner Meinung nach*.
+
+== role Exchange of opinions|m1|Exam situation. The statement is: *„Schüler lernen nur unter Druck.“* Your partner agrees with it.
+< Also, ich finde, das stimmt. Ohne Prüfungen hätte ich nie etwas gelernt. // Well, I think that's true. Without exams I'd never have learnt anything.
+> Up to a point that's true. But for how long did he remember it? => Bis zu einem gewissen Punkt stimmt das. Aber wie lange hast du es dir gemerkt?
+< Gut, vieles habe ich wieder vergessen. Aber ich habe die Schule geschafft! // All right, I've forgotten a lot again. But I got through school!
+> It depends on whether you're learning for an exam or for life. => Es kommt darauf an, ob man für eine Prüfung lernt oder fürs Leben.
+< Und wie sollen Kinder ohne Druck lernen? Durch Spaß allein? // And how should children learn without pressure? Through fun alone?
+> Not only through fun. Your daughter learns best when she can explain something to others. => Nicht nur durch Spaß. Meine Tochter lernt am besten, wenn sie anderen etwas erklären darf. || Nicht nur durch Spaß. Meine Tochter lernt am besten, wenn sie anderen etwas erklären kann.
+< Das ist interessant. Aber faule Schüler machen dann gar nichts. // That's interesting. But lazy pupils then do nothing at all.
+> Ask what he means by "lazy". Some are perhaps just overwhelmed. (überfordert) => Was meinst du mit „faul“? Manche sind vielleicht einfach überfordert.
+< Stimmt, das habe ich in meiner Klasse auch erlebt. // True, I experienced that in my class too.
+> Name an aspect not yet mentioned: a little pressure can also motivate. => Einen Punkt haben wir noch nicht erwähnt: Ein bisschen Druck kann auch motivieren. || Einen Aspekt haben wir noch nicht erwähnt: Ein bisschen Druck kann auch motivieren.
+
+== test
+?1 *ein zweistündiges Gespräch* | lasts two hours | takes place every two hours | begins at two
+=1 Das Buch ist es wert, gelesen zu werden: Es ist {lesenswert}. (-wert)
+?2 In a formal text, instead of *eine Prüfung machen* you write | eine Prüfung ablegen | eine Prüfung tun | eine Prüfung haben
+~2 Ein Nachteil besteht darin, dass es viel Zeit kostet.
+?3 *So viel zu den Vorteilen, nun …* continues with | zu den Nachteilen | die Nachteile sind | von Nachteilen
+=1 {Anscheinend} hat sie den Bus verpasst, denn sie ist noch nicht da. (apparently, probably true)
+?5 In the exchange of opinions, a good turn ends with | a question to the partner | a proverb | *Ende*
+?5 *Bis zu einem gewissen Punkt stimmt das* means you | partly agree | fully agree | want to finish
+?5 If you get lost in a long sentence, you should | stop and start a shorter one | speak faster | say nothing more
+
+== write
+„Noten sollten abgeschafft werden.“ Über kaum einen Satz wird in Schulen so leidenschaftlich gestritten.
+Dafür spricht, dass eine Zahl wenig aussagt. Ein „Befriedigend“ verrät nicht, ob ein Kind gut erklärt, aber falsch rechnet. Außerdem lernen viele nur noch für die nächste Prüfung und vergessen danach alles wieder.
+Andererseits geben Noten eine klare Auskunft, die auch Eltern verstehen, denen lange Berichte zu kompliziert sind. In Schweden bekommen Kinder erst ab der sechsten Schulstufe Noten. Bis dahin gibt es regelmäßige Gespräche mit Kind und Eltern.
+Dieses Modell überzeugt mich. In den ersten Schuljahren sind Noten überflüssig, später können sie sinnvoll sein, sofern sie durch ein Gespräch ergänzt werden. Abschaffen würde ich also nicht die Noten, sondern das Schweigen darüber.
+-- The four points of the task: for, against, comparison with another country, conclusion.
+-- The solution distinguishes by age. Differentiation is what B2 raters look for.
+-- The last sentence plays with the verb of the task (*abschaffen*). You can plan an ending like that in the notes.
+
+== speak
+Wer von euch hat schon einmal eine Nacht lang gelernt und am nächsten Abend alles vergessen? Ich jedenfalls oft. Ich möchte auf zwei Dinge eingehen: wie ich früher gelernt habe und was ich geändert habe. Früher habe ich Listen gelesen, immer wieder, bis ich dachte, ich kann sie. Das fühlte sich gut an, half aber wenig. Damit komme ich zu dem, was ich heute anders mache. Erstens decke ich die Lösung zu und frage mich selbst ab, auch wenn es mühsam ist. Zweitens lerne ich lieber fünfmal zehn Minuten als einmal fünfzig. Und drittens spreche ich laut, am liebsten beim Kochen. Meine Nachbarn halten mich vermutlich für verrückt. Zusammenfassend lässt sich sagen: Lernen muss sich nicht gut anfühlen, um gut zu sein. Was funktioniert bei euch?
+-- It opens with a question to the audience and closes with another one.
+-- Before and after: a talk with a change in it is more interesting than a list of tips.
+-- The neighbours are the small joke in the middle, exactly where attention usually drops.
+
+== home
+- Give your two-minute talk to a mirror or a friend, with two real pauses.
+- Choose a statement from any newspaper and discuss it with yourself, four turns, two voices.
+- Do Sprechen Aufgabe 3 of a B2 practice exam with somebody, or answer the model partner aloud.

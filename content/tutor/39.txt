@@ -1,0 +1,128 @@
+@39|80|Books, films, pictures: describing so that others can see
+A bookseller recommends a novel in four sentences: who, when, where, and why. No plot summary, no spoilers. You'll learn to vary your sentences like a good writer, to refer back elegantly, and to describe a picture for the exam in a way that goes far beyond "I see a man".
+
+== lines
+1 **Etwas Bestimmtes** = something in particular. The standard question of any good shop.
+2 **Seit Kurzem** = recently. **Etwas, das hier spielt**: *spielen* = to be set in. **Es sollte nicht zu schwer sein**: a wish as a recommendation.
+3 **Der Bursche** = lad (Austria). **Die Trafik** = the tobacconist's, where you also buy newspapers and tickets. **Sich anfreunden mit** = to make friends with. A plot in the **present tense**: that's how you retell books and films.
+4 **Das klingt fast ein bisschen lustig**: three words to soften it: *fast, ein bisschen*.
+5 **Am Anfang ist es das auch**: *das* stands for *lustig*. **Doch dann ändert sich die Stimmung** = but then the mood changes. **Man spürt, wie die Angst in den Alltag kriecht** = you feel fear creeping into everyday life. **Deshalb empfehle ich es gern Menschen, die …**
+6 **Davon** = of it.
+7 **Mit Bruno Ganz als Freud**: *als* for a role. **Unbedingt zuerst** = definitely first.
+
+== What stands first gets the attention
+At B2 you're expected not to begin every sentence with the subject. What stands in position 1 links to the sentence before or carries emphasis.
+| neutral | *Der Film zeigt die Angst sehr gut.* |
+| linked | ***Diese Angst** zeigt der Film sehr gut.* |
+| contrast | ***Gefallen** hat mir die Musik, **gestört** hat mich das Ende.* |
+| setting | ***Im Wien der Dreißigerjahre** spielt die Geschichte.* |
+In the middle of the sentence the order is: pronouns first, then **known before new**, the most important information just before the last verb: *Der Autor hat **ihr damit** im Jahr 2012 **einen großen Erfolg** beschert.*
+Behind the last verb (*Nachfeld*) you may put comparisons and long additions: *Der Film ist besser gewesen **als das Buch**.*
++ Besonders beeindruckt hat mich die Hauptdarstellerin. // I was particularly impressed by the leading actress.
++ Diesen Roman habe ich in einer Nacht gelesen. // I read this novel in one night.
++ Weniger überzeugend finde ich das Ende. // I find the ending less convincing.
+> Begin with *Besonders gut*: Die Musik hat mir besonders gut gefallen. => Besonders gut hat mir die Musik gefallen. || Besonders gut gefallen hat mir die Musik.
+? *Er hat ein neues Buch geschrieben.* The best next sentence is | Dieses Buch spielt in Graz. | In Graz spielt ein Buch. | Ein neues Buch spielt in Graz er.
+~ Diesen Film habe ich schon dreimal gesehen. | Ich habe diesen Film schon dreimal gesehen.
+? Which order is natural? | Ich habe es ihr gestern geschenkt. | Ich habe gestern es ihr geschenkt. | Ich habe ihr es geschenkt gestern.
+
+== Relative clauses for advanced writers
+| *dessen / deren* | whose | *ein Autor, **dessen** Bücher ich liebe* |
+| *was* after a whole sentence | which | *Er lacht nie, **was** mich stört.* |
+| *wo(r)-* after a sentence | | *Sie hat gewonnen, **worüber** ich mich freue.* |
+| *wer …, (der)* | whoever | ***Wer** Krimis mag, wird das Buch lieben.* |
+| *mit dessen / deren* | with whose | *eine Frau, **mit deren** Hilfe er flieht* |
+*Dessen* refers to a masculine or neuter noun, *deren* to a feminine or plural one. The noun behind has **no article**: *der Autor, dessen Buch*, not *dessen das Buch*.
++ Es ist die Geschichte einer Frau, deren Bruder verschwindet. // It's the story of a woman whose brother disappears.
++ Der Film dauert drei Stunden, was mich nicht gestört hat. // The film lasts three hours, which didn't bother me.
++ Wer Spannung sucht, ist hier falsch. // Anyone looking for suspense is in the wrong place.
+= Ein Autor, {dessen} Stil ich sehr mag, ist Robert Seethaler.
+= Die Stadt, {deren} Geschichte erzählt wird, ist Wien.
+? Das Ende bleibt offen, ___ viele ärgert. | was | das | welches es
+> Join with *dessen*: Das ist der Regisseur. Seine Filme sind berühmt. => Das ist der Regisseur, dessen Filme berühmt sind.
+
+== Reviewing a book or film
+| content | *Der Roman handelt von … / Im Mittelpunkt steht …* |
+| time and place | *Die Geschichte spielt im … / in …* |
+| style | *Die Sprache ist klar. / Der Film ist ruhig erzählt.* |
+| strength | *Besonders gelungen ist … / Überzeugend finde ich …* |
+| criticism | *Weniger gelungen finde ich … / Etwas zu kurz kommt …* |
+| recommendation | *Empfehlenswert für alle, die …* |
+Retell in the **present**, at most a third of the text, and never the ending.
++ Im Mittelpunkt steht ein junger Mann vom Land. // At the centre is a young man from the country.
++ Besonders gelungen sind die Dialoge. // The dialogues are particularly successful.
++ Etwas zu kurz kommen die Nebenfiguren. // The minor characters get a little too little attention.
+? Der Roman handelt ___ einer Freundschaft. | von | über | um
+= Im {Mittelpunkt} {steht} eine Familie aus Linz. (be at the centre)
+? *Das Buch ist empfehlenswert* means | It's worth recommending. | It has been recommended to me. | It's expensive.
+
+== say Thinking aloud without "ähm"
+While describing you need time to look. Use phrases that give you two seconds and sound natural: *Also, … Was mir sofort auffällt, ist … Wenn ich genauer hinschaue, … Ich würde sagen, …*
+Stretch the word before the pause slightly: *Es sieht soo aus, | als ob …* That sounds thoughtful. Filling every gap with *ähm* sounds insecure, but one or two are human.
++ Was mir sofort auffällt, ist das Licht. // What strikes me at once is the light.
++ Es sieht so aus, als ob sie auf jemanden wartet. // It looks as if she's waiting for someone.
++ Wenn ich genauer hinschaue, sehe ich einen Hund. // When I look more closely, I see a dog.
+
+== exam B2 Sprechen Aufgabe 2: the picture
+You get **three pictures** on one topic, choose **one**, give a reason, describe it, and connect it with the topic. About three to four minutes alone, ten of thirty points.
+The formula with five steps:
+| 1 choice | *Ich habe mich für das zweite Bild entschieden, weil …* | 15 s |
+| 2 overview | *Das Foto zeigt … Aufgenommen wurde es vermutlich in …* | 30 s |
+| 3 details | *Im Vordergrund … Rechts daneben … Im Hintergrund …* | 45 s |
+| 4 speculation | *Die Frau dürfte … sein. Es wirkt, als ob … Vielleicht hat sie gerade …* | 45 s |
+| 5 topic and experience | *Das Bild erinnert mich an … In meiner Heimat … Zum Thema … denke ich, dass …* | 60 s |
+**Most candidates stay at step 3 and list objects.** The points for B2 are in steps 4 and 5, because that's where you need modal verbs, reasons and opinions.
+**Worked example** for step 4: not *Der Mann ist müde*, but *Der Mann dürfte schon lange hier sitzen, denn sein Kaffee ist leer und er hat die Jacke ausgezogen.* An assumption **plus a clue from the picture**. Three such sentences are enough.
+**If a word is missing**: describe it: *das Ding, mit dem man …, eine Art Tisch, so etwas wie …* The raters reward that.
+**In the preparation**: note three assumptions with clues, and one story from your own life. You don't have to prepare the colours.
+
+== mistakes
+Der Film handelt über eine Familie. => Der Film handelt von einer Familie. // *Handeln von* + dative.
+Das ist der Autor, dessen das Buch ich lese. => Das ist der Autor, dessen Buch ich lese. // No article after *dessen*.
+Auf dem Bild ich sehe zwei Frauen. => Auf dem Bild sehe ich zwei Frauen. // Position 2.
+Es sieht aus als ob sie müde ist sein. => Es sieht so aus, als ob sie müde wäre. || Es sieht so aus, als ob sie müde ist. // *So … als ob*, comma, verb last.
+Das Buch hat mir gut gefällt. => Das Buch hat mir gut gefallen. // Participle: *gefallen*.
+
+== role In the bookshop|f1|You're looking for a present for your father. He likes history but doesn't read much.
+< Kann ich Ihnen helfen? Suchen Sie etwas Bestimmtes? // Can I help you? Are you looking for something in particular?
+> A present for your father, who's interested in history but rarely reads. => Ein Geschenk für meinen Vater, der sich für Geschichte interessiert, aber selten liest.
+< Dann nichts zu Dickes. Mag er lieber Romane oder Sachbücher? // Nothing too thick, then. Does he prefer novels or non-fiction?
+> A novel would be good. It should be set in Austria. => Ein Roman wäre gut. Er sollte in Österreich spielen.
+< Kennen Sie „Ein ganzes Leben“ von Robert Seethaler? Es hat nur hundertfünfzig Seiten. // Do you know "A Whole Life" by Robert Seethaler? It has only 150 pages.
+> No. Ask what it is about. => Nein. Wovon handelt es? || Nein, das kenne ich nicht. Worum geht es darin?
+< Von einem einfachen Mann in den Bergen, dessen Leben sich mit der ersten Seilbahn verändert. // About a simple man in the mountains whose life changes with the first cable car.
+> That sounds good. Ask if it's not too sad. => Das klingt gut. Ist es nicht zu traurig?
+< Traurig und schön zugleich. Viele Männer, die sonst nie lesen, kaufen danach ein zweites. // Sad and beautiful at once. Many men who otherwise never read buy a second one afterwards.
+> You're convinced. Ask her to gift-wrap it. => Das überzeugt mich! Könnten Sie es bitte als Geschenk einpacken?
+
+== test
+>1 Begin with *Diesen Film*: Ich würde diesen Film jedem empfehlen. => Diesen Film würde ich jedem empfehlen.
+=2 Ingeborg Bachmann war eine Dichterin, {deren} Texte bis heute gelesen werden. (whose)
+?2 Er hat die Prüfung bestanden, ___ sich alle freuen. | worüber | was | dass
+?3 A film plot is retold in the | present | Plusquamperfekt | future
+=3 Der Roman handelt {von} einer Reise nach Triest.
+?4 To win time while describing, say | Was mir sofort auffällt, ist … | Ich weiß nicht. | Das Bild ist ein Bild.
+?5 The most points in the picture task come from | assumptions and your own thoughts | naming all objects | describing the colours
+?5 The best assumption is | Sie dürfte Ärztin sein, denn sie trägt einen weißen Kittel. | Sie ist sicher Ärztin. | Vielleicht.
+~5 Ich habe mich für das erste Bild entschieden, weil es mich an meine Schulzeit erinnert.
+
+== write
+Peinlich und wunderbar: „Toni Erdmann“
+Ein Vater setzt sich eine schlechte Perücke auf, um seiner Tochter wieder näherzukommen. So könnte man den Film von Maren Ade aus dem Jahr 2016 zusammenfassen, dessen Humor ganz anders ist, als man es aus Komödien kennt.
+Im Mittelpunkt steht Ines, eine Unternehmensberaterin in Bukarest, die nur noch für ihre Arbeit lebt. Plötzlich taucht ihr Vater auf und stellt sich ihren Geschäftspartnern als „Toni Erdmann“ vor, was für alle furchtbar peinlich ist.
+Besonders gelungen sind die beiden Hauptfiguren. Man lacht über sie und schämt sich zugleich mit ihnen. Weniger gelungen finde ich die Länge: Nach zweieinhalb Stunden wird man unruhig.
+Empfehlenswert ist der Film trotzdem, und zwar für alle, die schon einmal vergessen haben, ihre Eltern anzurufen.
+-- The first sentence is a scene, not *Der Film ist aus dem Jahr …*. The dry facts follow in passing.
+-- *Dessen, was, die*: three kinds of relative clauses, each in a different job.
+-- The recommendation names an audience in an original way. Endings like that are remembered.
+
+== speak
+Ich habe ein Foto gewählt, das ich letzten Winter am Donaukanal gemacht habe. Es zeigt einen alten Mann, der allein auf einer Bank sitzt. Im Vordergrund sieht man seine Schuhe im Schnee, im Hintergrund die Lichter einer Brücke. Was mir sofort auffällt: Neben ihm steht ein zweiter Becher. Er dürfte also auf jemanden warten, oder vielleicht hat gerade jemand die Bank verlassen. Es wirkt auf mich nicht traurig, denn er lächelt ein wenig. Zum Thema „Zeit“ passt das Bild gut, finde ich. Wir haben ständig das Gefühl, etwas zu verpassen. Dieser Mann sitzt bei minus fünf Grad da und hat offenbar alle Zeit der Welt. Mich erinnert er an meinen Großvater, der jeden Abend auf seiner Bank vor dem Haus gesessen ist und gewartet hat, bis es dunkel wird. Ich nehme mir das jedes Jahr vor. Bisher schaffe ich zehn Minuten.
+-- Choice, overview, details, assumption with a clue (the second cup), topic, own experience: the whole formula in order.
+-- *Ist gesessen* is Austrian standard German, and correct in the ÖSD exam.
+-- The last sentence is honest and light. You may smile while you say it.
+
+== home
+- Describe a photo a day for three minutes. On the first day with notes, then without.
+- Write a review of 120 words, and put something other than the subject first in at least five sentences.
+- Do Sprechen Aufgabe 2 of a B2 practice exam and stop the time for steps 4 and 5.
