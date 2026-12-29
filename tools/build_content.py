@@ -323,7 +323,7 @@ for l in (R/'content/ref/gloss.txt').read_text(encoding='utf-8').splitlines():
             gl[last] = [m[2]]
         gl.pop('#', 0); continue
     c = l.split('|'); w = c[0].lower().split(); m = c[1]
-    if len(c) > 2 and c[2] not in {t['id'] for t in topics}: bad('gloss topic', l)
+    if len(c) > 2 and c[2] != '!' and c[2] not in {t['id'] for t in topics}: bad('gloss topic', l)
     ms = m.split('; ') if len(w) > 1 and len(m.split('; ')) == len(w) else m.split(', ') if len(w) > 1 and '(' not in m and len(m.split(', ')) == len(w) else [m] * len(w)
     if len(set(w)) < len(w): bad('gloss twice in line', l)
     for a, b in zip(w, ms):

@@ -88,7 +88,6 @@ ach oh ah aha hm na puh wow oje äh aaah|a sound people make: oh, well, phew …
 ade|goodbye (Switzerland, south-west Germany)
 okay|okay
 yalla|“come on!”, a word from Arabic
-danke bitte|thank you; please
 tausend|a thousand
 hundert|a hundred
 tausende tausenden hunderte hunderttausende|thousands, hundreds, hundreds of thousands
@@ -173,7 +172,6 @@ geehrte geehrter geehrten|dear (formal letters: Sehr geehrte Damen und Herren)
 geliebter|beloved
 geübte|practised, experienced
 gewählten gewähltes|chosen or elected
-gewünschten|wanted, desired
 gespeicherte|saved, stored
 gemachtes|made
 getrocknete getrockneten|dried
@@ -245,7 +243,6 @@ berühmteste|most famous
 mächtig mächtigen mächtigsten|powerful; most powerful
 zweitgrößte zweitlängste nächstgrößere|second largest, second longest, next larger
 mittelgroße|medium-sized
-ältere|older, elderly
 reichere|richer
 gesünder|healthier
 geschickter|more skilful
@@ -1727,3 +1724,141 @@ zweijährigen|two-year-olds
 anteils-schein|share certificate
 center central|centre
 kase-iin turist riseikling maunten-beik i-beik smart-fohn walä|shows how the word is pronounced
+# These replace the normal dictionary entry. "!" = replace, no lesson link
+sie|she, they; her, them; Sie: you (formal)|pronomen-nom
+mich|me|personalpronomen
+uns|us, to us; ourselves|personalpronomen
+ihn|him; it|personalpronomen
+ihm|to him, him; to it|personalpronomen
+ihnen|to them, them; Ihnen: to you, you (formal)|personalpronomen
+euch|you, to you (plural, informal)|personalpronomen
+ihr|her, their; to her; you (plural, informal); Ihr: your (formal)|possessiv
+ihre ihren ihrem ihrer ihres|her, their; Ihre: your (formal)|possessiv
+sein|to be; his, its|sein-haben
+seine seinen seinem seiner seines|his, its|possessiv
+meine|my; “ich meine”: I think, I mean|possessiv
+meinen|my; to think, to mean|possessiv
+wem|whom, to whom|dativ
+wen|whom|akkusativ
+wessen|whose|genitiv
+gehört|heard (from “hören”); belongs to (from “gehören”)|verben-dativ
+erste ersten erster erstes erstem|first|zahlen-datum
+nächste nächsten nächster nächstes nächstem|next; nearest|komparativ2
+meisten|most|komparativ2
+alles|everything|indefinit
+allem|everything; vor allem: above all|indefinit
+möchte möchten möchtest möchtet|would like, would like to|modalverben
+würde würden würdest würdet|would|konj2-hoeflich
+wäre wären wärst wärt|would be|konj2-irreal
+hätte hätten hättest hättet|would have|konj2-irreal
+könnte könnten könntest könntet|could, would be able to|konj2-hoeflich
+wurde wurden|was, were (passive); became|passiv
+worden|been (passive: ist gebaut worden)|passiv
+wie|how; as, like|vergleich
+um|around; at (clock time); “um … zu”: in order to|um-zu-damit
+da|there, here; then; because, since|kausal
+gibt|gives; “es gibt”: there is, there are|es
+besser bessere besseren besserer besseres|better|komparativ
+beste besten bester bestes|best|komparativ2
+weniger|less, fewer|komparativ
+höher höhere höheren höherer|higher|komparativ
+weiß|white; “ich weiß”: I know (from “wissen”)|!
+bitte|please; you’re welcome; Bitte: request|!
+morgen|tomorrow; Morgen: morning|!
+versehen|mistake (aus Versehen: by accident); provided with|!
+zwang|compulsion, pressure; forced (from “zwingen”)|!
+trieb|drive, instinct; drove (from “treiben”)|!
+stahl|steel; stole (from “stehlen”)|!
+stand|state, level; stand; stood (from “stehen”)|!
+maß|measure, measurement; measured (from “messen”)|!
+hinsicht|respect (in dieser Hinsicht: in this respect)|!
+angewiesen|“angewiesen sein auf”: to depend on|verb-praep2
+wart|were (ihr wart: you were)|sein-haben
+tagträume|daydreams|!
+treibstoff|fuel|!
+banknoten|banknotes|!
+bergwerk bergwerke bergwerken|mine|!
+abwehrstoffe|antibodies|!
+halbzeit halbzeiten|half (of a match)|!
+paar|“ein paar”: a few; Paar: couple, pair|indefinit
+weitere weiteren weiterer weiteres|further, more|!
+verlassen|to leave; sich verlassen auf: to rely on|!
+leisten|to achieve; sich etwas leisten: to afford|!
+bestimmte bestimmten bestimmter bestimmtes|certain, particular|!
+einigen|some, a few; sich einigen: to agree|indefinit
+junge jungen junger junges|young; Junge: boy|!
+recht|quite; right; Recht: right, law|!
+wegen|because of|genitiv-praep
+länger längere längeren|longer|komparativ
+größer größere größeren größerer|bigger|komparativ
+größte größten|biggest|komparativ2
+älter|older|komparativ
+interessiert|interested; interests|!
+sei|be! (sein); is, was (reported speech)|konj1
+bescheid|official decision; Bescheid sagen: to let someone know|!
+deutsch deutsche deutschen deutscher deutsches deutschem|German; die Deutschen: the Germans|!
+englische englischen englischer englisches|English|!
+alter|old; Alter: age|!
+fremde fremden fremder fremdes|foreign, strange; a stranger|!
+arme armen armer armes|poor; Arm: arm|!
+feste festen festes fester|firm, solid, fixed; Fest: celebration|!
+gewissen|certain; Gewissen: conscience|!
+abends morgens mittags nachmittags nachts|in the evening, in the morning, at midday, in the afternoon, at night|zeit
+montags dienstags mittwochs donnerstags freitags samstags sonntags|on Mondays, on Tuesdays, on Wednesdays, on Thursdays, on Fridays, on Saturdays, on Sundays|zeit
+bekannte bekannten bekanntes bekannter|well-known; an acquaintance|!
+verwandten verwandte|related; relatives|!
+zuhause|at home; Zuhause: home|!
+kranke kranken kranker krankes|ill; a sick person|!
+laute lauten lautes lauter|loud; Laut: sound|!
+freiwillige freiwilligen freiwilliges freiwilliger|voluntary; a volunteer|!
+kreuzen|to cross|!
+gerät|gets into (from “geraten”); Gerät: device|!
+vermag|is able to (from “vermögen”)|!
+steuern|to steer, to control; Steuern: taxes|!
+linke linken linker linkes|left|!
+rechte rechten rechter rechtes|right; Rechte: rights|!
+wolle|want (from “wollen”); Wolle: wool|!
+laden lade lädt lud|to load, to charge, to invite (einladen); Laden: shop|!
+lehren|to teach; Lehren: lessons learned|!
+erben|to inherit; heirs|!
+breite breiten breites breiter|wide, broad; Breite: width|!
+tropft|drips|!
+dichter|denser; Dichter: poet|!
+teils|partly|zweiteilig
+wagen|to dare; Wagen: car|!
+regt regte|“sich aufregen, anregen”: gets excited, stimulates|!
+grenzen|to border; Grenzen: borders|!
+weiden|to graze; Weiden: pastures, willows|!
+rauben|to rob|!
+oberste oberen obere oberer|top, upper|!
+benahm|behaved (from “sich benehmen”)|!
+benehmen|to behave; Benehmen: behaviour|!
+verstorbene verstorbenen|dead, late; the deceased|!
+tote toten totes toter|dead; a dead person|!
+blättern|to leaf through; Blättern: leaves, sheets|!
+locken|to lure; Locken: curls|!
+filmen|to film; Filmen: films|!
+schränken|“einschränken”: to limit; Schränken: cupboards|!
+runden runde rundes runder|round; Runde: round, group|!
+lagern|to store; Lagern: camps, stores|!
+reifen reift|to ripen; ripens; Reifen: tyre|!
+pressen|to press|!
+rücken rückte|to move, to shift; Rücken: back|!
+bergen|to rescue, to recover; Bergen: mountains|!
+decken|to cover; Decken: blankets, ceilings|!
+tropfen|to drip; Tropfen: drops|!
+dämpfen|to steam, to muffle|!
+spiegeln|to reflect; Spiegeln: mirrors|!
+urteile|judge; Urteile: judgements|!
+bedenkt|considers|!
+ruhen|to rest|!
+tagen|to hold a meeting; Tagen: days|!
+wunden|sore; Wunden: wounds|!
+gewünschte gewünschten|wanted, desired|!
+äußere äußeren|outer, external|!
+umgekehrten umgekehrt|reverse; the other way round|!
+ausgezeichnete ausgezeichneten|excellent; honoured|!
+älteren ältere älterer älteres|older; elderly|komparativ
+älteste ältesten|oldest|komparativ2
+all|all|indefinit
+höchste höchsten höchster höchstes|highest|komparativ2
