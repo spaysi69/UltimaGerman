@@ -21,4 +21,4 @@ export async function lookup() {
   return F = t => { const l = t.toLowerCase(); return base.get(l) || v.by.get(forms[l]) || null; };
 }
 export const shown = x => (x.k === 'n' && x.art ? x.art + ' ' : '') + x.de;
-export const pluralOf = x => x.pl && !x.pl.startsWith('-') && x.pl !== 'pl' ? 'die ' + x.pl : '';
+export const pluralOf = x => x.pl === 'pl' ? 'nur Plural' : x.pl && !x.pl.startsWith('-') ? 'die ' + x.pl : '';

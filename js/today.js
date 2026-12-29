@@ -19,7 +19,7 @@ export async function render(box, name) {
 function week() {
   const now = new Date(), mon = new Date(now); mon.setDate(now.getDate() - (now.getDay() + 6) % 7); const n = streak();
   const D = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'].map((l, i) => { const x = new Date(mon); x.setDate(mon.getDate() + i); const k = dayKey(x), m = (S.days[k]?.sec || 0) / 60, full = m >= S.set.minutes * .8 || (k === dayKey() && S.plan?.items?.every(i => S.plan.did[i.k])); return [l, full ? 'on' : m >= 1 ? 'part' : '', k === dayKey(), Math.round(m)]; });
-  return html`<section class="note"><h2 style="font-size:20px;margin:0">${n ? `${plural(n, 'day')} in a row` : 'Your week'}</h2><ol class="week" lang="de">${D.map(([l, c, t, m]) => html`<li class="${c} ${t ? 'td' : ''}"><i>${c === 'on' ? icon('check') : ''}</i>${l}<span class="sr" lang="en">${m} minutes</span></li>`)}</ol></section>`;
+  return html`<section class="note"><h2 style="font-size:20px;margin:0">${n > 1 ? `${n} days in a row` : 'Your week'}</h2><ol class="week" lang="de">${D.map(([l, c, t, m]) => html`<li class="${c} ${t ? 'td' : ''}"><i>${c === 'on' ? icon('check') : ''}</i>${l}<span class="sr" lang="en">${m} minutes</span></li>`)}</ol></section>`;
 }
 function exam() {
   const p = pace(), left = S.set.date ? daysTo(S.set.date) : null, late = left > 0 && p.need > S.set.minutes * 1.1;

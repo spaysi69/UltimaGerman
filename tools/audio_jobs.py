@@ -10,7 +10,8 @@ def year(n):
 def norm(t):
     t = re.sub(r'[*`„“”"»«]', '', t).replace('’', "'").replace('…', '...')
     t = re.sub(r'\s[–—]\s', ', ', t)
-    for a, b in (('z. B.', 'zum Beispiel'), ('Mag.', 'Magister'), ('Dr.', 'Doktor'), ('Nr.', 'Nummer'), ('usw.', 'und so weiter'), ('€', 'Euro'), ('%', ' Prozent'), ('ca.', 'circa'), ('m²', 'Quadratmeter')): t = t.replace(a, b)
+    for a, b in (('z. B.', 'zum Beispiel'), ('Mag.', 'Magister'), ('Dr.', 'Doktor'), ('Nr.', 'Nummer'), ('usw.', 'und so weiter'), ('€', 'Euro'), ('%', ' Prozent'), ('m²', 'Quadratmeter')): t = t.replace(a, b)
+    t = re.sub(r'\bca\.', 'circa', t)
     mon = 'Jänner|Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember'
     t = re.sub(r'\b(\d{1,2})\. (?=(' + mon + r')\b)', lambda m: num2words(int(m[1]), lang='de', to='ordinal') + ('n ' if re.search(r'(am|den|dem|vom|zum|bis) $', m.string[:m.start()].lower()[-5:]) else ' '), t)
     t = re.sub(r'\b(\d{1,3})\.(\d{3})\b', r'\1\2', t)

@@ -64,5 +64,5 @@ export const U = { A1: 'U1', A2: 'U2', B1: 'U3', B2: 'U4', X: 'U6' };
 export const badge = lv => html`<span class="badge ${LV[lv]}">${lv}</span>`;
 export const levelOf = u => u < 9 ? 'A1' : u < 19 ? 'A2' : u < 31 ? 'B1' : 'B2';
 export const head = (title, sub, back) => html`${back ? html`<a class="backlink" href="#${back[0]}">${icon('back')}${back[1]}</a>` : ''}<h1>${title}</h1>${sub ? html`<p class="lead">${sub}</p>` : ''}`;
-export const genderOf = x => x.k === 'n' ? { der: 'm', die: 'f', das: 'n' }[(x.art || '').split('/')[0]] || 'p' : '';
+export const genderOf = x => x.k === 'n' ? x.pl === 'pl' ? 'p' : { der: 'm', die: 'f', das: 'n' }[(x.art || '').split('/')[0]] || 'p' : '';
 export const bar = (v, cls = '') => html`<span class="bar ${cls}" role="img" aria-label="${Math.round(v * 100)} per cent"><i style="width:${Math.round(clamp(v, 0, 1) * 100)}%"></i></span>`;
