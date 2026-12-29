@@ -1,0 +1,125 @@
+@22|70|Losing touch: although, whether, and tactful questions
+Philipp hasn't heard from his best friend for months. He's hurt but won't admit it, and Nora tells him the truth. You'll learn to express contradictions with *obwohl* and *trotzdem*, to ask tactful, indirect questions, and to say what a relationship depends on.
+In the exam workshop you'll learn to recognise opinions in letters to the editor.
+
+== lines
+1 **Ich weiß nicht, ob ich … schreiben soll.** *Ob* for a yes/no question inside a sentence. *Soll* asks what is right.
+2 **Was ist denn los?** = what's the matter? **Ihr wart doch immer beste Freunde!** *Doch* reminds him of something both know.
+3 **Eben.** One word, a whole sentence: "That's exactly the point." **Sich melden** = to get in touch. **Kaum noch** = hardly any more. **Obwohl …, kam …**: clause first, then the verb. **Ein Daumen nach oben** = a thumbs up.
+4 **Hast du ihn gefragt, wie es ihm geht?** A direct question turned into an indirect one: the verb moves to the end.
+5 **So tun, als wäre ich beleidigt** = to act as if I were offended. *Als* + verb + subject, *Konjunktiv II*.
+6 **Genau das bist du doch!** Only a good friend may say that. **Wir schreiben uns** = to each other. **Trotzdem verstehen wir uns**: *trotzdem* + verb. **Sich verstehen** = to get on.
+7 **Beim Kochen?** Repeating a word with a question melody is the easiest way to ask for more.
+8 **Ständig** = constantly. **Etwas Wichtiges**: after *etwas* the adjective becomes a noun, capital letter, *-es*.
+
+== *obwohl, trotzdem, trotz*: against expectation
+Three words, one idea, three sentence patterns:
+| **obwohl** | subordinate clause, verb last | ***Obwohl** ich ihm schreibe, antwortet er nicht.* |
+| **trotzdem** | main clause, verb next | *Ich schreibe ihm. **Trotzdem antwortet** er nicht.* |
+| **trotz** | + genitive noun | ***Trotz** meiner Nachricht antwortet er nicht.* |
+*Obwohl* stands with the **obstacle**, *trotzdem* with the **surprising result**. If you mix them up, the meaning flips.
+Compare the family of reasons: ***weil** es regnet* – *es regnet, **deshalb** …* – ***wegen** des Regens*. The same three patterns.
++ Obwohl wir weit weg wohnen, sehen wir uns oft. // Although we live far apart, we see each other often.
++ Er war müde, trotzdem ging er zur Party. // He was tired, but he went to the party anyway.
++ Trotz des Streits sind sie Freunde geblieben. // In spite of the argument they stayed friends.
+? ___ er krank war, ist er gekommen. | Obwohl | Trotzdem | Weil
+? Er war krank. ___ ist er gekommen. | Trotzdem | Obwohl | Deshalb
+= Trotz {des} schlechten Wetters gehen wir spazieren. (das Wetter)
+> Join with *obwohl*: Sie wohnt nebenan. Ich sehe sie nie. => Obwohl sie nebenan wohnt, sehe ich sie nie. || Ich sehe sie nie, obwohl sie nebenan wohnt.
+~ Obwohl ich ihn eingeladen habe, ist er nicht gekommen.
+
+== Indirect questions: polite and precise
+*Wo wohnt er?* → *Weißt du, **wo er wohnt**?* The verb goes to the end. For yes/no questions add **ob**: *Kommt er?* → *Ich frage mich, **ob er kommt**.*
+| opening | use |
+| *Könnten Sie mir sagen, …* | to strangers, offices |
+| *Ich wollte fragen, ob …* | on the phone |
+| *Ich würde gern wissen, warum …* | polite, but firm |
+| *Weißt du zufällig, …* | to friends |
+Punctuation: a question mark only if the **main clause** is a question. *Ich weiß nicht, wo er ist.* with a full stop.
+**Ob** or **wenn**? English "if" can be both. Can you replace it by "whether"? Then *ob*.
++ Könnten Sie mir sagen, wann der Zug ankommt? // Could you tell me when the train arrives?
++ Ich frage mich, ob er sauer auf mich ist. // I wonder if he's angry with me.
++ Ich wollte fragen, ob du am Sonntag Zeit hast. // I wanted to ask if you have time on Sunday.
+? Ich weiß nicht, ___ er noch in Zürich wohnt. | ob | wenn | dass
+> Make it indirect with *Weißt du,*: Wann beginnt der Film? => Weißt du, wann der Film beginnt?
+> Make it indirect with *Könnten Sie mir sagen,*: Ist hier noch frei? => Könnten Sie mir sagen, ob hier noch frei ist?
+? Which one is right? | Ich weiß nicht, wo der Schlüssel ist. | Ich weiß nicht, wo ist der Schlüssel. | Ich weiß nicht, wo der Schlüssel ist?
+
+== *uns, einander*: verbs for relationships
+When two people do something to each other, German uses the reflexive pronoun: *Wir schreiben **uns**. Sie verstehen **sich**.* With a preposition it's *-einander*: *Wir denken **aneinander**. Sie sprechen nicht mehr **miteinander**.*
+| *sich kennenlernen, sich verlieben in* + acc. | meet, fall in love |
+| *sich verstehen mit, sich verlassen auf* + acc. | get on, rely on |
+| *sich streiten über* + acc.*, sich versöhnen mit* | argue, make up |
+| *Kontakt halten, den Kontakt verlieren* | keep, lose touch |
+| *sich trennen von, sich scheiden lassen* | split up, get divorced |
++ Auf meine Schwester kann ich mich immer verlassen. // I can always rely on my sister.
++ Wir haben uns gestritten, aber gleich wieder versöhnt. // We argued but made up right away.
++ Sie haben lange nicht miteinander gesprochen. // They haven't spoken to each other for a long time.
+= Ich verlasse {mich} {auf} dich.
+? Wir telefonieren oft ___ . | miteinander | aneinander | uns
+= Worüber habt ihr {euch} gestritten?
+
+== say The little word *doch*
+*Doch* can do four jobs, and the voice shows which one:
+**Contradiction**, strong: *Du kommst nicht? – **DOCH**!* **Reminder**, unstressed: *Ihr wart doch Freunde!* **Friendly push**: *Ruf ihn doch an!* **Surprise after all**, stressed: *Er ist also **DOCH** gekommen.*
+In indirect questions the melody falls at the end if the frame is a statement: *Ich weiß nicht, wo er ist* ↘. It rises after a question: *Weißt du, wo er ist* ↗*?*
++ Ruf ihn doch einfach an! // Why don't you just call him!
++ Du hast ihn nicht gefragt? – Doch! // You haven't asked him? – Yes, I have!
++ Weißt du, warum er sich nicht meldet? // Do you know why he doesn't get in touch?
+? *Du magst keinen Kaffee?* You do like it. You say | Doch! | Ja! | Nein!
+
+== exam B1 Lesen Teil 4: for or against?
+You read a question, for example *Ist die Person für ein Handyverbot in der Schule?*, and **seven short letters**. For each one you mark **ja** or **nein**. Plan fifteen minutes, two per letter.
+The first text is an example. Read the question again before every letter, because it's easy to forget which side is *ja*.
+**How to read a letter**: skip the story at the beginning. The opinion is usually in the **last two sentences** or after a turning word: *aber, trotzdem, allerdings, dennoch, eigentlich*.
+**Worked example.** *Früher war ich strikt gegen Handys im Unterricht. Mein Sohn hat mir dann gezeigt, wie er damit Vokabeln lernt. Wer das verbietet, versteht die Kinder von heute nicht.* Is the person for a ban? **Nein.** *Früher* belongs to the past. Whoever criticises the ban is against it.
+**Three traps**: **1. two negatives**: *Ich habe nichts gegen ein Verbot* = for it. **2. *zwar … aber***: only the part after *aber* counts. **3. irony**: *Na wunderbar, dann verbieten wir doch gleich auch das Lesen!* = against.
+Write a small plus or minus next to the decisive sentence. If you find none, the person's **demand** decides: *man sollte, es wäre besser, wir brauchen*.
+
+== mistakes
+Obwohl er ist mein Freund, meldet er sich nicht. => Obwohl er mein Freund ist, meldet er sich nicht. // Verb last after *obwohl*.
+Trotzdem ich müde war, bin ich gekommen. => Obwohl ich müde war, bin ich gekommen. // *Trotzdem* can't open a subordinate clause in standard German.
+Ich weiß nicht, wenn er kommt. => Ich weiß nicht, ob er kommt. || Ich weiß nicht, wann er kommt. // "Whether" = *ob*, "at what time" = *wann*.
+Können Sie mir sagen, wo ist die Post? => Können Sie mir sagen, wo die Post ist? // Verb at the end.
+Ich habe etwas wichtiges vergessen. => Ich habe etwas Wichtiges vergessen. // After *etwas, nichts, viel* the adjective is a noun.
+
+== role The call to an old friend|m1|You haven't spoken to Julian for a year. You ring him up on Sunday.
+< Ja, hallo? Wer spricht? // Hello? Who's speaking?
+> Say who you are. You wanted to ask how he is. => Hallo Julian, hier ist Philipp. Ich wollte fragen, wie es dir geht.
+< Philipp! Das ist ja eine Überraschung! Ganz gut, und dir? // Philipp! What a surprise! Quite well, and you?
+> You're fine. You wondered if he still lives in Zurich. => Mir geht es gut. Ich habe mich gefragt, ob du noch in Zürich wohnst.
+< Ja, immer noch. Es tut mir leid, dass ich mich nie gemeldet habe. // Yes, still. I'm sorry I never got in touch.
+> Say you were a bit hurt, but you're happy to hear him. => Ich war ein bisschen beleidigt, aber ich freue mich, dich zu hören. || Ich war ein bisschen beleidigt, aber jetzt freue ich mich, dich zu hören.
+< Das verstehe ich. Ich hatte so viel Stress, obwohl die Arbeit Spaß macht. // I understand. I had so much stress although work is fun.
+> Ask if he'd like to come to Vienna at Easter. => Hättest du Lust, zu Ostern nach Wien zu kommen? || Hast du Lust, zu Ostern nach Wien zu kommen?
+< Sehr gern! Weißt du schon, wo wir uns treffen könnten? // I'd love to! Do you know yet where we could meet?
+> At your place. Suggest talking again next Sunday. => Bei mir! Telefonieren wir nächsten Sonntag wieder? || Bei mir. Wollen wir nächsten Sonntag wieder telefonieren?
+
+== test
+?1 Er hat viel Geld, ___ ist er nicht glücklich. | trotzdem | obwohl | deshalb
+~1 Obwohl es spät war, blieben alle sitzen.
+>1 Say it with *trotz*: Obwohl es regnete, spielten wir. (der Regen) => Trotz des Regens spielten wir.
+?2 Ich frage mich, ___ sie nicht antwortet. | warum | ob nicht | dass
+=2 Weißt du, {ob} die Post heute offen {hat}? (haben)
+?3 *Ich kann mich auf ihn verlassen* means | I can rely on him | he has left me | I have to leave him
+=3 Meine Eltern haben {sich} in Paris kennengelernt.
+?4 *Kommst du nicht mit? – ___ , natürlich!* (you are coming) | Doch | Ja | Nein
+?5 *Ich habe nichts gegen ein Verbot.* The writer is | for the ban | against the ban | undecided
+?5 In a letter to the editor the opinion is most often | near the end or after *aber* | in the first line | in the name
+
+== write
+Meiner Meinung nach zerstören Handys keine Freundschaften, sondern wir selbst. Natürlich nervt es mich auch, wenn eine Freundin beim Essen ständig Nachrichten liest. Trotzdem wäre es falsch, dem Telefon die Schuld zu geben. Obwohl meine beste Freundin seit drei Jahren in Oslo lebt, weiß ich immer, wie es ihr geht, denn wir telefonieren jeden Sonntag. Ohne Handy hätten wir uns längst verloren. Wir sollten uns lieber fragen, ob wir einander wirklich zuhören. Legt das Handy doch beim Essen einfach weg!
+-- *Nicht das Handy, sondern wir*: the first sentence turns the statement round. That wakes readers up.
+-- *Natürlich …, trotzdem …*: the other side is taken seriously and then answered.
+-- An example with a name, place and habit proves the opinion.
+
+== speak
+Hallo Mira, hier ist Elif! Ja, wirklich! Wir haben ewig nicht gesprochen, und gestern habe ich ein altes Foto von uns gefunden. Da habe ich mich gefragt, wie es dir eigentlich geht. Erzähl mal, ich würde gern wissen, ob du noch in der Schule arbeitest. Ach, wirklich? Und weißt du, was aus Tobias geworden ist? Das ist ja lustig! Du, ich bin im Mai in Graz und wollte fragen, ob du da Zeit hast. Super! Sag mir einfach, wann es dir am besten passt.
+-- Four indirect questions: *wie es dir geht, ob du noch …, was aus Tobias geworden ist, ob du Zeit hast*.
+-- *Ach, wirklich? Das ist ja lustig!* shows that you listen. In the exam reactions count as much as questions.
+-- *Eigentlich* makes a question sound casual, as if you had just thought of it.
+
+== home
+- Ring or write to somebody you haven't heard from for a long time, in German if possible.
+- Turn ten questions from any textbook page into indirect questions.
+- Read three online comments in German and decide each time: for or against? Which word told you?

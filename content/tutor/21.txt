@@ -1,0 +1,131 @@
+@21|70|Art from rubbish: the passive and the genitive
+A curator leads visitors through an old warehouse. She talks about the building and the works, not about the people who did something. That's what the passive is for. You'll learn to describe how something was made, to say what belongs to whom with the genitive, and to keep up with a guided tour that you hear only once, just like in the exam.
+
+== lines
+1 **Wurde 1888 als Lagerhaus gebaut**: passive in the *Präteritum*, *wurde* + participle. Who built it doesn't matter. **Früher … heute** makes the contrast clear. *Hier **wird Kunst gemacht***: passive in the present.
+2 **Wem gehören die Ateliers?** *Gehören* takes the dative, so the question is *wem*. Your answer: *Der Stadt.*
+3 **Günstig** = at a good price. It sounds better than *billig*, which can also mean "of poor quality". **Allerdings nur für drei Jahre**: a restriction, added at the end.
+4 **Und was passiert mit den Werken?** *Das Werk* = the work of art. *Mit* + dative plural: *-n*.
+5 **Ist … gemacht worden**: passive in the *Perfekt*. Note *worden*, not *geworden*. **Aus Plastikflaschen** = out of plastic bottles, material with *aus*. **Die im Hafen gefunden wurden**: a passive inside a relative clause, *wurden* last.
+6 **Ehrlich gesagt, ich hätte es für Müll gehalten.** *Etwas für … halten* = to take something for. *Hätte … gehalten* = would have taken.
+7 **Damit sind Sie nicht allein** = you're not the only one. **Von der Putzfirma**: the person who acts stands with *von*. **Er meinte, es sei …**: reported speech. You'll learn it in unit 34, understanding it is enough for now.
+
+== The passive: what is done, not who does it
+Take the object of the active sentence and make it the subject. Then *werden* + participle.
+*Man baut **das Haus**.* → ***Das Haus** wird gebaut.*
+| present | *Das Haus **wird** gebaut.* | is being built |
+| Präteritum | *Das Haus **wurde** gebaut.* | was built |
+| Perfekt | *Das Haus **ist** gebaut **worden**.* | has been built |
+| with modal | *Das Haus **muss** gebaut **werden**.* | has to be built |
+| modal, past | *Das Haus **musste** gebaut **werden**.* | had to be built |
+The person who acts can be added with **von**: *Das Bild wurde **von** einer Studentin gemalt.* A means or cause takes **durch**: *Das Haus wurde **durch** ein Feuer zerstört.*
+A dative stays a dative: *Man hilft **mir**.* → ***Mir** wird geholfen.* Never *Ich werde geholfen*.
+Use the passive for buildings, processes, rules and news. For yourself, the active is almost always better.
++ Das Museum wurde vor zwei Jahren renoviert. // The museum was renovated two years ago.
++ Hier dürfen keine Fotos gemacht werden. // No photos may be taken here.
++ Das Bild ist von einer jungen Künstlerin gemalt worden. // The picture was painted by a young artist.
++ In der Schweiz werden vier Sprachen gesprochen. // Four languages are spoken in Switzerland.
+= Die Bilder {werden} morgen {verkauft}. (verkaufen)
+= Das Haus {wurde} 1950 {gebaut}. (bauen)
+= Die Fenster müssen geputzt {werden}.
+? Das Fahrrad ist gestern gestohlen ___ . | worden | geworden | wurde // In the passive it's *worden*, without *ge-*.
+? "I was helped." | Mir wurde geholfen. | Ich wurde geholfen. | Mich wurde geholfen.
+> Make it passive: Man öffnet die Ausstellung um zehn. => Die Ausstellung wird um zehn geöffnet. || Um zehn wird die Ausstellung geöffnet.
+
+== The genitive: of the, of my
+In writing, "of" is the genitive. Two things happen:
+| | der / das | die / plural |
+| article | **des, eines, meines** | **der, einer, meiner** |
+| noun | **-s / -es**: *des Künstler**s**, des Bild**es*** | no ending: *der Künstlerin, der Bilder* |
+| adjective | **-en**: *des jung**en** Mannes* | **-en**: *der jung**en** Frau* |
+Short nouns of one syllable usually take *-es*: *des Jahres, des Hauses, des Mannes*.
+Names stand in front with a plain *-s*, **no apostrophe**: *Annas Bild, Wiens Museen*.
+In speech, *von* + dative is normal: *das Auto **von meinem** Bruder*. In exam texts, use the genitive two or three times. It's an easy way to show level.
+Some prepositions need it: ***wegen** des Regens, **trotz** des Regens, **während** des Konzerts*.
++ Der Titel des Bildes gefällt mir nicht. // I don't like the title of the picture.
++ Das ist die Wohnung meiner Schwester. // That's my sister's flat.
++ Wegen des schlechten Wetters war das Museum voll. // Because of the bad weather the museum was full.
+= Am Ende {des} Jahr{es} fahren wir nach Hamburg. (das Jahr)
+= Die Farben {der} Bilder sind sehr hell. (die Bilder)
+? Der Hund ___ Nachbarn bellt. | meines | meiner | meinem // *Der Nachbar* is masculine: *meines Nachbarn*.
+? Trotz ___ gingen wir spazieren. | des Regens | dem Regen nach | der Regen
+> Say it with the genitive: das Atelier von dem Künstler => das Atelier des Künstlers
+
+== Talking about art without big words
+| what | *Das Bild zeigt … / Man sieht … / Es geht um …* |
+| how it's made | *Es ist aus Holz / auf Leinwand / Es wurde fotografiert.* |
+| effect | *Es wirkt ruhig, traurig, lebendig. Es erinnert mich an …* |
+| judgement | *Es spricht mich an. / Ich kann damit nichts anfangen.* |
+*Es geht um* + accusative is your best friend for films, books and exhibitions: *In dem Film geht es um eine Familie, die …*
++ In der Ausstellung geht es um das Leben im Hafen. // The exhibition is about life in the port.
++ Das Bild wirkt auf mich sehr ruhig. // The picture seems very calm to me.
++ Mit moderner Kunst kann ich wenig anfangen. // Modern art doesn't do much for me.
+? In dem Buch ___ eine Reise. | geht es um | handelt es um | ist es von
+= Das Foto erinnert mich {an} meine Kindheit.
+? *Ich kann damit nichts anfangen* means | it says nothing to me | I can't start the machine | I have no time
+
+== say wurde and würde
+The dots decide between "was" and "would": *Das Haus **wurde** verkauft* (it was sold) and *Ich **würde** das Haus verkaufen* (I would sell it).
+**u** in *wurde*: lips round, tongue at the back. **ü** in *würde*: lips round, tongue in front as for *i*. Go back and forth: *wurde – würde – wurde – würde*. In writing the dots are the most expensive two dots in the exam, because the meaning changes.
++ Das Bild wurde verkauft. // The picture was sold.
++ Ich würde das Bild nicht verkaufen. // I wouldn't sell the picture.
++ Wo wurden die Flaschen gefunden? // Where were the bottles found?
+? "The house was built in 1900." Which form? | wurde | würde | werde
+
+== exam B1 Hören Teil 2: the tour you hear once
+You hear one person, for example a guide in a museum or a speaker at an information evening. There are **five questions with three answers each**. The recording is played **once**.
+**Before**: you have a minute to read. Underline the **key word in each question**, not in the answers. Then say to yourself what is being asked: a time? a reason? a rule?
+**During**: the questions follow the order of the talk. As soon as you hear the topic of question 2, question 1 is over. Decide and go on.
+**Worked example.** *Was dürfen die Besucher im Atelier? a) fotografieren b) die Bilder berühren c) mit den Künstlern sprechen.* You hear: *Fotos sind hier leider nicht erlaubt, und fassen Sie bitte nichts an. Aber fragen Sie die Künstlerinnen ruhig, die freuen sich!* Right is **c**. All three topics are mentioned, two of them are forbidden. *Ruhig* here means "go ahead".
+**Traps**: numbers that are corrected (*früher drei Euro, jetzt fünf*), *außer* and *nur*, and a word from answer a) in a sentence that says the opposite.
+**If you're lost**: mark any answer and jump to the next topic. An empty box can never be right.
+
+== mistakes
+Das Haus wurde in 1888 gebaut. => Das Haus wurde 1888 gebaut. // Years without *in*.
+Das Bild ist gemalt geworden. => Das Bild ist gemalt worden. // Passive *Perfekt*: *worden*.
+Ich wurde von meinem Freund geholfen. => Mir wurde von meinem Freund geholfen. // Dative stays dative.
+Das ist Anna's Tasche. => Das ist Annas Tasche. // No apostrophe with names.
+Wegen dem Stau kam ich zu spät. => Wegen des Staus kam ich zu spät. // You'll hear the dative, but write the genitive.
+
+== role After the exhibition|f2|You've visited an exhibition with a friend. She didn't like it, you did.
+< Also ehrlich, das war doch nur Müll! // Honestly, that was just rubbish!
+> Admit that at first you'd have taken it for rubbish too. => Ehrlich gesagt, zuerst hätte ich es auch für Müll gehalten.
+< Und jetzt? Was gefällt dir daran? // And now? What do you like about it?
+> The pictures were made from things that were found in the harbour. => Die Bilder wurden aus Dingen gemacht, die im Hafen gefunden wurden. || Die Bilder sind aus Dingen gemacht worden, die im Hafen gefunden wurden.
+< Ja, gut, aber das ist doch keine Kunst! // Yes, all right, but that isn't art!
+> The colours of the big picture remind you of the sea. => Die Farben des großen Bildes erinnern mich an das Meer. || Die Farben des großen Bildes erinnern mich ans Meer.
+< Hm. Und wie viel kostet so etwas? // Hm. And how much does something like that cost?
+> The big picture has already been sold. => Das große Bild ist schon verkauft worden. || Das große Bild wurde schon verkauft.
+< Wirklich? Für wie viel? // Really? For how much?
+> You don't know. Suggest a coffee. => Das weiß ich nicht. Wollen wir einen Kaffee trinken? || Keine Ahnung. Gehen wir einen Kaffee trinken?
+
+== test
+=1 Der Dom {wurde} im 12. Jahrhundert {gebaut}. (bauen)
+?1 Hier ___ nicht geraucht werden. | darf | wird | ist
+>1 Passive, *Präteritum*: Jemand stahl mein Rad. => Mein Rad wurde gestohlen.
+~1 Die Briefe müssen heute geschrieben werden. | Heute müssen die Briefe geschrieben werden.
+=2 Das ist das Büro {meines} Chef{s}. (mein)
+?2 Das Ende ___ Geschichte ist traurig. | der | des | die
+?3 *Es geht um eine alte Frau* tells you | what the story is about | where the woman is going | that the woman is ill
+?4 "Would you buy that?" | Würdest du das kaufen? | Wurdest du das kaufen? | Wurde du das kaufen?
+?5 In Hören Teil 2 the recording is played | once | twice | three times
+
+== write
+Hallo Milan,
+gestern war ich in einer Ausstellung, die du unbedingt sehen musst! Sie heißt „Zweites Leben“ und zeigt Möbel, die aus Müll gebaut wurden. Am besten hat mir ein Sessel gefallen, der aus alten Jeans gemacht worden ist. Die Idee des Künstlers finde ich toll, weil er uns zeigt, wie viel wir wegwerfen. Die Ausstellung läuft noch bis Sonntag. Hast du Lust, am Samstag mit mir hinzugehen? Ich würde sie mir gern noch einmal ansehen.
+Liebe Grüße
+Agnes
+-- One object is described in detail (the armchair), so the reader can see it.
+-- Passive in two tenses and one genitive (*die Idee des Künstlers*), nothing forced.
+-- Describe, give a reason, suggest: the three points of the task in this order.
+
+== speak
+Ich möchte über ein Foto sprechen, das in meiner Küche hängt. Es wurde vor etwa fünfzig Jahren im Dorf meiner Großeltern aufgenommen. Man sieht einen langen Tisch, an dem ungefähr zwanzig Leute sitzen. In der Mitte steht meine Oma, die gerade lacht. Das Bild wirkt sehr lebendig, weil niemand in die Kamera schaut. Ich mag es, weil es mich an die Sommer meiner Kindheit erinnert. Es ist nicht besonders scharf, und eine Ecke ist kaputt. Aber gerade deshalb würde ich es nie gegen ein teures Gemälde tauschen.
+-- What it shows, how it was made, why it matters: the three questions of the task.
+-- *Man sieht … In der Mitte … Das Bild wirkt …* are phrases you can use for any picture in the exam.
+-- *Gerade deshalb* = precisely because of that. A strong ending.
+
+== home
+- Describe how something is made, for example coffee or bread, in five passive sentences.
+- Tell somebody about a film: *Es geht um …*
+- Do Hören Teil 2 of a practice exam, once only, and compare with the transcript.

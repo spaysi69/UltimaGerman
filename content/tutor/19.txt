@@ -1,0 +1,134 @@
+@19|70|The accident: telling events in order, and what would have been
+Welcome to B1. From now on every lesson also trains one part of the real ÖSD exam.
+Herr Sadik has had an accident and must tell a policewoman what happened, step by step. You'll learn to put events in order with *bevor, nachdem, während*, and to talk about things that didn't happen but could have.
+
+== lines
+1 **Beruhigen Sie sich** = calm down. **Der Reihe nach** = one thing after another, in order. Remember this phrase, it's the key to every story.
+2 **Nachdem ich losgefahren war, kam … ein Radfahrer**: the earlier event stands in the *Plusquamperfekt* (*war … losgefahren*), the later one in the normal past. **In meines** = in my car, *mein Auto* without its noun.
+3 **Ist jemand verletzt?** The first question after any accident. *Verletzt* = injured.
+4 **Ohne sich umzudrehen** = without turning round. *Ohne … zu*: same subject, no *dass* needed.
+5 **Zeugen** = witnesses. *Der Zeuge* belongs to the nouns that add *-n*: *den Zeugen*.
+6 **Dort drüben** = over there. **Während sie auf den Bus gewartet hat**: two things at the same time.
+7 **Haben Sie schon Fotos gemacht?** Practical advice in question form.
+8 **Bevor wir die Autos an den Rand gestellt haben**: *bevor* normally takes the same tense as the main clause.
+9 **Abstand halten** = keep a distance. **Wenn er mehr Abstand gehalten hätte, wäre nichts passiert**: the past that didn't happen. *Hätte/wäre* + participle, twice.
+
+== First, then, at the same time: *bevor, nachdem, während, seit, bis, sobald*
+All of them open a subordinate clause, verb last.
+| word | meaning | example |
+| **bevor** | before | *Ich mache Fotos, **bevor** ich das Auto bewege.* |
+| **nachdem** | after | ***Nachdem** ich gebremst **hatte**, krachte es.* |
+| **während** | while | ***Während** sie wartete, sah sie alles.* |
+| **seit(dem)** | since | ***Seit** ich den Unfall **hatte**, fahre ich vorsichtiger.* |
+| **bis** | until | *Warten Sie, **bis** die Polizei kommt.* |
+| **sobald** | as soon as | *Ruf an, **sobald** du da bist!* |
+**Nachdem** needs a **time difference**. Main clause in the present → *Perfekt* in the clause: *Nachdem ich gegessen **habe**, gehe ich.* Main clause in the past → *Plusquamperfekt*: *Nachdem ich gegessen **hatte**, ging ich.*
+Before a **noun** you need the preposition instead: ***vor** dem Unfall, **nach** dem Unfall, **während** der Fahrt*.
++ Nachdem wir getankt hatten, fuhren wir weiter. // After we had filled up, we drove on.
++ Während er telefonierte, übersah er die Ampel. // While he was on the phone, he missed the traffic light.
++ Bevor du losfährst, schau in den Spiegel! // Before you drive off, look in the mirror!
++ Warte bitte, bis ich geparkt habe. // Please wait until I have parked.
+= Nachdem ich den Führerschein {gemacht} {hatte}, kaufte ich ein Auto. (machen)
+? ___ des Unfalls war niemand auf der Straße. | Während | Als | Nachdem // A noun follows, so you need the preposition.
+? ___ ich in Wien lebe, habe ich kein Auto mehr. | Seit | Bevor | Als
+~ Bevor wir losfahren, müssen wir tanken.
+> Join with *nachdem*: Er stieg aus. Dann rief er die Polizei. => Nachdem er ausgestiegen war, rief er die Polizei.
+
+== What if? Unreal conditions
+| real, possible | *Wenn ich ein Auto **habe**, **fahre** ich ans Meer.* |
+| unreal now | *Wenn ich ein Auto **hätte**, **würde** ich ans Meer **fahren**.* |
+| unreal past | *Wenn ich ein Auto **gehabt hätte**, **wäre** ich ans Meer **gefahren**.* |
+For the past you take the *Perfekt* and turn *habe* into *hätte*, *bin* into *wäre*. That's the whole rule: *ich habe gebremst → ich **hätte** gebremst; ich bin gefahren → ich **wäre** gefahren*.
+You can drop *wenn*. Then the verb jumps to the front: ***Hätte** er Abstand gehalten, wäre nichts passiert.*
++ Wenn Benzin gratis wäre, gäbe es noch mehr Stau. // If petrol were free, there would be even more traffic jams.
++ Wenn ich früher gebremst hätte, wäre nichts passiert. // If I had braked earlier, nothing would have happened.
++ Ohne Handy hätten wir keine Hilfe gerufen. // Without a phone we wouldn't have called for help.
+= Wenn ich mehr Zeit {hätte}, {würde} ich mit dem Zug fahren. (now)
+= Wenn du angerufen {hättest}, {wäre} ich sofort gekommen. (past)
+? Wir ___ den Zug nicht verpasst, wenn wir früher aufgestanden wären. | hätten | wären | haben
+> Say what would have been: Er war müde. Er hatte einen Unfall. => Wenn er nicht müde gewesen wäre, hätte er keinen Unfall gehabt.
+
+== A breakdown: the words that help
+| *Ich habe eine Panne.* | My car has broken down. |
+| *Der Motor springt nicht an.* | The engine won't start. |
+| *Der Reifen ist platt. (A: Ich habe einen Patschen.)* | The tyre is flat. |
+| *das Warndreieck aufstellen, die Warnweste anziehen* | put up the warning triangle, put on the vest |
+| *Können Sie mich abschleppen?* | Can you tow me? |
+| *Ich stehe auf der A1, Richtung Salzburg, bei Kilometer 52.* | position |
+| *Wer hatte Vorrang? (D: Vorfahrt)* | Who had right of way? |
+Never say *Ich bin schuld* at the scene, not even to be polite. Describe what happened: *Ich bin geradeaus gefahren, der andere kam von rechts.*
++ Mein Auto springt nicht an, können Sie mir helfen? // My car won't start, can you help me?
++ Ich stehe auf der Autobahn Richtung Graz. // I'm on the motorway towards Graz.
++ Wir müssen den Unfallbericht gemeinsam ausfüllen. // We have to fill in the accident report together.
+? *Vorrang* is in Germany | Vorfahrt | Vorsicht | Vordergrund
+= Bitte {stellen} Sie das Warndreieck {auf}! (aufstellen)
+? After an accident the best sentence is | Ich bin langsam geradeaus gefahren. | Entschuldigung, ich bin an allem schuld. | Sie können nicht Auto fahren!
+
+== say The melody of a long story
+When you tell events in order, each step ends **halfway up**, and only the last one falls: *Ich bin losgefahren ↗, dann kam ein Radfahrer ↗, ich habe gebremst ↗, und das Auto hinter mir ist in meines gefahren ↘.*
+If your voice falls after every sentence, listeners think you've finished and start talking. In the oral exam this small detail keeps your turn.
++ Ich habe gebremst, bin ausgestiegen und habe die Polizei gerufen. // I braked, got out and called the police.
++ Nachdem alle ausgestiegen waren, war es ganz still. // After everybody had got out, it was very quiet.
++ Wenn ich das gewusst hätte, wäre ich zu Hause geblieben. // If I had known that, I would have stayed at home.
+
+== exam B1 Lesen Teil 1 and Schreiben Aufgabe 1
+**Lesen Teil 1** is a personal text, usually a blog or an email of about 300 words, with **six statements: richtig oder falsch?** Plan ten minutes.
+**1.** Read the six statements first and underline what could be false: who, when, how often, why. **2.** Read the text once without stopping. **3.** The statements follow the text, so go through it paragraph by paragraph.
+Example. Text: *Eigentlich wollten wir am Freitag fahren, aber dann hat Papa doch noch frei bekommen, und wir waren schon am Donnerstag da.* Statement: *Die Familie ist am Freitag angekommen.* **Falsch.** *Freitag* is in the text, but it was only the plan. Words such as *eigentlich, fast, beinahe, wollte* announce exactly such traps.
+**Schreiben Aufgabe 1** is an email to a friend, 80 words in 20 minutes, with **three points**. Two minutes of planning, fourteen of writing, four of checking.
+| greeting + opening | *Liebe Anna, danke für deine Nachricht! Stell dir vor, was uns passiert ist:* |
+| point 1: describe | what happened, *Perfekt*, in order |
+| point 2: give a reason or say how you felt | *Das war …, weil …* |
+| point 3: suggest something | *Sollen wir …? Hättest du Lust, …?* |
+| end | *Liebe Grüße, dein / deine …* |
+Every point gets **two** sentences. Tick them off before you write the goodbye. A missing point costs more than five wrong endings.
+
+== mistakes
+Nachdem ich gegessen habe, ging ich ins Bett. => Nachdem ich gegessen hatte, ging ich ins Bett. // Past in the main clause, so *hatte* in the clause.
+Bevor den Unfall war alles normal. => Vor dem Unfall war alles normal. // Before a noun: *vor* + dative.
+Wenn ich würde Zeit haben, würde ich kommen. => Wenn ich Zeit hätte, würde ich kommen. // *Hätte*, and it stands last.
+Wenn ich das gewusst habe, wäre ich nicht gekommen. => Wenn ich das gewusst hätte, wäre ich nicht gekommen. // Unreal past: *hätte* in the clause too.
+Er ist weggefahren ohne sich umdrehen. => Er ist weggefahren, ohne sich umzudrehen. // *Ohne … zu* + infinitive.
+
+== role Describing an accident|m2|You saw an accident while you were waiting for the tram. A police officer asks you about it.
+< Sie haben den Unfall gesehen? Erzählen Sie bitte der Reihe nach. // You saw the accident? Please tell me in order.
+> You were waiting for the tram when a car came from the left. => Ich habe auf die Straßenbahn gewartet, als ein Auto von links kam. || Während ich auf die Straßenbahn gewartet habe, kam ein Auto von links.
+< Und was ist dann passiert? // And what happened then?
+> The driver was on the phone and didn't see the cyclist. => Der Fahrer hat telefoniert und den Radfahrer nicht gesehen.
+< Sind Sie sicher, dass er telefoniert hat? // Are you sure he was on the phone?
+> Yes. He only put the phone away after he had got out. => Ja. Er hat das Handy erst weggelegt, nachdem er ausgestiegen war.
+< Hat der Radfahrer einen Helm getragen? // Was the cyclist wearing a helmet?
+> Yes. Without a helmet he would have been badly injured. => Ja. Ohne Helm wäre er schwer verletzt gewesen. || Ja, zum Glück. Ohne Helm hätte er sich schwer verletzt.
+< Danke. Können wir Sie anrufen, wenn wir noch Fragen haben? // Thank you. Can we call you if we have more questions?
+> Of course. Offer to write down your number. => Natürlich. Ich schreibe Ihnen meine Nummer auf.
+
+== test
+=1 Nachdem wir {angekommen} {waren}, haben wir gleich gegessen. (ankommen)
+?1 ___ ich Auto fahre, höre ich immer Radio. | Während | Bis | Nachdem
+?1 Warte hier, ___ ich zurückkomme! | bis | seit | bevor nicht
+~2 Wenn ich reich wäre, würde ich weniger arbeiten. | Ich würde weniger arbeiten, wenn ich reich wäre.
+=2 Wenn er langsamer gefahren {wäre}, {hätte} er bremsen können.
+>2 Leave out *wenn*: Wenn ich das gewusst hätte, wäre ich nicht gefahren. => Hätte ich das gewusst, wäre ich nicht gefahren.
+?3 *Der Motor springt nicht an* means | the engine won't start | the engine is too loud | the car jumps
+?5 The text says *Fast wären wir zu spät gekommen.* Statement: *Sie sind zu spät gekommen.* | falsch | richtig
+?5 In Schreiben Aufgabe 1 it is worst if you | leave out one of the three points | write 95 words | make a mistake with an ending
+
+== write
+Liebe Sara,
+stell dir vor, was uns im Urlaub passiert ist! Mitten auf der Autobahn ist unser Auto stehen geblieben. Nachdem wir zwei Stunden in der Hitze gewartet hatten, kam endlich der Pannendienst. Zum Glück konnte der Mechaniker den Motor reparieren, sonst hätten wir im Auto schlafen müssen! Trotzdem war ich ziemlich gestresst, weil die Kinder die ganze Zeit geweint haben. Nächstes Jahr fahren wir lieber mit dem Zug nach Italien. Hättest du Lust, mitzukommen?
+Liebe Grüße
+deine Ayumi
+-- The three points are easy to find: what happened, how it was solved, a suggestion for next time.
+-- *Nachdem … gewartet hatten, kam …* and *sonst hätten wir …*: two structures from this lesson, both in natural places.
+-- About 80 words. More than 100 doesn't bring extra points, only extra mistakes.
+
+== speak
+Wenn ich kein Auto hätte, würde sich für mich gar nicht so viel ändern, denn ich wohne in der Stadt. Zur Arbeit könnte ich mit der U-Bahn fahren. Schwieriger wäre es am Wochenende, weil meine Eltern auf dem Land leben und dort nur zweimal am Tag ein Bus fährt. Und wenn Benzin gratis wäre? Dann würden wahrscheinlich alle noch mehr fahren. Es gäbe mehr Staus, und die Luft wäre noch schlechter. Deshalb fände ich es besser, wenn die öffentlichen Verkehrsmittel gratis wären.
+-- It answers both questions of the task with a result each: *würde sich ändern, gäbe es*.
+-- *Und wenn Benzin gratis wäre?* repeats the second question and gives you time to think.
+-- The end turns the idea round. An own thought like that lifts an answer from "correct" to "good".
+
+== home
+- Tell somebody (or your phone) about a small accident or a mishap, with *nachdem, während* and *bevor*.
+- Write four sentences about your life that begin with *Wenn ich damals … hätte / wäre*.
+- Do Schreiben Aufgabe 1 of a B1 practice exam with a 20-minute timer.

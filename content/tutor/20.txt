@@ -1,0 +1,130 @@
+@20|70|Commuting: weighing up both sides
+Frau Szabó lives in Hungary and works in Austria. On the radio she explains what speaks for it and what against it, and every one of her sentences balances two things. You'll learn the paired connectors that make B1 texts sound grown-up, the infinitive with *zu* and *um … zu*, and the most important writing task of the exam: your opinion in a forum.
+
+== lines
+1 **Der Alltag** = everyday life. **Wie sieht Ihr Alltag aus?** asks for a description, not for a look.
+2 **Um halb fünf** = 4.30. **Sowohl mein Mann als auch ich** = both my husband and I. **Je früher …, desto weniger …** = the earlier … the less …: verb last in the first part, directly after the comparative in the second.
+3 **Einfach** here means "simply, just". **Ziehen** = to move.
+4 **Darüber haben wir gesprochen**: *sprechen über*, and *darüber* stands for the whole idea. **Einerseits … andererseits**: each is followed by the verb. **Außerdem** adds another reason.
+5 **Deutlich mehr** = considerably more. A good word for comparing numbers.
+6 **Doppelt so viel** = twice as much. **Allerdings** = however, a limitation. **Ich musste mein Diplom anerkennen lassen**: *lassen*, because somebody else does it.
+7 **Was raten Sie anderen?** *Raten* + dative = advise.
+8 **Weder … noch** = neither … nor. **Aushalten** = to bear. **Ob man es wirklich aushält**: *ob* because it's an open yes/no question.
+
+== Connectors that come in pairs
+| pair | meaning | example |
+| **sowohl … als auch** | both … and | *Ich mag **sowohl** die Stadt **als auch** das Land.* |
+| **nicht nur …, sondern auch** | not only … but also | *Er arbeitet **nicht nur** hier, **sondern auch** in Graz.* |
+| **weder … noch** | neither … nor | *Ich habe **weder** Zeit **noch** Geld.* |
+| **entweder … oder** | either … or | ***Entweder** ich ziehe um, **oder** ich pendle.* |
+| **zwar …, aber** | it's true … but | *Der Weg ist **zwar** weit, **aber** ich kann lesen.* |
+| **einerseits …, andererseits** | on the one hand … | ***Einerseits spare** ich Geld, **andererseits verliere** ich Zeit.* |
+| **je …, desto** | the … the | ***Je** länger der Weg **ist**, **desto müder** bin ich.* |
+*Zwar …, aber* is the most useful pair for your opinion: you admit something, then you make your point. *Je …, desto* always needs two comparatives.
++ Pendeln kostet zwar Zeit, aber ich verdiene mehr. // Commuting does cost time, but I earn more.
++ Je mehr ich übe, desto sicherer werde ich. // The more I practise, the more confident I become.
++ Im Zug kann man nicht nur lesen, sondern auch schlafen. // On the train you can not only read but also sleep.
++ Wir haben weder ein Auto noch ein Fahrrad. // We have neither a car nor a bicycle.
+? Ich spreche ___ Deutsch als auch Ungarisch. | sowohl | nicht nur | weder
+= Die Wohnung ist {zwar} klein, {aber} sehr hell.
+? Je später es wird, ___ | desto müder werde ich. | desto ich werde müder. | desto müde ich werde.
+> Join with *weder … noch*: Ich habe keinen Hund. Ich habe keine Katze. => Ich habe weder einen Hund noch eine Katze.
+~ Einerseits spare ich Geld, andererseits verliere ich viel Zeit.
+
+== *zu* + infinitive, *um … zu* and *damit*
+Three reasons to use an infinitive group:
+**after certain verbs and phrases**: *Ich habe beschlossen, um**zu**ziehen. Es ist anstrengend, jeden Tag **zu** pendeln. Ich habe keine Lust, so früh auf**zu**stehen.*
+**for a purpose**: ***um … zu***: *Ich pendle, **um** mehr **zu verdienen**.*
+**"without" and "instead of"**: *ohne … zu, statt … zu*.
+The subject must be the same in both parts. If it isn't, use **damit** or **dass**:
+*Ich stehe früh auf, **um** den Zug **zu** erreichen.* (I – I)
+*Ich stehe früh auf, **damit** die Kinder pünktlich in der Schule sind.* (I – the children)
+And don't mix up **um zu** and **weil**: *um zu* names a goal, *weil* a reason that already exists.
++ Ich lerne Deutsch, um in Österreich zu arbeiten. // I'm learning German in order to work in Austria.
++ Wir sprechen leise, damit das Baby schläft. // We speak quietly so that the baby sleeps.
++ Es lohnt sich, das vorher auszuprobieren. // It's worth trying that out beforehand.
+= Sie fährt nach Eisenstadt, {um} dort {zu} arbeiten.
+? Ich erkläre es noch einmal, ___ alle es verstehen. | damit | um | dass zu
+> Join with *um … zu*: Ich spare. Ich möchte eine Wohnung kaufen. => Ich spare, um eine Wohnung zu kaufen.
+? Es ist nicht leicht, jeden Tag um vier ___ . | aufzustehen | zu aufstehen | aufstehen
+
+== Giving your opinion like an adult
+| open | *Meiner Meinung nach … / Ich bin der Meinung, dass … / Ich finde, dass …* |
+| reason | *Der Hauptgrund ist, dass … / Außerdem …* |
+| example | *Zum Beispiel … / Ein Kollege von mir …* |
+| other side | *Natürlich stimmt es, dass …, aber … / Auf der anderen Seite …* |
+| conclusion | *Deshalb … / Alles in allem …* |
+After *meiner Meinung nach* comes the **verb**: *Meiner Meinung nach **ist** das falsch.* After *ich bin der Meinung, dass* the verb goes to the end. Many people mix the two up. Choose one and learn it by heart.
++ Meiner Meinung nach ist Pendeln besser als sein Ruf. // In my opinion commuting is better than its reputation.
++ Ich bin der Meinung, dass jeder selbst entscheiden sollte. // I believe everybody should decide for themselves.
++ Natürlich kostet das Geld, aber es lohnt sich. // Of course it costs money, but it's worth it.
+? Meiner Meinung nach ___ | sollte man umziehen. | man sollte umziehen. | dass man umziehen sollte.
+= Ich {bin} der Meinung, {dass} Homeoffice viele Vorteile hat.
+~ Der Hauptgrund ist, dass ich Zeit spare.
+
+== say Contrast needs stress
+With paired connectors the voice puts both sides on a scale. The **contrasting words** get the stress, not the connectors: *Einerseits spare ich **GELD**, andererseits verliere ich **ZEIT**. Der Weg ist zwar **WEIT**, aber **SCHÖN**.*
+After the first half the voice stays up. The listener hears: "the second part is coming".
++ Einerseits spare ich Geld, andererseits verliere ich Zeit. // On the one hand I save money, on the other I lose time.
++ Je früher ich fahre, desto weniger Verkehr gibt es. // The earlier I go, the less traffic there is.
++ Nicht nur mein Mann pendelt, sondern auch ich. // Not only my husband commutes, but I do too.
+
+== exam B1 Schreiben Aufgabe 2: your opinion in a forum
+You read a short post by another person and answer with **about 80 words in 25 minutes**. It is worth 40 of the 100 points, as much as the email in Aufgabe 1, so learn the five-step plan:
+| 1 | opinion | one sentence, clear |
+| 2 | reason + example | two sentences, the example from your own life |
+| 3 | the other side | *Natürlich …, aber …* |
+| 4 | second reason or a comparison | *Bei uns in … ist das anders.* |
+| 5 | conclusion | *Deshalb …* |
+**Worked example.** Topic: *Sollte man für den Job umziehen?*
+*1 Ich finde, dass man das gut überlegen sollte. 2 Ein Freund von mir ist wegen einer Stelle nach Linz gezogen, und nach drei Monaten war er sehr einsam. 3 Natürlich ist eine gute Arbeit wichtig, aber ohne Freunde macht sie nicht glücklich. 4 In meiner Heimat wohnen viele Familien sogar im selben Haus. 5 Deshalb würde ich zuerst ein halbes Jahr pendeln.*
+**Traps**: copying sentences from the post (they don't count), starting with a long introduction, forgetting the opinion itself. Use *ich*, and *du* or *ihr* only if you address the writer.
+Check at the end: five connectors? verb position after each of them?
+
+== mistakes
+Meiner Meinung nach, man soll umziehen. => Meiner Meinung nach soll man umziehen. || Meiner Meinung nach sollte man umziehen. // No comma, and the verb comes second.
+Je mehr ich lerne, desto ich verstehe mehr. => Je mehr ich lerne, desto mehr verstehe ich. // *Desto* + comparative + verb.
+Ich pendle für mehr Geld zu verdienen. => Ich pendle, um mehr Geld zu verdienen. // Purpose: *um … zu*, never *für … zu*.
+Ich möchte, um du mir hilfst. => Ich möchte, dass du mir hilfst. // Different subjects: *dass*.
+Ich habe nicht Zeit noch Geld. => Ich habe weder Zeit noch Geld. // *Weder* already contains the negation.
+
+== role Move or commute?|f2|A friend has been offered a job in Salzburg, but lives in Linz. She asks for your opinion.
+< Ich habe eine Stelle in Salzburg bekommen! Aber soll ich wirklich umziehen? // I've got a job in Salzburg! But should I really move?
+> Congratulate her. Say that commuting costs time, but she would keep her friends. (zwar … aber) => Herzlichen Glückwunsch! Pendeln kostet zwar Zeit, aber du würdest deine Freunde behalten.
+< Stimmt. Die Fahrt dauert nur etwas mehr als eine Stunde. // That's true. The journey only takes a little more than an hour.
+> On the train she could not only read but also work. => Im Zug könntest du nicht nur lesen, sondern auch arbeiten.
+< Aber die Monatskarte ist teuer. // But the monthly ticket is expensive.
+> Flats in Salzburg are even more expensive. => Die Wohnungen in Salzburg sind noch teurer. || Aber Wohnungen in Salzburg sind noch viel teurer.
+< Also würdest du pendeln? // So you'd commute?
+> In your opinion she should first try it out for three months. => Meiner Meinung nach solltest du es zuerst drei Monate ausprobieren.
+< Und wenn ich es nicht aushalte? // And if I can't stand it?
+> Then she can still move. => Dann kannst du immer noch umziehen. || Dann kannst du ja immer noch umziehen.
+
+== test
+=1 Je {länger} ich hier wohne, {desto} besser gefällt es mir. (lang)
+?1 Ich trinke ___ Kaffee noch Tee. | weder | entweder | nicht
+~1 Entweder fahre ich mit dem Zug, oder ich bleibe zu Hause. | Ich fahre entweder mit dem Zug, oder ich bleibe zu Hause.
+=2 Ich habe beschlossen, weniger {zu} {arbeiten}. (arbeiten)
+?2 Er geht joggen, ___ gesund zu bleiben. | um | damit | für
+?2 Ich schreibe es auf, ___ du es nicht vergisst. | damit | um | sodass zu
+>3 Start with *Meiner Meinung nach*: Homeoffice ist praktisch. => Meiner Meinung nach ist Homeoffice praktisch.
+?3 The best word to add one more reason is | außerdem | trotzdem | allerdings
+?5 In the forum task you should | give a clear opinion and an example | copy the best sentences from the post | write only about facts
+
+== write
+Liebe Alle,
+meiner Meinung nach ist Pendeln besser als Umziehen, wenn die Fahrt nicht länger als eine Stunde dauert. Ich fahre selbst jeden Tag von Baden nach Wien. Im Zug kann ich nicht nur lesen, sondern auch Vokabeln lernen. Natürlich ist das manchmal anstrengend, vor allem im Winter. Aber wenn ich umziehen würde, müsste ich meine Freunde und meinen Garten aufgeben. Je älter man wird, desto wichtiger wird so etwas. Deshalb rate ich euch: Probiert es zuerst ein paar Monate aus!
+-- The opinion is in the first sentence, and it already has a condition. That is more convincing than "Pendeln ist gut".
+-- *Nicht nur … sondern auch* and *je … desto*: two pairs, each once. More would look learned by heart.
+-- The last line speaks to the readers. A forum is a conversation.
+
+== speak
+Ich möchte über die Vor- und Nachteile von Homeoffice sprechen. Ein großer Vorteil ist, dass man viel Zeit spart. Ich zum Beispiel brauche sonst jeden Tag zwei Stunden für den Weg. Außerdem kann man sich zu Hause besser konzentrieren, wenn man ein eigenes Zimmer hat. Auf der anderen Seite fehlt der Kontakt zu den Kollegen. Manche Probleme löst man schneller beim Kaffee als in zehn Mails. Je länger man allein arbeitet, desto einsamer kann man werden. Alles in allem finde ich zwei Tage Homeoffice pro Woche ideal, denn so hat man beides.
+-- Clear signposts: *Ein großer Vorteil ist … Außerdem … Auf der anderen Seite … Alles in allem …*
+-- Each side has a reason and an example.
+-- The conclusion is a compromise with a number in it. That is easy to remember and easy to defend.
+
+== home
+- Write six sentences about your home town, each with a different pair of connectors.
+- Do Schreiben Aufgabe 2 of a practice exam in 25 minutes and mark your five steps in the margin.
+- Ask somebody for their opinion on commuting and tell them yours.
