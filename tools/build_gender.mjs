@@ -24,7 +24,7 @@ for (const [w, g] of A) {
   let q = grp(g).find(x => x.w.includes(w)) || groups.find(x => x.id === 'adj' && x.w.includes(w)), t = tails[w] || (notail.has(w) || /schaft$/.test(w) ? '' : tail(w, isNoun, known));
   if (t && !tails[w] && gen(t) !== g) t = '';
   why[w] = q && !(e?.[3] && e[1] === g && !/^(male|female|adj|time|young)$/.test(q.id)) ? 'g:' + q.id : e?.[3] && e[1] === g ? 'e:' + e[0] : g === 'f' && /in$/.test(w) && w.length > 5 ? 'e:in' : g === 'm' && f1('stem')[w] ? 's:' + f1('stem')[w] : g === 'f' && f1('tverb')[w] ? 't:' + f1('tverb')[w]
-    : t ? 'c:' + t : g === 'n' && vset.has(w.toLowerCase()) ? 'i:' : f1('loan')[w] ? 'l:' + f1('loan')[w] : e && e[1] === g ? 'e:' + e[0] : e ? 'x:' + e[0] : '0:';
+    : t ? 'c:' + t : g === 'n' && vset.has(w.toLowerCase()) ? 'i:' : f1('loan')[w] && [undefined, null, '', g].includes(gen(f1('loan')[w])) ? 'l:' + f1('loan')[w] : e && e[1] === g ? 'e:' + e[0] : e ? 'x:' + e[0] : '0:';
 }
 for (const x of groups) for (const w of Array.isArray(x.w) ? x.w : Object.keys(x.w)) if (A.has(w) && x.id !== 'adj' && x.art && G[x.art] !== A.get(w)) errs.push(`${x.id}: ${w} is ${ART[A.get(w)]} in the word list`);
 for (const [w, c] of Object.entries(why)) if (c[0] === 'c' && c !== 'c:Teil' && gen(c.slice(2)) && !gen(c.slice(2)).includes(A.get(w))) errs.push(`${w} (${A.get(w)}) → ${c}`);

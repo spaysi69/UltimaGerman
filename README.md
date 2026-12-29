@@ -23,8 +23,9 @@ The look comes from the Vienna underground. Each level is a line, each lesson is
 | Part | Content |
 |---|---|
 | Course map | 42 stations: 1–30 follow DaF kompakt neu, 31–42 are the B2 track |
-| Words | 4,577 entries with gender, plural, principal parts, IPA, example and audio, 703 of them with a picture; FSRS spaced repetition |
-| Grammar | 66 topics, 485 exercises |
+| Words | 5,097 entries with gender, plural, principal parts, IPA, example and audio, 791 of them with a picture; FSRS spaced repetition |
+| Grammar | 121 topics with spoken examples, the rule, steps, typical mistakes, exam use and 1,114 exercises; mixed practice across topics |
+| der, die, das | 72 rules with hit rates and exceptions, the reason for 82 % of the 2,629 course nouns, a finder for any noun, memory pictures, seven trainers |
 | Quick practice | 19 generators: articles, endings, cases, verb forms, fixed prepositions, B2 cut-off text, B2 gap letter, dictation and more |
 | Exams | 8 mock papers in the ÖSD format (A1, A2, three B1, three B2) with timer, audio, and the official pass rules |
 | Reading | 135 texts with a tap-a-word dictionary |
@@ -48,6 +49,7 @@ All content is in `content/` as plain text. The scripts in `tools/` turn it into
 | `build_content.py` | lessons, grammar, exams, reference lists |
 | `build_vocab.py`, `verbforms.py` | word lists, verb tables, sentence bank |
 | `build_reading.py` | reading library |
+| `build_gender.mjs` | gender rules, the reason for every noun, the noun finder. Run it after `build_vocab.py` |
 | `build_numbers.py`, `audio_jobs.py`, `encode_audio.py` | number items, list of clips to record, packed MP3 files |
 | `build_pics.py` | pictures for words and menus, from `content/vocab/pics.txt` |
 | `check_vocab.py` | checks the word lists |

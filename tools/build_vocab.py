@@ -4,7 +4,7 @@ import csv,json,re,sys,pickle,collections,os
 R,D,T=sys.argv[1:4]
 sys.path.insert(0,R+'/tools')
 from verbforms import forms
-SEIN=set("""sein bleiben werden gehen kommen fahren fliegen laufen rennen reisen wandern steigen einsteigen aussteigen umsteigen aufstehen einschlafen aufwachen ankommen abfahren abfliegen losfahren mitkommen mitfahren zurückkommen wiederkommen verreisen landen starten passieren geschehen fallen hinfallen stürzen springen klettern schwimmen spazieren reiten umziehen einziehen ausziehen auswandern einwandern zuwandern abwandern zurückkehren aufwachsen wachsen sterben verschwinden auftauchen entstehen gelingen scheitern begegnen folgen fliehen flüchten ausweichen zusammenstoßen platzen explodieren sinken ansteigen steigen zurückgehen aufbrechen eintreten beitreten auftreten zurücktreten ausbrechen einbrechen schmelzen austrocknen vorkommen aussterben erscheinen verlaufen ablaufen erfolgen ausfallen eingehen aufsteigen einfallen schrumpfen altern vereinsamen übersiedeln stolpern abbiegen anreisen abreisen vorbeigehen weggehen fortgehen ausgehen rasen fließen auskommen zurechtkommen entgegenkommen erschrecken erröten kaputtgehen vorgehen umgehen auffallen durchfallen zurückfahren abweichen vorbeigehen dazukommen hinzukommen verblühen eintauchen spazierengehen joggen pendeln bummeln eilen schwinden reifen verfallen anwachsen zunehmen_x""".split())-{'verfallen','ausziehen'}
+SEIN=set("""sein bleiben werden gehen kommen fahren fliegen laufen rennen reisen wandern steigen einsteigen aussteigen umsteigen aufstehen einschlafen aufwachen ankommen abfahren abfliegen losfahren mitkommen mitfahren zurückkommen wiederkommen verreisen landen starten passieren geschehen fallen hinfallen stürzen springen klettern schwimmen spazieren reiten umziehen einziehen ausziehen auswandern einwandern zuwandern abwandern zurückkehren aufwachsen wachsen sterben verschwinden auftauchen entstehen gelingen scheitern begegnen folgen fliehen flüchten ausweichen zusammenstoßen platzen explodieren sinken ansteigen steigen zurückgehen aufbrechen eintreten beitreten auftreten zurücktreten ausbrechen einbrechen schmelzen austrocknen vorkommen aussterben erscheinen verlaufen ablaufen erfolgen ausfallen eingehen aufsteigen einfallen schrumpfen altern vereinsamen übersiedeln stolpern abbiegen anreisen abreisen vorbeigehen weggehen fortgehen ausgehen rasen fließen auskommen zurechtkommen entgegenkommen erschrecken erröten kaputtgehen vorgehen umgehen auffallen durchfallen zurückfahren abweichen vorbeigehen dazukommen hinzukommen verblühen eintauchen spazierengehen joggen pendeln bummeln eilen schwinden reifen verfallen anwachsen zunehmen_x treten loswerden vorbeikommen vergehen weitergehen hingehen""".split())-{'verfallen','ausziehen'}
 nouns=collections.defaultdict(list)
 for r in csv.DictReader(open(D+'/gnx/german_nouns/nouns.csv',encoding='utf8')): nouns[r['lemma']].append(r)
 VB=json.load(open(D+'/german-verbs-dict-3.4.0/package/dist/verbs.json'))
@@ -21,7 +21,7 @@ def level(u): return 'A1' if u<=8 else 'A2' if u<=18 else 'B1' if u<=30 else 'B2
 def bare(s): return re.sub(r'\s*\([^)]*\)','',s).strip()
 out=[];seen=set()
 inline={}
-for f in ['a1','a2','b1','b2','extra','extra2','extra3']:
+for f in ['a1','a2','b1','b2','extra','extra2','extra3','extra4']:
     u=0
     for ln in open(f'{R}/content/vocab/{f}.txt',encoding='utf8'):
         ln=ln.rstrip('\n')

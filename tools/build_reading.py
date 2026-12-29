@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Reading library from Klexikon (CC BY-SA 4.0) and the word-form index for tap-to-look-up.
-Usage: build_reading.py repo klexikon_dir"""
+Usage: build_reading.py repo klexikon_dir/data"""
 import json, re, sys, pathlib, statistics
 import simplemma
 R = pathlib.Path(sys.argv[1]); K = pathlib.Path(sys.argv[2]); D = R/'data'
@@ -45,35 +45,39 @@ sc = sorted(a['score'] for a in out); lo, hi = sc[len(sc)//3], sc[len(sc)*2//3]
 for a in out: a['lv'] = 'A2' if a['score'] < lo else 'B1' if a['score'] < hi else 'B2'; del a['score']
 (D/'reading.json').write_text('[\n' + ',\n'.join(json.dumps(a, ensure_ascii=False, separators=(',', ':')) for a in out) + '\n]', encoding='utf-8')
 print(len(out), 'articles', sum(a['n'] for a in out), 'words', statistics.mean(a['n'] for a in out))
-# word forms
-base = {}; forms = {}
+# word forms: nouns and other words separately, because "Teile" (parts) and "teile" (I share) differ only in the capital letter
+nb = {}; ob = {}; nf = {}; vf = {}
 for lv in ('a1', 'a2', 'b1', 'b2'):
     for x in json.load(open(D/f'vocab-{lv}.json')):
         if x['k'] == 'p': continue
-        w = x['de'].split(',')[0].split('|')[0].strip()
-        base.setdefault(w.removeprefix('sich ').lower(), x['id'])
+        w = re.sub(r' \(.*', '', x['de'].split(',')[0].split('|')[0]).strip()
+        (nb if x['k'] == 'n' else ob).setdefault(w.removeprefix('sich ').lower(), x['id'])
         if x['k'] == 'n' and x.get('pl'):
-            for f in {x['pl'], x['pl'] + 'n', w + 's', w + 'es', w + 'n'}: forms.setdefault(f.lower(), x['id'])
+            for f in {x['pl'], x['pl'] + 'n', w + 's', w + 'es', w + 'n'}: nf.setdefault(f.lower(), x['id'])
 vb = json.load(open(D/'verbs.json')); vb = vb if isinstance(vb, list) else [dict(v, de=k) for k, v in vb.items()]
 for v in vb:
-    i = base.get((v.get('de') or v.get('v') or '').lower())
+    i = ob.get((v.get('de') or v.get('v') or '').lower())
     if not i: continue
     for f in list(v['p']) + list(v['t']) + list(v['k']) + [v['i'], v['pp']]:
-        if f and ' ' not in f: forms.setdefault(f.lower(), i)
+        if f and ' ' not in f: vf.setdefault(f.lower(), i)
 txt = [a['x'] for a in out]
 for L in json.load(open(D/'lessons.json')): txt += [t[2] for t in L['talk']]
 for p in D.glob('exam-*.json'):
     txt.append(re.sub(r'"[a-z]+":', ' ', p.read_text(encoding='utf-8')))
 for s in json.load(open(D/'sentences.json')): txt.append(s[1])
+for t in json.load(open(D/'grammar.json')): txt += [e[0] for e in t['eg']]
 toks = {t for x in txt for t in re.findall(r"[A-Za-zÄÖÜäöüß]+(?:-[A-Za-zÄÖÜäöüß]+)*", x)}
+def find(t, noun):
+    l = t.lower(); A = [nb, nf, ob, vf] if noun else [ob, vf, nb, nf]
+    for m in A:
+        if l in m: return m[l]
+    for c in (simplemma.lemmatize(t, lang='de'), simplemma.lemmatize(l, lang='de')):
+        for m in A[::2]:
+            if c.lower() in m: return m[c.lower()]
 idx = {}; n = 0
-for t in toks:
-    l = t.lower()
-    if l in base: n += 1; continue
-    i = forms.get(l)
-    if not i:
-        for c in (simplemma.lemmatize(t, lang='de'), simplemma.lemmatize(l, lang='de')):
-            if c.lower() in base: i = base[c.lower()]; break
-    if i: idx[l] = i; n += 1
+for l in {t.lower() for t in toks}:
+    lo = find(l, False); up = find(l.capitalize(), True); n += bool(lo or up)
+    if lo and ob.get(l) != lo and not (l not in ob and l in nb and nb[l] == lo): idx[l] = lo
+    if up and up != lo and nb.get(l) != up: idx[l.capitalize()] = up
 (D/'forms.json').write_text(json.dumps(idx, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 print(len(toks), 'tokens', n, 'covered', len(idx), 'forms')

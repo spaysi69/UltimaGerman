@@ -18,7 +18,7 @@ SPECIAL = {
  'sollen': ('soll sollst soll sollen sollt sollen', 'sollte solltest sollte sollten solltet sollten', 'sollte solltest sollte sollten solltet sollten', '', 'gesollt'),
  'mögen': ('mag magst mag mögen mögt mögen', 'mochte mochtest mochte mochten mochtet mochten', 'möchte möchtest möchte möchten möchtet möchten', '', 'gemocht')}
 INSEP = 'be er ver zer ent emp ge miss über unter hinter wider voll'.split()
-SEP = 'wiederauf auseinander entgegen zusammen herunter herüber überein hervor heraus hinaus hinein herein hinzu voraus voran vorbei vorher vorwärts zurecht zurück nieder kennen weiter kaputt gleich wieder preis statt durch dazu fern fest fort hoch teil wahr wohl weg weh leid nach auf aus bei dar ein her hin los mit vor ab an um zu'.split()
+SEP = 'wiederauf sicher auseinander entgegen zusammen herunter herüber überein hervor heraus hinaus hinein herein hinzu voraus voran vorbei vorher vorwärts zurecht zurück nieder kennen weiter kaputt gleich wieder preis statt durch dazu fern fest fort hoch teil wahr wohl weg weh leid nach auf aus bei dar ein her hin los mit vor ab an um zu'.split()
 FORCE_INSEP = set('wiederholen umarmen umgeben umwerben umfassen durchsuchen durchqueren umkreisen'.split())
 NOPREF = set('bellen beugen beuten beten betteln beben ernten erben entern'.split())
 WEAK = set('gehorchen recyceln beantragen beauftragen veranlassen begleiten erschaffen_x bereiten bewegen beinhalten vereinbaren'.split())
@@ -56,7 +56,7 @@ def forms(w, known):
         b = w[len(q):]
         if w.startswith(q) and len(b) > 3 and (b in IRR or b in SPECIAL or any(b.startswith(z) and b[len(z):] in IRR for z in ('ver', 'be', 'er'))) and w not in NOPREF:
             f = forms(b, known); return dict(p=[q + x for x in f['p']], t=[q + x for x in f['t']], k=[q + x for x in f['k']], i=q + f['i'], pp=q + (f['pp'][2:] if f['pp'].startswith('ge') else f['pp']))
-        if w.startswith(q) and len(b) > 3 and w not in NOPREF and not (q == 'ge' and w not in ('gehören', 'gefährden', 'gestalten', 'gewöhnen', 'genehmigen', 'gebrauchen', 'gelangen', 'gewährleisten', 'gestehen', 'genügen')): return weak(w, False)
+        if w.startswith(q) and len(b) > 3 and w not in NOPREF and not (q == 'ge' and w not in ('gehören', 'gefährden', 'gestalten', 'gewöhnen', 'genehmigen', 'gebrauchen', 'gelangen', 'gewährleisten', 'gestehen', 'genügen', 'gestatten', 'gelingen', 'geschehen', 'gedeihen')): return weak(w, False)
     return weak(w)
 def sepf(f, q):
     s = ' ' + SPLIT.get(q, q); pp = f['pp']; return dict(p=[x + s for x in f['p']], t=[x + s for x in f['t']], k=[x + s for x in f['k']], i=(f['i'] + s) if f['i'] else '', pp=q + pp)

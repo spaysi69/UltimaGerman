@@ -19,6 +19,7 @@
 = Otter | der: otter | die: viper
 = Heide | die: heath | der: pagan
 ~ E-Mail | die: in Germany | das: in Austria and Switzerland
+~ Mail | die: in Germany | das: in Austria and Switzerland
 ~ SMS | die: in Germany | das: in Austria and Switzerland
 ~ Joghurt | der: in Germany | das: in Austria and Switzerland
 ~ Cola | die: in Germany | das: in Austria and Switzerland

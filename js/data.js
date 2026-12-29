@@ -16,9 +16,9 @@ let F;
 export async function lookup() {
   if (F) return F;
   const [v, forms] = await Promise.all([vocab(), load('forms')]);
-  const base = new Map();
-  for (const x of v.all) { const w = x.de.split(',')[0].split('|')[0].trim().replace(/^sich /, '').toLowerCase(); if (!base.has(w)) base.set(w, x); }
-  return F = t => { const l = t.toLowerCase(); return base.get(l) || v.by.get(forms[l]) || null; };
+  const N = new Map(), O = new Map(); // "Teile" (parts) and "teile" (I share) differ only in the capital letter
+  for (const x of v.all) { const w = x.de.split(',')[0].split('|')[0].replace(/ \(.*/, '').trim().replace(/^sich /, '').toLowerCase(), m = x.k === 'n' ? N : O; if (!m.has(w)) m.set(w, x); }
+  return F = t => { const l = t.toLowerCase(), f = k => v.by.get(forms[k]); return (t[0] === l[0] ? O.get(l) || f(l) || N.get(l) : N.get(l) || f(l[0].toUpperCase() + l.slice(1)) || O.get(l) || f(l)) || null; };
 }
 export const shown = x => (x.k === 'n' && x.art ? x.art + ' ' : '') + x.de;
 export const pluralOf = x => x.pl === 'pl' ? 'nur Plural' : x.pl && !x.pl.startsWith('-') ? 'die ' + x.pl : '';

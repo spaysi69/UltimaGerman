@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Packs synthesized clips into audio/<pack>.mp3 plus audio/index.json {pack: {clip: [offset, length, seconds, [line starts]]}}.
 Usage: encode_audio.py <pcm dir> <jobs.json> <repo> [kbps] [changed]. Clips in fix-* packs replace the originals.
-With "changed", only packs with clips that aren't in index.json yet are made again."""
+With "changed", only new packs and packs with takes newer than index.json are made again."""
 import json, sys, pathlib, lameenc, numpy as np
 from concurrent.futures import ProcessPoolExecutor
 P, R = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[3]) / 'audio'; KB = int(sys.argv[4]) if len(sys.argv) > 4 else 24
@@ -26,7 +26,7 @@ def pack(p):
     (R / f'{p}.mp3').write_bytes(out); return p, ix, sec
 if __name__ == '__main__':
     R.mkdir(exist_ok=True); I = {}; T = 0; todo = sorted(want)
-    if sys.argv[5:] == ['changed']: I = json.load(open(R / 'index.json')); redo = {k.split('|')[0] for f in P.glob('fix-4*.json') for k in json.load(open(f))[0]}; todo = [p for p in todo if p in redo or p not in I]
+    if sys.argv[5:] == ['changed']: I = json.load(open(R / 'index.json')); redo = {k.split('|')[0] for f in P.glob('fix-*.json') if f.stat().st_mtime > (R / 'index.json').stat().st_mtime for k in json.load(open(f))[0]}; todo = [p for p in todo if p in redo or p not in I]
     with ProcessPoolExecutor(2) as ex:
         for p, ix, s in ex.map(pack, todo):
             if ix is None: print('not ready:', p); continue

@@ -1,0 +1,447 @@
+@1
+Deutschland|Germany||Ich komme aus Deutschland.||I come from Germany.
+Frankreich|France||Meine Kollegin kommt aus Frankreich.||My colleague comes from France.
+England|England||Mein Freund lebt in England.||My friend lives in England.
+Italien|Italy||Im Sommer fahren wir nach Italien.||In summer we go to Italy.
+Spanien|Spain||In Spanien ist es im Sommer sehr heiß.||It's very hot in Spain in summer.
+Polen|Poland||Meine Nachbarn kommen aus Polen.||My neighbours come from Poland.
+Europa|Europe||Österreich liegt mitten in Europa.||Austria is in the middle of Europe.
+die USA|pl|the USA||Er studiert in den USA.||He is studying in the USA.
+Französisch|French (language)||Sprechen Sie Französisch?||Do you speak French?
+Spanisch|Spanish (language)||Ich lerne seit einem Jahr Spanisch.||I've been learning Spanish for a year.
+Italienisch|Italian (language)||Sie spricht gut Italienisch.||She speaks Italian well.
+Russisch|Russian (language)||Meine Oma spricht Russisch.||My grandma speaks Russian.
+Türkisch|Turkish (language)||Zu Hause sprechen wir Türkisch.||We speak Turkish at home.
+Arabisch|Arabic (language)||Arabisch schreibt man von rechts nach links.||Arabic is written from right to left.
+ihr|you (several people you know)||Woher kommt ihr?||Where are you from?
+Sie|you (formal)||Wie heißen Sie?||What is your name?
+@2
+der Kuli|Kulis|ballpoint pen (informal)||Hast du einen Kuli für mich?||Have you got a pen for me?
+das Mail|Mails|e-mail (Austria, short form)|A||Ich schicke Ihnen ein Mail.||I'll send you an e-mail.
+das Fax|Faxe|fax||Schicken Sie uns bitte ein Fax.||Please send us a fax.
+der Meter|Meter|metre||Das Zimmer ist vier Meter lang.||The room is four metres long.
+der Kilometer|Kilometer|kilometre||Bis Graz sind es noch zehn Kilometer.||It's another ten kilometres to Graz.
+die Million|Millionen|million||Wien hat rund zwei Millionen Einwohner.||Vienna has around two million inhabitants.
+@3
+das Essen|Essen|food, meal||Das Essen schmeckt sehr gut.||The food tastes very good.
+die Cola|Colas|cola||Eine Cola ohne Eis, bitte.||A cola without ice, please.
+das Würstchen|Würstchen|small sausage||Zum Würstchen gibt es Senf.||The sausage comes with mustard.
+das Pfund|Pfund|pound (500 g)||Ein Pfund Tomaten, bitte.||A pound of tomatoes, please.
+mehr|more||Ich möchte mehr Deutsch sprechen.||I'd like to speak more German.
+der Korb|Körbe|basket||Die Äpfel sind im Korb.||The apples are in the basket.
+@4
+ab|from (a time or place) on||Das Büro ist ab acht Uhr offen.||The office is open from eight o'clock.
+das Mal|Male|time (occasion)||Das nächste Mal komme ich mit dem Zug.||Next time I'll come by train.
+letzter, letzte, letztes|last||Letzte Woche war ich krank.||Last week I was ill.
+nächster, nächste, nächstes|next||Der nächste Bus kommt um neun.||The next bus comes at nine.
+nun|now, well||Nun beginnt der zweite Teil.||Now the second part begins.
+@5
+weg|away, gone||Mein Schlüssel ist weg.||My key is gone.
+anderer, andere, anderes|other, different||Haben Sie noch eine andere Farbe?||Do you have another colour?
+die Uni|Unis|uni||Sie fährt mit dem Rad zur Uni.||She cycles to uni.
+die Mama|Mamas|mum||Meine Mama ruft jeden Tag an.||My mum calls every day.
+der Papa|Papas|dad||Papa kocht heute.||Dad is cooking today.
+@6
+das Badezimmer|Badezimmer|bathroom||Das Badezimmer hat kein Fenster.||The bathroom has no window.
+das Klo|Klos|loo (informal)||Wo ist hier das Klo?||Where's the loo here?
+eigener, eigene, eigenes|own||Ich habe jetzt ein eigenes Zimmer.||I have my own room now.
+linker, linke, linkes|left (left-hand)||Die linke Tür führt in die Küche.||The left-hand door leads to the kitchen.
+rechter, rechte, rechtes|right (right-hand)||Mein rechter Arm tut weh.||My right arm hurts.
+@7
+die Unterwäsche|-|underwear||Pack genug Unterwäsche ein!||Pack enough underwear!
+fein|fine, delicate||Der Stoff ist sehr fein.||The fabric is very fine.
+brav|good, well-behaved||Der Hund ist ganz brav.||The dog is very well-behaved.
+@8
+v weggehen|to go away, to go out||Am Freitag gehen wir weg.||On Friday we're going out.
+v vorbeikommen|to drop by||Kommst du heute Abend vorbei?||Are you dropping by this evening?
+p Achtung!|Attention! Careful!||Achtung, die Tür schließt!||Attention, the door is closing!
+@9
+hin|there (away from here)||Das Fest ist in Linz. Ich fahre hin.||The party is in Linz. I'm going there.
+her|here (towards me)||Komm bitte her!||Please come here!
+los|off; going on, wrong||Was ist los mit dir?||What's wrong with you?
+das Kompliment|Komplimente|compliment||Danke für das nette Kompliment!||Thanks for the nice compliment!
+der Scherz|Scherze|joke||Das war nur ein Scherz.||That was only a joke.
+der Liebling|Lieblinge|darling, favourite||Der kleine Bruder ist der Liebling der Familie.||The little brother is the family's favourite.
+der Zwilling|Zwillinge|twin||Meine Cousinen sind Zwillinge.||My cousins are twins.
+@10
+drin|inside (spoken German)||Ist noch Milch drin?||Is there any milk left in it?
+raus|out (spoken German)||Raus aus dem Bett!||Get out of bed!
+rein|in (spoken German)||Komm rein, die Tür ist offen!||Come in, the door is open!
+rauf|up (spoken German)||Komm rauf, ich bin im ersten Stock.||Come up, I'm on the first floor.
+runter|down (spoken German)||Geh bitte runter und hol die Post.||Please go down and get the post.
+oberer, obere, oberes|upper||Wir wohnen im oberen Stock.||We live on the upper floor.
+unterer, untere, unteres|lower||Die Teller stehen im unteren Regal.||The plates are on the lower shelf.
+das Brett|Bretter|board||Schneid das Brot auf dem Brett.||Cut the bread on the board.
+der Zaun|Zäune|fence||Um den Garten ist ein Zaun.||There's a fence around the garden.
+@11
+roh|raw||Ich esse keinen rohen Fisch.||I don't eat raw fish.
+das Fett|Fette|fat||Dieser Käse hat wenig Fett.||This cheese has little fat.
+die Nahrung|-|food, nourishment||Der Körper braucht gesunde Nahrung.||The body needs healthy food.
+die Mahlzeit|Mahlzeiten|meal||Nehmen Sie die Tabletten nach den Mahlzeiten.||Take the tablets after meals.
+der Braten|Braten|roast||Am Sonntag gibt es Braten mit Knödeln.||On Sunday there's roast meat with dumplings.
+köstlich|delicious||Der Strudel ist köstlich!||The strudel is delicious!
+v rühren|to stir||Rühren Sie den Teig fünf Minuten.||Stir the dough for five minutes.
+die Kugel|Kugeln|ball; scoop||Zwei Kugeln Eis, bitte.||Two scoops of ice cream, please.
+@12
+die Diskothek|Diskotheken|nightclub||Die Diskothek öffnet um zehn.||The nightclub opens at ten.
+die Bar|Bars|bar||Treffen wir uns an der Bar?||Shall we meet at the bar?
+großzügig|generous||Meine Tante ist sehr großzügig.||My aunt is very generous.
+niedlich|cute||Ist das Kätzchen niedlich!||Isn't the kitten cute!
+schlau|clever, smart||Der Fuchs ist ein schlaues Tier.||The fox is a clever animal.
+gemein|mean||Das war gemein von dir.||That was mean of you.
+neidisch|envious||Er ist neidisch auf ihr neues Auto.||He is envious of her new car.
+@13
+v treten|to step; to kick||Er ist mir auf den Fuß getreten.||He stepped on my foot.
+der Rasen|Rasen|lawn||Am Samstag mäht er den Rasen.||On Saturday he mows the lawn.
+v stehen bleiben|to stop, to stand still||Meine Uhr ist stehen geblieben.||My watch has stopped.
+v sich hinsetzen|to sit down||Setz dich hin und ruh dich aus!||Sit down and have a rest!
+v sich hinlegen|to lie down||Ich lege mich eine halbe Stunde hin.||I'm going to lie down for half an hour.
+der Tunnel|Tunnel|tunnel||Der Zug fährt durch einen langen Tunnel.||The train goes through a long tunnel.
+@14
+der Daumen|Daumen|thumb||Ich drücke dir die Daumen!||I'll keep my fingers crossed for you!
+der Nacken|Nacken|(back of the) neck||Mein Nacken tut vom Sitzen weh.||My neck hurts from sitting.
+der Blutdruck|-|blood pressure||Der Arzt misst den Blutdruck.||The doctor is taking the blood pressure.
+der Herzinfarkt|Herzinfarkte|heart attack||Er hatte vor zwei Jahren einen Herzinfarkt.||He had a heart attack two years ago.
+der Krebs|Krebse|cancer; crab||Rauchen kann Krebs verursachen.||Smoking can cause cancer.
+die Besserung|-|improvement, recovery||Der Arzt rechnet mit einer schnellen Besserung.||The doctor expects a quick recovery.
+bewusstlos|unconscious||Sie war kurz bewusstlos.||She was unconscious for a moment.
+@15
+die Fundsachen|pl|lost property||Fundsachen liegen beim Portier.||Lost property is kept at the porter's desk.
+v nachsehen|to check, to have a look||Ich sehe kurz im Kalender nach.||I'll just check the calendar.
+v wetten|to bet||Ich wette, dass Österreich gewinnt.||I bet Austria wins.
+vorhin|a little while ago||Vorhin hat jemand für dich angerufen.||Someone phoned for you a little while ago.
+aus Versehen|by mistake||Ich habe die Datei aus Versehen gelöscht.||I deleted the file by mistake.
+die Hauptsache|-|the main thing||Hauptsache, du bist gesund.||The main thing is that you're healthy.
+das Tagebuch|Tagebücher|diary||Sie schreibt jeden Abend in ihr Tagebuch.||She writes in her diary every evening.
+@16
+wert|worth||Das Auto ist noch 3000 Euro wert.||The car is still worth 3,000 euros.
+per|by, via||Schicken Sie mir die Rechnung bitte per E-Mail.||Please send me the invoice by e-mail.
+v recht haben|to be right||Du hast recht, es ist schon spät.||You're right, it's already late.
+der Scheck|Schecks|cheque||Kann ich mit Scheck bezahlen?||Can I pay by cheque?
+pleite|broke, bankrupt||Am Monatsende bin ich immer pleite.||At the end of the month I'm always broke.
+besonderer, besondere, besonderes|special, particular||Heute ist ein besonderer Tag.||Today is a special day.
+mittlerer, mittlere, mittleres|middle, medium||Er arbeitet in einer mittleren Firma.||He works in a medium-sized company.
+@17
+stattdessen|instead||Das Kino war voll. Stattdessen sind wir essen gegangen.||The cinema was full. We went for a meal instead.
+woanders|somewhere else||Hier ist es zu laut, gehen wir woanders hin.||It's too loud here, let's go somewhere else.
+meist|mostly, usually||Ich fahre meist mit dem Rad.||I usually go by bike.
+ungern|reluctantly||Ich telefoniere ungern auf Deutsch.||I don't like phoning in German.
+jedenfalls|in any case, anyway||Ich komme jedenfalls mit.||I'm coming along in any case.
+großartig|great, magnificent||Das Konzert war großartig.||The concert was great.
+lächerlich|ridiculous||Der Preis ist doch lächerlich!||The price is ridiculous!
+@18
+die Breite|Breiten|width||Die Breite des Tisches beträgt 90 Zentimeter.||The table is 90 centimetres wide.
+der Ton|Töne|sound, tone||Der Fernseher hat keinen Ton.||The television has no sound.
+das Geräusch|Geräusche|sound, noise||Hörst du das Geräusch?||Can you hear that sound?
+das Seil|Seile|rope||Das Boot hängt an einem Seil.||The boat is tied to a rope.
+der Frosch|Frösche|frog||Am Teich sitzen viele Frösche.||There are a lot of frogs by the pond.
+die Glocke|Glocken|bell||Die Glocken läuten um zwölf.||The bells ring at twelve.
+der Sonnenuntergang|Sonnenuntergänge|sunset||Wir haben den Sonnenuntergang am See gesehen.||We watched the sunset at the lake.
+@19
+anfangs|at first, in the beginning||Anfangs war die neue Arbeit schwer.||At first the new job was hard.
+der Kerl|Kerle|guy (informal)||Er ist ein netter Kerl.||He's a nice guy.
+der Kumpel|Kumpel|mate (informal)||Er geht mit seinen Kumpeln zum Match.||He's going to the match with his mates.
+die Kleinigkeit|Kleinigkeiten|little thing, trifle||Ich habe dir eine Kleinigkeit mitgebracht.||I've brought you a little something.
+v beibringen|to teach (someone something)||Meine Oma hat mir das Kochen beigebracht.||My grandma taught me to cook.
+v kapieren|to get it (informal)||Ich habe die Aufgabe endlich kapiert.||I finally got the exercise.
+verwirrt|confused||Nach der Erklärung war ich noch mehr verwirrt.||After the explanation I was even more confused.
+@20
+das Schreiben|Schreiben|letter (formal)||Ich beziehe mich auf Ihr Schreiben vom 3. Mai.||I refer to your letter of 3 May.
+das Einschreiben|Einschreiben|registered letter||Bitte schicken Sie die Kündigung per Einschreiben.||Please send the notice by registered post.
+die Kosten|pl|costs||Die Kosten sind stark gestiegen.||Costs have risen sharply.
+die Schuld|-|fault, blame, guilt||Es war nicht deine Schuld.||It wasn't your fault.
+die Schulden|pl|debts||Er hat hohe Schulden bei der Bank.||He owes the bank a lot of money.
+v auflegen|to hang up; to put on||Sie hat einfach aufgelegt.||She simply hung up.
+v kontaktieren|to contact||Kontaktieren Sie uns bitte per E-Mail.||Please contact us by e-mail.
+der Irrtum|Irrtümer|mistake, error||Das war leider ein Irrtum.||Unfortunately that was a mistake.
+@21
+die Intelligenz|-|intelligence||Intelligenz allein reicht im Beruf nicht.||Intelligence alone isn't enough at work.
+ausgebildet|trained, qualified||Sie ist ausgebildete Krankenpflegerin.||She is a qualified nurse.
+befriedigend|satisfactory||In Österreich bedeutet die Note Drei „befriedigend“.||In Austria a three means "satisfactory".
+der Assistent|Assistenten|assistant||Mein Assistent schickt Ihnen die Unterlagen.||My assistant will send you the documents.
+v versagen|to fail||In der Prüfung haben meine Nerven versagt.||My nerves failed me in the exam.
+v beeindrucken|to impress||Ihr Vortrag hat alle beeindruckt.||Her talk impressed everyone.
+bewusst|conscious, aware||Das war mir nicht bewusst.||I wasn't aware of that.
+@22
+das Kraftfahrzeug|Kraftfahrzeuge|motor vehicle||Kraftfahrzeuge dürfen hier nicht fahren.||Motor vehicles are not allowed here.
+der Laster|Laster|lorry (informal)||Ein Laster blockiert die Straße.||A lorry is blocking the road.
+der Hubschrauber|Hubschrauber|helicopter||Der Verletzte wurde mit dem Hubschrauber geholt.||The injured man was picked up by helicopter.
+das Rohr|Rohre|pipe||Unter der Küche ist ein Rohr kaputt.||There's a broken pipe under the kitchen.
+dicht|dense; tight||Auf der Autobahn war dichter Nebel.||There was dense fog on the motorway.
+auseinander|apart||Die beiden Dörfer liegen weit auseinander.||The two villages are far apart.
+der Zutritt|-|entry, admittance||Zutritt nur für Personal.||Staff only.
+untersagt|prohibited||Das Betreten der Baustelle ist untersagt.||Entering the building site is prohibited.
+@23
+der Rahm|-|cream (Austria, Switzerland)|A||In die Suppe kommt ein Löffel Rahm.||A spoonful of cream goes into the soup.
+die Versichertenkarte|Versichertenkarten|health insurance card||In Österreich heißt die Versichertenkarte „e-card“.||In Austria the health insurance card is called the "e-card".
+die Zelle|Zellen|cell||Der Körper besteht aus Milliarden von Zellen.||The body consists of billions of cells.
+der Sauerstoff|-|oxygen||Ohne Sauerstoff gibt es kein Leben.||There is no life without oxygen.
+v blasen|to blow||Der Wind bläst stark.||The wind is blowing hard.
+eklig|disgusting||Das riecht ja eklig!||That smells disgusting!
+v ertragen|to bear||Sie konnte die Schmerzen kaum ertragen.||She could hardly bear the pain.
+@24
+die Fasnacht|-|carnival (Switzerland, southwest Germany)||In Basel dauert die Fasnacht drei Tage.||In Basel carnival lasts three days.
+das Vergnügen|Vergnügen|pleasure||Viel Vergnügen im Theater!||Enjoy the theatre!
+vergnügt|cheerful||Die Kinder spielten vergnügt im Garten.||The children were playing cheerfully in the garden.
+das Golf|-|golf||Golf ist ein teurer Sport.||Golf is an expensive sport.
+die Hexe|Hexen|witch||Im Märchen wohnt die Hexe im Wald.||In the fairy tale the witch lives in the forest.
+der Engel|Engel|angel||Du bist ein Engel, danke!||You're an angel, thank you!
+herrlich|wonderful, glorious||Das Wetter war herrlich.||The weather was glorious.
+gruselig|creepy||Der Film war mir zu gruselig.||The film was too creepy for me.
+@25
+der Mord|Morde|murder||Der Krimi beginnt mit einem Mord.||The crime story begins with a murder.
+v umbringen|to kill||Im Film wird der Zeuge umgebracht.||In the film the witness is killed.
+der Diebstahl|Diebstähle|theft||Sie hat den Diebstahl sofort angezeigt.||She reported the theft immediately.
+v klauen|to pinch, to steal (informal)||Jemand hat mein Fahrrad geklaut.||Someone has pinched my bike.
+der Überfall|Überfälle|robbery, raid||Die Polizei sucht nach dem Überfall zwei Männer.||The police are looking for two men after the robbery.
+unschuldig|innocent||Der Angeklagte sagt, er sei unschuldig.||The accused says he is innocent.
+v gestehen|to confess||Der Täter hat alles gestanden.||The culprit confessed everything.
+der Schuss|Schüsse|shot||In der Nacht fiel ein Schuss.||A shot was fired in the night.
+@26
+der Friedhof|Friedhöfe|cemetery||Zu Allerheiligen gehen viele auf den Friedhof.||On All Saints' Day many people go to the cemetery.
+die Beerdigung|Beerdigungen|funeral||Zur Beerdigung kamen über hundert Leute.||More than a hundred people came to the funeral.
+die Witwe|Witwen|widow||Sie ist seit zehn Jahren Witwe.||She has been a widow for ten years.
+der Priester|Priester|priest||Der Priester segnet das Brot.||The priest blesses the bread.
+das Kloster|Klöster|monastery||Im Kloster Melk gibt es eine berühmte Bibliothek.||There is a famous library in Melk monastery.
+v beten|to pray||Sie betet jeden Abend.||She prays every evening.
+die Seele|Seelen|soul||Musik ist gut für die Seele.||Music is good for the soul.
+der Geist|Geister|mind, spirit; ghost||Sport hält Körper und Geist fit.||Sport keeps body and mind fit.
+@27
+der Unsinn|-|nonsense||Glaub ihm nicht, das ist Unsinn.||Don't believe him, that's nonsense.
+der Quatsch|-|rubbish (informal)||So ein Quatsch!||What rubbish!
+das Gerücht|Gerüchte|rumour||Das ist nur ein Gerücht.||That's only a rumour.
+v schwören|to swear||Ich schwöre, ich war es nicht!||I swear it wasn't me!
+v zögern|to hesitate||Zögern Sie nicht, uns anzurufen.||Don't hesitate to call us.
+verzweifelt|desperate||Sie suchte verzweifelt nach ihrem Pass.||She was looking desperately for her passport.
+das Mitleid|-|pity||Ich will kein Mitleid.||I don't want pity.
+der Trost|-|comfort||Das ist nur ein schwacher Trost.||That's cold comfort.
+@28
+begrenzt|limited||Die Zahl der Plätze ist begrenzt.||The number of places is limited.
+alternativ|alternatively; alternative||Alternativ können Sie online bezahlen.||Alternatively you can pay online.
+sämtliche|all, every single one||Sämtliche Unterlagen liegen bei.||All the documents are enclosed.
+heutig|today's, present-day||In der heutigen Zeit braucht man Englisch.||Nowadays you need English.
+folgender, folgende, folgendes|the following||Bitte beachten Sie folgende Hinweise.||Please note the following information.
+hinterher|afterwards||Hinterher weiß man es immer besser.||It's easy to be wise after the event.
+v bekannt geben|to announce||Das Ergebnis wird morgen bekannt gegeben.||The result will be announced tomorrow.
+v austragen|to deliver; to hold (a competition)||Er trägt am Morgen Zeitungen aus.||He delivers newspapers in the morning.
+@29
+v erscheinen|to appear, to be published||Das Buch erscheint im Herbst.||The book is coming out in autumn.
+v vergehen|to pass (time)||Die Zeit vergeht so schnell!||Time passes so quickly!
+v existieren|to exist||Das alte Kino existiert nicht mehr.||The old cinema no longer exists.
+v betrachten|to look at; to regard||Sie betrachtete das Bild lange.||She looked at the picture for a long time.
+v übersehen|to overlook||Ich habe das Schild übersehen.||I overlooked the sign.
+v bereuen|to regret||Ich bereue nichts.||I regret nothing.
+v riskieren|to risk||Riskier nicht deine Gesundheit!||Don't risk your health!
+v loswerden|to get rid of||Ich werde diese Erkältung einfach nicht los.||I just can't get rid of this cold.
+@30
+der Angriff|Angriffe|attack||Der Angriff kam völlig überraschend.||The attack came as a complete surprise.
+v angreifen|to attack||Der Hund hat einen Briefträger angegriffen.||The dog attacked a postman.
+v verteidigen|to defend||Sie verteidigt ihre Meinung.||She defends her opinion.
+v sich wehren (gegen)|to defend oneself (against)||Die Anrainer wehren sich gegen den Lärm.||The residents are fighting against the noise.
+der Befehl|Befehle|order, command||Der Soldat führt den Befehl aus.||The soldier carries out the order.
+das Militär|-|military||Nach der Schule ging er zum Militär.||After school he joined the military.
+die Milliarde|Milliarden|billion||Auf der Erde leben acht Milliarden Menschen.||Eight billion people live on Earth.
+die Menschheit|-|mankind||Das Klima betrifft die ganze Menschheit.||The climate affects all mankind.
+@31
+v durchführen|to carry out||Die Forscher haben eine Umfrage durchgeführt.||The researchers carried out a survey.
+die Analyse|Analysen|analysis||Die Analyse der Daten dauert eine Woche.||The analysis of the data takes a week.
+derzeit|currently||Die Stelle ist derzeit nicht besetzt.||The position is currently vacant.
+weiterhin|still, furthermore||Die Preise steigen weiterhin.||Prices are still rising.
+sowie|as well as||Es gibt Kaffee, Tee sowie Kuchen.||There is coffee, tea and cake.
+vollständig|complete||Das Formular ist nicht vollständig ausgefüllt.||The form is not completely filled in.
+genügend|enough, sufficient||Es gibt nicht genügend Parkplätze.||There aren't enough parking spaces.
+@32
+die Genehmigung|Genehmigungen|permit, approval||Für den Umbau braucht man eine Genehmigung.||You need a permit for the conversion.
+die Einheit|Einheiten|unit; unity||Eine Einheit dauert 45 Minuten.||One unit lasts 45 minutes.
+der Umstand|Umstände|circumstance||Unter diesen Umständen sage ich lieber ab.||Under these circumstances I'd rather cancel.
+in dieser Hinsicht|in this respect||In dieser Hinsicht hat sie recht.||In this respect she is right.
+der Vorstand|Vorstände|board (of a company)||Der Vorstand trifft sich einmal im Monat.||The board meets once a month.
+die Autorität|Autoritäten|authority||Die Lehrerin hat eine natürliche Autorität.||The teacher has natural authority.
+v überlassen|to leave (something to someone)||Die Entscheidung überlasse ich dir.||I leave the decision to you.
+@33
+die Persönlichkeit|Persönlichkeiten|personality||Reisen formt die Persönlichkeit.||Travelling shapes your personality.
+die Vernunft|-|reason, good sense||Am Ende siegte die Vernunft.||In the end reason won.
+die Leidenschaft|Leidenschaften|passion||Kochen ist meine Leidenschaft.||Cooking is my passion.
+die Eifersucht|-|jealousy||Eifersucht kann eine Beziehung zerstören.||Jealousy can destroy a relationship.
+anständig|decent||Sie bekommt endlich ein anständiges Gehalt.||She's finally getting a decent salary.
+aufrichtig|sincere||Ich möchte mich aufrichtig entschuldigen.||I would like to apologise sincerely.
+tapfer|brave||Das Kind war beim Zahnarzt sehr tapfer.||The child was very brave at the dentist's.
+naiv|naive||Es wäre naiv, das zu glauben.||It would be naive to believe that.
+@34
+zweifellos|undoubtedly||Das ist zweifellos ein Fortschritt.||That is undoubtedly progress.
+lediglich|merely, only||Es fehlen lediglich zwei Unterschriften.||Only two signatures are missing.
+ohnehin|anyway||Ich muss ohnehin in die Stadt.||I have to go to town anyway.
+sicherlich|certainly||Sie haben sicherlich viele Fragen.||You certainly have a lot of questions.
+äußerst|extremely||Das Thema ist äußerst umstritten.||The topic is extremely controversial.
+womöglich|possibly||Womöglich ist der Brief verloren gegangen.||The letter has possibly been lost.
+definitiv|definite(ly)||Das ist definitiv die bessere Lösung.||That is definitely the better solution.
+sogenannt|so-called||Das ist ein sogenannter Klimabonus.||That is a so-called climate bonus.
+@35
+der Anschlag|Anschläge|attack; notice||Nach dem Anschlag wurde der Bahnhof gesperrt.||After the attack the station was closed.
+die Bedrohung|Bedrohungen|threat||Das Artensterben ist eine Bedrohung für uns alle.||The loss of species is a threat to us all.
+die Ermittlung|Ermittlungen|investigation||Die Ermittlungen dauern noch an.||The investigations are still going on.
+die Anklage|Anklagen|charge, accusation||Die Anklage lautet auf Betrug.||The charge is fraud.
+der Staatsanwalt|Staatsanwälte|public prosecutor||Der Staatsanwalt fordert drei Jahre Haft.||The public prosecutor is demanding three years in prison.
+v begehen|to commit (a crime, an error)||Jeder kann einmal einen Fehler begehen.||Anyone can make a mistake.
+v befragen|to question, to survey||Für die Studie wurden 500 Personen befragt.||Five hundred people were surveyed for the study.
+die Rache|-|revenge||Er wollte keine Rache, sondern Gerechtigkeit.||He wanted justice, not revenge.
+@36
+das Testament|Testamente|will||Im Testament steht mein Name nicht.||My name isn't in the will.
+das Erbe|-|inheritance, heritage||Die Altstadt gehört zum kulturellen Erbe.||The old town is part of the cultural heritage.
+die Nation|Nationen|nation||Bei den Spielen treten 80 Nationen an.||Eighty nations compete in the games.
+der Status|-|status||Der Status der Bestellung hat sich geändert.||The status of the order has changed.
+innerer, innere, inneres|inner, internal||Sie folgte ihrer inneren Stimme.||She followed her inner voice.
+v widerstehen|to resist||Wer kann dieser Torte widerstehen?||Who can resist this cake?
+v ahnen|to suspect, to sense||Niemand ahnte, wie ernst die Lage war.||Nobody suspected how serious the situation was.
+@37
+vorübergehend|temporary, temporarily||Der Lift ist vorübergehend außer Betrieb.||The lift is temporarily out of order.
+erneut|again, once more||Die Zahlen sind erneut gestiegen.||The figures have risen again.
+heftig|violent, heavy||Am Abend gab es ein heftiges Gewitter.||In the evening there was a violent thunderstorm.
+die Oberfläche|Oberflächen|surface||Die Oberfläche des Sees ist gefroren.||The surface of the lake is frozen.
+das Gelände|Gelände|site, grounds||Auf dem Gelände entsteht ein Park.||A park is being built on the site.
+v vernichten|to destroy||Der Hagel hat die Ernte vernichtet.||The hail destroyed the harvest.
+v beseitigen|to remove, to eliminate||Die Arbeiter beseitigen die Schäden.||The workers are repairing the damage.
+die Explosion|Explosionen|explosion||Die Explosion war weithin zu hören.||The explosion could be heard far away.
+@38
+unwahrscheinlich|unlikely||Es ist unwahrscheinlich, dass er noch kommt.||It's unlikely that he'll still come.
+riskant|risky||Das ist eine riskante Entscheidung.||That is a risky decision.
+logisch|logical||Der Text ist logisch aufgebaut.||The text has a logical structure.
+absurd|absurd||Der Vorwurf ist völlig absurd.||The accusation is completely absurd.
+faszinierend|fascinating||Der Vortrag über Vulkane war faszinierend.||The lecture on volcanoes was fascinating.
+stabil|stable||Die Preise bleiben vorerst stabil.||Prices are staying stable for now.
+v identifizieren|to identify||Die Firma hat das Problem identifiziert.||The company has identified the problem.
+v sich verwandeln (in)|to turn (into)||Die Raupe verwandelt sich in einen Schmetterling.||The caterpillar turns into a butterfly.
+@39
+v sich erweisen (als)|to prove (to be)||Die Idee erwies sich als richtig.||The idea proved to be right.
+v sich ergeben (aus)|to result (from)||Daraus ergeben sich neue Fragen.||New questions result from this.
+v aufstellen|to set up, to put forward||Der Forscher stellt eine neue These auf.||The researcher puts forward a new thesis.
+v ergreifen|to seize, to take||Die Stadt muss Maßnahmen ergreifen.||The city has to take measures.
+v gestatten|to permit (formal)||Gestatten Sie mir eine Frage?||May I ask you a question?
+v versetzen|to transfer; to put (in a position)||Er wurde nach Salzburg versetzt.||He was transferred to Salzburg.
+v befolgen|to follow (rules, advice)||Bitte befolgen Sie die Anweisungen.||Please follow the instructions.
+@40
+hiermit|hereby||Hiermit kündige ich meinen Vertrag.||I hereby terminate my contract.
+ernsthaft|serious(ly)||Ich überlege ernsthaft, den Job zu wechseln.||I'm seriously thinking about changing jobs.
+v übergeben|to hand over||Der Makler übergibt morgen die Schlüssel.||The estate agent is handing over the keys tomorrow.
+v ersparen|to spare, to save||Das erspart uns viel Arbeit.||That saves us a lot of work.
+der Klient|Klienten|client||Die Anwältin berät ihren Klienten.||The lawyer advises her client.
+verärgert|annoyed||Verärgerte Kunden schreiben schlechte Bewertungen.||Annoyed customers write bad reviews.
+die Kombination|Kombinationen|combination||Die Kombination aus Arbeit und Studium ist anstrengend.||The combination of work and studies is exhausting.
+@41
+vollkommen|completely; perfect||Du hast vollkommen recht.||You're completely right.
+eigenartig|strange, peculiar||Ein eigenartiges Gefühl blieb zurück.||A strange feeling remained.
+sanft|gentle||Der Regisseur erzählt die Geschichte in sanften Bildern.||The director tells the story in gentle images.
+die Schönheit|Schönheiten|beauty||Die Schönheit der Landschaft beeindruckt jeden.||The beauty of the landscape impresses everyone.
+die Dunkelheit|-|darkness||Sie kamen erst nach Einbruch der Dunkelheit an.||They didn't arrive until after dark.
+das Motiv|Motive|motive; motif||Das Motiv des Täters ist unklar.||The culprit's motive is unclear.
+die Moral|-|morals, morale||Die Moral der Geschichte ist einfach.||The moral of the story is simple.
+@42
+das Chaos|-|chaos||Nach dem Schneefall herrschte auf den Straßen Chaos.||After the snowfall there was chaos on the roads.
+der Zorn|-|anger||Der Zorn der Bürger ist verständlich.||The citizens' anger is understandable.
+die Schande|-|shame, disgrace||Fehler zu machen ist keine Schande.||Making mistakes is no disgrace.
+das Universum|-|universe||Das Universum dehnt sich aus.||The universe is expanding.
+die Zivilisation|Zivilisationen|civilisation||In den Bergen ist man weit weg von der Zivilisation.||In the mountains you're far from civilisation.
+quasi|more or less, virtually||Die Karten sind quasi ausverkauft.||The tickets are virtually sold out.
+p sich scheiden lassen|to get divorced||Meine Eltern haben sich scheiden lassen.||My parents got divorced.
+@9
+daheim|at home (Austria, southern Germany)|A||Heute bleibe ich daheim.||I'm staying at home today.
+verlobt|engaged||Die beiden sind seit Mai verlobt.||The two have been engaged since May.
+@11
+der Nachtisch|Nachtische|dessert||Zum Nachtisch gibt es Eis.||There's ice cream for dessert.
+der Geruch|Gerüche|smell||Ich mag den Geruch von Kaffee.||I like the smell of coffee.
+@13
+v weitergehen|to go on, to continue||Wie geht es jetzt weiter?||What happens next?
+v hingehen|to go (there)||Heute ist ein Konzert. Gehst du hin?||There's a concert today. Are you going?
+@15
+v anfassen|to touch||Bitte nicht anfassen!||Please do not touch!
+v wegnehmen|to take away||Er hat mir das Handy weggenommen.||He took my mobile away from me.
+der Haufen|Haufen|heap, pile||Auf dem Sessel liegt ein Haufen Wäsche.||There's a pile of laundry on the chair.
+@17
+dahinter|behind it||Da ist die Post, dahinter wohne ich.||There's the post office, I live behind it.
+dazwischen|in between||Es gibt zwei Vorträge und dazwischen eine Pause.||There are two talks and a break in between.
+stundenlang|for hours||Wir haben stundenlang geredet.||We talked for hours.
+@19
+die Nachbarschaft|Nachbarschaften|neighbourhood||In unserer Nachbarschaft hilft man sich.||In our neighbourhood people help each other.
+der Schwager|Schwager|brother-in-law||Mein Schwager ist Tischler.||My brother-in-law is a carpenter.
+das Privatleben|-|private life||Beruf und Privatleben sollte man trennen.||You should keep work and private life separate.
+füreinander|for each other||Gute Freunde sind füreinander da.||Good friends are there for each other.
+@21
+v verlegen|to move, to postpone||Der Termin wurde auf Freitag verlegt.||The appointment was moved to Friday.
+v abhalten (von)|to keep (from)||Der Lärm hält mich vom Lernen ab.||The noise keeps me from studying.
+die Agentur|Agenturen|agency||Sie arbeitet bei einer kleinen Agentur.||She works for a small agency.
+@22
+v betreten|to enter, to step on||Bitte den Rasen nicht betreten!||Please keep off the grass!
+der Autounfall|Autounfälle|car accident||Bei dem Autounfall wurde niemand verletzt.||Nobody was hurt in the car accident.
+der Vorfall|Vorfälle|incident||Die Polizei untersucht den Vorfall.||The police are investigating the incident.
+@24
+die Zeremonie|Zeremonien|ceremony||Die Zeremonie dauert eine Stunde.||The ceremony lasts an hour.
+die Melodie|Melodien|tune, melody||Diese Melodie geht mir nicht aus dem Kopf.||I can't get this tune out of my head.
+der Spruch|Sprüche|saying||Auf der Karte steht ein lustiger Spruch.||There's a funny saying on the card.
+die Legende|Legenden|legend||Um das Schloss gibt es viele Legenden.||There are many legends about the castle.
+@25
+v erwischen|to catch||Der Dieb wurde auf der Flucht erwischt.||The thief was caught on the run.
+der Tatort|Tatorte|crime scene||Die Polizei hat den Tatort gesperrt.||The police have sealed off the crime scene.
+der Räuber|Räuber|robber||Der Räuber hatte eine Pistole.||The robber had a pistol.
+die Pistole|Pistolen|pistol||Die Pistole war nicht echt.||The pistol wasn't real.
+@27
+die Aufregung|Aufregungen|excitement||Vor lauter Aufregung konnte ich nicht schlafen.||I was so excited that I couldn't sleep.
+der Kummer|-|grief, worry||Was hast du für einen Kummer?||What's troubling you?
+das Verständnis|-|understanding||Vielen Dank für Ihr Verständnis.||Thank you for your understanding.
+genial|brilliant||Das ist eine geniale Idee!||That's a brilliant idea!
+ekelhaft|disgusting||Der Geschmack war ekelhaft.||The taste was disgusting.
+@28
+der Unterschlupf|Unterschlüpfe|shelter||Bei dem Regen suchten wir einen Unterschlupf.||We looked for shelter from the rain.
+die Begleitung|Begleitungen|company, escort||Kinder dürfen nur in Begleitung ins Bad.||Children may only enter the pool accompanied by an adult.
+@29
+die Höhle|Höhlen|cave||In der Höhle ist es kalt und dunkel.||It's cold and dark in the cave.
+die Wüste|Wüsten|desert||In der Wüste regnet es fast nie.||It almost never rains in the desert.
+der Flügel|Flügel|wing; grand piano||Der Vogel hat einen verletzten Flügel.||The bird has an injured wing.
+der Käfig|Käfige|cage||Der Papagei sitzt in einem großen Käfig.||The parrot is in a big cage.
+die Spinne|Spinnen|spider||Hast du Angst vor Spinnen?||Are you afraid of spiders?
+@30
+die Truppe|Truppen|troop||Die Truppen haben das Land verlassen.||The troops have left the country.
+der Terrorist|Terroristen|terrorist||Die Terroristen wurden verhaftet.||The terrorists were arrested.
+die Revolution|Revolutionen|revolution||Die Revolution von 1848 begann auch in Wien.||The revolution of 1848 also began in Vienna.
+die Flagge|Flaggen|flag||Die Flagge Österreichs ist rot-weiß-rot.||The flag of Austria is red, white and red.
+der Skandal|Skandale|scandal||Der Minister trat nach dem Skandal zurück.||The minister resigned after the scandal.
+@31
+das Prinzip|Prinzipien|principle||Im Prinzip bin ich einverstanden.||In principle I agree.
+v sicherstellen|to ensure||Wir müssen sicherstellen, dass alle informiert sind.||We must ensure that everyone is informed.
+die Disziplin|Disziplinen|discipline||Zum Fernstudium gehört viel Disziplin.||Distance learning takes a lot of discipline.
+die Formel|Formeln|formula||Für Erfolg gibt es keine Formel.||There is no formula for success.
+@32
+das Gleichgewicht|-|balance||Arbeit und Freizeit sollten im Gleichgewicht sein.||Work and leisure should be in balance.
+die Priorität|Prioritäten|priority||Man muss Prioritäten setzen.||You have to set priorities.
+v verschaffen|to get, to provide||Verschaffen Sie sich zuerst einen Überblick.||First get an overview.
+@33
+die Weisheit|Weisheiten|wisdom||Mit dem Alter kommt nicht immer die Weisheit.||Wisdom doesn't always come with age.
+die Dankbarkeit|-|gratitude||Aus Dankbarkeit schickte sie Blumen.||She sent flowers out of gratitude.
+die Zuneigung|-|affection||Er zeigt seine Zuneigung selten.||He rarely shows his affection.
+charmant|charming||Der Gastgeber war sehr charmant.||The host was very charming.
+attraktiv|attractive||Das Angebot ist finanziell attraktiv.||The offer is financially attractive.
+@34
+buchstäblich|literally||Der Verkehr stand buchstäblich still.||Traffic literally stood still.
+andauernd|constantly||Andauernd läutet das Telefon.||The phone rings constantly.
+soeben|just now||Der Zug ist soeben eingefahren.||The train has just arrived.
+v hindern (an)|to prevent (from)||Niemand hindert dich am Erfolg.||Nobody is stopping you from succeeding.
+@35
+das Verhör|Verhöre|interrogation||Das Verhör dauerte drei Stunden.||The interrogation took three hours.
+v leugnen|to deny||Er leugnet die Tat.||He denies the crime.
+die Entführung|Entführungen|kidnapping||Die Entführung endete unblutig.||The kidnapping ended without bloodshed.
+v zurückziehen|to withdraw, to move back||Sie hat ihre Bewerbung zurückgezogen.||She has withdrawn her application.
+@36
+die Begegnung|Begegnungen|encounter||Die Begegnung hat mein Leben verändert.||The encounter changed my life.
+vertraulich|confidential||Die Daten werden vertraulich behandelt.||The data is treated confidentially.
+das Königreich|Königreiche|kingdom||Dänemark ist ein Königreich.||Denmark is a kingdom.
+@37
+gewaltig|enormous||Der Sturm richtete gewaltige Schäden an.||The storm caused enormous damage.
+der Weltraum|-|(outer) space||Im Weltraum gibt es keine Luft.||There is no air in space.
+der Vorrat|Vorräte|supply, stock||Die Vorräte reichen für zwei Wochen.||The supplies will last two weeks.
+@40
+die Bestimmung|Bestimmungen|regulation||Beachten Sie die gesetzlichen Bestimmungen.||Please observe the legal regulations.
+die Datenbank|Datenbanken|database||Alle Adressen sind in einer Datenbank gespeichert.||All the addresses are stored in a database.
+v überstehen|to get through, to survive||Die Firma hat die Krise gut überstanden.||The company has come through the crisis well.
+@41
+die Illusion|Illusionen|illusion||Mach dir keine Illusionen!||Don't have any illusions!
+überaus|exceedingly||Das Buch ist überaus spannend.||The book is exceedingly exciting.
+die Tragödie|Tragödien|tragedy||Der Roman erzählt eine Tragödie.||The novel tells a tragedy.

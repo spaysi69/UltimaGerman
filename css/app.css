@@ -284,5 +284,5 @@ body.narrow .qcard,body.narrow .opts{max-width:none}
 .egs .grow b{font-size:19px}
 .how{list-style:none;counter-reset:h;padding:6px 20px;margin:0 0 18px;background:var(--card);border-radius:20px}.how li{counter-increment:h;margin:0;max-width:none;display:grid;grid-template-columns:32px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--rule);font-size:18px}.how li:last-child{border:0}.how li::before{content:counter(h);width:32px;height:32px;border-radius:50%;background:var(--gosoft);color:var(--go);display:grid;place-items:center;font:700 17px/1 var(--sign)}.how p{margin:3px 0 0}
 .note h3{margin:0 0 8px}.lsec .list{padding:0;margin:0 -20px;border-radius:0;background:none}.lsec .list>li{padding-inline:20px}.lsec summary .num{white-space:nowrap}
-.tilesc .wide{grid-column:span 2}@media (max-width:860px){.stage .spb{margin-top:auto}}
+.tilesc .wide{grid-column:span 2}.tilesc.sk{grid-template-columns:1fr 1fr}@media (min-width:1000px){.tilesc.sk{grid-template-columns:repeat(4,1fr)}}@media (max-width:640px){.md .pairs th,.md .pairs td{white-space:normal;width:50%}}@media (max-width:860px){.stage .spb{margin-top:auto}}
 .twoart{margin:0}.found .twoart{margin-top:10px}

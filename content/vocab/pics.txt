@@ -37,9 +37,9 @@ person-climbing: klettern
 skier: Ski fahren
 waving-hand: Hallo!, Tschüss!, Servus!, winken
 handshake: vereinbaren, Vereinbarung, sich einigen, Kompromiss
-folded-hands: bitte, danke
+folded-hands: bitte, danke, beten
 clapping-hands: klatschen, Applaus
-thumbs-up: zustimmen, empfehlen
+thumbs-up: zustimmen, empfehlen, Daumen
 thumbs-down: ablehnen
 house: Haus
 house-with-garden: Garten
@@ -73,7 +73,7 @@ books: Bibliothek, Bücherei, Buchhandlung, Literatur
 closed-book: Buch, Roman
 open-book: lesen
 blue-book: Wörterbuch
-notebook: Heft
+notebook: Heft, Tagebuch
 newspaper: Zeitung
 rolled-up-newspaper: Zeitschrift
 memo: Test, Prüfung, Aufsatz, Notiz
@@ -119,9 +119,9 @@ window: Fenster
 bed: Bett, Schlafzimmer, Doppelzimmer, Einzelzimmer, Matratze
 couch-and-lamp: Sofa, Couch, Wohnzimmer, Möbel
 chair: Stuhl
-bathtub: Badewanne, Bad
+bathtub: Badewanne, Bad, Badezimmer
 shower: Dusche, duschen
-toilet: Toilette, WC
+toilet: Toilette, WC, Klo
 mirror: Spiegel
 soap: Seife
 toothbrush: Zahnbürste
@@ -154,7 +154,7 @@ teapot: Tee, Kanne
 glass-of-milk: Milch
 tumbler-glass: Glas
 beverage-box: Saft
-cup-with-straw: Limonade, Getränk
+cup-with-straw: Limonade, Getränk, Cola
 beer-mug: Bier, Kneipe
 clinking-beer-mugs: Biergarten, Beisl
 clinking-glasses: anstoßen
@@ -172,7 +172,7 @@ egg: Ei
 honey-pot: Honig
 jar: Marmelade, Konfitüre
 bacon: Speck, Schinken
-hot-dog: Wurst, Würstel
+hot-dog: Wurst, Würstel, Würstchen
 cut-of-meat: Fleisch, Metzgerei, Fleischhauerei, Steak
 poultry-leg: Hähnchen, Hendl
 chicken: Huhn
@@ -223,7 +223,7 @@ money-bag: Vermögen
 money-with-wings: ausgeben, Ausgabe
 atm-sign: Bankomat, Geldautomat
 purse: Geldbörse
-balance-scale: Gerechtigkeit, abwägen, Anwalt, Anwältin
+balance-scale: Gerechtigkeit, abwägen, Anwalt, Anwältin, Gleichgewicht
 t-shirt: T-Shirt
 necktie: Krawatte
 jeans: Jeans, Hose
@@ -263,7 +263,7 @@ fallen-leaf: Herbst
 tulip: Frühling
 crescent-moon: Nacht, Mond
 star: Stern
-globe-showing-europe-africa: Welt, Erde
+globe-showing-europe-africa: Welt, Erde, Europa
 snow-capped-mountain: Berg, Gebirge, Gipfel
 national-park: Landschaft
 evergreen-tree: Wald
@@ -330,7 +330,7 @@ vertical-traffic-light: Ampel
 stop-sign: anhalten
 construction: Baustelle
 building-construction: bauen
-collision: Unfall, Zusammenstoß
+collision: Unfall, Zusammenstoß, Explosion
 world-map: Landkarte, Reise, reisen
 ticket: Fahrkarte, Ticket, Karte
 admission-tickets: Eintrittskarte
@@ -365,7 +365,7 @@ stethoscope: Untersuchung, untersuchen, Doktor
 pill: Tablette, Medikament, Pille, Medizin, Schmerzmittel
 syringe: Spritze, Impfung, impfen
 adhesive-bandage: Pflaster
-microbe: Virus
+microbe: Virus, Zelle
 no-smoking: Nichtraucher
 cigarette: Zigarette, rauchen
 weary-face: müde
@@ -398,7 +398,7 @@ speech-balloon: Gespräch, sprechen, reden
 thought-balloon: Gedanke, Traum, träumen
 question-mark: Frage
 red-question-mark: Frage, fragen
-warning: Warnung, Gefahr, gefährlich
+warning: Warnung, Gefahr, gefährlich, Achtung!
 no-entry: Verbot, verboten
 check-mark-button: richtig
 cross-mark: falsch
@@ -435,7 +435,7 @@ violin: Geige
 trumpet: Trompete
 flute: Flöte
 drum: Trommel
-musical-notes: Musik, Lied, singen, Song
+musical-notes: Musik, Lied, singen, Song, Melodie
 microphone: Konzert
 woman-dancing: tanzen, Tanz
 crown: Krone, Kaiser, König
@@ -458,11 +458,11 @@ sparkles: sauber
 ship: Kreuzfahrt
 oil-drum: Erdöl
 sunrise: Morgen
-sunset: Abend
+sunset: Abend, Sonnenuntergang
 bookmark: Lesezeichen
 label: Preisschild, Etikett
 abacus: rechnen
-straight-ruler: Lineal
+straight-ruler: Lineal, Meter
 crayon: Buntstift
 input-latin-letters: Alphabet, Buchstabe
 input-numbers: Zahl, Nummer
@@ -490,3 +490,24 @@ seat: Sitz
 postal-horn: Pöstler
 face-with-medical-mask: Übelkeit
 pie: Snack
+basket: Korb
+ghost: Geist
+baby-angel: Engel
+frog: Frosch
+bell: Glocke
+helicopter: Hubschrauber
+briefs: Unterwäsche
+headstone: Friedhof
+crab: Krebs
+articulated-lorry: Laster
+milky-way: Universum
+cocktail-glass: Bar
+flag-in-hole: Golf
+meat-on-bone: Braten
+military-helmet: Militär
+woman-mage: Hexe
+spider: Spinne
+desert: Wüste
+crossed-flags: Flagge
+soft-ice-cream: Nachtisch
+musical-score: Melodie

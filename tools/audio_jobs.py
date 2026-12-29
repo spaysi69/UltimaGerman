@@ -32,7 +32,7 @@ for p in sorted(R.glob('exam-*.json')):
 GV = {'der': 8, 'die': 1, 'das': 4}
 def say(t): return re.sub(r'\s*\([^)]*\)', '', t).rstrip('-')   # dictionary notes are for the eye only
 # Foreign words the voice gets wrong, written the way they sound
-SOUNDS = {'Couch': 'Kautsch', 'Croissant': 'Kroassan', 'Stewardess': 'Stjuardess', 'Steward': 'Stjuard', 'Lkw': 'Elkawee', 'Dirndl': 'Dirndel', 'quer': 'kwer', 'Vignette': 'Winjette', 'Annonce': 'Anongse', 'Zivilcourage': 'Zivilkurasche', 'PIN': 'Pinn', 'Jazz': 'Dschäss', 'Coiffeur': 'Koaför', 'Fauteuil': 'Fotöj', 'Puzzle': 'Passel', 'camp': 'kämp', 'gecamp': 'gekämp', 'mail': 'mehl', 'gemail': 'gemehl', 'check': 'tscheck', 'gecheck': 'getscheck'}
+SOUNDS = {'Couch': 'Kautsch', 'Croissant': 'Kroassan', 'Stewardess': 'Stjuardess', 'Steward': 'Stjuard', 'Lkw': 'Elkawee', 'Dirndl': 'Dirndel', 'quer': 'kwer', 'Vignette': 'Winjette', 'Annonce': 'Anongse', 'Zivilcourage': 'Zivilkurasche', 'PIN': 'Pinn', 'Jazz': 'Dschäss', 'Coiffeur': 'Koaför', 'Fauteuil': 'Fotöj', 'Puzzle': 'Passel', 'camp': 'kämp', 'gecamp': 'gekämp', 'mail': 'mehl', 'gemail': 'gemehl', 'her(?=\\.$)': 'hehr', 'Fax': 'Facks', 'check': 'tscheck', 'gecheck': 'getscheck'}
 def word(x):
     v, t = plain(x)
     for a, b in SOUNDS.items(): t = re.sub(r'\b' + a, b, t)
