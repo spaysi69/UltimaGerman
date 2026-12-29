@@ -660,7 +660,7 @@ die Ecke|Ecken|corner
 der Stadtplan|Stadtpläne|city map
 die Post|-|post office, mail
 der Brief|Briefe|letter
-die Bank|Banken|bank
+die Bank|Banken|bank; bench (plural: Bänke)
 die Polizei|-|police
 die Apotheke|Apotheken|pharmacy
 das Krankenhaus|Krankenhäuser|hospital

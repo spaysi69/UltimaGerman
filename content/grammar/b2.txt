@@ -727,6 +727,13 @@ Use two or three in the oral exam. Don't use them in a formal letter.
 | der Gehalt (content) | das Gehalt (salary) |
 | der Moment (instant) | das Moment (factor) |
 | die Kiefer (pine) | der Kiefer (jaw) |
+**Same article, two plurals**
+|~|
+| die Bank, die Banken (bank) | die Bank, die Bänke (bench) |
+| das Wort, die Wörter (single words) | das Wort, die Worte (what somebody says) |
+| die Mutter, die Mütter (mother) | die Mutter, die Muttern (nut for a screw) |
+| der Strauß, die Sträuße (bunch of flowers) | der Strauß, die Strauße (ostrich) |
+| der Rat, die Ratschläge (piece of advice) | der Rat, die Räte (council) |
 @ Need a noun for your formal text? Try *-ung* first, then the plain stem (*der*), then the infinitive (*das*).
 @ *-nahme* always comes from *nehmen* and is *die*, *-stand* from *stehen* and is *der*, *-gang* from *gehen* and is *der*.
 + Der Anstieg der Temperaturen ist deutlich. // The rise in temperatures is clear.
@@ -744,6 +751,9 @@ Use two or three in the oral exam. Don't use them in a formal letter.
 = entwickeln: die {Entwicklung}
 = die Gesundheit + das System = das {Gesundheitssystem} // Linking -s- after -heit
 = Er bekommt ein gutes {Gehalt}. (salary)
+? Im Park stehen viele ___. | Bänke | Banken // bench: die Bank, die Bänke
+? Er bedankte sich mit herzlichen ___. | Worten | Wörtern // what somebody says: die Worte
+
 # adjektiv-suffixe|B2|41|Adjectives with -sam, -haft, -arm, -reich, -frei, -mäßig and -weise
 > Take an adjective apart and you know it, even if you've never seen it.
 | Ending | Meaning | Examples |

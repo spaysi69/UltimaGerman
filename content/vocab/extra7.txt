@@ -275,3 +275,13 @@ elementar|elementary, fundamental||Lesen ist eine elementare Fähigkeit.||Readin
 @42
 v einstecken|to put in, to pocket||Vergiss nicht, den Ausweis einzustecken!||Don't forget to take your ID with you!
 der Lösungsweg|Lösungswege|way to solve something||Erklären Sie Ihren Lösungsweg.||Explain how you solved it.
+@20
+der Strauß|Sträuße|bunch of flowers||Sie bringt einen Strauß Blumen mit.||She is bringing a bunch of flowers.
+@24
+die Linse|Linsen|lentil; lens||Heute gibt es Suppe mit Linsen.||Today there is lentil soup.
+@25
+die Spitze|Spitzen|top, peak; tip||Auf der Spitze des Berges lag Schnee.||There was snow on the peak of the mountain.
+@27
+der Stich|Stiche|sting, bite; stitch||Der Stich der Biene tut weh.||The bee sting hurts.
+@28
+die Taube|Tauben|pigeon, dove||Auf dem Platz sitzen viele Tauben.||There are many pigeons sitting in the square.

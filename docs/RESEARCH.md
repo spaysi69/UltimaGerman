@@ -54,7 +54,7 @@ Left out on purpose: names, vulgar words, and regular female forms such as *Trai
 
 ## Genders
 
-The hit rates come from counting. For the 4,017 nouns of the course and about 75,000 nouns of [german-nouns](https://github.com/gambolputty/german-nouns), each rule was tested on every noun it applies to. For rare nouns the rules alone are right in four out of five cases. The nouns they get wrong are stored in the finder, so the finder gives the dictionary's answer for them.
+The hit rates come from counting. For the 4,022 nouns of the course and about 75,000 nouns of [german-nouns](https://github.com/gambolputty/german-nouns), each rule was tested on every noun it applies to. For rare nouns the rules alone are right in four out of five cases. The nouns they get wrong are stored in the finder, so the finder gives the dictionary's answer for them.
 
 ## Data and software
 

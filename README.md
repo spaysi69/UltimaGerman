@@ -32,9 +32,9 @@ The look comes from the Vienna underground. Each level is a line, each lesson is
 |---|---|
 | Course map | 42 stations: 1–30 follow DaF kompakt neu, 31–42 are the B2 track |
 | Real life | 73 more dialogues and texts from everyday life, one page for each station: bank, police, flat viewing, package leaflet, booking, contracts, festivals, dialects |
-| Words | 7,351 entries with gender, plural, principal parts, IPA, example and audio, 791 of them with a picture; FSRS spaced repetition. Rare words are marked as extra, so the core stays manageable |
-| Grammar | 121 topics with spoken examples, the rule, steps, typical mistakes, exam use and 1,117 exercises; mixed practice across topics |
-| der, die, das | 72 rules with hit rates and exceptions, the reason for 82 % of the 4,017 course nouns, a finder for any noun, memory pictures, seven trainers |
+| Words | 7,356 entries with gender, plural, principal parts, IPA, example and audio, 791 of them with a picture; FSRS spaced repetition. Rare words are marked as extra, so the core stays manageable |
+| Grammar | 121 topics with spoken examples, the rule, steps, typical mistakes, exam use and 1,119 exercises; mixed practice across topics |
+| der, die, das | 72 rules with hit rates and exceptions, the reason for 82 % of the 4,022 course nouns, a finder for any noun, memory pictures, seven trainers |
 | Quick practice | 20 generators: articles, endings, word stress, cases, verb forms, fixed prepositions, B2 cut-off text, B2 gap letter, dictation and more |
 | Exams | 8 mock papers in the ÖSD format (A1, A2, three B1, three B2) with timer, audio, and the official pass rules |
 | Reading | 135 texts. Tap any word, name or number, here and in the example sentences, for its meaning; small words link to their grammar lesson |
