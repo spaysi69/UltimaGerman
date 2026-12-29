@@ -133,6 +133,7 @@ schreiben:
   pts: 15
   words: 120
   kind: formelle E-Mail / Beschwerde und Bitte
+  theme: Die falsche Kaffeemaschine
   prompt: |
     Sie haben online bei der Firma „Kaffeezeit" eine Kaffeemaschine um 349 Euro bestellt. Nach drei Wochen ist etwas anderes gekommen als erwartet:
     **Bestellung: Modell „Barista Pro", schwarz, mit Milchschäumer, Lieferung in 3–5 Werktagen, 3 Jahre Garantie**
@@ -163,6 +164,7 @@ schreiben:
   pts: 15
   words: 120
   kind: Stellungnahme
+  theme: Ein Pflichtjahr für junge Menschen?
   prompt: |
     Eine Tageszeitung fragt ihre Leserinnen und Leser: **„Soll es ein verpflichtendes Sozialjahr für alle jungen Menschen geben?"** Schreiben Sie eine Stellungnahme.
   points: |
@@ -183,6 +185,7 @@ schreiben:
     Aus diesem Grund halte ich Anreize für sinnvoller als eine Verpflichtung. Der Staat könnte zum Beispiel Studienplätze oder günstige Wohnungen für Freiwillige anbieten.
 sprechen:
 - title: Aufgabe 1 – Beratungsgespräch
+  theme: 'Eine Reise durch Österreich'
   pts: 10
   time: 5
   prompt: |
@@ -203,6 +206,7 @@ sprechen:
     – Und wo übernachte ich am besten?
     – In Jugendherbergen oder bei Privatpersonen. Wenn du rechtzeitig buchst, bekommst du auch günstige Zugtickets. Ich fasse zusammen: drei Tage Graz, vier Tage am See, und zum Schluss Wien. Was meinst du?
 - title: Aufgabe 2 – Bildbeschreibung
+  theme: 'In Bewegung'
   pts: 10
   time: 5
   images: [cyclist, platform, runners]
@@ -219,6 +223,7 @@ sprechen:
     Vielleicht kommt die Person gerade vom Einkaufen, denn vorne am Lenker hängt eine gelbe Tasche. Die Maske könnte sie wegen der schlechten Luft tragen.
     Mir gefällt, dass das Fahrrad auf der freien Straße schneller ist als die Autos. In meiner Stadt ist das genauso. Allerdings würde ich mir mehr Radwege wünschen, denn neben den Autos fühle ich mich nicht immer sicher.
 - title: Aufgabe 3 – Meinungsaustausch
+  theme: '„Reisen macht uns zu besseren Menschen.“'
   pts: 10
   time: 5
   prompt: |

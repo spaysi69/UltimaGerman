@@ -190,6 +190,7 @@ schreiben:
   pts: 40
   words: 80
   kind: informelle E-Mail
+  theme: Neue Stadt, neue Arbeit
   prompt: |
     Sie sind vor zwei Wochen in eine andere Stadt gezogen und haben dort eine neue Arbeit begonnen. Ihre Freundin Teresa möchte wissen, wie es Ihnen geht.
   points: |
@@ -213,6 +214,7 @@ schreiben:
   pts: 40
   words: 80
   kind: Forumsbeitrag / Meinung
+  theme: Soziale Medien erst ab 16?
   prompt: |
     Sie haben im Fernsehen eine Diskussion zum Thema „Soziale Medien ab 16?" gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:
     **Martin, 21.03.:** „Kinder und Jugendliche unter 16 brauchen keine sozialen Medien. Man sollte das einfach verbieten. Wir hatten das früher auch nicht und waren glücklich!"
@@ -227,6 +229,7 @@ schreiben:
   pts: 20
   words: 40
   kind: formelle Nachricht
+  theme: Eine Einladung absagen
   prompt: |
     Ihr Chef, Herr Wallner, hat Sie zu seinem fünfzigsten Geburtstag eingeladen. Sie können nicht kommen.
     Schreiben Sie an Herrn Wallner. Bedanken Sie sich für die Einladung, entschuldigen Sie sich höflich und erklären Sie, warum Sie nicht kommen können.
@@ -241,6 +244,7 @@ schreiben:
     Ana Pereira
 sprechen:
 - title: Teil 1 – Gemeinsam etwas planen
+  theme: 'Ausflug mit dem Deutschkurs'
   pts: 28
   time: 3
   prompt: |
@@ -261,6 +265,7 @@ sprechen:
     – Acht ist mir ehrlich gesagt zu früh. Können wir uns auf neun einigen?
     – Na gut, neun Uhr. Und wenn es regnet, besichtigen wir das Stift in Melk.
 - title: Teil 2 – Ein Thema präsentieren
+  theme: 'Leben auf dem Land oder in der Stadt?'
   pts: 40
   time: 4
   prompt: |
@@ -278,6 +283,7 @@ sprechen:
     Auf dem Land ist die Luft besser, und die Mieten sind niedriger. Dafür braucht man fast immer ein Auto. In der Stadt gibt es mehr Kultur, aber es ist laut und teuer. Meiner Meinung nach ist die Stadt besser für Junge und das Land besser für Familien.
     Damit komme ich zum Ende. Vielen Dank für Ihre Aufmerksamkeit!
 - title: Teil 3 – Über ein Thema sprechen
+  theme: 'Rückmeldung und Fragen'
   pts: 16
   time: 2
   prompt: |

@@ -195,6 +195,7 @@ schreiben:
   pts: 40
   words: 80
   kind: informelle E-Mail
+  theme: Die Einweihungsparty
   prompt: |
     Sie haben vor einem Monat eine neue Wohnung bezogen und am Wochenende eine Einweihungsparty gefeiert. Ihre Freundin Clara konnte nicht kommen, weil sie krank war.
   points: |
@@ -218,6 +219,7 @@ schreiben:
   pts: 40
   words: 80
   kind: Forumsbeitrag / Meinung
+  theme: Homeoffice
   prompt: |
     Sie haben im Fernsehen eine Diskussionssendung zum Thema „Homeoffice" gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:
     **Tobias, 14.02.:** „Wer zu Hause arbeitet, arbeitet weniger. Man kocht, räumt auf und schaut zwischendurch fern. Ich finde, alle sollten zurück ins Büro!"
@@ -232,6 +234,7 @@ schreiben:
   pts: 20
   words: 40
   kind: formelle Nachricht
+  theme: Einen Kurstermin absagen
   prompt: |
     Sie besuchen einen Deutschkurs. Zum nächsten Kurstermin können Sie nicht kommen.
     Schreiben Sie an Ihre Kursleiterin, Frau Berger. Entschuldigen Sie sich höflich und berichten Sie, warum Sie nicht kommen können.
@@ -246,6 +249,7 @@ schreiben:
     Marta Kovács
 sprechen:
 - title: Teil 1 – Gemeinsam etwas planen
+  theme: 'Besuch im Krankenhaus'
   pts: 28
   time: 3
   prompt: |
@@ -266,6 +270,7 @@ sprechen:
     – Einverstanden. Ich besorge das Buch, und du kaufst das Obst, okay?
     – Abgemacht! Und wenn er wieder zu Hause ist, könnten wir für ihn einkaufen gehen.
 - title: Teil 2 – Ein Thema präsentieren
+  theme: 'Brauchen Kinder Haustiere?'
   pts: 40
   time: 4
   prompt: |
@@ -283,6 +288,7 @@ sprechen:
     Ein großer Vorteil ist, dass Kinder mit Tieren nicht allein sind. Außerdem bewegen sie sich mehr. Ein Nachteil ist, dass Tiere Geld kosten und Arbeit machen. Oft müssen am Ende die Eltern alles erledigen. Meiner Meinung nach ist ein Haustier gut für Kinder, aber nur wenn die ganze Familie es will.
     Das war meine Präsentation. Vielen Dank fürs Zuhören! Haben Sie noch Fragen?
 - title: Teil 3 – Über ein Thema sprechen
+  theme: 'Rückmeldung und Fragen'
   pts: 16
   time: 2
   prompt: |

@@ -138,6 +138,7 @@ schreiben:
   pts: 15
   words: 120
   kind: formelle E-Mail / Beschwerde
+  theme: Das Hotel war nicht wie in der Anzeige
   prompt: |
     Sie haben im Internet beim Reisebüro „Sonnenklar" eine Woche Urlaub in einem Wellnesshotel am Neusiedler See gebucht. In der Anzeige stand:
     **„Hotel Seerose ★★★★ – Ruhe pur! Direkt am See, beheizter Pool, reichhaltiges Frühstücksbuffet, freundlicher Service. 7 Nächte ab 690 €"**
@@ -168,6 +169,7 @@ schreiben:
   pts: 15
   words: 120
   kind: Stellungnahme
+  theme: Viertagewoche für alle?
   prompt: |
     In einer Zeitschrift haben Sie einen Artikel zum Thema **„Viertagewoche für alle?"** gelesen. Die Redaktion bittet Leserinnen und Leser um ihre Meinung. Schreiben Sie eine Stellungnahme.
   points: |
@@ -186,6 +188,7 @@ schreiben:
     Ich bin daher der Meinung, dass man niemanden zur Viertagewoche zwingen sollte. Betriebe, die sie anbieten möchten, sollten jedoch vom Staat unterstützt werden. Entscheidend ist, dass auch Menschen in anstrengenden Berufen davon profitieren.
 sprechen:
 - title: Aufgabe 1 – Beratungsgespräch
+  theme: 'Neue Leute kennenlernen'
   pts: 10
   time: 5
   prompt: |
@@ -205,6 +208,7 @@ sprechen:
     – Das macht nichts, es gibt auch Chöre ohne Vorsingen. Falls dir das zu verbindlich ist, könntest du zuerst zu einem Sprachcafé gehen. Der Vorteil wäre, dass du kommen kannst, wann du willst.
     – Das klingt gut. – Dann würde ich vorschlagen, du probierst diese Woche das Sprachcafé aus, und ich schicke dir die Adresse vom Chor.
 - title: Aufgabe 2 – Bildbeschreibung
+  theme: 'Lernen und Arbeiten'
   pts: 10
   time: 5
   images: [meeting, bookshelves, lecture]
@@ -221,6 +225,7 @@ sprechen:
     Es könnte sich um Studierende handeln, die gemeinsam ein Projekt vorbereiten. Sie wirken konzentriert, aber auch ein bisschen müde. Vermutlich ist es schon Abend, denn das Licht kommt nur von den Lampen.
     Ich persönlich lerne lieber in der Gruppe, weil man einander Fragen stellen kann. Andererseits wird oft zu viel geplaudert.
 - title: Aufgabe 3 – Meinungsaustausch
+  theme: '„Wer viel verdient, ist glücklicher.“'
   pts: 10
   time: 5
   prompt: |

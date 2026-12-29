@@ -53,6 +53,7 @@ export function ask(title, body, buttons) {
   });
 }
 const P = {
+  search: 'M10.5 10.5m-6.5 0a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0-13 0M15.5 15.5L21 21',
   today: 'M4 5h16v15H4zM4 10h16M8 3v4M16 3v4', map: 'M5 6h7a4 4 0 0 1 4 4v4a4 4 0 0 0 4 4M5 6m-2 0a2 2 0 1 0 4 0a2 2 0 1 0-4 0M20 18m-2 0a2 2 0 1 0 4 0a2 2 0 1 0-4 0', words: 'M4 4h11v13H4zM8 20h12V8', grammar: 'M5 19l5-14h1l5 14M7 14h7M17 9h4M19 7v4',
   drills: 'M12 3v4M12 17v4M3 12h4M17 12h4M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0', input: 'M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v6H4zM17 14h3v6h-3z', write: 'M4 20l1-4L16 5l3 3L8 19zM13 8l3 3', speak: 'M9 4h6v9a3 3 0 0 1-6 0zM5 12a7 7 0 0 0 14 0M12 19v3',
   exam: 'M6 3h12v18H6zM9 8h6M9 12h6M9 16h3', library: 'M4 4h4v16H4zM10 4h4v16h-4zM16.5 5l3.5-1 3 15-3.5 1z', progress: 'M4 20V10M10 20V4M16 20v-7M22 20H2', setup: 'M4 7h10M18 7h2M4 17h2M10 17h10M16 7m-2 0a2 2 0 1 0 4 0a2 2 0 1 0-4 0M8 17m-2 0a2 2 0 1 0 4 0a2 2 0 1 0-4 0',

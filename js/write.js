@@ -56,6 +56,7 @@ export async function editor(host, t) {
   };
   return { text: () => ta.value, score: () => score };
 }
+const cap = x => x[0].toUpperCase() + x.slice(1);
 async function examTasks() { const ix = await load('exams'), o = []; for (const e of ix) { const x = await load('exam-' + e.id); x.schreiben.forEach((t, i) => { if (t.prompt) o.push({ ...t, id: `ex-${e.id}-${i}`, level: e.level, title: `${e.title}, ${t.title}` }); }); } return o; }
 export async function render(box, name, [k, ...a]) {
   const cur = current(), lv = levelOf(cur);
@@ -65,6 +66,6 @@ export async function render(box, name, [k, ...a]) {
   const T = await examTasks(), L = await load('lessons'), done = new Set(S.tx.map(x => x.id.split(':')[1]));
   put(box, html`${head('Write', 'One text a week at A level, two at B1, three at B2. Write by hand sometimes, because the exam may be on paper.')}
   <div class="row"><a class="btn pri" href="#write-next">Write the next exam text</a><a class="btn" href="#station-${cur}-write">Task from station ${cur}</a></div>
-  ${['B2', 'B1', 'A2', 'A1'].filter(l => l <= S.set.target).map(l => html`<div class="linehead ${LV[l]}">${badge(l)}<h2>Exam tasks</h2></div><ul class="list">${T.filter(t => t.level === l).map(t => html`<li><a href="#write-task-${t.id.slice(3)}"><span class="grow"><b lang="de">${t.kind}</b><span lang="de">${t.title}, ${t.words} words, ${t.time} min</span></span>${done.has(t.id) ? html`<span class="done-i">${icon('check')}<span class="sr">Done</span></span>` : icon('next')}</a></li>`)}</ul>`)}
+  ${['B2', 'B1', 'A2', 'A1'].filter(l => l <= S.set.target).map(l => html`<div class="linehead ${LV[l]}">${badge(l)}<h2>Exam tasks</h2></div><ul class="list">${T.filter(t => t.level === l).map(t => html`<li><a href="#write-task-${t.id.slice(3)}"><span class="grow"><b lang="de">${t.theme || cap(t.kind)}</b><span><span lang="de" class="in">${cap(t.kind)}</span>, ${t.words} words, ${t.time} min</span></span>${done.has(t.id) ? html`<span class="done-i">${icon('check')}<span class="sr">Done</span></span>` : icon('next')}</a></li>`)}</ul>`)}
   <h2>My texts</h2>${S.tx.length ? html`<ul class="list">${S.tx.map((x, i) => [x, i]).reverse().map(([x, i]) => html`<li><a href="#write-text-${i}"><span class="grow"><b lang="de">${x.t}</b><span>${fmtDate(dayKey(new Date(x.ts)))}, ${wordCount(x.x)} words</span></span>${x.pct != null ? html`<span class="num">${x.pct} %</span>` : ''}${icon('next')}</a></li>`)}</ul>` : html`<p class="mute">Your saved texts and their corrections collect here. Reread the corrections before the exam.</p>`}`);
 }

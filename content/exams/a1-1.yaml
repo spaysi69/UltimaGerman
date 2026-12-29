@@ -118,6 +118,7 @@ schreiben:
   pts: 10
   words: 30
   kind: persönliche E-Mail
+  theme: Einladung zum Geburtstag
   prompt: |
     Sie haben diese E-Mail bekommen:
     „Hallo! Am Samstag habe ich Geburtstag und mache eine Party. Hast du Zeit? Was isst du gern? Und wie kommst du zu mir? Liebe Grüße, Anna"

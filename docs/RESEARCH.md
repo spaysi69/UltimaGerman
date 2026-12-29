@@ -17,9 +17,13 @@ The papers, timings and pass rules follow these documents (read in December 2026
 | ZB1 | Each of the four modules 60 of 100 |
 | ZB2 | Written 42 of 70 with Lesen 10, Hören 10, Schreiben 15; speaking 18 of 30 |
 | ZA2 | 45 of 90, written 35, speaking 10, small minimums per part |
-| ZA1 | Written 38 of 75, speaking 12 of 25 |
+| ZA1 | Written 38 of 75, speaking 12 of 25; Lesen 6, Hören 6, Schreiben 4 ([score sheet, June 2026](https://osd.at/wp-content/uploads/2026/08/ZA1-GB_Ver.3.0_05_06_26.pdf)) |
 
 Regulations change. Check [osd.at](https://osd.at/) before you register. How the ZB2 writing criteria are weighted inside a task is an estimate.
+
+## Textbook
+
+Lesson titles and section headings of *DaF kompakt neu* are taken from the publisher's [answer key to the coursebook A1–B1](https://www.klett-sprachen.de/downloads/13506/loesungen-zum-kursbuch-a1-b1/pdf). The [grammar overview in English](https://www.klett-sprachen.de/downloads/21733/daf-kompakt-neu-a1-b1-grammatikerklaerungen-auf-englisch/pdf) gives the level of each topic, not the lesson.
 
 ## Method
 

@@ -17,9 +17,12 @@ export async function render(box, name, a) {
   const by = ['A1', 'A2', 'B1', 'B2'].map(l => { const w = v.all.filter(y => levelOf(y.u) === l); return [l, w.length, w.filter(y => known('r:' + y.id)).length, w.filter(y => has('r:' + y.id) && !known('r:' + y.id)).length]; });
   put(box, html`${head('Words', `${v.all.length.toLocaleString('en')} words and phrases, sorted by station. Reviews come back just before you would forget them.`)}
   <div class="row">${d ? html`<a class="btn pri" href="#words-review">Review ${plural(d, 'card')}</a>` : ''}<a class="btn ${d ? '' : 'pri'}" href="#words-new">${left ? `Learn ${left} new words` : 'Learn extra words'}</a></div>
-  <h2>What you know</h2><div class="scroll"><table class="num" style="width:100%"><thead><tr><th>Level</th><td style="width:40%"></td><th class="r">Solid</th><th class="r">Learning</th><th class="r">Total</th></tr></thead><tbody>${by.map(([l, n, kn, le]) => html`<tr class="${LV[l]}"><td>${badge(l)}</td><td>${bar(kn / n)}</td><td class="r">${kn}</td><td class="r">${le}</td><td class="r">${n.toLocaleString('en')}</td></tr>`)}</tbody></table></div><p class="small mute">Solid means the course expects you to remember the word for at least three weeks.</p>
-  <h2>Look something up</h2><div class="row" style="margin-top:0"><a class="btn" href="#words-list">Search all words</a><a class="btn" href="#words-sort-1">Sort words you already know</a></div>`);
+  <form class="find" data-find role="search"><label class="sr" for="find">Search in German or English</label><input id="find" type="search" autocomplete="off" placeholder="Look up a word, German or English"><button class="btn sq" aria-label="Search">${icon('search')}</button></form>
+  <h2>What you know</h2><ul class="list lv">${by.map(([l, n, kn, le]) => html`<li class="${LV[l]}">${badge(l)}<span class="grow"><b>${kn || le ? [kn && `${kn.toLocaleString('en')} known`, le && `${le.toLocaleString('en')} on the way`].filter(Boolean).join(', ') : 'Not started yet'}</b><span class="bar two" role="img" aria-label="${Math.round(kn / n * 100)} per cent known"><i style="width:${kn / n * 100}%"></i><i style="width:${le / n * 100}%"></i></span></span><span class="num small mute">of ${n.toLocaleString('en')}</span></li>`)}</ul>
+  <p class="small mute">A word counts as known once you’re expected to remember it for at least three weeks. <a href="#words-sort-1">Mark words you already know</a></p>`);
+  $('[data-find]', box).onsubmit = e => { e.preventDefault(); finding = $('#find', box).value; go('words-list'); };
 }
+let finding = '';
 const exs = x => x.ex?.[0];
 const face = x => { const g = genderOf(x), a = x.k === 'n' && x.art; return html`<div class="de ${g ? 'g-' + g : ''}" lang="de">${a ? html`<span class="art">${a}</span>` : ''}${x.de}</div>`; };
 const wordFace = x => html`<div class="face"><div>${face(x)}</div>${spk(wordPack(x), x.id, shown(x))}</div>`;
@@ -118,5 +121,5 @@ async function list(box, u) {
     if (t) r.sort((a, b) => (b.de.toLowerCase().startsWith(t) - a.de.toLowerCase().startsWith(t)) || a.de.length - b.de.length);
     put($('[data-c]', box), html`${r.length ? plural(r.length, 'word') + (r.length > 120 ? ', first 120 shown' : '') : 'No word matches. Try a shorter part of it, or the English meaning.'}`);
     put($('[data-l]', box), html`${r.slice(0, 120).map(row)}`);
-  }; q.oninput = draw; s.onchange = draw; draw();
+  }; q.oninput = draw; s.onchange = draw; q.value = finding; finding = ''; draw();
 }

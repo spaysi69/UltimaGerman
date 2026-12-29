@@ -37,7 +37,7 @@ The look comes from the Vienna underground. Each level is a line, each lesson is
 - The mock papers are original. They copy the format of the ÖSD exams, not their content. Do the official papers from [osd.at](https://osd.at/) as well.
 - The recordings are computer voices.
 - Scores for writing and speaking are estimates, from you or from Claude. Only certified examiners give real ones.
-- The grammar attached to each lesson is this course's own sequence. Titles of lessons 1, 2, 5, 8 and 11 could not be confirmed against the book.
+- The grammar attached to each lesson is this course's own sequence. The publisher's grammar overview is sorted by level, not by lesson. Lesson titles and section headings come from the publisher's answer key.
 
 ## Rebuild the data
 

@@ -135,6 +135,7 @@ schreiben:
   pts: 15
   words: 120
   kind: halbformelle E-Mail / Bewerbung
+  theme: Freiwillig im Kulturverein mitarbeiten
   prompt: |
     Sie haben in der Zeitung folgende Anzeige gelesen:
     **„Kulturverein ‚Brücken' sucht Freiwillige! Wir organisieren Begegnungen zwischen Menschen aus aller Welt: Kochabende, Sprachcafés, Ausflüge. Haben Sie Zeit und Ideen? Schreiben Sie an Frau Mag. Pichler."**
@@ -165,6 +166,7 @@ schreiben:
   pts: 15
   words: 120
   kind: Stellungnahme
+  theme: Sollte Bargeld abgeschafft werden?
   prompt: |
     In einer Online-Zeitung wird über das Thema **„Sollte Bargeld abgeschafft werden?"** diskutiert. Schreiben Sie eine Stellungnahme für das Forum der Zeitung.
   points: |
@@ -183,6 +185,7 @@ schreiben:
     Ich selbst zahle meist mit Karte. Dennoch bin ich überzeugt, dass man die Wahl behalten sollte. Bargeld bedeutet Freiheit und Sicherheit, und darauf möchte ich nicht verzichten.
 sprechen:
 - title: Aufgabe 1 – Beratungsgespräch
+  theme: 'Gesünder leben'
   pts: 10
   time: 5
   prompt: |
@@ -202,6 +205,7 @@ sprechen:
     – Das muss auch nicht sein. Du könntest zum Beispiel zwei Stationen früher aussteigen und zu Fuß gehen.
     – Und wenn es regnet? – Dann nimmst du eben die Stiege statt den Lift. Wichtig ist, dass du klein anfängst, sonst gibst du nach zwei Wochen wieder auf.
 - title: Aufgabe 2 – Bildbeschreibung
+  theme: 'Essen und Lebensmittel'
   pts: 10
   time: 5
   images: [marketstall, buffet, field]
@@ -218,6 +222,7 @@ sprechen:
     Mir fällt auf, dass keine einzige Maschine zu sehen ist. Das bedeutet, dass die Arbeit sehr anstrengend sein muss.
     Wenn ich im Supermarkt Gemüse kaufe, denke ich selten daran, wie viel Mühe dahintersteckt. Meiner Meinung nach sollten Menschen, die unsere Lebensmittel produzieren, besser bezahlt werden.
 - title: Aufgabe 3 – Meinungsaustausch
+  theme: '„In sozialen Medien findet man keine echten Freunde.“'
   pts: 10
   time: 5
   prompt: |

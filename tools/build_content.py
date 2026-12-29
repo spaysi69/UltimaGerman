@@ -71,11 +71,10 @@ for f in ('a', 'b1', 'b2'):
             n, title, flag = (l[1:].split('|') + [''])[:3]
             n = int(n)
             cur = dict(n=n, title=title, level='A1' if n < 9 else 'A2' if n < 19 else 'B1' if n < 31 else 'B2', goal=[], talk=[], q=[], note='', write='', speak='')
-            if flag == '?': cur['unsure'] = 1
             if flag == 'own': cur['own'] = 1
             lessons.append(cur); continue
         k, _, v = l.partition(': ')
-        if k == 'goal': cur['goal'] = v.split('|')
+        if k in ('goal', 'book'): cur[k] = v.split('|')
         elif k in ('note', 'write', 'speak'): cur[k] = v
         elif k == 'q':
             c = [x.strip() for x in v.split('||')]

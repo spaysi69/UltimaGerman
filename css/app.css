@@ -236,3 +236,18 @@ input.right{background:var(--okbg);border-color:var(--ok)}input.wrong{background
 @media (max-width:480px){.hide-s{display:none}th,td{padding-right:12px}.scroll{padding:4px 16px}.player{gap:10px}.player input[type=range]{min-width:70px}.player select{width:74px;padding:8px 6px}.lsec{padding:0 14px}.lsec summary .mute{font-size:15px}.lsec summary h2{font-size:20px}.home{gap:20px}}
 .form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px 32px;padding:24px}.form label.f{margin:0;align-content:start;max-width:none}
 @media print{nav,.btn,.keys{display:none!important}#app{display:block}}
+/* one question on its own card */
+.qcard{background:var(--card);border-radius:26px;padding:30px 32px;margin:0 0 18px;max-width:640px}.qcard>:last-child:empty{display:none}.qcard .q{margin:0}.qcard .q+.sub{margin:6px 0 0}.qcard .sub{color:var(--mute);font-size:18px}.qcard>input{margin-top:18px;background:var(--bg)}.qcard .tiles.ans{margin:18px 0 0}.qcard [data-fb]:not(:empty){margin-top:20px;width:100%;text-align:left}.qcard .fb{margin:0;max-width:none}
+.qcard.ctr{display:grid;justify-items:center;text-align:center;padding-block:38px}.qcard.ctr .pic{--s:92px;margin-bottom:14px}
+body.narrow .qcard,body.narrow .opts{max-width:none}
+@media (max-width:860px){.qcard{padding:22px 20px;border-radius:24px;margin-bottom:14px}
+  body.narrow [data-ex]{flex:1;display:flex;flex-direction:column}body.narrow .qcard.mid{flex:1;display:grid;align-content:center}body.narrow .opts{margin:0}body.narrow .act .btn[data-go][hidden]{display:block;visibility:hidden}}
+.list .grow span.in{display:inline;font-size:inherit}
+/* words: search and levels */
+.find{display:flex;gap:10px;margin:26px 0 0;max-width:560px}.find input{flex:1;min-width:0;background:var(--card)}
+.lv>li,.ready>li{display:flex;align-items:center;gap:16px;min-height:70px;padding-block:12px}.lv .grow b{margin-bottom:8px}.list .grow .bar{display:flex}.bar.two i+i{background:color-mix(in oklab,var(--go) 38%,transparent);border-radius:0}.lv .bar i{background:var(--line)}.lv .bar.two i+i{background:color-mix(in oklab,var(--line) 35%,transparent)}
+.ready .pic{--s:44px}.ready .grow b{margin-bottom:8px}.passbar{position:relative;display:block}.passbar::after{content:"";position:absolute;left:60%;top:-5px;bottom:-5px;width:3px;margin-left:-1.5px;border-radius:2px;background:var(--ink);box-shadow:0 0 0 2px var(--card)}.say{width:9.5em;text-align:right;color:var(--mute);font-size:16px;line-height:1.3}.say b{color:var(--ink)}
+@media (max-width:640px){.ready .pic{--s:36px}.say{width:6.4em;font-size:15px}}
+/* exam: what waits in each part */
+.tilesc.parts{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}.parts .tilec{grid-template-columns:auto 1fr;column-gap:16px;align-items:center}.parts .tilec:hover{box-shadow:none}.parts h3{margin:0;font:600 22px/1.2 var(--sign)}.parts p{margin:2px 0 0;color:var(--mute);font-size:16px}.parts .tilec ul{grid-column:1/-1;margin:0;padding-left:20px;list-style:disc}.parts .tilec li b{display:inline;font:inherit;font-weight:600}.parts .tilec ul li{margin:5px 0}.parts .pic{--s:52px}
+.abc{list-style:none;counter-reset:a;padding:0;margin:0}.abc li{counter-increment:a;display:flex;gap:10px;margin:7px 0}.abc li::before{content:counter(a,upper-alpha);font:600 16px/1.6 var(--sign);color:var(--mute);width:1em;flex:none}

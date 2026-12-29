@@ -188,6 +188,7 @@ schreiben:
   pts: 40
   words: 80
   kind: informelle E-Mail
+  theme: Mein Kurs am Wochenende
   prompt: |
     Sie haben am Wochenende einen Kurs besucht (zum Beispiel Kochen, Fotografieren oder Erste Hilfe). Ihr Freund Jakob interessiert sich auch dafür und möchte mehr wissen.
   points: |
@@ -211,6 +212,7 @@ schreiben:
   pts: 40
   words: 80
   kind: Forumsbeitrag / Meinung
+  theme: Einkaufen im Internet
   prompt: |
     Sie haben im Radio eine Sendung zum Thema „Einkaufen im Internet" gehört. Im Online-Gästebuch der Sendung lesen Sie folgende Meinung:
     **Bettina, 08.10.:** „Ich kaufe alles online: Kleidung, Bücher, sogar Lebensmittel. Das ist bequem und billiger. Geschäfte in der Stadt braucht doch niemand mehr!"
@@ -225,6 +227,7 @@ schreiben:
   pts: 20
   words: 40
   kind: formelle Nachricht
+  theme: Einen Arzttermin absagen
   prompt: |
     Sie haben nächste Woche einen Termin bei Ihrer Ärztin, Frau Dr. Seidl. Sie können zu diesem Termin nicht kommen.
     Schreiben Sie an die Ordination. Entschuldigen Sie sich höflich, erklären Sie den Grund und bitten Sie um einen neuen Termin.
@@ -239,6 +242,7 @@ schreiben:
     Nina Horvat
 sprechen:
 - title: Teil 1 – Gemeinsam etwas planen
+  theme: 'Abschiedsfest für die Lehrerin'
   pts: 28
   time: 3
   prompt: |
@@ -259,6 +263,7 @@ sprechen:
     – Toll! Ich kann die Fotos sammeln. Kümmerst du dich um das Geld?
     – Mach ich. Dann haben wir alles besprochen.
 - title: Teil 2 – Ein Thema präsentieren
+  theme: 'Taschengeld für Kinder?'
   pts: 40
   time: 4
   prompt: |
@@ -276,6 +281,7 @@ sprechen:
     Der wichtigste Vorteil ist, dass Kinder lernen, mit Geld umzugehen. Andererseits geben manche Kinder ihr Geld für ungesunde Sachen aus. Ich bin für Taschengeld, aber die Eltern sollten mit den Kindern darüber sprechen.
     Damit bin ich am Ende. Danke für Ihre Aufmerksamkeit!
 - title: Teil 3 – Über ein Thema sprechen
+  theme: 'Rückmeldung und Fragen'
   pts: 16
   time: 2
   prompt: |

@@ -1,6 +1,7 @@
 // One runner for every kind of exercise: choice, gaps, word order, transformation, typed answers.
 import { $, html, raw, put, inline, esc, shuffle, icon, bar } from './ui.js';
 import { go } from './main.js';
+import { picOf } from './pics.js';
 export const norm = s => String(s).toLowerCase().replace(/[’'`]/g, "'").replace(/[.,;:!?„“”"»«()–—-]/g, ' ').replace(/\s+/g, ' ').trim();
 export const loose = s => norm(s).replace(/ß/g, 'ss');
 export const fold = s => loose(s).replace(/ä/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u').replace(/(a|o|u)e/g, '$1');
@@ -28,30 +29,30 @@ export function mount(host, ex, done) {
   let over = false;
   const finish = (ok, given, note) => {
     if (over) return; over = true;
-    const sol = ex.sol ? ex.sol : ex.t === 'm' ? ex.a : ex.t === 'g' ? ex.q.replace(/\{\}/g, (() => { let i = 0; return () => `**${ex.a[i++][0]}**`; })()) : ex.t === 'o' ? ex.q[0] : ex.a[0];
+    const sol = ex.sol ? ex.sol : ex.t === 'm' ? !ex.html && ex.q?.includes('___') ? ex.q.replace('___', `**${ex.a}**`) : ex.a : ex.t === 'g' ? ex.q.replace(/\{\}/g, (() => { let i = 0; return () => `**${ex.a[i++][0]}**`; })()) : ex.t === 'o' ? ex.q[0] : ex.a[0];
     const alt = ex.t === 'x' || ex.t === 't' ? ex.a.slice(1) : ex.t === 'o' ? ex.q.slice(1) : [];
     put($('[data-fb]', host), html`<div class="fb ${ok ? 'ok' : 'no'}" role="status">${icon(ok ? 'check' : 'cross')}<strong lang="${ok ? 'de' : 'en'}">${ok ? 'Richtig!' : 'Not quite'}</strong>${note ? html`<span>${note}</span>` : ''}${!ok || ex.sol || ex.t !== 'm' ? html`<p lang="de">${inline(sol)}</p>` : ''}${alt.length ? html`<p class="small">Also correct: <span lang="de">${alt.slice(0, 3).join(' / ')}</span></p>` : ''}${ex.e ? html`<p class="small">${inline(ex.e)}</p>` : ''}</div>`);
     done(ok, given);
   };
   if (ex.t === 'm') {
     const o = ex.keep ? [ex.a, ...ex.w].sort((a, b) => ex.keep.indexOf(a) - ex.keep.indexOf(b)) : shuffle([ex.a, ...ex.w]);
-    put(host, html`<p class="q ${ex.big ? 'big' : ''}" lang="de">${ex.html ? raw(ex.html) : inline(ex.q)}</p><div class="opts ${o.length === 3 && o.every(x => x.length < 8) ? 'three' : o.every(x => x.length < 16) ? 'two' : ''}" lang="de">${o.map((x, i) => html`<button type="button" class="opt" data-i="${i}"><kbd>${i + 1}</kbd><span>${x}</span></button>`)}</div><div data-fb></div>`);
+    put(host, html`<div class="qcard mid ${ex.big ? 'ctr' : ''}">${ex.pic ? picOf(ex.pic) : ''}<p class="q ${ex.big ? 'big' : ''}" lang="de">${ex.html ? raw(ex.html) : inline(ex.q)}</p>${ex.sub ? html`<p class="sub">${ex.sub}</p>` : ''}<div data-fb></div></div><div class="opts ${o.length === 3 && o.every(x => x.length < 8) ? 'three' : o.every(x => x.length < 16) ? 'two' : ''}" lang="de">${o.map((x, i) => html`<button type="button" class="opt" data-i="${i}"><kbd>${i + 1}</kbd><span>${x}</span></button>`)}</div>`);
     const bs = [...host.querySelectorAll('.opt')], go = i => { if (over || !bs[i]) return; bs.forEach((b, j) => { b.disabled = true; if (o[j] === ex.a) b.classList.add('right'); else if (j === i) b.classList.add('wrong'); }); finish(o[i] === ex.a, o[i]); };
     bs.forEach((b, i) => b.onclick = () => go(i)); return { key: k => { if (/^[1-9]$/.test(k)) go(+k - 1); }, check: null };
   }
   if (ex.t === 'o') {
     const words = shuffle(ex.q[0].replace(/[.!?]$/, '').split(/\s+/).map(w => w.replace(/,$/, ''))), end = ex.q[0].match(/[.!?]$/)?.[0] || '.'; let ans = [];
-    const draw = () => { put(host, html`<p class="q">${ex.p || 'Put the words in the right order.'}</p><div class="tiles ans" lang="de" aria-label="Your sentence">${ans.map((i, k) => html`<button type="button" class="tile" data-r="${k}">${words[i]}</button>`)}</div><div class="tiles" lang="de">${words.map((w, i) => ans.includes(i) ? '' : html`<button type="button" class="tile" data-a="${i}">${w}</button>`)}</div><div data-fb></div>`); };
+    const draw = () => { put(host, html`<div class="qcard"><p class="q">${ex.p || 'Put the words in the right order.'}</p><div class="tiles ans" role="group" lang="de" aria-label="Your sentence">${ans.map((i, k) => html`<button type="button" class="tile" data-r="${k}">${words[i]}</button>`)}</div><div data-fb></div></div><div class="tiles" lang="de">${words.map((w, i) => ans.includes(i) ? '' : html`<button type="button" class="tile" data-a="${i}">${w}</button>`)}</div>`); };
     draw(); host.onclick = e => { if (over) return; const a = e.target.closest('[data-a]'), r = e.target.closest('[data-r]'); if (a) ans.push(+a.dataset.a); else if (r) ans.splice(+r.dataset.r, 1); else return; const w = a ? 'a' : 'r'; draw(); (host.querySelector(w === 'a' ? '[data-a]' : '[data-r]') || host.querySelector('.tile'))?.focus({ preventScroll: true }); };
     return { check: () => { const g = ans.map(i => words[i]).join(' '); finish(ex.q.some(v => norm(v) === norm(g)), g + end); } };
   }
   if (ex.t === 'g') {
     let k = 0; const parts = esc(ex.q).split('{}'), w = i => Math.max(4, ...ex.a[i].map(x => x.length)) + 3;
-    put(host, html`<p class="q" lang="de">${raw(parts.map((p, i) => inline0(p) + (i < parts.length - 1 ? `<input class="gap" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Gap ${i + 1}" style="width:${w(k++)}ch">` : '')).join(''))}</p>${keysRow()}<div data-fb></div>`);
+    put(host, html`<div class="qcard"><p class="q" lang="de">${raw(parts.map((p, i) => inline0(p) + (i < parts.length - 1 ? `<input class="gap" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Gap ${i + 1}" style="width:${w(k++)}ch">` : '')).join(''))}</p>${ex.sub ? html`<p class="sub">${ex.sub}</p>` : ''}<div data-fb></div></div>${keysRow()}`);
     const ins = [...host.querySelectorAll('input')]; ins[0]?.focus({ preventScroll: true });
     return { check: () => { let ok = true, note = ''; ins.forEach((n, i) => { const j = judge(n.value, ex.a[i]); n.disabled = true; n.classList.add(j === 'ok' ? 'right' : 'wrong'); if (j !== 'ok') ok = false; if (j === 'case') note = 'Check the capital letter.'; if (j === 'near') note = 'Very close. Check the spelling.'; }); finish(ok, ins.map(n => n.value).join(' / '), note); } };
   }
-  put(host, html`<p class="q" lang="${ex.lang || 'de'}">${ex.html ? raw(ex.html) : inline(ex.q)}</p>${ex.hint ? html`<p class="mute small">${ex.hint}</p>` : ''}<label class="sr" for="xin">Your answer</label><input id="xin" lang="de" style="width:100%;max-width:560px" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">${keysRow()}<div data-fb></div>`);
+  put(host, html`<div class="qcard"><p class="q" lang="${ex.lang || 'de'}">${ex.html ? raw(ex.html) : inline(ex.q)}</p>${ex.hint ? html`<p class="mute small">${ex.hint}</p>` : ''}<label class="sr" for="xin">Your answer</label><input id="xin" lang="de" style="width:100%;max-width:560px" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"><div data-fb></div></div>${ex.a.every(x => /^[\d.,:\s]+$/.test(x)) ? '' : keysRow()}`);
   const inp = $('#xin', host); inp.focus({ preventScroll: true });
   return { check: () => { const j = judge(inp.value, ex.a); inp.disabled = true; inp.classList.add(j === 'ok' ? 'right' : 'wrong'); finish(j === 'ok', inp.value, j === 'case' ? 'Check the capital letters.' : j === 'near' ? 'Very close. Check the spelling.' : ''); } };
 }

@@ -89,6 +89,7 @@ schreiben:
   pts: 15
   words: 50
   kind: persönliche E-Mail
+  theme: Besuch in der neuen Wohnung
   prompt: |
     Ihr Freund Max schreibt Ihnen:
     „Liebe/r …, ich habe gehört, du hast eine neue Wohnung! Wie ist sie? Wie sind die Nachbarn? Ich möchte dich gern besuchen. Wann passt es dir? Und was kann ich mitbringen? Alles Liebe, Max"

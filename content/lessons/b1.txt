@@ -1,4 +1,5 @@
-@19|Im Auto unterwegs|
+@19|Im Auto unterwegs
+book: Der Führerschein … (k)ein Problem?|Mobilität um jeden Preis?|Gemeinsam fahren
 goal: Report an accident or breakdown|Say what you would do (*Konjunktiv II*)|Link events in time: *bevor, nachdem, während*
 Polizistin@f1: Beruhigen Sie sich bitte und erzählen Sie der Reihe nach. Was ist passiert?
 Herr Sadik@m1: Nachdem ich an der Ampel losgefahren war, kam plötzlich von rechts ein Radfahrer. Ich habe sofort gebremst, und das Auto hinter mir ist in meines hineingefahren.
@@ -16,7 +17,8 @@ q: Was meint die Polizistin? || Der andere Fahrer war zu nah. || Herr Sadik ist 
 note: Reporting events in order is exactly what B1 speaking part 2 and writing part 1 ask for. Practise *zuerst – dann – nachdem – schließlich*.
 write: Tell a friend about a breakdown on holiday (80 words): what happened, how you solved it, a suggestion for the next trip.
 speak: What would you do if you didn't have a car? What if petrol were free?
-@20|Pendlerin zwischen den Ländern|
+@20|Pendlerin zwischen den Ländern
+book: Wo liegt eigentlich Liechtenstein?|Hochschulort Liechtenstein|Liechtenstein im Vierländereck
 goal: Weigh up advantages and disadvantages|Use two-part connectors|Talk about work, pay and paperwork
 Moderator@m2: Frau Szabó, Sie leben in Sopron in Ungarn und arbeiten in Eisenstadt. Wie sieht Ihr Alltag aus?
 Frau Szabó@f2: Ich stehe um halb fünf auf, denn mein Dienst im Pflegeheim beginnt um sechs. Sowohl mein Mann als auch ich pendeln. Je früher wir losfahren, desto weniger Verkehr gibt es.
@@ -33,7 +35,8 @@ q: Was empfiehlt sie? || Das Pendeln vorher zu testen || Mehr auf das Geld zu ac
 note: *Einerseits … andererseits* is made for slide 4 of the B1 presentation (advantages and disadvantages) and for the forum post.
 write: Forum post (80 words): commute or move? Give your opinion with reasons and an example.
 speak: Present the pros and cons of working from home for two minutes.
-@21|Kreativ in Hamburg|
+@21|Kreativ in Hamburg
+book: Neu in Hamburg|Wohin am Wochenende?|Tatort Hamburg
 goal: Describe works of art and events|Use the passive|Give an opinion on culture
 Kuratorin@f1: Dieses Gebäude wurde 1888 als Lagerhaus gebaut. Hier wurden früher Kaffee und Teppiche gelagert, heute wird hier Kunst gemacht.
 Besucher@m1: Wem gehören denn die Ateliers?
@@ -49,7 +52,8 @@ q: Was ist letztes Jahr passiert? || Ein Kunstwerk landete im Müll. || Ein Bild
 note: Museums, tours and announcements are typical for B1 listening part 2. You hear it **only once**: read the items first and underline key words.
 write: Email a friend about an exhibition, concert or film (80 words): describe, give reasons, make a suggestion.
 speak: Describe a picture you like: what does it show, how was it made, why do you like it?
-@22|In Kontakt bleiben|
+@22|In Kontakt bleiben
+book: Nachrichten schicken|Ärger mit dem Päckchen|Unser Leben mit den „neuen“ Medien
 goal: Discuss communication and friendship|Ask indirect questions|Contrast with *obwohl* and *trotzdem*
 Philipp@m1: Ich weiß nicht, ob ich Julian noch einmal schreiben soll.
 Nora@f2: Was ist denn los? Ihr wart doch immer beste Freunde!
@@ -66,7 +70,8 @@ q: Was rät Nora? || Julian anzurufen || Eine lange Nachricht zu schreiben || Zu
 note: Indirect questions (*Ich wüsste gern, ob …*) lift every formal message by a whole level.
 write: Forum post: „Handys zerstören Freundschaften." Do you agree? (80 words)
 speak: Call a friend you haven't spoken to for a long time. Ask at least four indirect questions.
-@23|Studium in Deutschland|
+@23|Studium in Deutschland
+book: Campus Deutschland|Wer die Wahl hat, …|Seinen Weg finden
 goal: Understand study and application information|Summarise and structure a talk|Use n-nouns and connectors
 Studienberaterin@f1: Setzen Sie sich, Herr Petrov. Sie möchten also in Deutschland Maschinenbau studieren?
 Herr Petrov@m1: Ja. Ich habe in Bulgarien schon zwei Jahre studiert. Ich weiß aber nicht, ob mir das angerechnet wird.
@@ -82,7 +87,8 @@ q: Wovor warnt die Beraterin? || Vor zu viel Arbeit am Anfang || Vor der Sprachp
 note: Structuring a talk is worth points: *Zuerst möchte ich … Danach … Zum Schluss …* The B1 presentation lasts about 3–4 minutes and follows five slides.
 write: Email a university (80 words): introduce yourself, ask about admission, language level and deadlines.
 speak: Give a 3-minute talk with five slides: „Studieren im Ausland".
-@24|Freiwillig arbeiten|
+@24|Freiwillig arbeiten
+book: Engagement für Mensch und Natur|Unten im Tal oder oben auf der Alp?|Eine tolle Erfahrung
 goal: Explain motives and experiences|Use *lassen* and genitive prepositions|Convince someone
 Reporter@m2: Während andere am Samstag ausschlafen, stehen hier in der Küche des Vereins „Suppentopf" schon um sieben Uhr zehn Leute und schneiden Gemüse. Frau Haas, warum tun Sie das?
 Frau Haas@f1: Nach dem Tod meines Mannes bin ich in ein Loch gefallen. Eine Freundin hat nicht lockergelassen, bis ich mitgekommen bin. Wegen der Menschen hier bin ich geblieben.
@@ -97,7 +103,8 @@ q: Warum bleibt die Hoftür offen? || Weil sich manche Gäste schämen. || Weil 
 note: About half of Austrians volunteer. *Das Ehrenamt* and *die Freiwillige Feuerwehr* are popular ÖSD topics.
 write: Email a club: you want to help. Say what you can do and when, and ask two questions. (80 words)
 speak: Convince your partner to volunteer. React to: „Ich habe keine Zeit."
-@25|Sich verstehen – ganz einfach?|
+@25|Sich verstehen – ganz einfach?
+book: Begrüßungen international|Siezen, duzen, miteinander reden|Keine Panik – niemand ist perfekt!
 goal: Talk about misunderstandings between cultures|Describe behaviour and body language|React politely to criticism
 Trainerin@f1: Willkommen zum Seminar „Andere Länder, andere Sitten". Beginnen wir mit einer Geschichte. Frau Li, Sie wollten uns etwas erzählen.
 Frau Li@f2: Ja. In meiner ersten Woche in Wien hat mich eine Kollegin zum Essen eingeladen. Sie hat gefragt: „Möchten Sie noch etwas?" In China sagt man zuerst zweimal Nein, das ist höflich. Beim dritten Mal nimmt man es an. Aber sie hat nur einmal gefragt! Ich bin hungrig nach Hause gegangen.
@@ -111,7 +118,8 @@ q: Was macht Frau Li heute? || Sie erklärt die Unterschiede. || Sie nimmt keine
 note: Austrians often say no indirectly: *Schauen wir einmal* or *Das ist eher schwierig* usually means no.
 write: Forum post: „Man sollte sich im Ausland immer anpassen." Your opinion with an example. (80 words)
 speak: Tell the story of a misunderstanding you have experienced: situation, problem, solution.
-@26|Auf nach Dresden|
+@26|Auf nach Dresden
+book: Eine Stelle in Dresden|Der erste Arbeitstag|Silicon Saxony
 goal: Understand historical information|Tell stories in several past tenses|Plan a city trip
 Stadtführer@m3: Wir stehen hier vor der Frauenkirche. Im Februar 1945 wurde Dresden durch Bomben fast völlig zerstört, und auch die Kirche stürzte ein. Mehr als vierzig Jahre lang blieb sie eine Ruine. In der DDR ließ man die Steine einfach liegen, als Mahnung gegen den Krieg.
 Touristin@f2: Und wann hat man sie wieder aufgebaut?
@@ -125,7 +133,8 @@ q: Was ist das Besondere am Kreuz? || Der Sohn eines Kriegspiloten arbeitete dar
 note: Numbers and years in listening tasks: *neunzehnhundertfünfundvierzig* = 1945. Before 2000 count in hundreds, then *zweitausendfünf*.
 write: Write a blog post about a historical place in your country. (80–100 words)
 speak: Plan a city trip with a partner: transport, accommodation, programme, budget.
-@27|Geschichten und Gesichter Berlins|
+@27|Geschichten und Gesichter Berlins
+book: Alles anders|Berliner Geschichte(n)|Entdeckungen
 goal: Understand biographies|Talk about past and present|Use adjectives as nouns
 Interviewerin@f3: Frau Winkler, Sie wurden 1950 in Ostberlin geboren. Woran erinnern Sie sich, wenn Sie an den 13. August 1961 denken?
 Frau Winkler@f1: Es war ein Sonntag. Mein Vater kam ins Zimmer und sagte: „Heute besuchen wir Tante Hilde nicht." Sie wohnte drei Straßen weiter, aber im Westen. Ich habe sie erst mit neununddreißig wiedergesehen.
@@ -140,7 +149,8 @@ q: Was machte sie in der Nacht des Mauerfalls? || Sie schlief. || Sie feierte. |
 note: Key dates for general knowledge: 1945 end of the war, 1949 two German states, 1955 Austrian State Treaty (*Staatsvertrag*), 1961 the Wall, 1989 its fall, 1990 reunification, 1995 Austria joins the EU.
 write: Write the biography of someone in your family (100 words) in the Präteritum.
 speak: Talk about an event that changed your country.
-@28|Von hier nach dort – von dort nach hier|
+@28|Von hier nach dort – von dort nach hier
+book: Warum auswandern?|Sich informieren|Im Gastland
 goal: Discuss migration|Describe statistics|Explain consequences with *sodass, indem*
 Moderatorin@f3: Rund ein Viertel der Menschen in Österreich hat Eltern, die im Ausland geboren wurden. Einer von ihnen ist der Gemüsehändler Hüseyin Kaya. Herr Kaya, wie kam Ihre Familie nach Vorarlberg?
 Herr Kaya@m2: Mein Großvater kam 1972 als sogenannter Gastarbeiter in eine Textilfabrik. Er wollte zwei Jahre bleiben. Es wurden vierzig daraus.
@@ -155,7 +165,8 @@ q: Warum sprechen die Kinder Deutsch miteinander? || Weil sie aus vielen Länder
 note: Phrases for statistics: *rund ein Viertel, mehr als die Hälfte, um 5 Prozent gestiegen, auf 30 Prozent gesunken.* **um** = by, **auf** = to.
 write: Forum post: What helps people settle in a new country? (80 words, two examples)
 speak: Presentation: „Leben in zwei Kulturen", five slides.
-@29|Interessieren Sie sich für Politik?|
+@29|Interessieren Sie sich für Politik?
+book: Politik in Deutschland|Politische Parteien|Ich engagiere mich für …
 goal: Discuss rules and laws|Agree, disagree and compromise|Understand how the state works
 Lehrerin@f1: Stellt euch vor, unsere Schule bekommt 10.000 Euro, und ihr dürft entscheiden, was damit gemacht wird. Gibt es Vorschläge?
 Emma@f2: Ich bin für Solarzellen auf dem Dach. Damit könnte man jedes Jahr Geld sparen.
@@ -173,7 +184,8 @@ q: Welche Regel erfindet Aisha? || Man darf nicht für den eigenen Vorschlag sti
 note: Austria: *der Nationalrat* (parliament), *der Bundesrat*, *der/die Bundespräsident/in* (directly elected), voting age **16**, *neun Bundesländer*.
 write: Forum post: „Wählen sollte Pflicht sein." Your opinion. (80 words)
 speak: Agree with a partner on one of three projects for your town. Use *Ich bin dafür/dagegen, weil …; Einverstanden, aber …*
-@30|Deutsch und andere Sprachen|
+@30|Deutsch und andere Sprachen
+book: Die Entwicklung der deutschen Sprache|Varietäten der Sprache|Wörter und Worte
 goal: Talk about language learning|Use word formation to guess meanings|Get ready for the B1 exam
 Moderator@m2: Frau Professor Berger, warum haben so viele Menschen Angst vor der deutschen Sprache?
 Professorin@f1: Das liegt zum Teil an ihrem Ruf. Mark Twain hat gespottet, man brauche dreißig Jahre dafür. Dabei ist vieles logisch. Wer das Wort „Handschuh" sieht, versteht es sofort, wenn er „Hand" und „Schuh" kennt.
