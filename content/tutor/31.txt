@@ -1,0 +1,135 @@
+@31|80|Arguing at B2 level: claim, reason, evidence, concession
+Welcome to B2. The difference to B1 isn't more words but more precision. A traffic planner and a shop owner argue about cars in the city centre, and neither says *Ich finde das gut*. They concede, limit, prove, and turn the other side's argument around. You'll learn the building blocks for this, and in the workshop you'll build a complete Stellungnahme.
+
+== lines
+1 **Verbannen aus** = to ban from. **Darüber diskutieren heute …**: *diskutieren über*, and the subject comes at the end, where it gets the attention.
+2 **Es ist unbestritten, dass …** = it is undisputed that. A strong opening, because nobody can object. **Zurückgehen** = to decline. **Entscheidend ist aber etwas anderes**: she steers to her real point. **Blech abstellen** = to park sheet metal, an ironic picture for cars.
+3 **Geht jedoch an der Realität vorbei** = misses reality. **Zum Teil** = partly. **In denen zweimal täglich ein Bus fährt**: a fact as evidence. **Eben** = simply, there's nothing to be done about it.
+4 **Diesen Einwand verstehe ich**: *der Einwand* = objection. First understanding, then **allerdings** with new evidence. **Den Anteil überschätzen** = to overestimate the share.
+5 **Mag sein.** Two words for "that may be so, but it doesn't convince me". **Dennoch** = nevertheless, more formal than *trotzdem*. **Und nicht erst danach** = and not only afterwards.
+6 **Darin sind wir uns völlig einig** = on that we completely agree. *Sich einig sein in* + dative.
+
+== The architecture of an argument
+At B1 you gave an opinion with a reason. At B2 an argument has four parts:
+| part | example |
+| **claim** | *Eine autofreie Innenstadt nützt auch den Geschäften.* |
+| **reason** | *Wer zu Fuß geht, bleibt häufiger vor Schaufenstern stehen.* |
+| **evidence** | *In meiner Heimatstadt sind nach dem Umbau neue Cafés entstanden.* |
+| **limit** | *Das gilt allerdings nur, wenn der öffentliche Verkehr gut ausgebaut ist.* |
+The limit is what makes it B2. Whoever names the conditions sounds more trustworthy than somebody who says *immer*.
+Evidence in an exam may be your own observation. **Never invent numbers or studies.** *Ich habe beobachtet, dass …* is honest and is accepted.
++ Das gilt allerdings nur unter einer Bedingung. // However, this only applies on one condition.
++ Ein Blick auf andere Städte zeigt, dass es möglich ist. // A look at other cities shows that it's possible.
++ Entscheidend ist, wer die Kosten trägt. // What matters is who bears the costs.
+? Which sentence is evidence? | In meiner Heimatstadt sank der Lärm nach dem Umbau deutlich. | Autos sind schrecklich. | Man sollte etwas tun.
+? Which sentence limits a claim? | Das gilt allerdings nicht für kleine Dörfer. | Das ist völlig richtig. | Darüber hinaus ist es billig.
+> Limit the claim with *allerdings nur, wenn*: Das funktioniert. Es gibt genug Busse. => Das funktioniert allerdings nur, wenn es genug Busse gibt.
+= Es ist {unbestritten}, {dass} der Lärm krank macht. (undisputed)
+
+== Connectors for B2
+| function | words | word order |
+| concession | *zwar …, aber; dennoch; nichtsdestotrotz* | verb after *dennoch* |
+| contrast | *hingegen, dagegen, während* | *Er **hingegen** meint …* |
+| correction | *vielmehr* | *Es geht nicht um Geld, **vielmehr** geht es um Platz.* |
+| result | *folglich, somit, infolgedessen* | position 1 + verb |
+| addition | *darüber hinaus, zudem, hinzu kommt, dass* | |
+| condition | *sofern, vorausgesetzt, dass; es sei denn* | *…, **es sei denn**, es regnet.* |
+| means | *indem, dadurch dass* | |
+*Während* is a contrast word too: *Während sie den Platz sieht, denkt er an seine Kundinnen.*
+*Es sei denn* (unless) is followed by a **main clause**: *Wir gehen zu Fuß, es sei denn, es **regnet** stark.*
+Two or three well-placed connectors are better than ten. Every one must say something.
++ Es geht nicht um ein Verbot, vielmehr geht es um neue Regeln. // It isn't about a ban, but rather about new rules.
++ Hinzu kommt, dass viele Menschen kein Auto besitzen. // In addition, many people don't own a car.
++ Der Plan ist gut, sofern alle mitmachen. // The plan is good provided everybody takes part.
+? Die Kosten sind hoch, ___ sollte man es versuchen. | dennoch | sofern | während
+? Die Straße bleibt offen, ___ , es gibt einen Unfall. | es sei denn | sofern nicht dass | vielmehr
+= {Während} die einen Ruhe wollen, brauchen die anderen Parkplätze. (contrast)
+~ Hinzu kommt, dass der Bus selten fährt.
+> Join with *sofern*: Ich unterstütze den Plan. Die Betriebe werden gefragt. => Ich unterstütze den Plan, sofern die Betriebe gefragt werden.
+
+== Conceding and turning round
+Good debaters repeat the opponent's argument **fairly** and then shift it.
+| concede | turn |
+| *Diesen Einwand verstehe ich.* | *Allerdings zeigen Untersuchungen, dass …* |
+| *Es stimmt, dass …* | *Daraus folgt jedoch nicht, dass …* |
+| *Das mag für … gelten.* | *Für … trifft das aber nicht zu.* |
+| *Mag sein.* | *Entscheidend ist aber …* |
+| *Sie haben insofern recht, als …* | *Man darf jedoch nicht vergessen, dass …* |
+Attack the argument, never the person. *Das überzeugt mich nicht, weil …* is allowed. *Sie haben keine Ahnung* costs you points for appropriateness.
++ Es stimmt, dass der Umbau teuer ist. Daraus folgt jedoch nicht, dass er sich nicht lohnt. // It's true that the conversion is expensive. But it doesn't follow that it isn't worth it.
++ Das mag für Großstädte gelten, für Dörfer trifft es nicht zu. // That may apply to cities, but not to villages.
++ Sie haben insofern recht, als der Bus zu selten fährt. // You're right in so far as the bus runs too rarely.
+? *Daraus folgt nicht, dass …* means | It doesn't follow that … | It happens later that … | He doesn't follow.
+= Das {mag} für Wien gelten, für mein Dorf {trifft} es nicht {zu}. (may; zutreffen)
+? *Mag sein* tells the other person that you | accept the point but aren't convinced | like it | want it to be true
+
+== say Stressing an argument
+In an argument the voice marks **structure**. Three tools:
+**Pause before the main point**: *Entscheidend ist aber | etwas **ANDERES**.* **Low voice for the concession, higher for your point**: *Das mag sein. ↘ **DENN**och …* **Count with your voice**: *Erstens ↗ … Zweitens ↗ … Und drittens ↘ …*
+Speak more slowly at the important place, not louder.
++ Entscheidend ist aber etwas anderes. // But something else is decisive.
++ Das mag sein. Dennoch überzeugt es mich nicht. // That may be. Nevertheless it doesn't convince me.
++ Erstens ist es teuer, zweitens dauert es zu lange. // Firstly it's expensive, secondly it takes too long.
+
+== exam B2 Schreiben Aufgabe 2: the Stellungnahme
+You read a short text or statement and write **about 120 words** giving your position, with four points to cover. You have 90 minutes for both writing tasks, so 45 for this one. **Under 60 words the task counts as failed.**
+**The plan, five paragraphs of one to three sentences:**
+| 1 introduction | the topic is relevant + the question | *Immer mehr Städte … Aber …?* |
+| 2 for | claim, reason, example | *Dafür spricht vor allem, dass …* |
+| 3 against | the strongest counter-argument | *Dagegen lässt sich einwenden, dass …* |
+| 4 comparison | your country or experience | *In meiner Heimat …* |
+| 5 conclusion | clear position with a condition | *Alles in allem bin ich der Ansicht, dass …, sofern …* |
+**Time**: 8 minutes notes, 25 writing, 12 checking with the paper dictionary (genders, prepositions).
+**What the raters look for**: all points covered, an appropriate tone (no *Hallo*, no emojis), visible structure, varied vocabulary, correct forms. A text with eight simple correct sentences and two complex ones scores better than ten broken monsters.
+**Traps**: retelling the text instead of taking a position; two arguments that are the same; a conclusion that surprises the reader. Decide **before** you write which side you're on.
+
+== mistakes
+Dennoch es ist teuer. => Dennoch ist es teuer. // *Dennoch* takes position 1.
+Ich bin der Ansicht, dass man soll reden. => Ich bin der Ansicht, dass man reden soll. // The modal verb is last.
+Trotzdem dass es teuer ist, lohnt es sich. => Obwohl es teuer ist, lohnt es sich. // Standard German: *obwohl*.
+Es gibt zwei Argumente, ersten ist es billig. => Es gibt zwei Argumente: Erstens ist es billig. // *Erstens, zweitens, drittens*.
+Ich bin einverstanden mit Sie. => Ich bin mit Ihnen einverstanden. // *Mit* + dative.
+
+== role Panel discussion|m2|You're on a panel. Topic: *Soll die Altstadt autofrei werden?* You're in favour. Herr Zach owns a shoe shop.
+< Ohne Parkplätze verliere ich die Hälfte meiner Kunden! // Without parking spaces I'll lose half my customers!
+> You understand this objection. However, many customers already come on foot. => Diesen Einwand verstehe ich. Allerdings kommen schon heute viele Kunden zu Fuß.
+< Aus den Dörfern kommt niemand zu Fuß. // Nobody comes from the villages on foot.
+> He's right in so far as the bus runs too rarely. It would have to run every half hour. => Sie haben insofern recht, als der Bus zu selten fährt. Er müsste jede halbe Stunde fahren.
+< Und wer soll das bezahlen? // And who should pay for that?
+> It isn't about additional costs, but rather about different priorities. (vielmehr) => Es geht nicht um zusätzliche Kosten, vielmehr geht es um andere Prioritäten.
+< Das klingt schön, geht aber an der Realität vorbei. // That sounds nice, but it misses reality.
+> That may be. Nevertheless it's worth trying it for one year. => Mag sein. Dennoch lohnt es sich, es ein Jahr lang zu versuchen. || Das mag sein. Dennoch lohnt es sich, es ein Jahr lang auszuprobieren.
+< Ein Versuch? Unter welcher Bedingung? // A trial? On what condition?
+> Provided the shops are asked beforehand. => Sofern die Geschäfte vorher gefragt werden. || Vorausgesetzt, dass die Geschäfte vorher gefragt werden.
+
+== test
+?1 The part that makes an argument B2 is | naming its limits | a loud voice | a proverb
+=2 Der Bus fährt selten. {Folglich} nehmen viele das Auto. (result)
+?2 ___ die Stadt wächst, werden die Dörfer leerer. | Während | Dennoch | Vielmehr
+~2 Es geht nicht um Geld, vielmehr geht es um Lebensqualität.
+>3 Concede with *Es stimmt, dass*: Der Umbau kostet viel. (…, aber er lohnt sich) => Es stimmt, dass der Umbau viel kostet, aber er lohnt sich.
+?3 *Das trifft nicht zu* means | That isn't the case. | We won't meet. | It isn't closed.
+?5 A B2 Stellungnahme with 55 words | counts as failed | loses two points | is fine if it's correct
+?5 Which ending fits a Stellungnahme? | Alles in allem bin ich der Ansicht, dass … | Bis bald und liebe Grüße! | Das war's.
+=2 Ich komme mit, {es} {sei} {denn}, ich muss arbeiten. (unless)
+
+== write
+Immer mehr Städte sperren ihr Zentrum für den Autoverkehr. Aber profitieren davon wirklich alle?
+Dafür spricht vor allem die Lebensqualität. Wo keine Autos fahren, können Kinder spielen und Cafés Tische ins Freie stellen. Hinzu kommt, dass der Lärm abnimmt und die Luft besser wird.
+Dagegen lässt sich einwenden, dass manche Menschen auf das Auto angewiesen sind, etwa Ältere oder Familien aus Dörfern ohne Busverbindung.
+In meiner Heimatstadt Ljubljana ist das Zentrum seit Jahren autofrei. Kleine Elektrowagen bringen ältere Leute kostenlos ans Ziel, und die Altstadt ist lebendiger als je zuvor.
+Alles in allem bin ich der Ansicht, dass Autos nicht in die Innenstadt gehören, sofern es gute Alternativen gibt. Ein Verbot ohne Busse wäre hingegen unfair.
+-- Five paragraphs, five functions. You can write the function in the margin of each.
+-- The counter-argument is strong and concrete, and the example from Ljubljana answers it.
+-- The conclusion has a condition (*sofern*) and names the bad version (*ohne Busse*). That's a differentiated position.
+
+== speak
+Für ein autofreies Zentrum spricht erstens der Platz. Straßen gehören allen, aber geparkte Autos gehören nur wenigen. Zweitens wird es ruhiger, und davon haben auch die Hotels etwas. Drittens zeigen Beispiele wie Ljubljana, dass es funktionieren kann. Jetzt die andere Seite. Gegen ein Verbot spricht, dass viele Menschen vom Land keine Alternative haben. Wer um sechs Uhr früh im Krankenhaus anfangen muss, kann nicht auf den ersten Bus um sieben warten. Außerdem haben kleine Geschäfte Angst um ihre Kunden, und diese Angst sollte man ernst nehmen. Mein Fazit? Beide Seiten haben gute Gründe. Entscheidend ist die Reihenfolge: zuerst bessere Busse, dann das Verbot.
+-- *Erstens, zweitens, drittens* keeps you and the listener on track.
+-- Changing sides is announced: *Jetzt die andere Seite.*
+-- *Entscheidend ist die Reihenfolge* finds a point neither side had mentioned. That's what a conclusion is for.
+
+== home
+- Read a commentary in a newspaper such as *Der Standard* and mark claim, reason, evidence, limit in four colours.
+- Write the Stellungnahme of a B2 practice exam in 45 minutes and count the words.
+- Record your two times two minutes and listen: on which side are you more convincing?

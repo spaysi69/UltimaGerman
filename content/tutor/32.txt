@@ -1,0 +1,131 @@
+@32|75|The interview: difficult questions, precise answers
+Frau Osei wants to lead a team. Herr Fuchs asks about the gap in her CV, about conflicts and money. She never apologises and never boasts. You'll learn how to do that in German: conditions without *wenn*, precise comparisons, time expressions for a career, and a cover letter that people want to read.
+
+== lines
+1 **Ihre Unterlagen haben uns überzeugt** = your documents have convinced us. **Was reizt Sie an der Stelle?** = what attracts you to the job? *Reizen an* + dative.
+2 **Immer wieder** = again and again. **Die Verantwortung tragen für** = to bear responsibility for. **Offiziell aber nie …**: the small gap in her career, named by herself.
+3 **Eine Lücke im Lebenslauf** = a gap in the CV. It's a statement, not a question. That's the test.
+4 **Pflegen** = to care for. **Ich bin froh, dass ich das getan habe**: no excuse. **Und ich habe dabei gelernt, …**: she turns the gap into a strength.
+5 **Nachvollziehen** = to understand somebody's reasons. **Umgehen mit** + dative = to deal with.
+6 **Unter vier Augen** = in private. **Sollte sich nichts ändern, müsste man …**: condition without *wenn*. **Eine Vereinbarung treffen** = to make an agreement.
+7 **Ihre Gehaltsvorstellung?** = your salary expectation?
+8 **Sich orientieren an** + dative. **Der Kollektivvertrag** (A), *Tarifvertrag* (D) = collective agreement. **Aufgrund meiner Erfahrung**: reason first, then the figure. **Wichtiger wäre mir allerdings …**: skilful negotiating.
+
+== Conditions without *wenn*
+In formal German *wenn* often disappears and the verb moves to position 1.
+| with *wenn* | without |
+| *Wenn Sie Fragen haben, …* | ***Haben** Sie Fragen, rufen Sie uns an.* |
+| *Wenn sich nichts ändern sollte, …* | ***Sollte** sich nichts ändern, müsste man handeln.* |
+| *Wenn ich das gewusst hätte, …* | ***Hätte** ich das gewusst, wäre ich gekommen.* |
+*Sollte* makes the case unlikely and very polite: "should it happen that".
+More ways to say "if": ***falls** es regnet* (in case), ***sofern** Sie einverstanden sind* (provided), ***bei** Interesse* (if interested), ***im Falle** einer Absage* (in the event of), ***ohne** Ihre Hilfe* (if … not).
++ Sollten Sie Fragen haben, melden Sie sich jederzeit. // Should you have any questions, get in touch at any time.
++ Hätte ich mehr Zeit gehabt, wäre der Bericht länger geworden. // If I had had more time, the report would have been longer.
++ Bei Interesse rufen Sie bitte Frau Marx an. // If you're interested, please call Ms Marx.
+> Leave out *wenn*, use *sollte*: Wenn der Termin nicht passt, geben Sie uns Bescheid. => Sollte der Termin nicht passen, geben Sie uns Bescheid.
+= {Hätte} ich das gewusst, {wäre} ich früher gekommen.
+? ___ Interesse schicken Sie uns Ihren Lebenslauf. | Bei | Falls | Wenn
+? *Sollte es regnen, …* means | if it should rain | it ought to rain | it was supposed to rain
+~ Sollten Sie noch Unterlagen brauchen, schicke ich sie Ihnen gern.
+
+== Time expressions for a career
+| *seit / seitdem* | since, still true | ***Seit** 2021 leite ich Projekte.* |
+| *solange* | as long as | ***Solange** ich studierte, jobbte ich.* |
+| *sobald* | as soon as | ***Sobald** ich fertig bin, …* |
+| *(immer) wenn, jedes Mal, wenn* | whenever | |
+| *inzwischen, mittlerweile* | by now | ***Mittlerweile** spreche ich fließend.* |
+| *im Laufe* + gen. | in the course of | ***im Laufe** der Zeit* |
+| *innerhalb* + gen. / *von* | within | ***innerhalb** eines Jahres* |
+| *bis dahin, vorher, anschließend* | until then, before, afterwards | |
+Don't confuse *seit* (from a point until now) and *seitdem* as an adverb: *2021 kam ich nach Graz. **Seitdem** lebe ich hier.*
++ Mittlerweile leite ich ein Team von sechs Personen. // By now I lead a team of six.
++ Solange ich meine Mutter pflegte, arbeitete ich nicht. // As long as I was caring for my mother, I didn't work.
++ Innerhalb eines Jahres habe ich zwei Kurse abgeschlossen. // Within a year I completed two courses.
+? ___ ich im Homeoffice war, hatte ich mehr Ruhe. (the whole period) | Solange | Sobald | Bis
+? ___ ich eine Zusage habe, kündige ich. | Sobald | Solange | Seitdem
+= Im {Laufe} {der} Jahre habe ich viel gelernt. (in the course of)
+= Ich habe 2020 den Kurs gemacht. {Seitdem} arbeite ich in der Buchhaltung. (since then)
+
+== Precise comparisons
+| *als* + clause | *Die Stelle ist interessanter, **als** ich gedacht habe.* |
+| *je …, desto / umso* | *Je größer das Team, **desto** wichtiger sind klare Regeln.* |
+| *so … wie möglich* | *Ich antworte **so** schnell **wie** möglich.* |
+| *immer* + comparative | *Die Aufgaben werden **immer** schwieriger.* |
+| *als ob* + Konj. II | *Er tut so, **als ob** er alles **wüsste**.* |
+| *im Vergleich zu, verglichen mit* | *Im Vergleich **zu** früher …* |
+| *doppelt so, um 10 % höher* | *Das Gehalt ist **um** 200 Euro höher.* |
++ Die Arbeit ist vielfältiger, als ich erwartet hatte. // The work is more varied than I had expected.
++ Im Vergleich zu meiner alten Stelle verdiene ich mehr. // Compared with my old job I earn more.
++ Er redet, als ob er der Chef wäre. // He talks as if he were the boss.
+= Der Weg ist länger, {als} ich gedacht {habe}.
+? Die Miete ist ___ 50 Euro gestiegen. | um | auf mehr | bei
+? Sie tut so, als ob sie keine Zeit ___ . | hätte | hat gehabt | haben
+> Say it with *immer*: Die Preise sind jedes Jahr höher. (Die Preise werden …) => Die Preise werden immer höher.
+
+== say Calm under pressure
+In an interview you hear how somebody feels. Three things make you sound calm: **1.** Breathe out before you answer. Two seconds of silence are normal. **2.** Lower your voice at the end of the sentence. If it rises, a statement sounds like a question: *3.600 Euro ↗?* **3.** Use one **thinking phrase** instead of "ähm": *Das ist eine gute Frage. Lassen Sie mich kurz überlegen.*
++ Lassen Sie mich kurz überlegen. // Let me think for a moment.
++ Ich stelle mir dreitausendsechshundert Euro brutto vor. // I have 3,600 euros gross in mind.
++ In dieser Zeit habe ich meine Mutter gepflegt. // During this time I cared for my mother.
+
+== exam B2 Hören Aufgabe 2: three offers, heard once
+Two people compare **three offers**, for example three hotels, courses or gyms. You get a table with ten rows and three columns: **five rows need numbers or short words, five need crosses**. You hear it **once**, about eight minutes. It's worth ten of the twenty listening points.
+**Before**: use the reading time to **learn the rows by heart**. Ask of each row what kind of answer it needs: *Preis → number, Entfernung → km or minutes, Parkplatz → yes/no.*
+**During**: the speakers don't go through the table line by line. They jump: *„Das erste kostet 40, aber beim dritten ist das Frühstück dabei.“* Listen for the **name of the offer** first, that's your column. Then find the row.
+**Worked example.** *„Beim Sonnenhof hättest du zwar kein Schwimmbad, dafür nur fünf Minuten zum Bahnhof. Im Parkhotel sind es zwanzig, aber mit Hallenbad.“* You write under Sonnenhof: Schwimmbad –, Bahnhof 5; under Parkhotel: Schwimmbad ×, Bahnhof 20.
+**Rules**: write digits. Use abbreviations. If you miss one, leave it and **keep listening**. After a correction (*nein, warte, das war das andere*) the second number counts.
+**Train it with real life**: compare three phones aloud with somebody and let the other person fill in a table.
+
+== mistakes
+Falls Sie Fragen haben, Sie können anrufen. => Falls Sie Fragen haben, können Sie anrufen. // After the clause the verb comes at once.
+Sollten Sie haben Fragen, rufen Sie an. => Sollten Sie Fragen haben, rufen Sie an. // Infinitive at the end.
+Seit ich habe das Studium beendet, arbeite ich. => Seit ich das Studium beendet habe, arbeite ich. // Verb last.
+Die Arbeit ist besser wie ich dachte. => Die Arbeit ist besser, als ich dachte. // *Als* plus comma before a clause.
+Ich bewerbe mich für die Stelle als Teamleiterin bei Ihre Firma. => Ich bewerbe mich um die Stelle als Teamleiterin bei Ihrer Firma. // *Sich bewerben um* + accusative, *bei* + dative.
+
+== role Second interview|m2|You're applying to lead a team in a care service. Herr Fuchs asks the hard questions.
+< Sie haben zwischen 2020 und 2022 eine Lücke im Lebenslauf. // You have a gap in your CV between 2020 and 2022.
+> You cared for your father, and learnt to stay calm under pressure. => In dieser Zeit habe ich meinen Vater gepflegt und dabei gelernt, unter Druck ruhig zu bleiben.
+< Das kann ich nachvollziehen. Was ist Ihre größte Schwäche? // I can understand that. What's your greatest weakness?
+> You're sometimes too precise. That's why you now set yourself a time limit. => Ich bin manchmal zu genau. Deshalb setze ich mir jetzt ein Zeitlimit.
+< Wie gehen Sie mit Streit im Team um? // How do you deal with conflict in the team?
+> First you'd talk to both in private. Should nothing change, you'd make clear agreements. => Zuerst würde ich mit beiden unter vier Augen sprechen. Sollte sich nichts ändern, würde ich klare Vereinbarungen treffen.
+< Und Ihre Gehaltsvorstellung? // And your salary expectation?
+> On the basis of your experience you have 3,400 euros gross in mind. => Aufgrund meiner Erfahrung stelle ich mir 3.400 Euro brutto vor.
+< Das liegt etwas über unserem Rahmen. // That's slightly above our range.
+> Then a fixed day off each week would be more important to you. Could one talk about that? => Dann wäre mir ein fester freier Tag pro Woche wichtiger. Könnte man darüber reden?
+
+== test
+>1 Leave out *wenn*: Wenn ich mehr Erfahrung hätte, würde ich mich bewerben. => Hätte ich mehr Erfahrung, würde ich mich bewerben.
+?1 *Bei Regen* means | if it rains | near the rain | after the rain
+=2 {Sobald} ich die Zusage habe, rufe ich dich an. (as soon as)
+?2 Ich spreche ___ sehr gut Deutsch. (by now) | mittlerweile | anschließend | solange
+=3 Je mehr Verantwortung man hat, {desto} besser {muss} man planen. (müssen)
+~3 Die Stelle ist anspruchsvoller, als ich gedacht habe.
+?5 In B2 Hören Aufgabe 2 you hear the text | once | twice | as often as you like
+?5 *„Es kostet 80, nein, das war das andere, 95.“* You write | 95 | 80 | 80/95
+?4 To win time in an interview, say | Lassen Sie mich kurz überlegen. | Ähm, ähm … | Was? Noch einmal!
+
+== write
+Betreff: Bewerbung als Rezeptionsleiterin, Kennzahl 4471
+Sehr geehrte Frau Hofer,
+Ihre Anzeige auf karriere.at hat mich sofort angesprochen, da Sie jemanden suchen, der gern organisiert und mehrere Sprachen spricht.
+Seit vier Jahren arbeite ich an der Rezeption des Hotels Alpenblick in Zell am See. Im Laufe der Zeit habe ich die Einschulung neuer Kolleginnen und Kollegen übernommen und den Dienstplan für acht Personen erstellt. Neben Deutsch spreche ich fließend Türkisch und Englisch.
+Gäste und Team schätzen an mir, dass ich auch in der Hochsaison ruhig bleibe. Diese Erfahrung möchte ich nun in einem größeren Haus einbringen.
+Ich könnte ab 1. März bei Ihnen beginnen. Über eine Einladung zu einem persönlichen Gespräch würde ich mich sehr freuen.
+Mit freundlichen Grüßen
+Elif Demir
+-- The first sentence refers to the ad, not to the writer. That shows you've read it.
+-- Strengths are proved by actions: training new colleagues, a rota for eight people.
+-- *Einbringen, übernehmen, erstellen, schätzen*: four verbs that belong in every application.
+
+== speak
+Zu meinen Stärken gehört, dass ich den Überblick behalte. In meiner jetzigen Firma koordiniere ich drei Lieferanten gleichzeitig, und bisher ist noch keine Lieferung zu spät gekommen. Meine Schwäche? Ich sage zu selten Nein. Daran arbeite ich, indem ich neue Aufgaben erst am nächsten Tag annehme. Die Lücke im Jahr 2021 erkläre ich gern: Damals habe ich meinen Sohn bekommen und danach einen Buchhaltungskurs gemacht. Was das Gehalt betrifft, habe ich mich am Kollektivvertrag orientiert. Aufgrund meiner Berufserfahrung stelle ich mir 3.200 Euro brutto vor. Und eine Frage hätte ich noch: Wie würden Sie die Stimmung im Team beschreiben?
+-- Each strength has a proof, the weakness has a plan, the gap has a fact.
+-- *Was das Gehalt betrifft, …* (as for the salary) is an elegant way to change the topic.
+-- The question at the end is about people, not about holidays. That stays in the memory.
+
+== home
+- Write down your five hardest interview questions and answer each in three sentences, aloud.
+- Find a real job ad and write the first paragraph of a letter that refers to it.
+- Do B2 Hören Aufgabe 2 of a practice exam. Once only.

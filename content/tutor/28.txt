@@ -1,0 +1,120 @@
+@28|70|Between two cultures: how, by doing what, and so that
+Hüseyin Kaya dreams in German and swears in Turkish. On the radio he explains with humour how his family arrived and what helped. You'll learn to say *how* something is done with *indem* and *dadurch, dass*, to name consequences with *sodass*, and to use modal verbs in the *Perfekt*.
+In the workshop you'll learn to read ten ads in ten minutes.
+
+== lines
+1 **Rund ein Viertel** = around a quarter. **Einer von ihnen** = one of them. **Der Gemüsehändler** = greengrocer.
+2 **Als sogenannter Gastarbeiter** = as a so-called guest worker. The word stands for a whole piece of history. **Es wurden vierzig daraus** = it turned into forty (years).
+3 **Sich fühlen als** + nominative: *als Österreicher*.
+4 **Sich entscheiden** = to decide. **Auf Deutsch träumen, auf Türkisch schimpfen**: languages with *auf*. **In der Türkei sagen sie, ich sei zu pünktlich**: reported speech with *sei*.
+5 **Sich zurechtfinden** = to find one's way around.
+6 **Jemandem etwas beibringen** = to teach somebody something. **Indem er mich angeschrien hat** = by shouting at me. **Sodass wir uns einigen müssen** = so that we have to agree. *Sich einigen* = to come to an agreement.
+
+== *indem, dadurch dass, sodass, so … dass*
+| question | word | example |
+| How? By what means? | **indem** | *Ich lerne Deutsch, **indem** ich Radio **höre**.* |
+| How? stronger | **dadurch, dass** | ***Dadurch, dass** ich Fußball **spielte**, fand ich Freunde.* |
+| With what result? | **sodass** | *Er sprach schnell, **sodass** ich nichts **verstand**.* |
+| So much that | **so …, dass** | *Er sprach **so** schnell, **dass** ich nichts **verstand**.* |
+English "by doing" has no *-ing* equivalent in German, so use *indem* with a complete clause and a subject.
+Don't confuse **sodass** (result) with **damit** (purpose). *Er sprach laut, **damit** alle ihn hören* (that's what he wanted). *Er sprach laut, **sodass** das Baby aufwachte* (that's what happened).
++ Man findet Freunde, indem man etwas gemeinsam macht. // You make friends by doing something together.
++ Der Film war so spannend, dass ich nicht schlafen konnte. // The film was so exciting that I couldn't sleep.
++ Es schneite stark, sodass der Zug nicht fuhr. // It snowed heavily, so the train didn't run.
+? Man lernt eine Sprache, ___ man sie benutzt. | indem | sodass | damit
+? Ich stelle den Wecker, ___ ich nicht verschlafe. | damit | sodass | indem
+= Es war {so} kalt, {dass} der See zugefroren ist.
+> Join with *indem*: Er hat mir geholfen. Er hat den Brief übersetzt. => Er hat mir geholfen, indem er den Brief übersetzt hat.
+~ Man wird fit, indem man regelmäßig läuft.
+
+== Modal verbs in the Perfekt
+In speech you say *ich musste, ich konnte*, and you're always right. But you'll meet the *Perfekt*, so learn how it's built:
+| with a second verb | **two infinitives** | *Er **hat** früh **arbeiten müssen**.* |
+| alone | *ge-…-t* | *Das **habe** ich nicht **gewollt**.* |
+The same happens with *lassen, sehen, hören*: *Ich habe ihn **kommen sehen**.*
+In a subordinate clause *haben* does something it does nowhere else: it stands **before** the two infinitives: *…, weil er früh **hat arbeiten müssen**.* If you want to avoid it, say *…, weil er früh arbeiten musste.* In the exam that's the clever choice.
++ Mein Großvater hat nachts arbeiten müssen. // My grandfather had to work at night.
++ Das habe ich nicht gewollt! // I didn't mean that!
++ Sie hat nie Deutsch lernen dürfen. // She was never allowed to learn German.
+> Say it in the *Perfekt*: Wir konnten nicht kommen. => Wir haben nicht kommen können.
+? Entschuldigung, das habe ich nicht ___ . | gewollt | wollen | wollte
+= Er hat drei Jahre auf seine Papiere {warten} {müssen}. (müssen, warten)
+? The simplest correct version of *weil er hat arbeiten müssen* is | weil er arbeiten musste | weil er musste arbeiten | weil er gearbeitet müssen hat
+
+== Home, belonging, arriving
+| *die Heimat* | home, the place you belong to |
+| *aufwachsen mit zwei Sprachen* | grow up with two languages |
+| *sich zu Hause fühlen* | feel at home |
+| *sich einleben, sich zurechtfinden* | settle in, find your way |
+| *jemanden ausgrenzen / aufnehmen* | exclude / welcome |
+| *die Staatsbürgerschaft beantragen* | apply for citizenship |
+| *Vorurteile abbauen* | reduce prejudice |
+For *Heimat* there's no exact word in English. If you explain in the exam what it means **to you**, you have a complete answer: *Heimat ist für mich dort, wo …*
++ Heimat ist für mich dort, wo meine Freunde sind. // For me home is where my friends are.
++ Es hat lange gedauert, bis ich mich eingelebt hatte. // It took a long time until I had settled in.
++ Ich bin mit zwei Sprachen aufgewachsen. // I grew up with two languages.
+= Ich fühle {mich} hier inzwischen wie {zu} Hause.
+? *Vorurteile abbauen* means to | reduce prejudice | build houses | tear down walls in a flat
+? Heimat ist für mich dort, ___ ich verstanden werde. | wo | dass | was
+
+== say Reductions with modal verbs and *haben*
+Listen to how the ends disappear: *wir haben* → *wir ham*, *wir müssen* → *wir müss'n*, *ich habe* → *ich hab*, *können wir* → *könn' wir*, *nicht* → *nich* (north) or *net* (south).
+The stressed syllables stay clear, everything in between is quick and quiet. Train it in pairs: once word by word, once in one breath. *Wir haben arbeiten müssen* – *wir ham arbeit'n müss'n*.
++ Wir haben lange warten müssen. // We had to wait for a long time.
++ Ich hab das nicht gewollt. // I didn't mean that.
++ Können wir jetzt gehen? // Can we go now?
+
+== exam B1 Lesen Teil 3: seven people, ten ads
+You read **seven situations** and **ten ads**. Each ad fits only once, and for **one person there is no ad**: you write **0**. Plan ten minutes.
+**Never read the ads first.** The procedure:
+**1.** In every situation, underline the **two or three hard conditions**: *am Abend, unter 100 Euro, mit Kindern, ohne Vorkenntnisse*. **2.** Skim the headings of the ads and note the topic. **3.** For each person, look for two or three candidates. **4.** Compare the candidates with each condition. **One missing condition is enough to say no.**
+**Worked example.** *Petra arbeitet bis 18 Uhr und möchte schwimmen lernen.* Ad c: *Schwimmkurse für Erwachsene, Mo–Fr 9–17 Uhr.* Ad f: *Keine Angst vor Wasser! Anfängerkurse, auch abends.* Ad c has the right topic and the wrong time. **f** fits: *Anfänger* = "möchte lernen", *abends* = "bis 18 Uhr".
+**The person without an ad** almost always has an ad that nearly fits. If you hesitate between "0" and an ad, look for the condition that's missing. You'll find it.
+Start with the person who has the strangest wish. There's usually only one ad with that topic. Don't waste time on the example, but cross out the ad it uses.
+
+== mistakes
+Ich lerne Deutsch bei Radio hören. => Ich lerne Deutsch, indem ich Radio höre. || Ich lerne Deutsch beim Radiohören. // Complete clause with *indem*, or *beim* + noun.
+Er sprach so schnell, sodass ich nichts verstand. => Er sprach so schnell, dass ich nichts verstand. // *So … dass* or *sodass*, not both.
+Ich habe nicht kommen gekonnt. => Ich habe nicht kommen können. // Two infinitives.
+Ich fühle als Österreicher. => Ich fühle mich als Österreicher. // *Sich fühlen*.
+Er hat mich Deutsch beigebracht. => Er hat mir Deutsch beigebracht. // *Jemandem* etwas beibringen.
+
+== role Two cultures at the table|f2|A new colleague, Irina, came to Austria a month ago and feels lonely. You've lived here for ten years.
+< Ich bin jetzt einen Monat hier und kenne noch niemanden. // I've been here for a month now and don't know anybody yet.
+> Say you understand. It took you a year until you had settled in. => Das verstehe ich gut. Bei mir hat es ein Jahr gedauert, bis ich mich eingelebt hatte.
+< Und was hat dir geholfen? // And what helped you?
+> You found friends by singing in a choir. => Ich habe Freunde gefunden, indem ich in einem Chor gesungen habe.
+< Aber mein Deutsch ist so schlecht, dass ich mich nicht traue. // But my German is so bad that I don't dare.
+> In the choir you spoke German with everybody, so you learnt it fast. => Im Chor habe ich mit allen Deutsch gesprochen, sodass ich es schnell gelernt habe.
+< Fühlst du dich hier jetzt zu Hause? // Do you feel at home here now?
+> Yes. For you, home is where you have friends. => Ja. Heimat ist für mich dort, wo ich Freunde habe.
+< Das ist ein schöner Gedanke. Wann probt denn dein Chor? // That's a nice thought. When does your choir rehearse?
+> On Thursdays at seven. Offer to pick her up. => Am Donnerstag um sieben. Ich kann dich abholen! || Jeden Donnerstag um sieben. Soll ich dich abholen?
+
+== test
+=1 Er war {so} nervös, {dass} er seinen Namen vergaß.
+?1 Sie spart Geld, ___ sie selbst kocht. | indem | damit | sodass
+>1 Join with *sodass*: Der Bus kam nicht. Wir mussten zu Fuß gehen. => Der Bus kam nicht, sodass wir zu Fuß gehen mussten.
+=2 Ich habe gestern lange {arbeiten} {müssen}. (müssen, arbeiten)
+~2 Das habe ich nicht gewollt.
+?3 Meine Oma hat ___ Kochen beigebracht. | mir das | mich das | mir dem
+?4 *Wir ham warten müss'n* in full: | Wir haben warten müssen. | Wir hatten Wärter. | Wir haben gewartet mussten.
+?5 In Lesen Teil 3, one of the seven people | has no matching ad | has two ads | has to be left empty
+?5 The person needs a course *für Kinder unter sechs*. The ad says *ab 8 Jahren*. It | doesn't fit | fits | fits almost, so take it
+
+== write
+Als meine Familie nach Tirol kam, haben uns vor allem zwei Dinge geholfen. Das erste war die Sprache. Meine Mutter hat Deutsch gelernt, indem sie jeden Tag mit der Nachbarin gekocht hat. Nach einem Jahr konnte sie nicht nur Knödel, sondern auch Dialekt! Das zweite war der Fußballverein. Dort spielten so viele Nationen zusammen, dass Herkunft keine Rolle spielte. Natürlich sind auch Kurse wichtig, aber ohne echte Kontakte bleibt man allein. Deshalb finde ich, dass jeder Verein neue Leute aktiv einladen sollte.
+-- *Zwei Dinge … Das erste … Das zweite …*: announced and kept. The reader always knows where they are.
+-- Two examples, as the task asks, each with a small result.
+-- It ends with a demand that follows from the examples. That turns a story into an opinion.
+
+== speak
+Das Thema meiner Präsentation ist „Leben in zwei Kulturen“. Ich beginne mit meiner eigenen Erfahrung, dann spreche ich über meine Heimat, danach über Vor- und Nachteile. Ich selbst bin mit zwei Sprachen aufgewachsen. Zu Hause sprachen wir Serbisch, in der Schule Deutsch. Als Kind war mir das peinlich, heute bin ich stolz darauf. In Serbien ist es ganz normal, dass Verwandte im Ausland leben, fast jede Familie hat jemanden in Wien. Ein großer Vorteil ist, dass man zwei Arten zu denken kennt. Ein Nachteil ist, dass man manchmal nirgends ganz dazugehört. Meiner Meinung nach ist es trotzdem ein Geschenk. Ich bin gespannt auf eure Fragen. Danke fürs Zuhören!
+-- The five slides are easy to hear: topic, experience, home country, pros and cons, ending.
+-- *Als Kind war mir das peinlich, heute bin ich stolz darauf* shows a development in one sentence.
+-- *Nirgends ganz dazugehören* is honest and precise. One sentence like that is worth more than five general ones.
+
+== home
+- Write down five things you've learnt and how: *…, indem ich …*
+- Explain in one minute what *Heimat* means to you.
+- Do Lesen Teil 3 of a practice exam in ten minutes, and note for each person the condition that decided it.

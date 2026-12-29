@@ -1,0 +1,125 @@
+@29|70|Having a say: arguing, voting, and reading rules
+A class gets 10,000 euros and has to decide what to do with it. Within a minute they've invented a voting system. You'll learn to argue for and against, to agree with others, and to understand the language of rules, in which nobody ever says "you must" directly.
+
+== lines
+1 **Stellt euch vor, …** = imagine …; imperative of *sich vorstellen* with *euch*. **Was damit gemacht wird**: passive in an indirect question.
+2 **Ich bin für** + accusative = I'm in favour of. **Damit könnte man … sparen**: *damit* = with them, *könnte* = careful suggestion.
+3 **Dagegen!** = I'm against it! **Dafür reichen 10.000 Euro nie** = it's never enough for that. **Ich fordere** = I demand. A strong word.
+4 **Doch** here means: "that's obvious, isn't it?" **Wieder alt**: the argument in three words.
+5 **Lasst einander ausreden** = let each other finish. You'll need it in any discussion.
+6 **Ich finde, wir sollten …**: without *dass*, main clause order. **Abstimmen** = to vote on something. **Die Aula** = school hall.
+7 **Dann gewinnt doch einfach …** = "but then … will simply win". An objection that takes the idea seriously.
+8 **Für etwas stimmen** = to vote for something. **Die eigene Idee** = one's own idea.
+9 **Das Wahlrecht** = the electoral system, the right to vote. **Man streitet, man sucht Regeln …** Three short steps and a wise joke at the end.
+
+== For and against
+| for | against |
+| *Ich bin dafür, dass …* | *Ich bin dagegen, dass …* |
+| *Dafür spricht, dass …* | *Dagegen spricht, dass …* |
+| *Das sehe ich auch so.* | *Das sehe ich anders.* |
+| *Da hast du recht.* | *Das überzeugt mich nicht.* |
+| *Einverstanden, wenn …* | *Einverstanden, aber …* |
+The preposition decides: *Ich bin **für** den Park* (noun). *Ich bin **dafür**, dass wir den Park bauen* (sentence). The word *dafür* holds the place for the sentence that follows.
+The strongest move in a discussion is the **partial yes**: *Da hast du recht, aber …* It's friendlier and more convincing than *Nein, das stimmt nicht*.
++ Ich bin dafür, dass wir zuerst alle fragen. // I'm in favour of asking everybody first.
++ Dagegen spricht, dass es sehr teuer ist. // What speaks against it is that it's very expensive.
++ Da hast du recht, aber wer soll das bezahlen? // You're right, but who's going to pay for it?
+? Ich bin ___, dass die Straße autofrei wird. | dafür | für | davor
+? Ich bin ___ den neuen Spielplatz. | für | dafür | darüber
+= {Dagegen} spricht, {dass} wir kein Geld haben. (against)
+~ Ich bin dafür, dass wir abstimmen.
+> Say you partly agree: "Das kostet zu viel." – You're right, but it's important. => Da hast du recht, aber es ist wichtig. || Du hast recht, aber es ist wichtig.
+
+== The language of rules
+Rules avoid *du musst* and *du darfst nicht*. There are four typical disguises:
+| pattern | meaning | example |
+| **ist/sind zu + infinitive** | must | *Der Ausweis **ist vorzuzeigen**.* = must be shown |
+| **ist nicht zu …** | must not / can't | *Die Tür **ist nicht zu** öffnen.* |
+| **lässt sich …** | can be | *Das Fenster **lässt sich** kippen.* |
+| **-bar** | can be | *Der Raum ist **reservierbar**.* |
+| passive | must / is done | *Fahrräder **werden** im Hof **abgestellt**.* |
+And nouns: *Das Betreten der Baustelle ist verboten. Bei Verlust … Nach Ablauf der Frist …* Turn them into verbs in your head: *wenn man etwas verliert, wenn die Frist vorbei ist*.
++ Der Ausweis ist auf Verlangen vorzuzeigen. // The card must be shown on request.
++ Verspätungen sind sofort zu melden. // Delays must be reported at once.
++ Der Raum lässt sich online reservieren. // The room can be reserved online.
+> Say it with *müssen*: Die Schlüssel sind zurückzugeben. => Die Schlüssel müssen zurückgegeben werden. || Man muss die Schlüssel zurückgeben.
+? *Bücher sind innerhalb von vier Wochen zurückzugeben.* You | must return them within four weeks | may keep them for four weeks more | can return them after four weeks
+? *Das Gerät ist nicht reparierbar* means | Man kann es nicht reparieren. | Man darf es nicht reparieren. | Man muss es nicht reparieren.
+= Das Formular {ist} vollständig {auszufüllen}. (ausfüllen, must)
+
+== *erst, schon, noch, nur* and the many jobs of *es*
+| *erst* | later or less than expected | *Es ist **erst** acht. Er kommt **erst** morgen.* |
+| *schon* | earlier or more than expected | *Es ist **schon** acht!* |
+| *noch* | still, additional | *Er schläft **noch**. **Noch** ein Kaffee?* |
+| *nur* | only (quantity) | *Ich habe **nur** zehn Euro.* |
+**Es** can be a real word (*das Buch – **es***), a dummy (*es regnet, es gibt, es geht um*) or a **placeholder** for a later clause: ***Es** ist wichtig, dass alle wählen.* If the clause stands first, *es* disappears: *Dass alle wählen, ist wichtig.*
++ Die Wahl ist erst im Herbst. // The election isn't until autumn.
++ Es ist mir wichtig, dass alle mitreden dürfen. // It's important to me that everybody may have a say.
++ Es wird morgen abgestimmt. // There will be a vote tomorrow.
+? Ich wohne ___ seit zwei Wochen hier. | erst | nur noch | schon nur
+? Es sind ___ drei Plätze frei. (quantity) | nur | erst | schon
+= {Es} ist nicht leicht, alle zufrieden zu machen.
+~ Es ist wichtig, dass alle ausreden dürfen.
+
+== say Stress changes the meaning
+Take one sentence: *Ich habe das nicht gesagt.* ***ICH** habe das nicht gesagt* (it was somebody else). *Ich habe **DAS** nicht gesagt* (but something else). *Ich habe das nicht **GESAGT*** (only thought it).
+In a discussion you can correct the other person just by stress: *Ich bin nicht gegen den Park. Ich bin gegen **DIESEN** Park.*
+Normally the most important new word near the end gets the stress. Move it only if you want a contrast.
++ Ich bin nicht gegen den Park, ich bin gegen diesen Park. // I'm not against the park, I'm against this park.
++ Das habe ich nicht gesagt. // I didn't say that.
++ Wir sollten zuerst alle fragen. // We should ask everybody first.
+? ***ER** hat angerufen* answers the question | Wer hat angerufen? | Was hat er gemacht? | Wann hat er angerufen?
+
+== exam B1 Lesen Teil 5: rules
+You read **one text with rules**: house rules, rules for a library, a sports hall, an exam. There are **four questions with a, b, c**. Plan ten minutes. It's the shortest part and the driest language.
+**Don't read the text first.** Read question 1, find the **heading or keyword** in the text, read this one paragraph twice, answer, go on to question 2. Usually each question belongs to another paragraph.
+**Worked example.** Question: *Wer den Schlüssel verliert, …* Text: *Bei Verlust des Schlüssels ist die Verwaltung unverzüglich zu informieren. Die Kosten für den Austausch trägt der Nutzer.* a) *muss sofort Bescheid geben und zahlen.* b) *bekommt gratis einen neuen.* c) *darf den Raum nicht mehr benutzen.* Right is **a**: *unverzüglich* = sofort, *trägt die Kosten* = zahlt.
+**Words worth learning by heart**: *unverzüglich* (at once), *gebührenfrei* (free), *ausschließlich* (only), *verpflichtet sein* (have to), *berechtigt sein* (be allowed), *untersagt* (forbidden), *in Ausnahmefällen* (in exceptional cases), *spätestens* (at the latest), *grundsätzlich* (as a rule, so there are exceptions!).
+**The typical trap** is the exception: *Hunde sind nicht erlaubt, **ausgenommen** Blindenhunde.* The answer *Hunde sind immer verboten* is then wrong.
+
+== mistakes
+Ich bin dafür, wir abstimmen. => Ich bin dafür, dass wir abstimmen. // *Dafür* + *dass* + verb last.
+Ich bin für dass wir zuerst fragen. => Ich bin dafür, dass wir zuerst fragen. // A sentence needs *dafür*, a noun *für*.
+Es ist nur neun Uhr. => Es ist erst neun Uhr. // Time: *erst*.
+Ist wichtig, dass alle kommen. => Es ist wichtig, dass alle kommen. // Position 1 can't be empty: *es*.
+Du hast Recht aber ich finde das falsch. => Du hast recht, aber ich finde das falsch. // Comma before *aber*.
+
+== role Which project for the town?|m2|Your town can pay for one of three projects: a library, a cycle path or a youth centre. You discuss with Herr Lang.
+< Also ich bin für den Radweg. Der ist am billigsten. // Well, I'm for the cycle path. It's the cheapest.
+> He's right, but you're in favour of building a youth centre. => Da haben Sie recht, aber ich bin dafür, dass wir ein Jugendzentrum bauen.
+< Ein Jugendzentrum? Dagegen spricht doch der Lärm! // A youth centre? The noise speaks against that!
+> Young people meet at the station at the moment. That's loud too. => Im Moment treffen sich die Jugendlichen am Bahnhof. Das ist auch laut.
+< Hm. Und wer soll dort arbeiten? // Hm. And who should work there?
+> You could ask volunteers. Then it doesn't cost much. => Man könnte Freiwillige fragen. Dann kostet es nicht viel. || Wir könnten Freiwillige fragen. Dann kostet es nicht viel.
+< Das überzeugt mich noch nicht ganz. // I'm not quite convinced yet.
+> Suggest asking all the inhabitants first. => Dann sollten wir zuerst alle Bewohner fragen. || Wie wäre es, wenn wir zuerst alle Bewohner fragen?
+< Einverstanden. Eine Umfrage finde ich gut. // Agreed. I like the idea of a survey.
+> Sum up: first a survey, then a vote in autumn. => Gut, also zuerst eine Umfrage, und im Herbst stimmen wir ab.
+
+== test
+=1 Ich bin {dagegen}, {dass} die Bibliothek geschlossen wird. (against)
+?1 The friendliest way to disagree: | Da haben Sie recht, aber … | Das ist Unsinn. | Nein.
+?2 *Der Müll ist zu trennen* means | Man muss den Müll trennen. | Man darf den Müll trennen. | Der Müll ist zu.
+>2 Say it with *können*: Das Fenster lässt sich öffnen. => Man kann das Fenster öffnen. || Das Fenster kann geöffnet werden.
+?3 Der Laden öffnet ___ um zehn, nicht um acht. | erst | nur | schon
+=3 {Es} gibt hier zu wenige Radwege.
+?4 *Ich habe DAS nicht gesagt* suggests | I said something else | somebody else said it | I wrote it
+?5 *Rauchen ist im gesamten Gebäude untersagt.* | You may not smoke anywhere inside. | You may smoke on the first floor. | You can smoke in summer.
+?5 *grundsätzlich* tells you | there may be exceptions | without any exception | never
+
+== write
+„Wählen sollte Pflicht sein“? Ich sehe das anders. Natürlich ist es schade, wenn nur die Hälfte der Menschen zur Wahl geht. Dagegen spricht aber, dass man niemanden zwingen kann, sich zu interessieren. Wer keine Lust hat, macht dann einfach irgendwo ein Kreuz. Bei uns in Belgien ist Wählen Pflicht, und trotzdem schimpfen viele, ohne ein einziges Programm gelesen zu haben. Ich bin dafür, dass Politik in der Schule wichtiger wird. Wer einmal erlebt hat, dass seine Stimme zählt, geht auch freiwillig wählen.
+-- *Natürlich … Dagegen spricht aber …*: the other side comes first and is answered at once.
+-- The comparison with another country is a real argument here, not decoration.
+-- It doesn't only say no, it makes a counter-proposal: *Ich bin dafür, dass …*
+
+== speak
+Also, wir haben drei Vorschläge: ein Freibad, eine Bibliothek und einen Park. Ich bin für den Park, weil den wirklich alle benutzen können, vom Baby bis zur Oma. Ein Freibad hat nur drei Monate im Jahr offen. Ja, da hast du recht, eine Bibliothek ist auch für alle da. Aber viele Menschen lesen heute am Handy. Einverstanden, das stimmt nicht für Kinder. Wie wäre es denn, wenn wir im Park ein kleines Haus mit Büchern aufstellen? Dann hätten wir beides! Was meinst du? Super, dann schreiben wir den Vorschlag gleich auf.
+-- Reasons for one thing and against another, each with a fact.
+-- *Ja, da hast du recht* and *Einverstanden* appear twice. In an agreement task you must also give in.
+-- The compromise at the end combines both ideas. That's the fastest way to an agreement in the exam.
+
+== home
+- Read the rules of a swimming pool, library or train company in German and write down five disguised "musts".
+- Discuss a question with yourself: one minute for, one minute against, one minute of compromise.
+- Do Lesen Teil 5 of a practice exam in ten minutes.

@@ -1,0 +1,130 @@
+@30|75|Ready for B1: long words, clean sentences, and the exam day
+Professor Berger takes the fear out of German: much of it is logical, and mistakes are a sign that you're taking risks. This lesson collects what you need for the B1 exam: how to understand unknown words, how to check your own sentences, the last writing and speaking tasks, and a plan for the day itself.
+
+== lines
+1 **Angst haben vor** + dative: *vor **der** deutschen Sprache*.
+2 **Das liegt an** + dative = that's because of. **Zum Teil** = partly. **Der Ruf** = reputation. **Man brauche dreißig Jahre**: reported speech, he said it, not she. **Dabei ist vieles logisch**: *dabei* = and yet. **Wer …, versteht es**: whoever.
+3 **Und die drei Artikel?** A question without a verb, normal in interviews.
+4 **Da gibt es keinen Trick.** She's right that you have to practise, but the rules in the *der, die, das* course of this app cover most nouns. **Ein Zeichen dafür, dass …** = a sign that. **Etwas riskieren** = to take a risk.
+5 **Erfolgreiche Lernende** = successful learners. *Partizip I* as a noun.
+6 **Nicht, bis sie perfekt sind** = not until. **Für etwas, das ihnen wichtig ist**: relative clause after *etwas*. **Einen Streit mit der Hausverwaltung**: her joke is true, a quarrel teaches German very well.
+
+== Understanding words you've never seen
+In the exam there's no dictionary at B1. You need three tools.
+**1. Take compounds apart from the right.** The last word says what it is: *die Arbeits|zeit|verkürzung* is a kind of *Verkürzung* (shortening), of the *Arbeitszeit*. The last part also gives the gender.
+**2. Read the prefix and suffix.**
+| *un-* | not | *unfreundlich* | *miss-* | wrongly | *Missverständnis* |
+| *-los* | without | *arbeitslos* | *-bar* | can be done | *essbar* |
+| *-reich, -voll* | full of | *hilfreich* | *-arm, -frei* | little, without | *zuckerfrei* |
+| *ver-* | often: wrong, away, change | *verlaufen* | *zer-* | to pieces | *zerbrechen* |
+| *-er / -ung / -heit / -keit* | person / act / quality | *Lehrer, Übung, Freiheit* |
+**3. Ask the sentence.** Is the unknown word good or bad, a person or a thing, a reason or a result? Often that's enough for the answer.
++ Das Wasser ist nicht trinkbar. // The water isn't drinkable.
++ Ohne Wohnung ist man obdachlos. // Without a flat you're homeless.
++ Wegen eines Missverständnisses kam niemand. // Because of a misunderstanding nobody came.
+? *die Geschwindigkeitsbegrenzung* is a kind of | limit | speed | boundary wall
+? *alkoholfrei* | without alcohol | with free alcohol | full of alcohol
+? *Das Glas ist zerbrochen.* The glass is | in pieces | dirty | full
+= Man kann es essen: Es ist {essbar}. (-bar)
+= Er hat keine Arbeit: Er ist {arbeitslos}. (-los)
+
+== Your three-minute check
+Most lost points in writing are mistakes you know. So check **in four passes**, each with only one question:
+| pass | question |
+| **1 verbs** | Is the verb second in main clauses, last after *weil, dass, wenn, ob, obwohl, der/die/das*? |
+| **2 agreement** | Does the ending fit the subject? *Die Leute **sind*** |
+| **3 nouns** | Capital letters? Case after the preposition? *mit **dem**, für **den*** |
+| **4 small things** | commas before *dass, weil, ob*; *Sie/Ihnen/Ihr* with a capital letter in formal letters |
+Know your personal favourite mistake. Look through your last five texts: one error will appear again and again. Search for this one **first**.
+The order inside the sentence: *Ich bin **gestern** (when) **wegen des Regens** (why) **mit dem Bus** (how) **nach Hause** (where) gefahren.*
++ Ich bin gestern wegen des Regens mit dem Bus gefahren. // I took the bus yesterday because of the rain.
++ Ich weiß, dass die Leute hier sehr freundlich sind. // I know that the people here are very friendly.
++ Könnten Sie mir Ihre Adresse schicken? // Could you send me your address?
+> Correct it: Ich glaube dass er kommt morgen. => Ich glaube, dass er morgen kommt.
+> Correct it: Gestern ich habe mit mein Bruder telefoniert. => Gestern habe ich mit meinem Bruder telefoniert.
+~ Ich fahre morgen wegen der Prüfung mit dem Zug nach Graz. | Morgen fahre ich wegen der Prüfung mit dem Zug nach Graz.
+? Which one is right? | Danke für Ihre Hilfe. | Danke für ihre Hilfe, Frau Berger. | Danke für Ihrer Hilfe.
+
+== The learning plan for the last four weeks
+| week | what |
+| 1 | one complete practice exam, find your weakest module |
+| 2 | the workshops of the weakest module again, one part a day with a timer |
+| 3 | writing: three texts, each corrected and rewritten; speaking: record a presentation every second day |
+| 4 | second practice exam under real conditions, then only light review |
+On the last day before the exam learn **nothing new**. Read your phrases once, prepare your ID, look up the way, go to bed early.
+You can take the four modules separately and repeat only the one you failed. Knowing that makes you calmer.
++ Ich wiederhole jeden Tag eine halbe Stunde. // I review for half an hour every day.
++ Fehler gehören zum Lernen dazu. // Mistakes are part of learning.
+? The day before the exam you | look through your phrases and rest | learn 200 new words | do three practice exams
+? The B1 modules | can be taken and repeated separately | must all be passed on one day | are only oral
+= Ich bereite {mich} {auf} die Prüfung vor. (sich vorbereiten auf)
+
+== say Read in groups of thought
+Good readers don't read words but **groups**: *Fehler sind ein Zeichen dafür, | dass Sie etwas riskieren. || Sie wiederholen | in kleinen Portionen, | jeden Tag.*
+Within a group everything is linked, between groups there's a tiny pause. One word per group is strong. This makes you sound fluent even if you speak slowly, and slow and clear is better than fast and mumbled.
++ Sie warten nicht, bis sie perfekt sind. // They don't wait until they're perfect.
++ Fehler sind ein Zeichen dafür, dass Sie etwas riskieren. // Mistakes are a sign that you're taking a risk.
++ Wiederholen Sie in kleinen Portionen, jeden Tag. // Review in small portions, every day.
+
+== exam B1 Schreiben Aufgabe 3, Sprechen Teil 3 and the exam day
+**Schreiben Aufgabe 3**: a short formal message, **40 words in 15 minutes**, usually to a course teacher, a boss or an office. Four sentences: greeting – why I'm writing – reason or apology – request or solution – closing. *Sehr geehrte Frau Berger, leider kann ich … Der Grund ist, dass … Wäre es möglich, …? Mit freundlichen Grüßen*. It's worth only 20 points, so don't spend 25 minutes on it.
+**Sprechen Teil 3**: after your partner's presentation you give **feedback** and ask **one question**. Then you answer questions about yours. Prepare a frame, and fill it with something you've really heard:
+| praise | *Danke für deine Präsentation. Besonders interessant fand ich, dass …* |
+| own link | *Bei uns ist das ganz anders / ähnlich: …* |
+| question | *Mich würde noch interessieren, ob / warum …* |
+So **listen** during your partner's talk and note two words. If you don't understand a question: *Entschuldigung, meinst du, ob …?*
+**The exam day**: bring your ID. Hand in your phone and any watch. Be there thirty minutes early.
+| Lesen | 65 min | parts 1 and 5 first if you like, then 2, 3, 4; transfer the answers in time |
+| Hören | about 40 min | mark something at every number |
+| Schreiben | 60 min | 20 – 25 – 15 minutes, stick to it |
+| Sprechen | 15 + 15 min | notes in key words, breathe, smile at your partner |
+After each module it's over. Don't discuss answers in the break. It changes nothing and costs energy.
+
+== mistakes
+Ich habe Angst für die Prüfung. => Ich habe Angst vor der Prüfung. // *Angst vor* + dative.
+Ich interessiere für Sprachen und lerne seit zwei Jahre. => Ich interessiere mich für Sprachen und lerne seit zwei Jahren. // Reflexive verb, dative plural after *seit*.
+Leider ich kann nicht kommen. => Leider kann ich nicht kommen. // *Leider* is position 1, the verb is second.
+Könnten Sie mir bitte sagen, wann beginnt die Prüfung? => Könnten Sie mir bitte sagen, wann die Prüfung beginnt? // Indirect question: verb last.
+Sehr geehrte Frau Berger, Ich kann am Montag nicht kommen. => Sehr geehrte Frau Berger, ich kann am Montag nicht kommen. // Small letter after the comma in the greeting.
+
+== role Feedback after a presentation|f2|Exam situation: your partner Lena has just spoken about "Fremdsprachen lernen". React, ask, and answer her questions about your own talk.
+< … Damit bin ich am Ende. Danke fürs Zuhören! // … That's the end of my talk. Thank you for listening!
+> Thank her. You found it especially interesting that she learnt Spanish with songs. => Danke für deine Präsentation! Besonders interessant fand ich, dass du Spanisch mit Liedern gelernt hast.
+< Danke! Ja, das hat mir wirklich geholfen. // Thank you! Yes, that really helped me.
+> You'd be interested to know whether she also uses apps. => Mich würde noch interessieren, ob du auch Apps benutzt.
+< Manchmal, aber ich finde Menschen besser als Apps. // Sometimes, but I find people better than apps.
+> Say you see it the same way. You learn most when you talk to neighbours. => Das sehe ich auch so. Ich lerne am meisten, wenn ich mit Nachbarn rede.
+< Und nun zu deinem Vortrag: Warum lernst du eigentlich Deutsch? // And now to your talk: why are you learning German?
+> Because you live here and would like to do training as a nurse. (Krankenpfleger/in) => Weil ich hier lebe und eine Ausbildung als Krankenpflegerin machen möchte. || Weil ich hier lebe und eine Ausbildung als Krankenpfleger machen möchte.
+< Und was war am Anfang am schwersten? // And what was hardest at the beginning?
+> The articles. But then you noticed that there are rules. => Die Artikel. Aber dann habe ich gemerkt, dass es Regeln gibt.
+
+== test
+?1 *die Bahnhofsbuchhandlung* is a | bookshop | station | railway book
+=1 Man kann es nicht vermeiden: Es ist {unvermeidbar}. (un- … -bar)
+>2 Correct it: Weil ich war krank, ich bin nicht gekommen. => Weil ich krank war, bin ich nicht gekommen.
+~2 Ich bin gestern mit dem Zug nach Linz gefahren. | Gestern bin ich mit dem Zug nach Linz gefahren.
+?3 If you fail one B1 module, you | can repeat just this one | lose everything | have to wait a year
+?5 Schreiben Aufgabe 3 needs about | 40 words | 80 words | 120 words
+?5 In Sprechen Teil 3 you | give feedback and ask a question | hold a second presentation | describe a picture
+?5 The three writing tasks get | 20, 25 and 15 minutes | 20 minutes each | 30, 20 and 10 minutes
+
+== write
+Sehr geehrte Frau Berger,
+leider kann ich am Donnerstag nicht zum Kurs kommen, weil ich an diesem Tag einen Termin beim Magistrat habe. Könnten Sie mir bitte mitteilen, welche Übungen ich zu Hause machen soll? Am Montag bin ich wieder da.
+Vielen Dank und freundliche Grüße
+Hüseyin Kaya
+-- A model for Aufgabe 3 in about 40 words: message, reason, request, outlook.
+-- *Leider kann ich …, weil …* and *Könnten Sie mir bitte mitteilen, …*: these two frames solve almost every formal B1 message.
+-- Aufgabe 1 and 2 have their models in units 19 and 20. Write your own versions, never learn a model by heart.
+
+== speak
+Guten Tag! Das Thema meiner Präsentation lautet „Muss jeder eine Fremdsprache lernen?“. Zuerst spreche ich über meine Erfahrung, dann über mein Land und zum Schluss über Vor- und Nachteile. In der Schule hatte ich sechs Jahre Englisch und konnte danach kaum einen Satz sagen. Erst als ich mit Leuten reden musste, habe ich wirklich gelernt. In Ungarn ist eine Sprachprüfung oft Pflicht, wenn man studieren will. Dafür spricht, dass man im Beruf bessere Chancen hat. Dagegen spricht, dass manche Menschen andere Talente haben und unter dem Druck leiden. Ich persönlich finde: Jeder sollte es probieren, aber niemand sollte Angst vor Fehlern haben. Damit bin ich am Ende. Vielen Dank für eure Aufmerksamkeit. Gibt es Fragen?
+-- Check it with the rubric: all five slides, clear changes, own example, both sides, opinion, ending.
+-- *Dafür spricht … Dagegen spricht …*: the same two phrases carry the advantages and the disadvantages.
+-- The language is simple and almost free of risk. That's a good strategy for the day of the exam.
+
+== home
+- Do writing tasks 1 to 3 of a practice exam in 60 minutes. Then use the four passes and correct in another colour.
+- Record a presentation and listen: can you hear when a new slide begins?
+- Write your four-week plan into a calendar, with the exam date at the end.

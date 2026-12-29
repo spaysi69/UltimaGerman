@@ -1,0 +1,122 @@
+@27|70|A life in Berlin: biographies, and where *nicht* belongs
+Frau Winkler was eleven when the Wall went up and thirty-nine when it fell. She tells it in short, dry sentences, and that's why it moves people. You'll learn to write a biography, to put *nicht* in the right place every time, and to describe an event that changed a country.
+The workshop trains two listening parts: short recordings and a conversation you hear once.
+
+== lines
+1 **Sie wurden 1950 geboren**: *geboren werden*, for the living and the dead. **Woran erinnern Sie sich?** *Sich erinnern an*, so the question begins with *woran*.
+2 **Es war ein Sonntag.** Four words, and the scene is set. **Heute besuchen wir Tante Hilde nicht**: *nicht* stands at the end and negates the whole sentence. **Erst mit neununddreißig** = not until she was thirty-nine.
+3 **Nie daran gedacht zu fliehen**: *denken an*, and *daran* points forward to the *zu* group.
+4 **Gedacht schon.** Colloquial and very elegant: "Thought about it, yes (but …)". **Ins Gefängnis kommen** = to go to prison. **Allein lassen** = to leave somebody alone.
+5 **Der Abend, an dem die Mauer fiel**: with time words *an dem*. *Fallen – fiel – ist gefallen*.
+6 **Verschlafen!** She overslept world history. **Frühdienst** = early shift. **Die Einzige, die …** = the only one who. **Lachend, mit Bananen in der Hand**: *Partizip I* as an adverb, without an ending.
+
+== Writing a biography
+A biography in German is written in the *Präteritum* and moves along dates. Four kinds of sentences are enough:
+| birth and family | *Sie **wurde** 1950 in Berlin **geboren** und **wuchs** bei ihren Großeltern **auf**.* |
+| training and work | *Nach der Schule **machte** sie eine Ausbildung … Von 1970 bis 2010 **arbeitete** sie als …* |
+| people | *1975 **lernte** sie … **kennen**. Zwei Jahre später **heirateten** sie.* |
+| turning point | ***Als** die Mauer fiel, **änderte sich** alles.* |
+Vary the beginnings: *Danach …, Ein Jahr später …, Im selben Jahr …, Mit dreißig …, Schließlich …* A text with *Dann … dann … dann* sounds like a list.
+Difficult forms you'll need: *aufwachsen – wuchs auf, ziehen – zog, sterben – starb, verlieren – verlor, treffen – traf, beginnen – begann, werden – wurde*.
++ Sie wuchs auf einem kleinen Bauernhof auf. // She grew up on a small farm.
++ Mit zwanzig zog er allein nach Berlin. // At twenty he moved to Berlin on his own.
++ Im selben Jahr starb sein Vater. // His father died in the same year.
+= Er {wurde} 1938 in Linz {geboren}. (be born)
+= Nach dem Krieg {verlor} die Familie ihr Haus und {zog} nach Wien. (verlieren, ziehen)
+? Ein Jahr ___ heirateten sie. | später | danach nach | spät
+~ Mit dreißig verließ sie die Stadt.
+> Put it into the *Präteritum*: Sie wächst in Graz auf. => Sie wuchs in Graz auf.
+
+== Where does *nicht* go?
+Think of *nicht* as moving **as far to the right as possible**, until something stops it.
+| *nicht* at the end | *Ich kenne ihn **nicht**. Ich besuche Tante Hilde heute **nicht**.* |
+| before the second verb part | *Ich habe ihn **nicht** gesehen. Ich rufe ihn **nicht** an.* |
+| before adjectives, places, prepositional objects | *Das ist **nicht** gut. Ich fahre **nicht** nach Berlin. Ich denke **nicht** an ihn.* |
+| before the word you want to correct | *Er kommt **nicht heute**, sondern morgen.* |
+**Nicht or kein?** A noun with *ein* or without an article → *kein*: *Ich habe kein Auto.* Everything else → *nicht*.
+Useful relatives: *noch nicht* (not yet), *nicht mehr* (no longer), *gar nicht* (not at all), *nicht einmal* (not even), *nicht nur* (not only).
++ Ich habe den Film noch nicht gesehen. // I haven't seen the film yet.
++ Sie wohnt nicht mehr in Berlin. // She doesn't live in Berlin any more.
++ Er hat nicht einmal Danke gesagt. // He didn't even say thank you.
+> Negate with *nicht*: Ich fahre morgen nach Graz. => Ich fahre morgen nicht nach Graz.
+> Negate with *nicht*: Wir haben den Brief bekommen. => Wir haben den Brief nicht bekommen.
+? Ich verstehe diesen Satz ___ . | nicht | kein | nichts
+? "I haven't got any time any more." | Ich habe keine Zeit mehr. | Ich habe nicht mehr Zeit. | Ich habe noch keine Zeit.
+? *Er kommt nicht mit dem Zug, …* continues with | sondern mit dem Auto | aber mit dem Auto | und mit dem Auto
+
+== Talking about history
+| *Das Ereignis, das mein Land verändert hat, war …* | The event that changed my country was … |
+| *Damals herrschte Krieg / Diktatur.* | At that time there was war / a dictatorship. |
+| *Die Menschen gingen auf die Straße.* | People took to the streets. |
+| *Seitdem hat sich viel verändert.* | Since then a lot has changed. |
+| *Die Folgen spürt man bis heute.* | You can feel the consequences to this day. |
+Keep to one event and one person who experienced it. A political overview needs vocabulary that nobody expects at B1. A story about your grandmother needs only what you know.
++ Damals gingen Tausende auf die Straße. // At that time thousands took to the streets.
++ Die Folgen spürt man bis heute. // You can still feel the consequences today.
++ Seitdem hat sich vieles verändert. // Much has changed since then.
+? *Damals* means | at that time in the past | soon | always
+= Seitdem hat {sich} viel {verändert}. (sich verändern)
+~ Damals herrschte in meinem Land Krieg. | In meinem Land herrschte damals Krieg.
+
+== say Shortened everyday speech
+In fast speech sentences lose their first words: *(Das) weiß ich nicht. (Ich) hab's vergessen. (Das) kann sein. (Es) geht schon.* The listener adds the rest.
+*Gedacht schon. Versucht nicht.* The participle in front, a stressed *schon* or *nicht* at the end. That is how people answer in interviews, and in Hören Teil 3 as well.
++ Gedacht schon, aber nie versucht. // Thought about it, yes, but never tried.
++ Kann sein, ich weiß es nicht mehr. // Could be, I don't remember.
++ Hab ich dir das nicht erzählt? // Didn't I tell you that?
+? *Geht schon!* as an answer to *Brauchst du Hilfe?* means | I'll manage. | He's already leaving. | Go away!
+
+== exam B1 Hören Teil 1 and Teil 3
+**Teil 1**: five very short recordings (answering machine, radio, loudspeaker), each played **twice**. For each there are two tasks: one *richtig/falsch* about the general situation, and one question with a, b, c about a detail.
+First listening: the general question (**who, where, why?**). Second listening: the detail. Read both tasks before each recording. You have ten seconds.
+**Worked example.** *„… der Kurs am Dienstag fällt leider aus. Wir holen ihn am Donnerstag nach, wie immer um 18 Uhr, aber in Raum 4.“* Was ist neu? a) *der Tag* b) *die Uhrzeit* c) *die Lehrerin*. Right: **a**. *Wie immer* tells you what did not change.
+**Teil 3**: a conversation between two people you hear **once**, for example on the bus. **Seven statements, richtig oder falsch.** The language is colloquial and fast, but the statements follow the order.
+**Trick for Teil 3**: while you read, turn each statement into a question. *Lisa hat die Stelle bekommen* becomes "Has she got it or not?" You then listen for a yes or no, not for words.
+Watch for **who** it's about. The statement says *Lisa*, but in the conversation it's Lisa's sister who moves. That is the most frequent trap of this part.
+
+== mistakes
+Ich nicht kenne ihn. => Ich kenne ihn nicht. // *Nicht* never stands before the conjugated verb.
+Ich habe nicht Auto. => Ich habe kein Auto. // Noun without article: *kein*.
+Sie ist 1950 in Berlin geboren worden. => Sie wurde 1950 in Berlin geboren. || Sie ist 1950 in Berlin geboren. // The usual form in a biography is *wurde … geboren*.
+Ich bin nicht mehr dort gewesen. Ich habe es noch nicht vergessen, nie. => Ich war nie mehr dort. Ich habe es nie vergessen. // *Nie* already contains the negation.
+Er aufwuchs in Wien. => Er wuchs in Wien auf. // Verbs that split also split in the *Präteritum*.
+
+== role Interview with your grandmother's friend|f1|You're recording the memories of Frau Winkler, 75, for a school project.
+< So, junger Mensch, was möchten Sie denn wissen? // Well, young person, what would you like to know?
+> When and where she was born. (polite, indirect) => Ich würde gern wissen, wann und wo Sie geboren wurden. || Könnten Sie mir erzählen, wann und wo Sie geboren wurden?
+< 1950, in Ostberlin. Wir waren zu Hause fünf Kinder. // 1950, in East Berlin. There were five of us children at home.
+> Ask what she remembers when she thinks of her childhood. => Woran erinnern Sie sich, wenn Sie an Ihre Kindheit denken?
+< An den Hunger nicht mehr. Aber an die Lieder meiner Mutter. // Not at the hunger any more. But at my mother's songs.
+> Ask if she never thought of leaving. => Haben Sie nie daran gedacht, wegzugehen? || Haben Sie nie daran gedacht wegzugehen?
+< Gedacht schon. Aber meine Eltern konnte ich nicht allein lassen. // Thought about it, yes. But I couldn't leave my parents alone.
+> Ask how she experienced the evening when the Wall fell. => Wie haben Sie den Abend erlebt, an dem die Mauer fiel? || Und wie haben Sie den Abend erlebt, an dem die Mauer fiel?
+< Ich habe geschlafen! Wirklich! // I was asleep! Really!
+> Thank her: you'll never forget this story. => Vielen Dank! Diese Geschichte werde ich nie vergessen.
+
+== test
+=1 1960 {traf} sie ihren Mann, drei Jahre später {begann} sie zu studieren. (treffen, beginnen)
+?1 Which is correct in a biography? | Er wuchs in Bern auf. | Er aufwuchs in Bern. | Er wächste in Bern auf.
+>2 Negate with *nicht*: Er interessiert sich für Politik. => Er interessiert sich nicht für Politik.
+?2 Hast du schon gegessen? – Nein, noch ___ . | nicht | nichts mehr | kein
+~2 Ich habe ihn seit Jahren nicht gesehen. | Seit Jahren habe ich ihn nicht gesehen.
+=3 Der Tag, {an} {dem} der Krieg endete, war ein Montag.
+?4 *Kann sein.* The full sentence is | Das kann sein. | Er kann es sein lassen. | Kannst du es sein?
+?5 Hören Teil 3 is played | once | twice | three times
+?5 *Wie immer um 18 Uhr, aber in Raum 4.* What changes? | the room | the time | both
+
+== write
+Mein Großvater Anton wurde 1941 in einem kleinen Dorf bei Maribor geboren. Sein Vater kam nicht aus dem Krieg zurück, und so musste er schon mit zwölf Jahren auf dem Feld arbeiten. Mit neunzehn ging er zu Fuß über die Grenze nach Österreich. Ein Jahr später fand er Arbeit in einer Tischlerei in Graz. Dort lernte er meine Großmutter kennen, die im Büro die Rechnungen schrieb. 1966 heirateten sie. Er sprach nie viel über früher. Erst als er alt war, zeigte er uns den Weg, auf dem er damals gekommen war. Er starb 2015, zwei Tage nach seinem Geburtstag.
+-- Strong forms in the right place: *kam zurück, ging, fand, sprach, starb*.
+-- Time words change constantly: *Mit neunzehn, Ein Jahr später, Dort, Erst als er alt war*.
+-- The path over the border comes back at the end. That gives a biography a shape.
+
+== speak
+Das Ereignis, das mein Land am stärksten verändert hat, war die Revolution am 25. April 1974 in Portugal. Damals herrschte eine Diktatur, und viele junge Männer mussten in den Krieg nach Afrika. Meine Mutter war zehn Jahre alt. Sie erzählt, dass am Morgen Soldaten durch die Straßen gingen, aber dass die Menschen keine Angst hatten. Eine Frau gab einem Soldaten eine rote Nelke, und er steckte sie in sein Gewehr. Bald hatten alle Blumen. Deshalb heißt der Tag bei uns „Nelkenrevolution“. Seitdem ist er ein Feiertag. Meine Mutter kauft bis heute jedes Jahr am 25. April rote Nelken.
+-- One event, one witness, one picture (the carnation). Nobody forgets that.
+-- *Damals … Seitdem … bis heute*: then, since, now.
+-- *Sie erzählt, dass …* lets you report things you haven't experienced yourself.
+
+== home
+- Interview an older person, in any language, and write their life in 100 German words.
+- Put *nicht* into ten sentences from your last text and check the position.
+- Do Hören Teil 1 and Teil 3 of a practice exam. Teil 3 once only.
