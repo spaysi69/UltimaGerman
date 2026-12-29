@@ -21,40 +21,31 @@ Töchter|Tochter|daughters|daughter
 Öfen|offen|ovens|open
 möchte|mochte|would like|liked
 @len|Long and short vowels|A long vowel is long **and** tense, a short vowel is short **and** relaxed. Spelling helps: a doubled consonant means short, *h* or *ie* means long.
-Staat|Stadt|state|city
 Miete|Mitte|rent|middle
 Ofen|offen|oven|open
 Bett|Beet|bed|flower bed
 Stahl|Stall|steel|barn
-ihn|in|him|in
-wen|wenn|whom|if
 Hüte|Hütte|hats|hut
-Schal|Schall|scarf|sound
 Kahn|kann|boat|can
 bieten|bitten|to offer|to ask
-Wahl|Wall|choice|rampart
 fielen|füllen|fell|to fill
 beten|Betten|to pray|beds
 @ch|ch, sch and k|After *a, o, u, au*: at the back of the throat (*Buch, acht*). After *e, i, ä, ö, ü, ei* and consonants: a soft hiss like the h in "huge" (*ich, nicht, Milch*). *sch* has rounded lips.
 Kirche|Kirsche|church|cherry
 dich|Tisch|you|table
-Fächer|fescher|compartments|better-looking
 wich|wisch|gave way|wipe!
 Nacht|nackt|night|naked
-Buch|Bug|book|bow (ship)
 lochen|locken|to punch|to lure
 Dach|Tag|roof|day
 Loch|Lok|hole|engine
 machen|Maschen|to make|stitches
 @z|z, s and ß|*z* is always *ts*: *Zeit, zehn, zusammen*. *s* before a vowel is voiced in Germany and usually voiceless in Austria. *ß* is always sharp and follows a long vowel.
-Zoo|so|zoo|so
 Zeit|seit|time|since
 Zahl|Saal|number|hall
 zehn|sehen|ten|to see
 reisen|reißen|to travel|to tear
 Zeile|Seile|line|ropes
 heizen|heißen|to heat|to be called
-Zeh|See|toe|lake
 Kasse|Katze|checkout|cat
 Wiese|Wiesel|meadow|weasel
 @r|r at the end|*-er* at the end is a short, dark *a*: *Mutter, Lehrer, aber*. *r* after a long vowel almost disappears: *Uhr, vier, mehr*.
@@ -74,7 +65,6 @@ Eis|Iss!|ice|eat!
 heißen|hießen|to be called|were called
 Feuer|feiern|fire|to celebrate
 Leute|Laute|people|sounds
-neun|nein|nine|no
 Eule|Eile|owl|hurry
 leihen|liehen|to lend|lent
 @w|w, v, f and b|*w* = English v. *v* is usually *f*: *Vater, vier*, but in foreign words *w*: *Vase, Universität*.
@@ -89,13 +79,11 @@ Wasser|Fässer|water|barrels
 @end|Final consonants|*b, d, g* at the end of a syllable become *p, t, k*: *gelb* = gelp, *Rad* = Rat, *Tag* = Tak. *-ig* = *-ich* in Germany, often *-ik* in Austria.
 Rad|Rand|wheel|edge
 Kind|Kinder|child|children
-Tag|Dach|day|roof
 seid|Seite|are|page
 Hund|Hände|dog|hands
 lieb|Liebe|dear|love
 @h|h and the glottal stop|*h* at the start is breathed out clearly. Words beginning with a vowel start with a small catch in the throat: *be·achten, das ·Ende*. Don't glue words together.
 Haus|aus|house|out
-hier|ihr|here|you (pl.)
 Halle|alle|hall|all
 heiß|Eis|hot|ice
 Hund|und|dog|and

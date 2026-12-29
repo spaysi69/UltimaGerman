@@ -154,7 +154,7 @@ body.narrow main{max-width:704px;padding-top:24px}h1.fh{font:500 17px/1.4 var(--
 
 /* map */
 .netwrap{background:var(--card);border-radius:28px;padding:12px 8px;margin-bottom:8px}
-.net{width:100%;height:auto;display:block}.net text{font:600 17px var(--sign);fill:var(--ink)}.net .st{fill:var(--card);stroke:var(--c);stroke-width:5}.net a:hover .st{fill:var(--gosoft)}.net .st.dn{fill:var(--c)}.net a:hover .st.dn{filter:brightness(1.12)}.net .cur{stroke:var(--ink)}.net text.dnt{fill:#fff}.net .l3 text.dnt{fill:#1b1206}.net a{cursor:pointer}
+.net{width:100%;height:auto;display:block}.net text{font:600 17px var(--sign);fill:var(--ink)}.net .st{fill:var(--card);stroke:var(--c);stroke-width:5}.net a:hover .st:not(.dn){fill:var(--gosoft)}.net .st.dn{fill:var(--c)}.net a:hover .st.dn{filter:brightness(1.12)}.net .cur{stroke:var(--ink)}.net text.dnt{fill:#fff}.net .l3 text.dnt{fill:#1b1206}.net a{cursor:pointer}
 @media (max-width:640px){.netwrap{display:none}}
 .linehead{display:flex;align-items:center;gap:12px;margin:40px 0 10px}.linehead h2{margin:0}
 .lsec{background:var(--card);border-radius:24px;padding:0 20px;margin:14px 0}.lsec summary{list-style:none;cursor:pointer;margin:0;min-height:72px}.lsec summary::-webkit-details-marker{display:none}.lsec summary h2{flex:1;font-size:22px}.lsec summary .ic{color:var(--edge);transition:rotate .2s var(--out)}.lsec[open] summary .ic{rotate:90deg}.lsec[open]{padding-bottom:14px}.lsec .stops .cur .dot{box-shadow:0 0 0 3px var(--card),0 0 0 6px var(--ink)}
