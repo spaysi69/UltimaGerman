@@ -1,4 +1,5 @@
 // Grammar lessons: examples first, then the rule, the steps, the traps and the exam use. Exercises go from one topic to a mix.
+import { askBox } from './tutor.js';
 import { $, html, put, head, icon, badge, LV, md, inline, shuffle, plural, levelOf } from './ui.js';
 import { S, save } from './store.js';
 import { load } from './data.js';
@@ -34,14 +35,14 @@ async function topic(box, G, id) {
   ${gen ? html`<div class="note"><p><b>Train it.</b> The article course has every rule with its hit rate, listening exercises, memory pictures and a finder for any noun.</p><div class="row" style="margin:12px 0 0"><a class="btn pri" href="#genus">Open der, die, das</a></div></div>` : ''}
   ${t.pit.length ? html`<div class="note warn"><h3>Typical mistakes</h3><ul>${t.pit.map(p => html`<li>${inline(p)}</li>`)}</ul></div>` : ''}
   ${t.tip ? html`<div class="note"><h3>In the exam</h3><p>${inline(t.tip)}</p></div>` : ''}
-  <h2>Now you</h2><div data-q><p>${plural(t.ex.length, 'exercise')}. The ones you miss come back in your daily reviews.</p><button class="btn pri xl" data-go>Start</button></div>
+  <h2>Now you</h2><div data-q><p>${plural(t.ex.length, 'exercise')}. The ones you miss come back in your daily reviews.</p><button class="btn pri xl" data-go>Start</button></div><div data-ask></div>
   ${rel.length ? html`<h2>Goes well with</h2><ul class="list">${rel.map(r => html`<li><a href="#topic-${r.id}"><span class="grow"><b>${r.title}</b><span>${inline(r.sum)}</span></span>${icon('next')}</a></li>`)}</ul>` : ''}`);
-  preload(pack(t));
+  preload(pack(t)); askBox($('[data-ask]', box), { title: `Grammar: ${t.title}`, level: t.level, text: [t.sum, t.body, ...t.how, ...t.eg.map(x => x.join(' = ')), 'Typical mistakes: ' + t.pit.join(' '), t.tip].join('\n') });
   const q = $('[data-q]', box), start = () => run(q, shuffle(t.ex.map((x, j) => item(t, x, j))), { title: t.title, quit: `topic-${t.id}`, onItem,
     onDone: r => {
       const o = S.gr[t.id] ??= { best: 0, n: 0, last: 0 }, v = r.right / r.total; o.best = Math.max(o.best, v); o.n++; o.last = Date.now(); save(); mark('gr');
       const all = T.every(done), open = T.find(x => !done(x) && x !== t); if (all) setPart(t.unit, 'grammar');
-      put(q, html`${result(r, 'Repeat the exercises', open ? `#topic-${open.id}` : all ? `#station-${t.unit}` : '', open ? `Next: ${open.title}` : 'Back to the station')}${v >= .7 ? html`<p class="mute">Next step: <a href="#grammar-mix-${t.id}">mix it with related topics</a>. Choosing between rules is what the exam asks for.</p>` : ''}`); $('[data-again]', q).onclick = start;
+      put(q, html`${result(r, 'Repeat the exercises', open ? `#topic-${open.id}` : all ? `#station-${t.unit}` : '', open ? `Next: ${open.title}` : 'Back to the unit')}${v >= .7 ? html`<p class="mute">Next step: <a href="#grammar-mix-${t.id}">mix it with related topics</a>. Choosing between rules is what the exam asks for.</p>` : ''}`); $('[data-again]', q).onclick = start;
     }
   });
   $('[data-go]', box).onclick = start;

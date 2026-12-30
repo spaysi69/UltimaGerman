@@ -9,8 +9,8 @@ import { words as tap } from './gloss.js';
 import { editor } from './write.js';
 import { talkBox } from './speak.js';
 import { hero, loadPics, picOf } from './pics.js';
-import { HERE } from './ride.js';
-import { lektion } from './today.js';
+import { agenda } from './agenda.js';
+import { sub } from './today.js';
 import { go } from './main.js';
 import { lesson, tutor, steps, tpack } from './tutor.js';
 export const lessonPack = n => ['l-' + (((n - 1) / 6 | 0) + 1), 'l' + n];
@@ -21,12 +21,12 @@ export async function render(box, name, [num, part, step]) {
   const n = Math.min(42, Math.max(1, +num || current())), l = (await load('lessons'))[n - 1], st = S.st[n] || {}, lv = l.level;
   if (!part) {
     const T = await topicsOf(n), R = await load('real'), uw = await unitWords(n), tl = await tutor(n), D = { talk: 'Listen, read along, answer questions', lesson: `${tl.t}. ${steps(tl).length} steps, about ${tl.min} minutes`, words: uw.seen ? `${uw.seen} of ${uw.all} core words started` : `${uw.all} core words${uw.more ? `, ${uw.more} extra` : ''}`, grammar: T.map(t => t.title).join(', '), real: (R[n] || []).map(x => x.t).join(', '), write: 'A short text with correction', speak: 'One to two minutes, recorded' }, nx = PARTS.find(([k]) => !st[k]);
-    put(box, html`<div class="${LV[lv]}">${await hero(n, html`<span lang="de">${l.title}</span>`, lektion(l))}
-    <div class="home"><div><h2 style="margin:0">${isDone(n) ? partsDone(n) ? 'This station is done' : 'You started after this station' : partsDone(n) ? `${partsDone(n)} of ${PARTS.length} parts done` : 'Seven parts, in this order'}</h2>
+    put(box, html`<div class="${LV[lv]}">${await hero(n, html`<span lang="de">${l.title}</span>`, sub(l))}
+    <div class="home"><div><h2 style="margin:0">${isDone(n) ? partsDone(n) ? 'This unit is done' : 'You started after this unit' : partsDone(n) ? `${partsDone(n)} of ${PARTS.length} parts done` : 'Seven parts, in this order'}</h2>
     <div class="row">${nx ? html`<a class="btn ${isDone(n) ? '' : 'pri'} xl" href="#station-${n}-${nx[0]}">${partsDone(n) ? 'Continue' : isDone(n) ? 'Do it anyway' : 'Start'}</a>` : ''}</div>
-    <ol class="ride">${PARTS.map(([k, t]) => html`<li class="${st[k] ? 'ok' : nx?.[0] === k ? 'next' : ''}"><a href="#station-${n}-${k}"><span class="dot">${st[k] ? icon('check') : nx?.[0] === k ? HERE : ''}</span><span><b>${t}</b><span class="d">${D[k]}</span></span><span class="t">${st[k] ? html`<span class="sr">done</span>` : ''}</span></a></li>`)}</ol></div>
-    <aside class="aside"><section class="note"><h2 style="font-size:20px;margin:0 0 8px">After this you can</h2><ul style="padding-left:20px">${l.goal.map(g => html`<li>${inline(g)}</li>`)}</ul></section>${l.book ? html`<section class="note"><h2 style="font-size:20px;margin:0 0 8px">In your book</h2><ol class="abc" lang="de">${l.book.map(b => html`<li>${b}</li>`)}</ol></section>` : ''}${l.note ? html`<section class="note md"><h2 style="font-size:20px;margin:0 0 8px">Good to know</h2>${md(l.note)}</section>` : ''}</aside></div>
-    <div class="row end" style="margin-top:36px">${n > 1 ? html`<a class="btn quiet" href="#station-${n - 1}">${icon('back')}Station ${n - 1}</a>` : html`<span></span>`}<span>${!isDone(n) ? html`<button class="btn plain" data-skip-st>Skip this station</button>` : n >= S.set.start && st.skip ? html`<button class="btn plain" data-unskip>Undo skipping</button>` : ''}</span>${n < 42 ? html`<a class="btn quiet" href="#station-${n + 1}">Station ${n + 1}${icon('next')}</a>` : ''}</div></div>`);
+    ${agenda(PARTS.map(([k, t]) => ({ href: `station-${n}-${k}`, t, s: D[k], ok: st[k] })), `Parts of unit ${n}`)}</div>
+    <aside class="aside"><section class="note"><h2 style="font-size:20px;margin:0 0 8px">After this you can</h2><ul style="padding-left:20px">${l.goal.map(g => html`<li>${inline(g)}</li>`)}</ul></section>${l.book ? html`<section class="note"><h2 style="font-size:20px;margin:0 0 8px">In your book: Lektion ${n}</h2><ol class="abc" lang="de">${l.book.map(b => html`<li>${b}</li>`)}</ol></section>` : ''}${l.note ? html`<section class="note md"><h2 style="font-size:20px;margin:0 0 8px">Good to know</h2>${md(l.note)}</section>` : ''}</aside></div>
+    <div class="row end" style="margin-top:36px">${n > 1 ? html`<a class="btn quiet" href="#station-${n - 1}">${icon('back')}Unit ${n - 1}</a>` : html`<span></span>`}<span>${!isDone(n) ? html`<button class="btn plain" data-skip-st>Skip this unit</button>` : n >= S.set.start && st.skip ? html`<button class="btn plain" data-unskip>Undo skipping</button>` : ''}</span>${n < 42 ? html`<a class="btn quiet" href="#station-${n + 1}">Unit ${n + 1}${icon('next')}</a>` : ''}</div></div>`);
     const a = $('[data-skip-st]', box), b = $('[data-unskip]', box);
     if (a) a.onclick = () => { (S.st[n] ??= {}).skip = 1; replan(); save(); go(n < 42 ? `station-${n + 1}` : 'today'); }; if (b) b.onclick = () => { S.st[n].skip = 0; replan(); save(); go(`station-${n}`); render(box, name, [num]); };
     return;
@@ -63,7 +63,7 @@ export async function render(box, name, [num, part, step]) {
         const j = R.findIndex((_, j) => !ok(j)); put(q, html`<p class="score">${r.right} of ${r.total}</p><p class="lead">${r.right === r.total ? 'You understood everything.' : 'Look at the text again and find the lines you missed.'}</p>${j < 0 ? foot : ''}`); } }); });
   } else if (part === 'write') {
     put(box, html`${head('Writing', '', back)}<div data-w></div>${foot}`);
-    editor($('[data-w]', box), { id: `st-${n}`, level: lv, title: `Station ${n}: ${l.title}`, prompt: l.write, model: (await tutor(n)).write.m, notes: (await tutor(n)).write.n, words: { A1: 30, A2: 50, B1: 80, B2: 120 }[lv], onDone: () => setPart(n, 'write') });
+    editor($('[data-w]', box), { id: `st-${n}`, level: lv, title: `Unit ${n}: ${l.title}`, prompt: l.write, model: (await tutor(n)).write.m, notes: (await tutor(n)).write.n, words: { A1: 30, A2: 50, B1: 80, B2: 120 }[lv], onDone: () => setPart(n, 'write') });
   } else if (part === 'speak') {
     put(box, html`${head('Speaking', '', back)}<div data-w></div>${foot}`);
     talkBox($('[data-w]', box), { id: `st-${n}`, level: lv, prompt: l.speak, model: (await tutor(n)).speak.m, notes: (await tutor(n)).speak.n, clip: [tpack(n), 's'], seconds: { A1: 60, A2: 60, B1: 90, B2: 120 }[lv], onDone: () => setPart(n, 'speak') });

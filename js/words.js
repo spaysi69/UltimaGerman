@@ -17,7 +17,7 @@ export async function render(box, name, a) {
   if (k === 'sort') return sort(box, +x || 1); if (k === 'list') return list(box, x);
   const v = await vocab(), d = due().length, nw = (await newWords()).length, left = Math.max(0, Math.min(nw, S.set.newWords - today().neu));
   const by = ['A1', 'A2', 'B1', 'B2'].map(l => { const w = v.all.filter(y => levelOf(y.u) === l); return [l, w.length, w.filter(y => known('r:' + y.id)).length, w.filter(y => has('r:' + y.id) && !known('r:' + y.id)).length]; });
-  put(box, html`${head('Words', `${v.all.length.toLocaleString('en')} words and phrases, sorted by station. Reviews come back just before you would forget them.`)}
+  put(box, html`${head('Words', `${v.all.length.toLocaleString('en')} words and phrases, sorted by unit. Reviews come back just before you would forget them.`)}
   <div class="row">${d ? html`<a class="btn pri" href="#words-review">Review ${plural(d, 'card')}</a>` : ''}<a class="btn ${d ? '' : 'pri'}" href="#words-new">${left ? `Learn ${left} new words` : 'Learn extra words'}</a></div>
   <form class="find" data-find role="search"><label class="sr" for="find">Search in German or English</label><input id="find" type="search" autocomplete="off" placeholder="Look up a word, German or English"><button class="btn sq" aria-label="Search">${icon('search')}</button></form>
   <h2>What you know</h2><ul class="list lv">${by.map(([l, n, kn, le]) => html`<li class="${LV[l]}">${badge(l)}<span class="grow"><b>${kn || le ? [kn && `${kn.toLocaleString('en')} known`, le && `${le.toLocaleString('en')} on the way`].filter(Boolean).join(', ') : 'Not started yet'}</b><span class="bar two" role="img" aria-label="${Math.round(kn / n * 100)} per cent known"><i style="width:${kn / n * 100}%"></i><i style="width:${le / n * 100}%"></i></span></span><span class="num small mute">of ${n.toLocaleString('en')}</span></li>`)}</ul>
@@ -55,7 +55,7 @@ async function session(box, mode, unit) {
     queue = n.slice(0, lim).map(w => 'r:' + w.id); if (!unit) queue.push(...producible(Math.ceil(S.set.newWords / 2)).map(i => 'p:' + i));
   }
   const back = unit ? `station-${unit}-words` : 'today';
-  if (!queue.length) { document.body.classList.remove('focus', 'narrow'); put(box, html`${head(mode === 'rev' ? 'Nothing to review' : 'No new words left here', mode === 'rev' ? 'Every word is safely scheduled. Reviews come back when they are due.' : 'You’ve started every word up to your current station. Finish the station to open the next list.', ['words', 'Words'])}<div class="row"><a class="btn pri" href="#today">Back to Today</a></div>`); if (mode === 'rev') mark('rev'); return; }
+  if (!queue.length) { document.body.classList.remove('focus', 'narrow'); put(box, html`${head(mode === 'rev' ? 'Nothing to review' : 'No new words left here', mode === 'rev' ? 'Every word is safely scheduled. Reviews come back when they are due.' : 'You’ve started every word up to your current unit. Finish the unit to open the next list.', ['words', 'Words'])}<div class="row"><a class="btn pri" href="#today">Back to Today</a></div>`); if (mode === 'rev') mark('rev'); return; }
   const start = queue.length; let rated = 0;
   async function next() {
     if (dead) return; if (!queue.length) { // cards that need a second look within the session
@@ -64,7 +64,7 @@ async function session(box, mode, unit) {
     const id = queue.shift(), c = await cardOf(id); if (dead) return; if (!c) return next(); cur = { id, c, open: false };
     const total = Math.max(start, done + queue.length + 1), top = html`<div class="top"><a class="btn plain sq" href="#${back}" aria-label="Stop the session">${icon('cross')}</a>${bar(done / total)}<span class="num small mute">${queue.length + 1} left</span></div>`;
     if (c.k === 'r' && !has(id)) { // first meeting: show everything
-      put(box, html`${top}<div class="cardbox"><h1 class="fh">New word from station ${c.x.u}</h1><div class="wcard">${wordFace(c.x)}${wordBack(c.x)}</div><div class="grades"><button class="btn" data-g="k">I know it<small>Skip it for now</small></button><button class="btn pri" data-g="1">Learn it<small>Say it aloud first</small></button></div></div>`);
+      put(box, html`${top}<div class="cardbox"><h1 class="fh">New word from unit ${c.x.u}</h1><div class="wcard">${wordFace(c.x)}${wordBack(c.x)}</div><div class="grades"><button class="btn" data-g="k">I know it<small>Skip it for now</small></button><button class="btn pri" data-g="1">Learn it<small>Say it aloud first</small></button></div></div>`);
       cur.open = 'new'; play(wordPack(c.x), c.x.id, { text: shown(c.x) });
     } else if (c.k === 'r') {
       put(box, html`${top}<div class="cardbox"><h1 class="fh">What does it mean?</h1><div class="wcard">${wordFace(c.x)}<div data-b></div></div><div data-c class="row"><button class="btn pri xl" style="flex:1" data-show>Show the meaning</button></div></div>`);
@@ -100,7 +100,7 @@ async function session(box, mode, unit) {
     if (mode === 'new') { const u = unit || current(), w = await unitWords(u); if (w.seen === w.all) setPart(u, 'words'); }
     const more = unit ? (await unitWords(unit)) : null, m = Math.max(1, Math.round((Date.now() - t0) / 6e4));
     put(box, html`${head('Session done')}<p class="lead">${mode === 'rev' ? html`${plural(done, 'card')} in ${plural(m, 'minute')}.${rated ? html` You remembered ${Math.round(right / rated * 100)} %.` : ''}` : html`${plural(done, 'card')} in ${plural(m, 'minute')}. They come back tomorrow, just before you’d forget them.`}</p>
-    ${miss.size ? html`<h2>Have another look at these</h2><ul class="list">${[...miss.values()].slice(0, 12).map(row)}</ul>` : ''}<div class="row">${more && more.seen < more.all ? html`<a class="btn pri" href="#words-unit-${unit}" data-more>Learn ${Math.min(12, more.all - more.seen)} more</a><a class="btn" href="#station-${unit}">Back to the station</a>` : html`<a class="btn" href="#${unit ? 'station-' + unit : 'today'}">${unit ? 'Back to the station' : 'Back to Today'}</a>`}</div>`);
+    ${miss.size ? html`<h2>Have another look at these</h2><ul class="list">${[...miss.values()].slice(0, 12).map(row)}</ul>` : ''}<div class="row">${more && more.seen < more.all ? html`<a class="btn pri" href="#words-unit-${unit}" data-more>Learn ${Math.min(12, more.all - more.seen)} more</a><a class="btn" href="#station-${unit}">Back to the unit</a>` : html`<a class="btn" href="#${unit ? 'station-' + unit : 'today'}">${unit ? 'Back to the station' : 'Back to Today'}</a>`}</div>`);
     const mb = $('[data-more]', box); if (mb) mb.onclick = e => { e.preventDefault(); go(`words-unit-${unit}`); };
   }
   if (mode !== 'rev') preload('w-' + String(unit || current()).padStart(2, '0'));
@@ -110,7 +110,7 @@ const row = x => html`<li class="wrow">${spk(wordPack(x), x.id, shown(x))}<span 
 async function sort(box, n) {
   const v = await vocab(), L = await load('lessons'), w = v.unit[n], max = 42;
   put(box, html`${head('Tap the words you don’t know', 'You’ll learn those first. The others count as known and only come back for a quick check in a few weeks.', ['words', 'Words'])}
-  <div class="row"><label class="f" style="margin:0">Station<select data-n>${L.map(l => html`<option value="${l.n}" ${l.n === n ? 'selected' : ''}>${l.n}: ${l.title}</option>`)}</select></label></div>
+  <div class="row"><label class="f" style="margin:0">Unit<select data-n>${L.map(l => html`<option value="${l.n}" ${l.n === n ? 'selected' : ''}>${l.n}: ${l.title}</option>`)}</select></label></div>
   <div class="tiles" lang="de" style="max-width:none">${w.map(x => html`<button type="button" class="tile ${has('r:' + x.id) ? 'sel' : ''}" data-w="${x.id}" aria-pressed="false" title="${x.en}">${shown(x)}</button>`)}</div>
   <p class="small mute" data-c></p><div class="row"><button class="btn pri" data-save>Save and continue</button><a class="btn quiet" href="#today">Finish later</a></div>`);
   const un = new Set(), c = () => put($('[data-c]', box), html`${un.size} to learn, ${w.length - un.size} known.`); c();
@@ -121,7 +121,7 @@ async function sort(box, n) {
 async function list(box, u) {
   await loadPics();
   const v = await vocab(), L = await load('lessons');
-  put(box, html`${head('All words', '', ['words', 'Words'])}<div class="row"><label class="f" style="margin:0;flex:1;min-width:220px">Search in German or English<input type="search" data-q autocomplete="off"></label><label class="f" style="margin:0">Station<select data-u><option value="">All</option>${L.map(l => html`<option value="${l.n}" ${+u === l.n ? 'selected' : ''}>${l.n}: ${l.title}</option>`)}</select></label></div><p class="small mute" data-c></p><ul class="list" data-l></ul>`);
+  put(box, html`${head('All words', '', ['words', 'Words'])}<div class="row"><label class="f" style="margin:0;flex:1;min-width:220px">Search in German or English<input type="search" data-q autocomplete="off"></label><label class="f" style="margin:0">Unit<select data-u><option value="">All</option>${L.map(l => html`<option value="${l.n}" ${+u === l.n ? 'selected' : ''}>${l.n}: ${l.title}</option>`)}</select></label></div><p class="small mute" data-c></p><ul class="list" data-l></ul>`);
   const q = $('[data-q]', box), s = $('[data-u]', box), draw = () => {
     const t = q.value.trim().toLowerCase(), n = +s.value; let r = v.all.filter(x => (!n || x.u === n) && (!t || x.de.toLowerCase().includes(t) || x.en.toLowerCase().includes(t) || x.pl?.toLowerCase().includes(t)));
     if (t) r.sort((a, b) => (b.de.toLowerCase().startsWith(t) - a.de.toLowerCase().startsWith(t)) || a.de.length - b.de.length);

@@ -69,6 +69,20 @@ for g in ref['pron']:
 n = 0
 for t in json.load(open(R/'grammar.json')):
     for i, (de, _) in enumerate(t['eg']): n += 1; add(f'e-{t["unit"]:02d}', f'{t["id"]}:{i}', [[(3, 8, 1, 5, 4, 7)[n % 6], de]], SP[t['level']])
+# Taught lessons: examples (b<step>:<i>), the conversation (r<line>, learner in a voice of the other kind) and the spoken model answer (s)
+LV = {L['n']: L['level'] for L in json.load(open(R/'lessons.json'))}
+def spoken(t): return re.sub(r'\s+', ' ', re.sub(r'(?<=[.!?]) [–…] ', ' ', re.sub(r'(?<=[a-zäöüß,]) … (wie sagt man) …', r', \1,', t)))
+WOMAN = {1, 5, 8, 10, 14, 16, 19, 20, 22, 23, 26, 27, 30, 31, 33, 36, 38, 39, 40, 42}   # who speaks the model answer
+SELF = {22: 7, 30: 4, 42: 1}   # the learner's part has a name or a job that fits only one voice
+for f in sorted(R.glob('tutor-*.json')):
+    for T in json.load(open(f)):
+        p, sp, m = f't-{T["n"]:02d}', SP[LV[T['n']]], 0
+        for b, B in enumerate(T['blocks']):
+            for i, (de, _) in enumerate(B['eg']): m += 1; add(p, f'b{b}:{i}', [[(3, 8, 1, 5, 4, 7)[m % 6], de]], sp)
+        me = SELF.get(T['n']) or (3 if T['role']['v'][0] == 'm' else 8)
+        for j, t in enumerate(T['role']['turns']): add(p, f'r{j}', [[me, spoken(t['a'][0])] if j % 2 else [V[T['role']['v']], t[0]]], sp)
+        who = ((1, 4) if T['n'] in WOMAN else (7, 9))[T['n'] // 2 % 2]
+        add(p, 's', [[who, x] for x in re.split(r'(?<=[.!?“]) (?=[A-ZÄÖÜ„])', spoken(T['speak']['m'].replace('\n', ' ')))], sp)
 # Articles, pronouns and endings that tell you the gender of the next noun
 for i, (st, tx, g) in enumerate(json.load(open(R/'why.json'))['cues']): add('r-genus', f'c{i}', [[(3, 8, 1, 5)[i % 4], re.sub(r' ?…(?=[?!]?$)', '...', tx).replace(' … ', ' ')]], .95)
 json.dump(J, open(sys.argv[2], 'w'), ensure_ascii=False)

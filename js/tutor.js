@@ -83,6 +83,7 @@ export async function lesson(box, l, s) {
   } else {
     const ok = S.st[n]?.lesson; ready();
     put(b, html`<h2>Can you do this now?</h2><p class="txt">Say one example for each point, aloud and without looking. Where you hesitate, go back to that step.</p><ul class="cando">${l.goal.map((g, j) => html`<li><label><input type="checkbox" data-g="${j}" ${(S.st[n]?.lc || 0) >> j & 1 ? 'checked' : ''}><span>${inline(g)}</span></label></li>`)}</ul>
+    <h2>Sentences to keep</h2><p class="txt">Read the English, say the German aloud, then open it and compare.</p><div class="keep">${T.blocks.flatMap((B, k) => B.eg.slice(0, B.k ? 1 : 2).map(([d, e], j) => html`<details><summary>${e}</summary><div>${spk(P, `b${k}:${j}`, d)}<b lang="de">${d}</b></div></details>`))}</div>
     <h2>Homework</h2><ul class="txt">${T.home.map(h => html`<li>${inline(h)}</li>`)}</ul>${ok ? '' : html`<div class="note warn"><p>The lesson counts as done when you reach 70 % in the test. <a href="#${to(L.length - 2)}">Go to the test</a></p></div>`}`);
     on(b, 'change', '[data-g]', x => { const a = S.st[n] ??= {}; a.lc = (a.lc || 0) ^ 1 << +x.dataset.g; save(); }); text = T.home.join('\n');
   }

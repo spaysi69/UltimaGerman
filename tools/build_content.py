@@ -179,11 +179,22 @@ for f in sorted((C/'tutor').glob('[0-9]*.txt')):
                 B['eg'].append([de.strip(), en.strip()])
             elif re.match(r'^[=?~>] ', l): B['ex'].append(item(l, w))
             else: B['body'].append(l.rstrip())
+def tables(b):
+    # A first row of labels is a header: no German in it, or its first cell is empty. Everything else starts with data.
+    o = []
+    for i, l in enumerate(b):
+        if l.startswith('|') and not (i and b[i-1].startswith('|')):
+            c = [x.strip() for x in l.strip().strip('|').split('|')]
+            if not (l.startswith('| |') or '*' not in l or c[0].startswith('Putting')) or c[0] in ('A ah', 'Nom.', 'Lesen'): o.append('|~~|' if len(c) > 3 else '|~|')
+        o.append(l)
+    return o
 for L in tutor:
-    n = L['n']; T = lessons[n - 1]
+    n = L['n']; T = lessons[n - 1]; T['tt'] = L['t']; T['min'] = L['min']
+    xw = next((i for i, B in enumerate(L['blocks']) if B['k'] == 'exam'), None)
+    if xw is not None: T['xw'] = [xw + 2, L['blocks'][xw]['t']]   # its step in the lesson
     for B in L['blocks']:
         while B['body'] and not B['body'][-1]: B['body'].pop()
-        B['body'] = '\n'.join(B['body'])
+        B['body'] = '\n'.join(tables(B['body']))
         if not B['k']: del B['k']
         if not B['body']: bad('tutor', n, 'empty step', B['t'])
         if 'k' not in B and (len(B['eg']) < 2 or len(B['ex']) < 3): bad('tutor', n, 'step needs examples and exercises', B['t'])

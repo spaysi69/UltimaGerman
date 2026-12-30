@@ -85,7 +85,7 @@ And look at the person, not at your notes. A listener who nods is the best medic
 Ich denke, das er recht hat. => Ich denke, dass er recht hat. // Can't be replaced by *dieses*: *dass*.
 Ich freue mich darauf Sie kennen zu lernen. => Ich freue mich darauf, Sie kennenzulernen. // Comma, and *kennenzulernen* is one word.
 Das wichtigste ist das Üben. => Das Wichtigste ist das Üben. // Adjective as a noun: capital letter.
-Der Mann, den ich gestern getroffen habe ist Arzt. => Der Mann, den ich gestern getroffen habe, ist Arzt. // Second comma after the relative clause.
+Der Mann, dem ich gestern getroffen habe ist Arzt. => Der Mann, den ich gestern getroffen habe, ist Arzt. // *Treffen* + accusative: *den*. And a second comma after the relative clause.
 Ich habe am Kurs Teil genommen. => Ich habe am Kurs teilgenommen. // One word.
 
 == role The oral exam begins|f1|You're the candidate. The examiner wants to learn an instrument, and you advise her.

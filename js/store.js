@@ -56,7 +56,6 @@ for (const e of ['pointerdown', 'keydown', 'scroll']) addEventListener(e, () => 
 export const keepAlive = () => active = Date.now();
 export function tick() { const n = Date.now(), dt = Math.min(20, (n - last) / 1000); last = n; if (!document.hidden && n - active < 9e4 && S.set.ready) { const d = today(); d.sec += dt; d[strand] += dt; } }
 setInterval(() => { tick(); if (S.set.ready) save(); }, 15000);
-export function streak() { let n = 0; const d = new Date(); if (!(S.days[dayKey(d)]?.sec > 60)) d.setDate(d.getDate() - 1); while (S.days[dayKey(d)]?.sec > 60) { n++; d.setDate(d.getDate() - 1); } return n; }
 
 // ---- private storage on claude.ai
 let db = null, base = '', busy = false, timer, ready = false;

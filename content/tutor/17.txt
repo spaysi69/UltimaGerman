@@ -120,7 +120,7 @@ Als ich habe die Schule beendet, war ich 18. => Als ich die Schule beendet habe,
 
 == write
 Sehr geehrter Herr Lang,
-ich möchte Sie bitten, mir am Freitag, den 12. Mai, frei zu geben. Mein Bruder heiratet in Klagenfurt, und die Feier beginnt schon am Vormittag. Die Rechnungen für diese Woche mache ich bis Donnerstag fertig. Frau Kern hat gesagt, dass sie am Freitag das Telefon übernehmen kann.
+ich möchte Sie bitten, mir am Freitag, den 12. Mai, freizugeben. Mein Bruder heiratet in Klagenfurt, und die Feier beginnt schon am Vormittag. Die Rechnungen für diese Woche mache ich bis Donnerstag fertig. Frau Kern hat gesagt, dass sie am Freitag das Telefon übernehmen kann.
 Vielen Dank im Voraus und freundliche Grüße
 Elif Demir
 -- Request, reason, solution: a boss has nothing left to ask and can simply say yes.

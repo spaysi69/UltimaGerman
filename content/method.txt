@@ -1,9 +1,9 @@
 @How this course works
-You move along the map one station at a time. Each station gives you a dialogue, words, grammar, a page of real-life situations and texts, and one task each for writing and speaking. Every day starts with reviews, because forgetting is the main enemy in the long run.
+You work through the course one unit at a time. You start with a dialogue. Then comes the **lesson**: the dialogue explained line by line, the language of the unit in small steps with exercises, typical mistakes to correct, a conversation in which you play one part, and a test. After that you learn the words, go deeper into the grammar, read and hear real-life situations, and do one task each for writing and speaking, with a model answer and notes on why it is good. Every day starts with reviews, because forgetting is the main enemy in the long run.
 
 **The daily order matters:**
 - **Review** first, while you are fresh. The scheduler shows each word shortly before you would forget it.
-- **New material** second: one part of the current station.
+- **New material** second: one part of the current unit.
 - **Drills** third: articles, endings, verbs. Short and fast.
 - **Use it** last: listen, speak, or write something that isn't an exercise.
 @What the research says
@@ -25,11 +25,11 @@ The Goethe-Institut estimates the lesson hours needed to reach a level from zero
 
 With two focused hours a day, the way from zero to a safe B2 takes about a year to a year and a half. Those who say three months either knew a related language or never took the exam.
 @How to use DaF kompakt neu with it
-- **Before the lesson:** learn the station's words here. The chapter then feels easy.
+- **Before the lesson:** learn the unit's words here. The chapter then feels easy.
 - **During:** work through the book, use the dialogue here for extra listening.
 - **After:** do the grammar exercises and both tasks here, then the workbook.
 - **Weekly:** mark the exercises in the workbook that carry an exam label. They use the ÖSD and Goethe format.
-- **After lesson 30:** the book ends. Continue here with stations 31–42 and official B2 papers.
+- **After lesson 30:** the book ends. Continue here with units 31–42 and official B2 papers.
 @The last six weeks before the exam
 - **Week 6:** a complete mock exam under exam conditions. Find your weakest part.
 - **Weeks 5–4:** half of your time goes to that part. Write three texts a week and correct them.

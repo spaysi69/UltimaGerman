@@ -115,7 +115,7 @@ const cue = (c, i) => { // one listening item
   const t = c[1].includes('…') ? c[1].replace('…', a.de).replace(/([a-zäöüß])$/, '$1.') : `${shown(a)}: ${c[1]}`, s = c[1].includes('…') && h ? t.replace(new RegExp(`${h}(?= ${a.de})`), `**${h}**`) : t;
   return { t: 'p', cue: c[1], a, w: W2, x: a, play: () => play('r-genus', 'c' + i, { text: c[1].replace(/ ?…/, '') }), sol: s, e: `${c[2].length > 1 ? 'After *mit* and *von*, *dem* belongs to **der** and **das**, never to **die**.' : /von der|mit der/.test(c[1]) ? 'After *mit* and *von*, **die** changes to *der*. So this *der* belongs to a die-noun.' : `It has to be a **${ART[c[2]]}** noun: *${shown(a)}*.`}`, after: () => play(wordPack(a), a.id, { text: shown(a) }) };
 };
-const SENT = [ // [from station, sentence, der, die, das]
+const SENT = [ // [from unit, sentence, der, die, das]
   [1, 'Wo ist §? – ___ ist hier.', 'Er', 'Sie', 'Es'], [1, 'Das ist ___ #.', 'ein', 'eine', 'ein'], [3, 'Ich sehe ___ #.', 'den', 'die', 'das'], [3, 'Siehst du § dort? – Nein, ich sehe ___ nicht.', 'ihn', 'sie', 'es'], [3, 'Hier gibt es ___ #.', 'einen', 'eine', 'ein'],
   [9, 'Wir sprechen von ___ #.', 'dem', 'der', 'dem'], [9, 'Was machst du mit ___ #?', 'dem', 'der', 'dem'], [14, 'Das ist ein schön___ #.', 'er', 'e', 'es'], [14, 'Ich habe ein groß___ # gesehen.', 'en', 'e', 'es'], [20, 'Das ist §, ___ ich gestern gesehen habe.', 'den', 'die', 'das']
 ];

@@ -91,7 +91,7 @@ A missing point costs more than a wrong ending. So if you have only one minute l
 
 == mistakes
 Ich komme nicht, weil ich bin krank. => Ich komme nicht, weil ich krank bin. // After *weil* the verb goes last.
-Ich denke dass das gut ist. => Ich denke, dass das gut ist. // Always a comma before *dass*.
+Ich denke, dass das ist gut. => Ich denke, dass das gut ist. // *Dass* sends the verb to the end, like *weil*. And always a comma before it.
 Wenn ich habe Zeit, ich komme. => Wenn ich Zeit habe, komme ich. // Verb last in the clause, then verb first after the comma.
 Gestern ich konnte nicht kommen. => Gestern konnte ich nicht kommen. // Position 2 also for the past form.
 Ich gratuliere dich zum Geburtstag. => Ich gratuliere dir zum Geburtstag. // *Gratulieren* + dative.

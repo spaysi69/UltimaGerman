@@ -3,9 +3,9 @@ import { S, C, boot, connect, onChange, setStrand } from './store.js';
 import { stop, warm } from './audio.js';
 import { closeGloss } from './gloss.js';
 import { current } from './course.js';
-import { hideArrival } from './ride.js';
-const NAV = [['today', 'Today'], ['map', 'Course map'], ['practice', 'Practice'], ['exam', 'Exam'], ['library', 'Library'], ['progress', 'Progress'], ['setup', 'Settings']];
-const TABS = [['today', 'Today'], ['map', 'Map'], ['practice', 'Practice'], ['exam', 'Exam'], ['more', 'More']];
+import { hideDone } from './agenda.js';
+const NAV = [['today', 'Today'], ['map', 'Course plan'], ['practice', 'Practice'], ['exam', 'Exam'], ['library', 'Library'], ['progress', 'Progress'], ['setup', 'Settings']];
+const TABS = [['today', 'Today'], ['map', 'Course'], ['practice', 'Practice'], ['exam', 'Exam'], ['more', 'More']];
 const MOD = { today: 'today', map: 'map', station: 'lesson', words: 'words', grammar: 'grammar', topic: 'grammar', genus: 'gender', drills: 'drills', drill: 'drills', input: 'input', text: 'input', write: 'write', speak: 'speak', exam: 'exam', mock: 'exam', library: 'library', ref: 'library', progress: 'progress', setup: 'setup', placement: 'setup', practice: 'today', more: 'today' };
 const TAB = { station: 'map', words: 'practice', grammar: 'practice', topic: 'practice', genus: 'practice', drills: 'practice', drill: 'practice', input: 'practice', text: 'practice', write: 'practice', speak: 'practice', mock: 'exam', library: 'more', ref: 'more', progress: 'more', setup: 'more', placement: 'more' };
 const STRAND = { input: 'in', text: 'in', write: 'out', speak: 'out', mock: 'in', drill: 'flu', genus: 'flu' };
@@ -22,7 +22,7 @@ export async function route() {
   let h = decodeURIComponent(location.hash.slice(1)) || 'today'; if (h === 'main') return;
   let [name, ...rest] = h.split('-'); if (!MOD[name]) { name = 'today'; rest = []; }
   if (!S.set.ready && name !== 'placement') { if (name !== 'setup' || rest[0] !== 'first') rest = ['first']; name = 'setup'; }
-  const me = ++run; shown = S.set.ready; leave.forEach(f => { try { f(); } catch (e) { console.error(e); } }); leave = []; stop(); closeGloss(); hideArrival(); setStrand(STRAND[name] || 'stu'); document.body.className = S.set.ready ? LVC[levelOf(current())] : name === 'setup' ? 'l1 focus intro' : 'l1 focus'; nav(name);
+  const me = ++run; shown = S.set.ready; leave.forEach(f => { try { f(); } catch (e) { console.error(e); } }); leave = []; stop(); closeGloss(); hideDone(); setStrand(STRAND[name] || 'stu'); document.body.className = S.set.ready ? LVC[levelOf(current())] : name === 'setup' ? 'l1 focus intro' : 'l1 focus'; nav(name);
   const m = $('#main');
   try {
     const mod = await import(`./${MOD[name]}.js`); if (me !== run) return;

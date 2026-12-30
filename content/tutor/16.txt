@@ -78,7 +78,7 @@ In every oral exam you talk about yourself: school, work, plans. A short answer 
 Prepare twelve sentences about yourself that you can use in any order: job, training, family, languages, free time, plans. Don't learn a speech by heart. Examiners notice it at once and interrupt with a question.
 
 == mistakes
-Ich will dass meine Tochter studiert. => Ich will, dass meine Tochter studiert. // Always a comma before *dass*.
+Ich will meine Tochter studieren. => Ich will, dass meine Tochter studiert. // Two different people, so you need *dass*. In English: I want her to study.
 Ich würde gern sein Arzt. => Ich wäre gern Arzt. // *Sein* has its own form: *wäre*. No article with professions.
 Ich habe Lust gehen ins Kino. => Ich habe Lust, ins Kino zu gehen. // *Zu* + infinitive at the end.
 Ich studiere in der Schule Mathematik. => Ich lerne in der Schule Mathematik. // *Studieren* only at university.
