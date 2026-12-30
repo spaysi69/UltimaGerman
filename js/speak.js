@@ -2,7 +2,7 @@ import { $, html, put, head, icon, badge, LV, md, inline, on, mmss, plural, leve
 import { S, save, setStrand } from './store.js';
 import { load } from './data.js';
 import { player, play, tts, stop, recorder, dictate, canDictate, preload } from './audio.js';
-import { available, askAI, errText, copy } from './ai.js';
+import { available, askAI, errText, COPY, copy } from './ai.js';
 import { SPEAK, rubric, FB } from './rubric.js';
 import { current, mark } from './course.js';
 import { showFeedback } from './write.js';
@@ -31,7 +31,7 @@ export async function talkBox(host, t) {
   const R = $('[data-rec]', host), D = $('[data-dic]', host);
   R.onclick = async () => {
     if (rec) { const s = endClock(), r = rec; rec = null; R.lastElementChild.textContent = 'Record again'; if (D) D.disabled = false; const u = await r.stop(); put(out, html`<h3>Your recording</h3><audio controls src="${u}" style="width:100%;max-width:560px"></audio><p>Listen once for content and once for mistakes. Then record it again. The second version is where the learning happens.</p>`); finish(s); return; }
-    stop(); rec = await recorder(); if (!rec) { put(out, html`<div class="note warn"><p>The microphone isn’t available. Allow it in the browser and try again, or speak aloud with the timer and assess yourself.</p></div>`); endClock = clock(); return; }
+    stop(); rec = await recorder(); if (!rec) { put(out, html`<div class="note warn"><p>The microphone isn’t available. Allow it in the settings of your browser or phone and try again, or speak aloud with the timer and assess yourself.</p></div>`); endClock = clock(); return; }
     endClock = clock(); R.lastElementChild.textContent = 'Stop recording'; if (D) D.disabled = true;
   };
   if (D) D.onclick = async () => {
@@ -42,7 +42,7 @@ export async function talkBox(host, t) {
   };
   function done(s) {
     finish(s); const n = wordCount(text), e = $('[data-x]', out); if (!e) return; const wpm = Math.round(n / Math.max(5, s) * 60);
-    e.insertAdjacentHTML('afterend', String(html`<p class="mute">${plural(n, 'word')}, ${wpm} per minute. ${wpm < 60 ? 'Slow is fine. Repeat it to get faster.' : wpm > 170 ? 'Very fast. Take pauses.' : 'A good exam pace.'}</p><button class="btn pri" data-fb>${ai ? 'Get examiner feedback' : 'Copy transcript with examiner prompt'}</button><div data-f></div>`));
+    e.insertAdjacentHTML('afterend', String(html`<p class="mute">${plural(n, 'word')}, ${wpm} per minute. ${wpm < 60 ? 'Slow is fine. Repeat it to get faster.' : wpm > 170 ? 'Very fast. Take pauses.' : 'A good exam pace.'}</p><button class="btn pri" data-fb>${ai ? 'Get examiner feedback' : COPY + ' transcript with examiner prompt'}</button><div data-f></div>`));
     $('[data-fb]', out).onclick = async b => { if (n < 8) return toast('Too little was recognised. Speak again.'); if (!ai) return copy(speakPrompt(t, text)); b.target.disabled = true; const f = $('[data-f]', out); put(f, html`<p>The examiner is reading the transcript.</p>`); const r = await askAI(speakPrompt(t, text), { json: true }); b.target.disabled = false; if (r.error || !r.data?.scores) return put(f, html`<div class="note bad"><p>${errText(r.error)}</p></div>`); score = showFeedback(f, r.data) / 100; t.onScore?.(score); };
   }
   $('[data-self]', host).onclick = () => { put($('[data-r]', host), html`<div data-rr></div><p data-s></p>`); rubric($('[data-rr]', host), SPEAK[t.level], p => { score = p; put($('[data-s]', host), html`<b>${Math.round(p * 100)} %</b>. ${p >= .6 ? 'That would pass.' : 'Below the pass mark. Repeat the task tomorrow.'}`); t.onScore?.(p); finish(999); }); };
@@ -95,7 +95,7 @@ async function free(box) {
 }
 async function chat(box, id) {
   const ai = await available(), sc = SCEN.find(s => s[0] === id);
-  if (!sc) { put(box, html`${head('Conversation partner', ai ? 'Choose a situation. Claude plays the other person, keeps to your level and corrects you at the end.' : 'On claude.ai this page talks to you directly. Here you can copy a prompt for Claude’s voice mode, or for any assistant that can speak.', ['speak', 'Speak'])}<ul class="list">${SCEN.map(s => html`<li>${ai ? html`<a href="#speak-chat-${s[0]}">` : html`<button type="button" data-c="${s[0]}">`}${badge(s[1])}<span class="grow"><b>${s[2]}</b></span>${icon(ai ? 'next' : 'copy')}${ai ? html`</a>` : html`</button>`}</li>`)}</ul>`); on(box, 'click', '[data-c]', b => { const s = SCEN.find(x => x[0] === b.dataset.c); copy(sys(s) + '\nStart the conversation now with one short sentence and speak only German.'); }); return; }
+  if (!sc) { put(box, html`${head('Conversation partner', ai ? 'Choose a situation. Claude plays the other person, keeps to your level and corrects you at the end.' : 'On claude.ai this page talks to you directly. Here you get a prompt for Claude’s voice mode, or for any assistant that can speak.', ['speak', 'Speak'])}<ul class="list">${SCEN.map(s => html`<li>${ai ? html`<a href="#speak-chat-${s[0]}">` : html`<button type="button" data-c="${s[0]}">`}${badge(s[1])}<span class="grow"><b>${s[2]}</b></span>${icon(ai ? 'next' : 'copy')}${ai ? html`</a>` : html`</button>`}</li>`)}</ul>`); on(box, 'click', '[data-c]', b => { const s = SCEN.find(x => x[0] === b.dataset.c); copy(sys(s) + '\nStart the conversation now with one short sentence and speak only German.'); }); return; }
   function sys(s) { return `You are a conversation partner for a German learner at level ${s[1]} preparing for the ÖSD exam (Austrian German). Role: ${s[3]} Rules: speak only German at level ${s[1]}, natural spoken style, 1–3 short sentences per turn, and end with a question or something to react to. Never correct during the conversation. If the learner writes in English, answer in simple German and help them say it. Stay in the role.`; }
   const log = []; let dic = null, busy = false; onLeave(() => dic?.stop());
   put(box, html`${head(sc[2], '', ['speak-chat', 'Conversation partner'])}<div data-l aria-live="polite" class="txt" lang="de"></div><form class="row" data-f><label class="sr" for="say">Your answer in German</label><textarea id="say" rows="2" lang="de" placeholder="Auf Deutsch antworten"></textarea><button class="btn pri" type="submit">Send</button>${canDictate() ? html`<button class="btn" type="button" data-d>${icon('mic')}<span>Speak</span></button>` : ''}<label class="rad"><input type="checkbox" data-v checked> Read answers aloud</label></form><div class="row"><button class="btn quiet" data-end>End and get corrections</button></div><div data-o></div>`);

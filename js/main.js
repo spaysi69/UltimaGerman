@@ -4,6 +4,7 @@ import { stop, warm } from './audio.js';
 import { closeGloss } from './gloss.js';
 import { current } from './course.js';
 import { hideDone } from './agenda.js';
+import { N } from './phone.js';
 const NAV = [['today', 'Today'], ['map', 'Course plan'], ['practice', 'Practice'], ['exam', 'Exam'], ['library', 'Library'], ['progress', 'Progress'], ['setup', 'Settings']];
 const TABS = [['today', 'Today'], ['map', 'Course'], ['practice', 'Practice'], ['exam', 'Exam'], ['more', 'More']];
 const MOD = { today: 'today', map: 'map', station: 'lesson', words: 'words', grammar: 'grammar', topic: 'grammar', genus: 'gender', drills: 'drills', drill: 'drills', input: 'input', text: 'input', write: 'write', speak: 'speak', exam: 'exam', mock: 'exam', library: 'library', ref: 'library', progress: 'progress', setup: 'setup', placement: 'setup', practice: 'today', more: 'today' };
@@ -38,4 +39,5 @@ const start = d => {
 };
 const hot = window.claude?.hot; hot?.snapshot?.(() => ({ s: S, c: C }));
 hot?.ready ? hot.ready(start) : start(hot?.data ?? {});
-if (!window.claude && 'serviceWorker' in navigator && /^https:|localhost|127\.0/.test(location.origin)) navigator.serviceWorker.register('sw.js').catch(() => { });
+window.ugBack = () => { const d = $('#dlg'), q = $('[data-quit]'); if (d.open) d.close(); else if (!$('#gloss').hidden) closeGloss(); else if (q) q.click(); else return false; return true; }; // back button of the phone
+if (!window.claude && !N && 'serviceWorker' in navigator && /^https:|localhost|127\.0/.test(location.origin)) navigator.serviceWorker.register('sw.js').catch(() => { });

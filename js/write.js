@@ -1,7 +1,7 @@
 import { $, html, put, head, icon, badge, LV, md, inline, on, wordCount, mmss, plural, levelOf, toast, fmtDate, dayKey } from './ui.js';
 import { S, save } from './store.js';
 import { load } from './data.js';
-import { available, askAI, errText, copy } from './ai.js';
+import { available, askAI, errText, COPY, copy } from './ai.js';
 import { WRITE, rubric, FB } from './rubric.js';
 import { current, mark } from './course.js';
 import { keysRow } from './exercise.js';
@@ -32,7 +32,7 @@ export async function editor(host, t) {
   put(host, html`${t.kind ? html`<p><span class="tag" lang="de">${t.kind}</span></p>` : ''}<div class="txt" ${t.points ? 'lang=de' : ''}>${md(t.prompt)}${t.points ? html`<ul>${t.points.map(p => html`<li>${inline(p)}</li>`)}</ul>` : ''}</div>
   <label for="ta" class="sr">Your text in German</label><textarea id="ta" rows="11" lang="de" spellcheck="false" autocapitalize="sentences">${S.drafts[t.id] || ''}</textarea>${keysRow()}
   <div class="row end" style="margin-top:0"><span class="num" data-wc></span></div>
-  <div class="row"><button class="btn pri" data-ai>${ai ? 'Get examiner feedback' : 'Copy for AI feedback'}</button><button class="btn" data-chk>Check my grammar</button><button class="btn quiet" data-self>Score it myself</button>${t.model ? html`<button class="btn quiet" data-model>Show a model answer</button>` : ''}</div>
+  <div class="row"><button class="btn pri" data-ai>${ai ? 'Get examiner feedback' : COPY + ' for AI feedback'}</button><button class="btn" data-chk>Check my grammar</button><button class="btn quiet" data-self>Score it myself</button>${t.model ? html`<button class="btn quiet" data-model>Show a model answer</button>` : ''}</div>
   <div data-out aria-live="polite"></div><div data-m></div>
   ${ref.length ? html`<details class="note"><summary><b>Useful phrases for this text type</b></summary>${ref.map(p => html`<h3>${p.title}</h3>${p.g.map(([l, x]) => html`<p style="margin-bottom:4px" class="mute small">${l}</p><ul lang="de">${x.map(y => html`<li>${y}</li>`)}</ul>`)}`)}</details>` : ''}
   <div class="row"><button class="btn" data-save>Save to my texts</button></div>`);
@@ -43,7 +43,7 @@ export async function editor(host, t) {
   $('[data-model]', host)?.addEventListener('click', e => { if (wordCount(ta.value) < min) return toast('Write your own version first. You learn more from comparing.'); put($('[data-m]', host), html`<h3>Model answer</h3><div class="txt model" lang="de">${t.model}</div>${t.notes ? html`<h3>Why this works</h3><ul class="txt">${t.notes.map(x => html`<li>${inline(x)}</li>`)}</ul>` : ''}`); e.target.hidden = true; });
   $('[data-self]', host).onclick = () => { put(out, html`<h3>Self-assessment</h3><div data-r></div><p data-s></p>`); rubric($('[data-r]', out), WRITE[t.level], p => { score = Math.round(p * 100); put($('[data-s]', out), html`<b>${score} %</b>. ${score >= 60 ? 'That would pass.' : 'Below the pass mark. Rewrite the weakest part.'}`); store(); }); };
   $('[data-chk]', host).onclick = async e => {
-    const b = e.target; if (wordCount(ta.value) < 3) return toast('Write a few sentences first.'); b.disabled = true; put(out, html`<p>Checking. The first check loads about 4 MB.</p>`); const x = ta.value;
+    const b = e.target; if (wordCount(ta.value) < 3) return toast('Write a few sentences first.'); b.disabled = true; put(out, html`<p>Checking. The first time takes a few seconds.</p>`); const x = ta.value;
     try { const r = await check(x), cp = [...x], cut = (a, z) => cp.slice(a, z).join(''); put(out, r.length ? html`<h3>${plural(r.length, 'suggestion')}</h3><ul class="list">${r.map(m => html`<li style="padding-block:10px" lang="de"><span class="mute">…${cut(Math.max(0, m.from - 25), m.from)}</span><b style="color:var(--bad)">${cut(m.from, m.to)}</b><span class="mute">${cut(m.to, m.to + 25)}…</span>${m.rep?.length ? html` → <b>${m.rep.slice(0, 3).join(' / ')}</b>` : ''}<br><span class="small">${m.msg}</span></li>`)}</ul><p class="small mute">This checker works offline and finds typical slips. It misses many mistakes, so also ask for examiner feedback.</p>` : html`<div class="note ok"><p>No typical slips found. The offline checker misses many mistakes, so also ask for examiner feedback.</p></div>`); }
     catch { put(out, html`<div class="note bad"><p>The offline checker couldn’t load. Check your connection and try again.</p></div>`); } b.disabled = false;
   };
@@ -51,7 +51,7 @@ export async function editor(host, t) {
     const b = e.target, x = ta.value; if (wordCount(x) < 10) return toast('Write at least ten words first.'); if (!ai) { copy(examinerPrompt(t, x)); store(); return; }
     b.disabled = true; put(out, html`<p>The examiner is reading your text. This takes up to a minute.</p>`);
     const r = await askAI(examinerPrompt(t, x), { json: true }); b.disabled = false; if (!host.isConnected) return;
-    if (r.error || !r.data?.scores) { put(out, html`<div class="note bad"><p>${errText(r.error)}</p><button class="btn" data-cp>Copy prompt</button></div>`); $('[data-cp]', out).onclick = () => copy(examinerPrompt(t, x)); return; }
+    if (r.error || !r.data?.scores) { put(out, html`<div class="note bad"><p>${errText(r.error)}</p><button class="btn" data-cp>${COPY} prompt</button></div>`); $('[data-cp]', out).onclick = () => copy(examinerPrompt(t, x)); return; }
     fb = { s: r.data.scores.slice(0, 8), e: (r.data.errors || []).slice(0, 12), b: r.data.better, n: r.data.next }; score = Math.round(showFeedback(out, r.data)); store();
   };
   return { text: () => ta.value, score: () => score };

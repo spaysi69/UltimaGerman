@@ -62,7 +62,7 @@ async function session(box, mode, unit) {
       const again = due().filter(i => seen.has(i)); if (again.length) queue = again; else return end();
     }
     const id = queue.shift(), c = await cardOf(id); if (dead) return; if (!c) return next(); cur = { id, c, open: false };
-    const total = Math.max(start, done + queue.length + 1), top = html`<div class="top"><a class="btn plain sq" href="#${back}" aria-label="Stop the session">${icon('cross')}</a>${bar(done / total)}<span class="num small mute">${queue.length + 1} left</span></div>`;
+    const total = Math.max(start, done + queue.length + 1), top = html`<div class="top"><a class="btn plain sq" data-quit href="#${back}" aria-label="Stop the session">${icon('cross')}</a>${bar(done / total)}<span class="num small mute">${queue.length + 1} left</span></div>`;
     if (c.k === 'r' && !has(id)) { // first meeting: show everything
       put(box, html`${top}<div class="cardbox"><h1 class="fh">New word from unit ${c.x.u}</h1><div class="wcard">${wordFace(c.x)}${wordBack(c.x)}</div><div class="grades"><button class="btn" data-g="k">I know it<small>Skip it for now</small></button><button class="btn pri" data-g="1">Learn it<small>Say it aloud first</small></button></div></div>`);
       cur.open = 'new'; play(wordPack(c.x), c.x.id, { text: shown(c.x) });

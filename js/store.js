@@ -51,9 +51,9 @@ export function logDrill(k, ok) { const a = S.dr[k] ??= [0, 0]; a[1]++; if (ok) 
 // Time on task, by strand (in = listening and reading, out = speaking and writing, stu = study, flu = fluency)
 let strand = 'stu', last = Date.now();
 export const setStrand = s => { tick(); strand = s; };
-let active = Date.now();
-for (const e of ['pointerdown', 'keydown', 'scroll']) addEventListener(e, () => active = Date.now(), { passive: true, capture: true });
-export const keepAlive = () => active = Date.now();
+let active = Date.now(), ping = 0;
+for (const e of ['pointerdown', 'keydown', 'scroll']) addEventListener(e, () => keepAlive(), { passive: true, capture: true });
+export const keepAlive = () => { active = Date.now(); if (active - ping > 2e4) { ping = active; window.UG?.awake?.(); } };
 export function tick() { const n = Date.now(), dt = Math.min(20, (n - last) / 1000); last = n; if (!document.hidden && n - active < 9e4 && S.set.ready) { const d = today(); d.sec += dt; d[strand] += dt; } }
 setInterval(() => { tick(); if (S.set.ready) save(); }, 15000);
 

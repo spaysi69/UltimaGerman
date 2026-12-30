@@ -1,6 +1,7 @@
 // Plays the bundled recordings (MP3 clips packed into one file per topic); falls back to the browser's German voice.
 import { html, put, icon, mmss, clamp } from './ui.js';
 import { S, keepAlive } from './store.js';
+import { N, speak, hush, listen } from './phone.js';
 let index = null; const packs = new Map(), urls = new Map();
 const getIndex = () => index ??= fetch('audio/index.json').then(r => r.ok ? r.json() : {}).catch(() => ({}));
 const getPack = p => { if (!packs.has(p)) packs.set(p, fetch(`audio/${p}.mp3`).then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }).catch(() => { packs.delete(p); return null; })); return packs.get(p); };
@@ -20,6 +21,7 @@ addEventListener('pointerdown', () => { if (unlocked) return; unlocked = true; e
 const cap = {}; let voice;
 const pickVoice = () => { const v = speechSynthesis.getVoices().filter(x => /^de/i.test(x.lang)); return v.find(x => /de.AT/i.test(x.lang)) || v.find(x => /natural|premium|enhanced|google/i.test(x.name)) || v[0]; };
 export function tts(text, rate = 1) {
+  if (N) return speak(text, clamp(rate, .5, 1.5) * .95);
   if ('speechSynthesis' in window) voice ??= pickVoice();
   // Without a German voice on the device, a claude.ai page can use a Claude voice.
   if (!voice && cap.tts) return cap.tts.speak(text.slice(0, 2000), { rate: clamp(rate, .7, 1.5), language: 'de-DE' }).then(() => true, () => false);
@@ -29,7 +31,7 @@ export function tts(text, rate = 1) {
     u.onend = () => res(true); u.onerror = () => res(false); speechSynthesis.cancel(); speechSynthesis.speak(u);
   });
 }
-export function stop() { seq++; el.pause(); if ('speechSynthesis' in window) speechSynthesis.cancel(); cap.tts?.stop?.(); endCb?.(); endCb = null; }
+export function stop() { seq++; el.pause(); if (N) hush(); else if ('speechSynthesis' in window) speechSynthesis.cancel(); cap.tts?.stop?.(); endCb?.(); endCb = null; }
 export async function play(pack, id, { text, rate, from = 0, to } = {}) {
   stop(); const me = ++seq, c = await clip(pack, id); if (me !== seq) return false;
   if (!c) return text ? tts(text, rate || S.set.rate) : false;
@@ -87,9 +89,10 @@ export async function recorder() {
 }
 // Speech to text: the page's own dictation on claude.ai, otherwise the browser's recogniser. Returns null when neither exists.
 const Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
-export const canDictate = () => !!(cap.dictation || (Rec && !window.claude?.use));
+export const canDictate = () => N ? N.canListen() : !!(cap.dictation || (Rec && !window.claude?.use));
 let sink = null, wired = false, fin = '';
 export function dictate(onText) {
+  if (N) return listen(t => { keepAlive(); onText(t, true); });
   const d = cap.dictation;
   if (d) {
     fin = ''; sink = onText;
