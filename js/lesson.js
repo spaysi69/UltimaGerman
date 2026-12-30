@@ -31,7 +31,7 @@ export async function render(box, name, [num, part, step]) {
     if (a) a.onclick = () => { (S.st[n] ??= {}).skip = 1; replan(); save(); go(n < 42 ? `station-${n + 1}` : 'today'); }; if (b) b.onclick = () => { S.st[n].skip = 0; replan(); save(); go(`station-${n}`); render(box, name, [num]); };
     return;
   }
-  const back = [`station-${n}`, `Station ${n}`], PN = Object.fromEntries(PARTS), i = PARTS.findIndex(p => p[0] === part), nxt = PARTS[i + 1], foot = html`<div class="row"><a class="btn" href="#station-${n}${nxt ? '-' + nxt[0] : ''}">${nxt ? 'Next: ' + nxt[1].toLowerCase() : 'Back to the station'}</a></div>`;
+  const back = [`station-${n}`, `Unit ${n}`], PN = Object.fromEntries(PARTS), i = PARTS.findIndex(p => p[0] === part), nxt = PARTS[i + 1], foot = html`<div class="row"><a class="btn" href="#station-${n}${nxt ? '-' + nxt[0] : ''}">${nxt ? 'Next: ' + nxt[1].toLowerCase() : 'Back to the unit'}</a></div>`;
   if (part === 'lesson') return lesson(box, l, step);
   if (part === 'talk') {
     const [p, id] = lessonPack(n);
