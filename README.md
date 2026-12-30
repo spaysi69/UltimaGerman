@@ -4,7 +4,7 @@ A complete German course from A1 to B2 for the ÖSD exams (ZA1, ZA2, ZB1, ZB2). 
 
 ## Run it
 
-**On an Android phone:** open [Releases](../../releases) on the phone, download `UltimaGerman.apk` (about 90 MB) and open it. Android asks once whether your browser may install apps; allow it. The app needs Android 8 or later and holds the whole course, so it works without internet. It has no permission to go online. It asks for the microphone only when you record yourself.
+**On an Android phone:** copy `UltimaGerman.apk` (about 90 MB) to the phone and open it. The file isn't stored in this repository; `tools/build_apk.sh` makes it. Android asks once whether your browser may install apps; allow it. The app needs Android 8 or later and holds the whole course, so it works without internet. It has no permission to go online. It asks for the microphone only when you record yourself.
 
 **On a computer, without a server:** build a copy that opens with a double-click, on any computer and without internet.
 
