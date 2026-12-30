@@ -111,9 +111,9 @@ body.narrow main{max-width:704px;padding-top:24px}h1.fh{font:500 17px/1.4 var(--
 }
 /* rows of words */
 .wrow{display:flex;gap:14px;align-items:center;padding:9px 0}.wrow .pic{--s:38px}.wrow .grow b{display:inline-block}
-/* station hero: a photo with the station's name plate on it */
+/* unit header: a photo with the unit's name plate on it */
 .hero{position:relative;margin:-32px calc(-1*var(--pad)) 30px}
-.hero img{display:block;width:100%;height:clamp(210px,36vw,350px);object-fit:cover;object-position:50% 42%;background:var(--panel)}
+.hero img{display:block;width:100%;height:clamp(150px,min(max(36vw,210px),48vh),350px);object-fit:cover;object-position:50% 42%;background:var(--panel)}
 @media (min-width:861px){.hero{margin:-8px 0 30px}.hero img{border-radius:28px}}
 .plate{position:relative;display:flex;align-items:center;gap:16px;width:fit-content;max-width:calc(100% - 32px);margin:-46px 16px 0;padding:16px 24px 16px 18px;background:var(--line);color:var(--online);border-radius:18px;box-shadow:var(--lift2)}
 @media (min-width:861px){.plate{margin-left:28px;max-width:calc(100% - 56px)}}
