@@ -32,12 +32,13 @@ async function topic(box, G, id) {
   <h2 class="sr">Examples</h2><ul class="list egs">${t.eg.map(([d, e], i) => html`<li class="wrow">${spk(pack(t), `${t.id}:${i}`, d)}<span class="grow"><b lang="de">${d}</b><span>${e}</span></span></li>`)}</ul>
   <h2>The rule</h2><div class="md txt rule">${md(t.body)}</div>
   ${t.how.length ? html`<h2>Step by step</h2><ol class="how">${t.how.map(h => html`<li><p>${inline(h)}</p></li>`)}</ol>` : ''}
+  ${t.more ? html`<h2>In detail</h2><div class="md txt">${md(t.more.replace(/^\*\*(\S.*?[.?!:])\*\*(?!\*) ?/gm, (_, a) => `### ${a.replace(/[.:]$/, '')}\n`).replace(/^\*\*([^*\n]+)\*\*$/gm, '### $1'))}</div>` : ''}
   ${gen ? html`<div class="note"><p><b>Train it.</b> The article course has every rule with its hit rate, listening exercises, memory pictures and a finder for any noun.</p><div class="row" style="margin:12px 0 0"><a class="btn pri" href="#genus">Open der, die, das</a></div></div>` : ''}
   ${t.pit.length ? html`<div class="note warn"><h3>Typical mistakes</h3><ul>${t.pit.map(p => html`<li>${inline(p)}</li>`)}</ul></div>` : ''}
   ${t.tip ? html`<div class="note"><h3>In the exam</h3><p>${inline(t.tip)}</p></div>` : ''}
   <h2>Now you</h2><div data-q><p>${plural(t.ex.length, 'exercise')}. The ones you miss come back in your daily reviews.</p><button class="btn pri xl" data-go>Start</button></div><div data-ask></div>
   ${rel.length ? html`<h2>Goes well with</h2><ul class="list">${rel.map(r => html`<li><a href="#topic-${r.id}"><span class="grow"><b>${r.title}</b><span>${inline(r.sum)}</span></span>${icon('next')}</a></li>`)}</ul>` : ''}`);
-  preload(pack(t)); askBox($('[data-ask]', box), { title: `Grammar: ${t.title}`, level: t.level, text: [t.sum, t.body, ...t.how, ...t.eg.map(x => x.join(' = ')), 'Typical mistakes: ' + t.pit.join(' '), t.tip].join('\n') });
+  preload(pack(t)); askBox($('[data-ask]', box), { title: `Grammar: ${t.title}`, level: t.level, text: [t.sum, t.body, ...t.how, t.more, ...t.eg.map(x => x.join(' = ')), 'Typical mistakes: ' + t.pit.join(' '), t.tip].join('\n') });
   const q = $('[data-q]', box), start = () => run(q, shuffle(t.ex.map((x, j) => item(t, x, j))), { title: t.title, quit: `topic-${t.id}`, onItem,
     onDone: r => {
       const o = S.gr[t.id] ??= { best: 0, n: 0, last: 0 }, v = r.right / r.total; o.best = Math.max(o.best, v); o.n++; o.last = Date.now(); save(); mark('gr');

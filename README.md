@@ -1,6 +1,6 @@
 # UltimaGerman
 
-A complete German course from A1 to B2 for the ÖSD exams (ZA1, ZA2, ZB1, ZB2). It follows the lessons of *DaF kompakt neu* up to B1 and adds its own B2 track. Everything runs in the browser. There is no account and no server.
+A complete German course from A1 to B2 for the ÖSD exams (ZA1, ZA2, ZB1, ZB2). It teaches every unit step by step, like a private lesson, and follows the lessons of *DaF kompakt neu* up to B1 and adds its own B2 track. Everything runs in the browser. There is no account and no server.
 
 ## Run it
 
@@ -22,18 +22,19 @@ Your progress stays in your browser. Use **Settings → Download backup** to bac
 
 ## How a day works
 
-The first visit asks four questions: which exam, how much German you know, how much time you have, and your exam date. After that the start page shows today's ride: three to seven short stops such as reviews, new words, a dialogue, grammar and speaking. Press **Start**. When a stop is done, the course takes you straight to the next one.
+The first visit asks four questions: which exam, how much German you know, how much time you have, and your exam date. After that the start page shows a plan for the day: reviews, new words, the next step of your lesson, grammar, writing or speaking. Work through it in order. Each unit has seven parts: dialogue, lesson, words, grammar, everyday texts, writing, speaking.
 
-The look comes from the Vienna underground. Each level is a line, each lesson is a station with its own photo, and blue always means "do something".
+The heart of each unit is a taught lesson, like an hour with a private teacher: the dialogue explained line by line, the language in small steps with spoken examples and exercises, an exam workshop, typical mistakes to correct, a conversation, a test, a writing and a speaking task with model answers, and homework. There are no points, streaks or lives.
 
 ## What is in it
 
 | Part | Content |
 |---|---|
-| Course map | 42 stations: 1–30 follow DaF kompakt neu, 31–42 are the B2 track |
-| Real life | 73 more dialogues and texts from everyday life, one page for each station: bank, police, flat viewing, package leaflet, booking, contracts, festivals, dialects |
+| Lessons | 42 units with 42 taught lessons, 11 to 12 steps and 50 to 80 minutes each. Units 1–30 follow DaF kompakt neu, 31–42 are the B2 track |
+| Exam workshops | 31 steps, each on one exam task: how it works, a plan for the minutes, a worked example, the traps |
+| Real life | 73 more dialogues and texts from everyday life, one page for each unit: bank, police, flat viewing, package leaflet, booking, contracts, festivals, dialects |
 | Words | 7,356 entries with gender, plural, principal parts, IPA, example and audio, 791 of them with a picture; FSRS spaced repetition. Rare words are marked as extra, so the core stays manageable |
-| Grammar | 121 topics with spoken examples, the rule, steps, typical mistakes, exam use and 1,119 exercises; mixed practice across topics |
+| Grammar | 121 topics with spoken examples, the rule, steps, detailed explanations, typical mistakes, exam use and 1,119 exercises; mixed practice across topics |
 | der, die, das | 72 rules with hit rates and exceptions, the reason for 82 % of the 4,022 course nouns, a finder for any noun, memory pictures, seven trainers |
 | Quick practice | 20 generators: articles, endings, word stress, cases, verb forms, fixed prepositions, B2 cut-off text, B2 gap letter, dictation and more |
 | Exams | 8 mock papers in the ÖSD format (A1, A2, three B1, three B2) with timer, audio, and the official pass rules |

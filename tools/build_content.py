@@ -22,6 +22,16 @@ def rows(path, n=None):
         out.append(c)
     return out
 
+def tables(b):
+    # A first row of labels is a header: no German in it, or its first cell is empty. Everything else starts with data.
+    o = []
+    for i, l in enumerate(b):
+        if l.startswith('|') and not (i and b[i-1].startswith('|')):
+            c = [x.strip() for x in l.strip().strip('|').split('|')]
+            if not (l.startswith('| |') or '*' not in l or c[0].startswith('Putting')) or c[0] in ('A ah', 'Nom.', 'Lesen'): o.append('|~~|' if len(c) > 3 else '|~|')
+        o.append(l)
+    return o
+
 # ---------- grammar
 topics = []
 for lv in ('a1', 'a2', 'b1', 'b2'):
@@ -65,6 +75,9 @@ for lv in ('a1', 'a2', 'b1', 'b2'):
             t['ex'].append(dict(t='o', q=[x.strip() for x in s.split('|')]))
         else: t['body'].append(l.rstrip())
         if why and len(t['ex']) > k: t['ex'][-1]['e'] = why.strip()
+more = dict(x.split('\n', 1) for x in re.split(r'^# ', (C/'grammar/more.txt').read_text(encoding='utf-8'), flags=re.M)[1:])   # longer explanations
+for x in more:
+    if x not in {t['id'] for t in topics}: bad('grammar/more', 'unknown topic', x)
 gids = {t['id'] for t in topics}
 for t in topics:
     while t['body'] and not t['body'][-1]: t['body'].pop()
@@ -73,6 +86,7 @@ for t in topics:
     if not t['how'] or len(t['eg']) < 3: bad('grammar', t['id'], 'needs steps and examples')
     for x in t['rel']:
         if x not in gids or x == t['id']: bad('grammar', t['id'], 'unknown related topic', x)
+    if t['id'] in more: t['more'] = '\n'.join(tables(more[t['id']].strip().split('\n')))
     for x in ('tip', 'rel'):
         if not t[x]: del t[x]
 if len({t['id'] for t in topics}) != len(topics): bad('dup grammar ids')
@@ -179,15 +193,6 @@ for f in sorted((C/'tutor').glob('[0-9]*.txt')):
                 B['eg'].append([de.strip(), en.strip()])
             elif re.match(r'^[=?~>] ', l): B['ex'].append(item(l, w))
             else: B['body'].append(l.rstrip())
-def tables(b):
-    # A first row of labels is a header: no German in it, or its first cell is empty. Everything else starts with data.
-    o = []
-    for i, l in enumerate(b):
-        if l.startswith('|') and not (i and b[i-1].startswith('|')):
-            c = [x.strip() for x in l.strip().strip('|').split('|')]
-            if not (l.startswith('| |') or '*' not in l or c[0].startswith('Putting')) or c[0] in ('A ah', 'Nom.', 'Lesen'): o.append('|~~|' if len(c) > 3 else '|~|')
-        o.append(l)
-    return o
 for L in tutor:
     n = L['n']; T = lessons[n - 1]; T['tt'] = L['t']; T['min'] = L['min']
     xw = next((i for i, B in enumerate(L['blocks']) if B['k'] == 'exam'), None)

@@ -1,0 +1,680 @@
+# um-zu-damit
+**How the sentence is built.** *um … zu* has no subject of its own. That is why it only works when the same person does both things. *Ich spare. Ich will reisen.* → drop the second *ich* and the *will*: *Ich spare, **um zu reisen**.* Everything that belongs to the second verb stands between *um* and *zu*: *Ich spare, um **im Sommer mit meiner Schwester nach Portugal** zu reisen.*
+*damit* is an ordinary subordinate clause: subject straight after it, verb at the end. It works with one person too, but then *um … zu* is shorter and sounds better.
+**Separable verbs** take *zu* inside: *Ich rufe an, um den Termin ab**zu**sagen.* **Modal verbs**: only *können* makes sense, because it adds “be able to”: *Ich lerne jeden Tag, um im Mai die Prüfung machen **zu können**.*
+**The purpose can come first.** Then the main verb follows the comma: ***Um** die Prüfung **zu bestehen**, **übe** ich jeden Tag.*
+| you want to say | German |
+| in order to | um … zu / damit |
+| without doing | ohne … zu: *Er ging, **ohne** etwas **zu** sagen.* |
+| instead of doing | statt … zu: ***Statt zu** lernen, sah er fern.* |
+| for (+ noun) | zum + verb as noun: *ein Glas **zum** Trinken* |
+In the B1 letter and in the B2 *Stellungnahme* a purpose is one of the easiest ways to give a reason: *Ich schreibe Ihnen, **um** mich über den Kurs **zu informieren**.*
+
+# konjunktiv-wunsch
+**Three questions, three patterns.** Ask what kind of thing you wish for.
+| you wish to … | pattern | example |
+| do something | würde gern + infinitive at the end | Ich **würde gern** länger **bleiben**. |
+| have something | hätte gern + noun | Ich **hätte gern** einen Balkon. |
+| be something or somewhere | wäre gern | Ich **wäre gern** Pilotin. Ich **wäre** jetzt **gern** zu Hause. |
+| be able to do something | könnte gern + infinitive | Ich **könnte gern** besser **kochen**. |
+**The forms.** *würde, hätte, wäre, könnte* share one set of endings: ich -e, du -est, er -e, wir -en, ihr -et, sie -en. So: *ich hätte, du hättest, er hätte, wir hätten, ihr hättet, sie hätten*. *ich* and *er* are always the same. *du wärst* and *ihr wärt* are often shortened.
+**Wish or polite request?** The same words do both jobs. *Ich hätte gern zwei Semmeln* in the bakery is an order, not a dream. *Ich hätte gern zwei Hunde* is a dream. The situation tells you.
+**Unreal, so not now.** *Ich möchte einen Kaffee* means now, please. *Ich würde gern einmal in Japan leben* means it would be nice, but nothing is planned.
+**Position.** *gern* stands after the verb and after short pronouns: *Ich würde **dich gern** wiedersehen.* Stronger: *Ich würde **so gern** … Ich würde **viel lieber** …*
+In the speaking exam wishes give you easy sentences about any picture or topic: *Ich würde gern dort wohnen, weil es ruhig ist.*
+
+# plusquam
+**What it is for.** You tell a story in the past. Then you step back once more, to something that was already over. German marks this step with *hatte* or *war* + participle.
+| what happened first | what happened then |
+| Ich **hatte** den Schlüssel **vergessen**. | Deshalb **stand** ich vor der Tür. |
+| Der Film **hatte** schon **begonnen**. | Da **kamen** wir **an**. |
+**hatte or war?** The same choice as in the Perfekt. Movement and change take *sein*: *Sie **war** schon **gegangen**. Er **war eingeschlafen**.* Everything else takes *haben*.
+**The typical partner is *nachdem*.** The *nachdem* clause is always one step earlier than the main clause:
+- Story in the past: *Nachdem ich **gegessen hatte**, **ging** ich spazieren.*
+- Habit or future: *Nachdem ich **gegessen habe**, **gehe** ich spazieren.*
+With *bevor* you don't need the step: *Bevor ich **ging**, **machte** ich das Licht aus.*
+**A model story.** *Gestern **war** ich spät dran. Der Wecker **hatte** nicht **geläutet**. Ich **rannte** zur Haltestelle, aber der Bus **war** schon **weggefahren**. Zum Glück **nahm** mich ein Kollege im Auto mit.* Two sentences step back, the rest moves forward.
+**How much of it?** One or two Plusquamperfekt sentences in a B1 text are enough. More than that makes a story hard to follow.
+
+# partizip-adj
+**Two participles, two pictures.** Partizip I shows something that is happening. Partizip II shows a result.
+| Partizip I: it is doing it | Partizip II: it is done |
+| das **kochende** Wasser (it's boiling) | das **gekochte** Ei (somebody boiled it) |
+| ein **überzeugendes** Argument (it convinces) | ein **überzeugter** Zuhörer (he has been convinced) |
+| die **einfahrende** U-Bahn (coming in now) | der **abgefahrene** Zug (gone) |
+**Building it, step by step.** *eine Reise, die anstrengt* → infinitive *anstrengen* + *d* = *anstrengend* → ending after *eine*: *eine anstrengend**e** Reise*. And *ein Brief, der gestern geschrieben wurde* → participle *geschrieben* → ending after *ein*: *ein gestern geschrieben**er** Brief*.
+**After *sein* there is no ending**, as with every adjective: *Die Reise ist anstrengend. Die Tür ist geschlossen.* Partizip I after *sein* only works when it has become a real adjective: *spannend, anstrengend, dringend, wütend*. For an action German uses the normal verb: “The child is sleeping” is *Das Kind **schläft***, never *Das Kind ist schlafend*.
+**Useful in everyday life:** *eine möblierte Wohnung, geräucherter Lachs, laufende Kosten, fließendes Wasser, eine gebrauchte Waschmaschine, geschnittenes Brot, im kommenden Jahr, die folgenden Fragen*.
+In B1 and B2 reading texts turn the participle back into a clause with *der/die/das*. The meaning becomes clear at once.
+
+# indirekte-frage
+**Why bother?** *Wo ist die Toilette?* is correct, but it sounds abrupt to a stranger. An introduction in front makes it polite. The price: your question becomes a subordinate clause, and its verb moves to the end.
+| direct | indirect |
+| Wann **beginnt** der Kurs? | Können Sie mir sagen, wann der Kurs **beginnt**? |
+| Was **hat** er **gesagt**? | Ich weiß nicht, was er **gesagt hat**. |
+| Wie lange **muss** ich **warten**? | Ich wüsste gern, wie lange ich **warten muss**. |
+| **Fährt** der Bus heute? | Wissen Sie, **ob** der Bus heute **fährt**? |
+| **Mit wem** hast du telefoniert? | Darf ich fragen, **mit wem** du telefoniert hast? |
+**ob or wenn?** Both can be “if” in English. Test it with “whether”: if that fits, it's *ob*. *Ich weiß nicht, **ob** er kommt* (whether). ***Wenn** er kommt, essen wir* (when, in case).
+**ob or dass?** *Ich weiß, **dass** er kommt*: it's a fact. *Ich weiß nicht, **ob** er kommt*: it's open.
+**Punctuation.** The question mark depends on the first part. *Können Sie mir sagen, wann …**?*** is a question. *Ich möchte wissen, wann …**.*** is a statement.
+**In the exam** the formal B1 email asks you to request information. Two direct questions and one indirect one make a good mix: *Außerdem wüsste ich gern, ob im Preis das Frühstück enthalten ist.*
+
+# dat-akk
+**The logic.** Somebody (nominative) gives something (accusative) to somebody (dative). The person who receives is *wem?*, the thing that moves is *was?*
+| wer? | verb | wem? | was? |
+| Der Kellner | bringt | **dem Gast** | **die Rechnung**. |
+| Meine Oma | erzählt | **den Kindern** | **eine Geschichte**. |
+| Ich | leihe | **meiner Freundin** | **mein Rad**. |
+**Now replace nouns by pronouns, one at a time.**
+- Two nouns: *Ich zeige **dem Gast das Zimmer**.*
+- The person is a pronoun: *Ich zeige **ihm** das Zimmer.*
+- The thing is a pronoun: *Ich zeige **es** dem Gast.*
+- Both are pronouns: *Ich zeige **es ihm**.*
+The rule behind it: short words go first. If both are short, the accusative wins, because *es, ihn, sie* are the shortest and weakest words.
+**In questions and with modal verbs** the pair stays together in the same order: *Kannst du **es mir** zeigen? Hast du **ihn ihr** gegeben?*
+**Verbs worth learning with both objects:** *anbieten, beibringen, beweisen, empfehlen, erklären, erlauben, erzählen, geben, leihen, mitbringen, schenken, schicken, versprechen, verkaufen, wünschen, zeigen*. Learn each with *jemandem etwas*: *jemandem etwas empfehlen*.
+**English trap.** “I explained it **to him**” has a *to*. German doesn't: *Ich habe es **ihm** erklärt*, not *zu ihm*. The same goes for *sagen* and *schreiben* with a pronoun: *Ich habe es **dir** gesagt.*
+
+# indem-sodass
+**indem answers “how?”** It names the action that leads to the result. English says “by doing”: *You learn a language **by speaking*** = *…, **indem man spricht***. German has no form like “by speaking”, so you need a whole clause with a subject.
+**sodass answers “with what result?”** The cause comes first, the result second. You can't turn it round: a *sodass* clause never stands at the beginning.
+| relation | example |
+| means | Sie spart Geld, **indem** sie selbst kocht. |
+| result | Sie kocht selbst, **sodass** sie viel Geld spart. |
+| strong degree | Sie kocht **so** gut, **dass** wir immer kommen. |
+| result, two sentences | Sie kocht selbst. **Dadurch** spart sie viel Geld. |
+**so … dass with nouns.** *so viel, so viele, so ein, solch-*: *Er hatte **so viel** Arbeit, **dass** er nicht kommen konnte. Es war **so ein** schöner Tag, **dass** wir draußen aßen.*
+**Different people?** *indem* needs one subject. With two subjects use *dadurch, dass*: ***Dadurch, dass** die Stadt neue Radwege baut, fahren mehr Leute mit dem Rad.*
+**Don't confuse** *sodass* (result) with *damit* (purpose). *Ich spreche laut, **damit** alle mich hören*: that's my plan. *Ich spreche laut, **sodass** alle mich hören*: that's what happens.
+Both words help in the B2 *Stellungnahme*: *Man könnte das Problem lösen, **indem** man … Dadurch …*
+
+# als-wenn
+**One question decides: once or often?** Draw a timeline of the past. One point or one block on it: *als*. Many points: *wenn*.
+| English | German | why |
+| When I was a child, … | **Als** ich ein Kind war, … | one period |
+| When he called, I was asleep. | **Als** er anrief, schlief ich. | one moment |
+| When(ever) he called, I was glad. | (Immer) **wenn** er anrief, freute ich mich. | many times |
+| When he calls, tell him … | **Wenn** er anruft, sag ihm … | future |
+| When did he call? | **Wann** hat er angerufen? | question |
+| I don't know when he called. | Ich weiß nicht, **wann** er angerufen hat. | question inside |
+**The verb.** All three send the verb to the end. If the clause comes first, the main verb follows directly after the comma: *Als ich nach Hause **kam**, **war** niemand da.*
+**als has other jobs too.** After a comparative it means “than”: *größer **als** du*. Before a noun it means “as, in the role of”: *Ich arbeite **als** Koch.* The place in the sentence shows you which one it is.
+**wenn also means “if”.** *Wenn es regnet, bleiben wir hier* can be “when” or “if”. If you want only “if”, say *falls*: ***Falls** es regnet, …*
+**For the exam.** A story in the A2 or B1 speaking part starts well with *Als*: *Als ich zum ersten Mal in Österreich war, …* Write one such sentence about yourself and learn it.
+
+# konzessiv
+**The idea.** You expect one thing, and the opposite happens. English has “although”, “nevertheless” and “in spite of”. German has the same three, and each one builds a different sentence.
+**One thought, three ways.** The rain (reason against) and the walk (what happens anyway):
+| pattern | sentence |
+| although | **Obwohl** es stark **regnete**, gingen wir spazieren. |
+| nevertheless | Es regnete stark. **Trotzdem gingen** wir spazieren. |
+| in spite of | **Trotz** des starken Regens gingen wir spazieren. |
+**Where does the word stand?** *obwohl* and *trotz* stand with the obstacle (the rain). *trotzdem* stands with the surprise (the walk). If you mix that up, the sentence turns upside down.
+**trotzdem can move.** *Wir gingen **trotzdem** spazieren* is just as good as *Trotzdem gingen wir spazieren.* A comma instead of a full stop is fine too: *Es regnete, trotzdem gingen wir spazieren.*
+**From verb to noun.** For *trotz* you need a noun. *weil/obwohl er krank war* → *wegen/trotz seiner Krankheit*. *obwohl das Wetter schlecht war* → *trotz des schlechten Wetters*. This step is exactly what B2 tasks ask for.
+**Other words for B2:** *dennoch* (like *trotzdem*, more formal), *zwar … aber* (*Die Wohnung ist **zwar** klein, **aber** hell*), *selbst wenn* (even if).
+**In a discussion** this is how you show that you see both sides: *Obwohl das Auto praktisch ist, fahre ich lieber mit dem Zug.*
+
+# werden
+**Look at the end of the sentence.** The word that waits there tells you which *werden* you have.
+- *Es **wird** morgen **regnen**.* An infinitive waits: future or guess.
+- *Die Straße **wird** morgen **gesperrt**.* A participle waits: passive. Somebody closes it.
+- *Es **wird** morgen **kalt**.* An adjective or a noun: a change, “get” or “become”.
+**All the forms together**
+| | become | future | passive |
+| present | es wird kalt | es wird regnen | es wird gebaut |
+| past | es wurde kalt | – | es wurde gebaut |
+| Perfekt | es ist kalt **geworden** | – | es ist gebaut **worden** |
+The two participles are a classic B1 mistake: *geworden* for a change, *worden* in the passive.
+**Everyday sentences with “become”.** *Ich werde müde. Mir wird schlecht. Sie wird im Mai dreißig. Was möchtest du werden? Das Wetter wird besser. Er ist Vater geworden.*
+**Careful with *bekommen*.** It means “get, receive”: *Ich bekomme Post.* English “become” is always *werden*.
+**Politeness hides here too.** *Ich würde sagen …, Würden Sie bitte …?* come from the same verb. With dots it's “would”, without dots it's “was/became”: *Er **wurde** Arzt* (he became one). *Er **würde** gern Arzt* … needs an infinitive: *Er würde gern Arzt **werden***.
+
+# welcher-wasfuer
+**Which one, or what kind?** In a shop the assistant asks you both, one after the other. *„**Was für eine** Jacke suchen Sie?“ – „**Eine** warme, für den Winter.“* She has no picture yet. Then she shows you three. *„**Welche** gefällt Ihnen?“ – „**Die** blaue.“* Now you choose from a group.
+| case | welch- | was für ein |
+| nominative | Welcher Zug fährt nach Linz? | Was für ein Zug ist das? |
+| accusative | Welchen Zug nimmst du? | Was für einen Zug nimmst du? |
+| dative | Mit welchem Zug kommst du? | Mit was für einem Zug kommst du? |
+| plural | Welche Filme magst du? | Was für Filme magst du? |
+**The case comes from the verb or the preposition, not from *für*.** *für* normally wants the accusative, but here it's only a part of the fixed group *was für*. So: *Was für **ein** Mann ist er?* (nominative) and *Mit was für **einem** Mann?* (dative).
+**Without a noun** you say *Was für einer? Was für eine? Was für eins?*: *Ich habe mir ein Rad gekauft. – **Was für eins**?* And in the plural *was für welche?*
+**In speech** people often split it: ***Was** hast du **für** ein Auto?* You should understand that; you don't need to copy it.
+**Exam use.** In A2 speaking part 1 and 2 you ask your partner questions. *Was für Musik hörst du gern?* and *Welche Musik hörst du am liebsten?* give you two questions about one topic.
+
+# passiv-a2
+**Who did it doesn't matter.** *Der Mechaniker repariert das Auto*: we look at the mechanic. *Das Auto wird repariert*: we look at the car. You use the passive when the person is unknown, unimportant or obvious.
+**From active to passive in three steps.** *Man schließt **den** Park um acht.*
+- The object becomes the subject: *den Park* → ***Der** Park*
+- *werden* takes position 2 and follows the new subject: *Der Park **wird***
+- The participle goes to the end: *Der Park wird um acht **geschlossen**.*
+**Where you meet it every day**
+| place | sentence |
+| shop | Hier wird Deutsch gesprochen. |
+| station | Die Fahrgäste werden gebeten, Abstand zu halten. |
+| instructions | Das Gemüse wird gewaschen und klein geschnitten. |
+| news | Bei dem Unfall wurden zwei Personen verletzt. |
+| form | Dieses Feld wird vom Amt ausgefüllt. |
+**Two false friends.** *Er wird müde* is not passive, because *müde* is not a participle. And *Das Geschäft **ist** geschlossen* describes the state now, while *Das Geschäft **wird** geschlossen* tells you what happens.
+**What you need at A2.** Understand it when you read. When you speak, *man* is enough: *In Österreich isst man zu Mittag oft warm.* In B1 you learn to build all the tenses yourself.
+
+# wortstellung-a2
+**The middle of the sentence has an order.** Between verb 1 and verb 2 there is room for many words. German fills it from known and short to new and important.
+**Build one sentence slowly.** *Ich habe … getroffen.*
+- Whom? *Ich habe **ihn** getroffen.*
+- When? *Ich habe ihn **gestern** getroffen.*
+- How? *Ich habe ihn gestern **zufällig** getroffen.*
+- Where? *Ich habe ihn gestern zufällig **im Supermarkt** getroffen.*
+**Two times?** The bigger one first: *am Montag um acht Uhr*, *morgen früh*. **Two places?** Also from big to small when you go there: *nach Wien zu meiner Tante*.
+**Why?** Reasons stand between time and manner: *Ich bin gestern **wegen des Wetters** mit dem Bus gefahren.* So the full order is: when, why, how, where.
+**Nouns as objects.** The dative person comes before the accusative thing, and both stand around the time: *Ich habe **meiner Mutter** gestern **Blumen** gekauft.* New information moves to the right, so *Blumen* comes late.
+**nicht** stands before the thing it denies, and that is usually before manner and place: *Ich fahre heute **nicht** mit dem Auto. Er war gestern **nicht** zu Hause.*
+**You may start with any of these parts.** What you put in position 1 is missing from the middle, and the rest keeps its order: ***Im Supermarkt** habe ich ihn gestern zufällig getroffen.*
+
+# futur
+**German uses its future tense less than you think.** A time word is enough: *Ich komme morgen. Nächstes Jahr ziehen wir um.* If you use *werden* for every plan, it sounds heavy.
+**So when do you need it?**
+| use | example | the feeling |
+| promise | Ich **werde** dir **helfen**. | You can count on it. |
+| firm intention | Ich **werde** weniger Zucker **essen**. | I've decided. |
+| prediction | Die Mieten **werden** weiter **steigen**. | That's what experts think. |
+| guess about now | Er **wird** im Büro **sein**. | I don't know, but probably. |
+| firm order | Du **wirst** dich jetzt **entschuldigen**! | Parent to child. |
+**The guess surprises learners.** *Wo ist Anna? – Sie **wird** noch **schlafen**.* That's about this moment. *wohl* or *wahrscheinlich* makes it clearer.
+**With a modal verb** the modal goes to the very end as an infinitive: *Du wirst länger **warten müssen**.* In a subordinate clause *werden* comes last: *Ich glaube, dass es regnen **wird**.*
+**Mixing it up with the passive.** *Das Haus wird **verkaufen*** is wrong. Either *Er wird das Haus **verkaufen*** (future) or *Das Haus wird **verkauft*** (passive).
+**For the exam.** The end of a presentation or a *Stellungnahme* often looks ahead: *In Zukunft **werden** wahrscheinlich noch mehr Menschen von zu Hause **arbeiten**.* Prepare one such sentence with *wahrscheinlich*.
+
+# akkusativ
+**Subject and object.** Every sentence has somebody who does something: the subject, in the nominative. Many verbs also need something it is done to: the object, in the accusative. English shows this with word order. German shows it with the article.
+**Only one form changes: masculine singular.** *der → den, ein → einen, kein → keinen, mein → meinen, er → ihn, wer → wen*. Listen for the *n*. Feminine, neuter and plural look the same in both cases.
+**Worked example.** *Anna kauft ___ Kuchen und ___ Torte.*
+- Who buys? *Anna*: nominative.
+- Buys what? *Kuchen* and *Torte*: accusative.
+- *der Kuchen* is masculine: ***einen** Kuchen*. *die Torte* is feminine: ***eine** Torte*.
+- *Anna kauft **einen** Kuchen und **eine** Torte.*
+**Because the article shows the job, the order is free.** ***Den Hund** beißt der Mann* means the man bites the dog. The first word is the object, because it says *den*. So always read the article, not only the first word.
+**The accusative has two more uses at A1.** After the prepositions *für, ohne, um, durch, gegen*: *für **den** Chef*. And for a point or length of time without a preposition: ***jeden** Tag, **diesen** Sommer, **einen** Monat*.
+**A habit that helps.** Learn new verbs with a masculine partner: *einen Tee trinken, den Bus nehmen, einen Termin haben*. Then the *n* comes by itself.
+
+# lassen
+**One verb, three pictures.** Somebody else does it for you, you allow it, or you leave it where it is.
+| meaning | example | English |
+| have it done | Ich **lasse** die Heizung **reparieren**. | I have the heating repaired. |
+| allow, let | Meine Eltern **ließen** mich allein **reisen**. | My parents let me travel alone. |
+| leave | **Lass** die Tür offen! | Leave the door open. |
+| can be done | Das **lässt sich** ändern. | That can be changed. |
+| let's | **Lass uns** gehen! | Let's go. |
+**The difference counts.** *Ich **repariere** mein Rad*: with my own hands. *Ich **lasse** mein Rad **reparieren***: I pay somebody. *Ich schneide mir die Haare* would mean that you do it yourself in front of the mirror.
+**Forms.** ich lasse, du **lässt**, er **lässt**, wir lassen, ihr lasst, sie lassen. Präteritum: ich **ließ**. Request: *Lass …! Lassen Sie …!*
+**Perfekt, two versions.** *lassen* alone has a normal participle: *Ich habe den Schirm im Bus **gelassen**.* With a second verb you get two infinitives: *Ich habe den Schirm **reparieren lassen**.*
+**With a modal verb** the order is: other verb, *lassen*, modal: *Ich muss mir einen neuen Pass **ausstellen lassen**.*
+**Fixed phrases:** *jemanden in Ruhe lassen, sich Zeit lassen, jemanden warten lassen, es sein lassen* (stop doing it).
+At the office, the doctor's or the garage you need the first meaning all the time. Think of three things you have done by others and say them aloud.
+
+# futur2
+**You already know the pieces.** Take the Perfekt, *Er hat den Zug verpasst*, and put *werden* in front. *hat* becomes *haben* and goes to the end: *Er **wird** den Zug **verpasst haben**.*
+**In real life it is mostly a guess about the past.** Somebody isn't there, and you explain it to yourself:
+- *Wo bleibt sie? – Sie **wird** den Wecker nicht **gehört haben**.*
+- *Der Boden ist nass. – Es **wird** in der Nacht **geregnet haben**.*
+- *Er ist so braun. – Er **wird** im Urlaub **gewesen sein**.*
+**How sure are you?** The same guess on a scale:
+| certainty | sentence |
+| certain | Er **muss** den Zug verpasst **haben**. |
+| very likely | Er **wird** den Zug wohl verpasst **haben**. |
+| likely | Er **dürfte** den Zug verpasst **haben**. |
+| possible | Er **könnte** den Zug verpasst **haben**. |
+| open | **Vielleicht** hat er den Zug verpasst. |
+**The real future use** needs a point in time with *bis* or *in*: *Bis zum Sommer **werden** sie die Brücke **fertiggestellt haben**.* It's rare, and in conversation people say *Bis zum Sommer haben sie die Brücke fertiggestellt.*
+**In a subordinate clause** *werden* goes last: *Ich nehme an, dass er den Zug verpasst haben **wird**.*
+**At B2** you should recognise it in reading and listening and use it once to interpret a picture: *Die Frau **wird** gerade eine gute Nachricht **bekommen haben**.*
+
+# passiv-b2
+**Only *werden* changes.** The participle of the main verb is the same in every tense. So the whole passive is really one question: which form of *werden*?
+| tense | active | passive |
+| Präsens | man baut die Brücke | die Brücke **wird** gebaut |
+| Präteritum | man baute die Brücke | die Brücke **wurde** gebaut |
+| Perfekt | man hat die Brücke gebaut | die Brücke **ist** gebaut **worden** |
+| Plusquamperfekt | man hatte die Brücke gebaut | die Brücke **war** gebaut **worden** |
+| Futur | man wird die Brücke bauen | die Brücke **wird** gebaut **werden** |
+**With a modal verb** the chain at the end is always participle + *werden*: *Die Brücke **soll gebaut werden**. Die Brücke **musste gebaut werden**. Die Brücke **hätte gebaut werden müssen*** (it should have been, but wasn't).
+**In a subordinate clause** the conjugated verb goes last: *…, weil die Brücke gebaut **wird***, *…, weil sie gebaut worden **ist***, *…, weil sie gebaut werden **muss***. One exception: with *haben* and two or more infinitives, *haben* jumps in front of the group: *…, weil sie **hätte** gebaut werden müssen*.
+**Verbs with a dative object keep the dative**, and there is no subject. The verb stays in the singular: ***Den Verletzten wurde** sofort geholfen. **Ihm ist gekündigt worden**.*
+**Process or result?** *Der Vertrag **wird** unterschrieben* (happening). *Der Vertrag **ist** unterschrieben* (done). *Der Vertrag **ist** unterschrieben **worden*** (it happened, reported).
+**Style.** Formal letters and reports like the passive. Three in a row sound stiff, though. Alternate with *man*, *sich lassen* and active sentences.
+
+# man-etwas
+**Small words that carry a lot.** With *man, jemand, etwas* you can talk about people and things without naming them.
+| | something exists | nothing exists | everything |
+| people | jemand | niemand | alle |
+| things | etwas | nichts | alles |
+| places | irgendwo | nirgends, nirgendwo | überall |
+| time | manchmal, irgendwann | nie | immer |
+**man.** It's always a subject, always singular, and written small: *Wo kann **man** hier parken? In Österreich gibt **man** im Restaurant etwas Trinkgeld.* If you continue the sentence, say *man* again, not *er*: *Wenn **man** krank ist, bleibt **man** zu Hause.* Its possessive is *sein*: *Man liebt **seine** Kinder.*
+**One negative is enough.** *Ich habe **niemanden** gesehen* already contains “not”. *Ich habe niemanden nicht gesehen* is wrong.
+**nichts or nicht?** *nichts* is a thing, “nothing”. It takes the place of an object: *Ich esse **nichts***. *nicht* only denies: *Ich esse das **nicht***.
+**In speech** *etwas* becomes *was*: *Willst du **was** trinken? Ist **was** passiert?* And *jemand* often stays without an ending: *Kennst du jemand(en) in Graz?*
+***etwas* + adjective.** The adjective becomes a noun, with a capital letter and *-es*: *etwas Süß**es**, nichts Neu**es***.
+**Exam use.** In the A1 speaking part you talk about your country. Begin with *In meinem Land* and use *man*: *isst man, feiert man, trägt man*.
+
+# passiv-ersatz
+**Why there are so many.** The passive with a modal verb is long: *Das Problem kann gelöst werden.* German has shorter ways to say the same, and a good text uses more than one of them.
+**One idea, five sentences**
+| form | “can be reached on foot” |
+| passive + modal | Der See **kann** nur zu Fuß **erreicht werden**. |
+| man | **Man kann** den See nur zu Fuß **erreichen**. |
+| sich lassen | Der See **lässt sich** nur zu Fuß **erreichen**. |
+| sein + zu | Der See **ist** nur zu Fuß **zu erreichen**. |
+| adjective in -bar | Der See ist nur zu Fuß erreich**bar**. |
+**can or must?** *sein + zu* can mean both. The context decides. *Der Text **ist** leicht **zu verstehen***: it can be understood. *Das Formular **ist** bis Montag **abzugeben***: it must be handed in. In rules and official letters it is nearly always *must*.
+**In the past** only the first verb changes: *Die Tür **ließ** sich nicht öffnen. Der Lärm **war** nicht zu überhören.*
+**Common words in *-bar*:** *essbar, lesbar, bezahlbar, machbar, trinkbar, wählbar*. **Opposites with *un-*:** *unlesbar, unbezahlbar, undenkbar, unvorstellbar*: “can't be …”.
+**Separable verbs** take *zu* in the middle: *Die Kosten sind nicht vorher**zu**sehen.*
+**B2 task type.** You often have to say a sentence in another way. Ask first: is it *can* or *must*? Then choose. *Die Bücher müssen zurückgegeben werden* → *Die Bücher **sind zurückzugeben***. *sich lassen* would be wrong here, because it only means *can*.
+
+# relativ1
+**Two sentences with one shared word become one.** *Ich habe einen Kollegen. Der Kollege kommt aus Brasilien.* The shared word is *Kollege*. In the second sentence it turns into a small word, the relative pronoun, and the verb moves to the end: *Ich habe einen Kollegen, **der** aus Brasilien **kommt**.*
+**Two questions give you the right pronoun.**
+- **Which gender?** Look back at the noun: *Kollege* → masculine.
+- **Which case?** Look into the clause: he comes (subject) → nominative: *der*.
+**The case can be different on the two sides of the comma.** That is what makes it hard. *Ich habe **einen Kollegen** (accusative), **der** (nominative) aus Brasilien kommt. **Der Kollege** (nominative), **den** (accusative) du gestern getroffen hast, kommt aus Brasilien.*
+| role in the clause | m | f | n | pl |
+| subject | der hilft | die hilft | das hilft | die helfen |
+| object | den ich kenne | die ich kenne | das ich kenne | die ich kenne |
+A quick test: is there already another subject in the clause (*ich, du, wir, Anna*)? Then the pronoun is the object.
+**Where does the clause stand?** As near to its noun as possible, also in the middle of a sentence. Then it has two commas: *Der Zug, **der** nach Linz fährt, hat Verspätung.*
+**When you don't know a word** a relative clause saves you: *Wie heißt das Ding, **das** man zum Öffnen von Flaschen braucht?* Practise this. It keeps you talking in the exam.
+
+# verben-infinitiv
+**The pattern is the same as with modal verbs.** Verb 1 in position 2, the infinitive at the end, no *zu*: *Ich **gehe** am Samstag mit Paul **tanzen**.*
+**Groups that make sense**
+| group | example |
+| going somewhere to do it | Wir **gehen essen**. Sie **fährt einkaufen**. Er **kommt** mich **abholen**. |
+| perceiving it | Ich **sehe** ihn **kommen**. Ich **höre** das Telefon **läuten**. |
+| staying in a position | Er **bleibt** im Bett **liegen**. **Bleiben** Sie **stehen**! |
+| learning, teaching, helping | Ich **lerne schwimmen**. Sie **hilft** mir **tragen**. |
+| having it done | Ich **lasse** das Auto **waschen**. |
+**When does *zu* come back?** After *lernen* and *helfen* with a longer expression: *Er hilft mir, die schwere Kiste in den dritten Stock **zu** tragen.* With *gehen, sehen, hören, lassen, bleiben* never.
+**Perfekt.** There are two groups, and both are worth learning by heart:
+- Participle of the first verb: *Ich bin einkaufen **gegangen**. Er ist stehen **geblieben**. Sie hat kochen **gelernt**.*
+- Two infinitives: *Ich habe ihn kommen **sehen**. Ich habe das Auto waschen **lassen**.*
+**spazieren gehen, kennenlernen.** Some pairs are fixed. *Wir gehen **spazieren**. Ich habe sie in Wien **kennengelernt**.*
+**With a modal verb** both infinitives stand at the end, *gehen* last: *Ich möchte heute **schwimmen gehen**.*
+
+# sein-haben
+**The two most important verbs of German.** You need them for everyday sentences now, and later to build the past tense. Learn both columns until you can say them without thinking.
+**English says “to be”, German says “to have”:** hunger, thirst, fear, luck, time and being right are things you *have*.
+| English | German |
+| I'm hungry / thirsty. | Ich **habe** Hunger / Durst. |
+| I'm afraid. | Ich **habe** Angst. |
+| You're right. | Du **hast** recht. |
+| We're lucky. | Wir **haben** Glück. |
+| I'm in a hurry. | Ich **habe** es eilig. |
+| She has a birthday today. | Sie **hat** heute Geburtstag. |
+**And the other way round.** Age, job, nationality, place and mood use *sein*: *Ich **bin** dreißig. Er **ist** Koch. Wir **sind** aus Kroatien. Sie **ist** zu Hause. Ich **bin** müde.*
+**The case after them.** After *haben* comes the accusative: *Ich habe **einen** Bruder.* After *sein* comes the nominative: *Das ist **ein** Freund.* So “I have a dog” is *Ich habe **einen** Hund*, and “This is a dog” is *Das ist **ein** Hund.*
+**Feelings of the body** use *mir ist*: ***Mir ist** kalt, warm, schlecht, schwindlig, langweilig.* Learn it as a block. The grammar comes later.
+**In the past** you need *war* and *hatte*: *Gestern **war** ich krank. Ich **hatte** Fieber.*
+
+# satzbau
+**Think of numbered seats.** Seat 1 holds one idea. Seat 2 always holds the verb. The subject sits in seat 1 or, if somebody else is there, in seat 3.
+| seat 1 | seat 2 | seat 3 | the rest |
+| Ich | arbeite | – | am Montag in Wien. |
+| Am Montag | arbeite | ich | in Wien. |
+| In Wien | arbeite | ich | am Montag. |
+All three sentences are correct. What you put first is what you are talking about. The rest is news.
+**What counts as one idea?** Everything that answers one question. *Jeden Morgen um halb sieben* answers *wann?* and is one seat. *Mein Bruder und seine Frau* answers *wer?* and is one seat too. But *Heute ich* is two ideas. That's why *Heute ich arbeite* is wrong.
+**Questions.** With a question word: it sits in seat 1, the rest stays the same: ***Wann** arbeitest du?* Without one, seat 1 stays empty and the verb starts: ***Arbeitest** du heute?*
+**Words that don't count.** *und, aber, oder, denn* link two sentences and take no seat: *Ich bin müde, **aber** ich arbeite.* The same goes for *ja, nein, bitte* and a name before the comma: *Ja, ich komme. Maria, kommst du?*
+**Practise it like this.** Take one sentence from today and say it three times. Start with the person, then with the time, then with the place. Keep your eye on seat 2: the verb never moves.
+
+# relativ3
+**dessen and deren are “whose”.** *Ich kenne einen Mann. **Seine** Tochter ist Pilotin.* → *Ich kenne einen Mann, **dessen** Tochter Pilotin ist.* *Ich kenne eine Frau. **Ihre** Tochter …* → *…, **deren** Tochter …*
+So replace *sein* by *dessen* and *ihr* by *deren*. Look **back** to choose between them. The noun **after** them takes no article.
+**With a preposition** the whole block moves to the front of the clause: *der Kollege, **mit dessen Hilfe** ich die Stelle bekommen habe; die Firma, **in deren** neu**em** Büro wir uns treffen.*
+**wer = everybody who.** The clause usually comes first: ***Wer** Fragen hat, (der) meldet sich bitte.* If the cases differ, you must keep *der, den, dem*: ***Wer** mir hilft, **dem** helfe ich auch.*
+**was refers to things without a noun**
+| after | example |
+| alles, etwas, nichts, vieles | Das ist **alles, was** ich brauche. |
+| das | Ich verstehe **das, was** er sagt. |
+| a superlative as a noun | **Das Beste, was** mir passieren konnte. |
+| the whole sentence | Er hat abgesagt, **was** ich schade finde. |
+**With a preposition *was* becomes *wo(r)-*:** *Er hat mir geholfen, **wofür** ich dankbar bin. Das ist etwas, **worüber** wir reden müssen.*
+**Places and times.** *überall, wo …; dort, wo …; in dem Moment, als …; an dem Tag, an dem …*
+**In your B2 text** the comment on a whole sentence is the most useful one: *Viele arbeiten zu Hause, **was** Zeit spart.* It joins two thoughts without a new sentence.
+
+# satzklammer
+**German splits its verbs.** One part stands in position 2, the other waits at the very end. Everything else fits in between, like clothes in a suitcase with two sides.
+**Five topics, one picture**
+| topic | left side | right side |
+| modal verb | Ich **kann** heute leider nicht | **kommen**. |
+| separable verb | Der Zug **kommt** um zehn in Graz | **an**. |
+| Perfekt | Wir **haben** gestern lange | **gewartet**. |
+| would like | Ich **möchte** ein Zimmer mit Bad | **reservieren**. |
+| passive | Hier **wird** im Mai ein Hotel | **gebaut**. |
+**Questions work the same way.** In a yes/no question the left side moves to position 1: ***Kannst** du mir morgen **helfen**?*
+**What may stand outside?** Very little: a comparison (*Er hat mehr gegessen **als ich***), a list after a colon, and a following clause (*Ich habe gehört, **dass** …*). Time and place belong inside: *Ich möchte **morgen in Wien** arbeiten*, not *Ich möchte arbeiten morgen in Wien*.
+**How to train it.** Say the frame first, without the middle: *Ich möchte … reservieren.* Then add one piece at a time: *Ich möchte **ein Zimmer** reservieren. Ich möchte **für Freitag** ein Zimmer reservieren. Ich möchte für Freitag ein **ruhiges** Zimmer reservieren.* After a week the right side comes by itself.
+**When you listen**, keep the left side in your head and wait. *Ich habe das Buch gestern …* can still end with *gekauft, verloren* or *zurückgegeben*.
+
+# relativ2
+**The dative pronouns look like the article, with one exception: *denen*.** *der Mann, **dem** ich helfe; die Frau, **der** ich helfe; das Kind, **dem** ich helfe; die Leute, **denen** ich helfe.*
+**With a preposition: three steps.** *Das ist die Firma. Ich arbeite **bei der Firma**.*
+- Take the whole block *bei der Firma*.
+- Replace the noun by the pronoun: *bei **der***.
+- Put the block directly after the comma: *Das ist die Firma, **bei der** ich arbeite.*
+English often leaves the preposition at the end: “the company I work **for**”. German never does. It always goes to the front together with its pronoun.
+| preposition | case | example |
+| mit, von, bei, zu, aus, nach | dative | der Zug, **mit dem** ich fahre |
+| für, ohne, durch, gegen, um | accusative | die Prüfung, **für die** ich lerne |
+| in, an, auf (where?) | dative | das Haus, **in dem** wir wohnen |
+| in, an, auf (where to?) | accusative | das Haus, **in das** wir ziehen |
+**Verbs with a fixed preposition bring it along:** *warten auf* → *der Brief, **auf den** ich warte*. *sich interessieren für* → *das Thema, **für das** ich mich interessiere*.
+**wo for places.** *Die Stadt, **wo** ich wohne* and *die Stadt, **in der** ich wohne* are both right. In the written exam *in der* is the safer choice.
+**was for no noun.** After *alles, etwas, nichts, vieles, das* and for a whole sentence: *Das ist etwas, **was** ich nicht verstehe.*
+
+# dieser
+**You already know the endings.** They are the endings of *der, die, das*. *der* → *dies**er***, *den* → *dies**en***, *dem* → *dies**em***, *das* → *dies**es***, *die* → *dies**e***. The same goes for *welcher, jeder* and *mancher*.
+| case | der | die | das | plural |
+| Nom. | dieser Bus | diese Linie | dieses Taxi | diese Züge |
+| Acc. | diesen Bus | diese Linie | dieses Taxi | diese Züge |
+| Dat. | mit diesem Bus | mit dieser Linie | mit diesem Taxi | mit diesen Zügen |
+**A short talk in a shop**
+- *Was kostet **dieser** Mantel hier? – 120 Euro.*
+- *Und **der** da? – **Der** kostet 90.*
+- *Dann nehme ich **den**.*
+**this or that?** German doesn't separate them strictly. *dieser* can be both. In speech people point and say *der hier* (this one) and *der da* or *der dort* (that one). *jener* (that) is found in books only.
+**jeder** means “every” and has no plural. For the plural you use *alle*: ***jeder** Gast*, but ***alle** Gäste*. In time expressions it's accusative: ***jeden** Tag, **jede** Woche, **jedes** Jahr*.
+***das* for introducing.** *Das ist meine Frau. Das sind meine Kinder.* The verb follows what comes after it, *das* never changes. It's wrong to say *Diese ist meine Frau* when you introduce somebody.
+**Time with *dieser*:** *diese Woche, diesen Monat, dieses Jahr, heute Abend* (not *dieser Abend*).
+
+# personalpronomen
+**A pronoun saves you from repeating the noun.** It takes three things from it: gender, number and the case of its new place.
+**Worked example.** *Kennst du **den Film**? Ja, ich habe ___ gesehen.*
+- *Film* is a *der* word: *er, ihn* or *ihm*.
+- *sehen* asks *wen? was?*: accusative.
+- *Ja, ich habe **ihn** gesehen.*
+| noun | accusative | dative |
+| der Mann, der Schlüssel | Ich sehe **ihn**. | Ich helfe **ihm**. |
+| die Frau, die Tasche | Ich sehe **sie**. | Ich helfe **ihr**. |
+| das Kind, das Buch | Ich sehe **es**. | Ich helfe **ihm**. |
+| die Leute, die Schuhe | Ich sehe **sie**. | Ich helfe **ihnen**. |
+**sie or Sie, ihnen or Ihnen?** A capital letter makes it the polite “you”: *Ich rufe **Sie** morgen an* (you). *Ich rufe **sie** morgen an* (her or them). In a letter this is more than spelling, it changes the meaning.
+**uns and euch** are the same in both cases. That makes two forms less to learn.
+**Position.** Pronouns are short and unstressed, so they stand early, directly after the verb: *Ich rufe **dich** heute Abend an.* If the subject comes after the verb, it's subject first: *Heute Abend rufe ich **dich** an.*
+**After prepositions** the preposition decides: *für **mich**, ohne **dich*** (accusative), *mit **mir**, bei **dir*** (dative).
+**Exam use.** In a message, name the thing once and then use the pronoun: *Ich habe dein Buch gefunden. Ich bringe **es** dir morgen mit.*
+
+# folgen
+**Cause first, result second.** These words open the second sentence and say how it follows from the first. They stand in position 1, so the verb comes straight after them and the subject behind it.
+**The same facts, three relations**
+| relation | sentence |
+| expected | Ich habe wenig Geld. **Deshalb kaufe** ich gebrauchte Möbel. |
+| against expectation | Ich habe wenig Geld. **Trotzdem fahre** ich auf Urlaub. |
+| or else | Ich muss sparen, **sonst reicht** das Geld nicht. |
+**weil and deshalb are mirror images.** *Ich lerne Deutsch, **weil** ich in Wien arbeite.* = *Ich arbeite in Wien, **deshalb** lerne ich Deutsch.* *weil* stands with the cause, *deshalb* with the result. Say both versions of a few of your own sentences. It trains the word order of both.
+***deshalb, deswegen, darum, daher*** mean the same. *daher* sounds a little more formal, *darum* is common in speech, also as the shortest possible answer: *Warum? – Darum!*
+**In the middle of the sentence** they are fine too: *Ich kaufe **deshalb** gebrauchte Möbel.* That's useful when you want to start with something else: *Dieses Jahr fahre ich **trotzdem** auf Urlaub.*
+**A comma or a full stop?** Both are possible. A new sentence is easier to control: *Es ist spät. Deshalb gehe ich jetzt.*
+**English trap.** *also* means “so”, not “also”. English “also” is *auch*: *Ich komme **auch***.
+**In the A2 message** one reason with *weil* and one result with *deshalb* already show that you can connect sentences.
+
+# n-deklination
+**A small group of masculine nouns behaves in an unusual way.** They have *-(e)n* everywhere except in the nominative singular. The dictionary shows it: *der Kunde, -n, -n* means *des Kunde**n**, die Kunde**n***.
+| case | normal | n-declension |
+| Nom. | der Mann | der **Kollege** |
+| Acc. | den Mann | den **Kollegen** |
+| Dat. | dem Mann | dem **Kollegen** |
+| Gen. | des Mannes | des **Kollegen** |
+| plural | die Männer | die **Kollegen** |
+**Why it matters.** The singular with *-n* looks like a plural. *Ich habe mit dem Kollegen gesprochen* is **one** colleague. The article tells you: *dem* is singular, *den Kollegen* after *mit* is plural.
+**The three words you need most** are *Herr, Kunde, Kollege*. Note the short form: *Herr* takes only *-n* in the singular (*Herrn Berger*), but *-en* in the plural (*meine Herren*).
+**Who belongs to it?** Nearly all are people and animals: *der Junge, Neffe, Kunde, Zeuge, Experte, Student, Patient, Assistent, Polizist, Journalist, Tourist, Präsident, Fotograf, Architekt, Nachbar, Mensch, Bär, Affe, Hase*. A few things too: *der Automat, der Planet, der Buchstabe, der Name, der Gedanke*.
+**The women's forms are regular:** *die Kollegin, der Kollegin; die Studentin*.
+**In letters and emails:** ***An Herrn** Mag. Paul Berger* on the envelope, *Sehr geehrt**er Herr** Berger* in the greeting, because there the name is addressed directly.
+In speech many Austrians drop the ending (*dem Student*). In the exam write it.
+
+# genitiv-praep
+**These words turn a whole clause into a phrase.** That is why officials, scientists and newspapers love them. Compare: *Weil die Preise steigen, …* → ***Aufgrund** der steigenden Preise …*
+| relation | everyday word | formal word |
+| reason | wegen | aufgrund, infolge, angesichts |
+| lack | ohne | mangels: ***mangels** Interesse* |
+| topic | über, zu | hinsichtlich, bezüglich |
+| tool | mit | mithilfe, anhand, mittels |
+| occasion | zu | anlässlich: ***anlässlich** des Jubiläums* |
+| source | nach | laut, zufolge, gemäß |
+| in favour | für | zugunsten |
+| in spite of | trotz | ungeachtet |
+**aufgrund, infolge or angesichts?** *aufgrund* gives a neutral reason. *infolge* names an event with consequences: *infolge des Unfalls*. *angesichts* means “in view of” something people are worried about: *angesichts der Lage*.
+**Before or after?** *zufolge* and *zuliebe* stand behind their noun and take the dative: *dem Bericht **zufolge**, meiner Familie **zuliebe***. *laut* stands in front: ***laut** dem Bericht* or *laut des Berichts*. *gegenüber* can stand on both sides, but always behind a pronoun: *mir **gegenüber***.
+**Numbers and lone plurals** can't show a genitive, so use *von*: *innerhalb **von** drei Tagen, aufgrund **von** Protesten*.
+**With a clause** some of them add *der Tatsache, dass*: ***Aufgrund der Tatsache, dass** …* It is correct, but heavy. *weil* is usually better.
+**Dosage.** Two or three in a B2 formal letter show your level. One in every sentence makes the text unreadable.
+
+# trennbar
+**One verb, two places.** In the dictionary you find *anrufen*. In the sentence the little word *an* goes to the end: *Ich **rufe** dich morgen **an**.* The prefix often changes the meaning completely, so wait for it.
+| verb | meaning | example |
+| kommen | come | Ich komme um acht. |
+| **an**kommen | arrive | Der Zug kommt um acht **an**. |
+| **mit**kommen | come along | Kommst du **mit**? |
+| **be**kommen | get | Ich bekomme eine Nachricht. (never separates) |
+**Your ear tells you.** Say the infinitive aloud. Stress on the prefix: it separates: ***AN**kommen, **EIN**kaufen, **AUF**räumen*. Stress on the verb: it stays together: *be**KOM**men, ver**STE**hen, er**KLÄ**ren*.
+**The four sentence types**
+- Statement: *Ich **stehe** um sechs **auf**.*
+- Question: ***Stehst** du früh **auf**?*
+- Request: ***Steh** bitte **auf**! **Stehen** Sie bitte **auf**!*
+- With a modal verb: *Ich muss um sechs **aufstehen**.*
+**How far away is the end?** The prefix waits behind time, manner and place: *Ich **kaufe** am Samstag mit meiner Mutter auf dem Markt **ein**.*
+**A daily routine is the best training.** *aufwachen, aufstehen, sich anziehen, wegfahren, ankommen, anfangen, einkaufen, zurückkommen, fernsehen, einschlafen*: ten verbs, one day. Tell your own day with all ten. You need exactly this in the A1 and A2 speaking part.
+
+# komparativ2
+**Two endings, one after the other.** First the comparison, then the normal adjective ending. *ein schnell__ Zug*:
+- Step 1, comparison: *schnell**er***
+- Step 2, ending after *ein* for a *der* word: *-er*
+- Together: *ein schnell**er-er** Zug* → *ein schnellerer Zug*
+| | der | die | das | plural |
+| Nom. | der schnellere Zug | die schnellere Bahn | das schnellere Auto | die schnelleren Züge |
+| Acc. | den schnelleren Zug | die schnellere Bahn | das schnellere Auto | die schnelleren Züge |
+| with ein, Nom. | ein schnellerer Zug | eine schnellere Bahn | ein schnelleres Auto | schnellere Züge |
+**The superlative works the same way:** *schnellst-* + ending: *der schnellst**e** Zug, mit dem schnellst**en** Zug, die schnellst**en** Züge*.
+**Irregular ones to know by heart:** *gut – besser – best-*, *viel – mehr – meist-*, *hoch – höher – höchst-*, *nah – näher – nächst-*, *groß – größer – größt-*. Before a noun *hoch* loses its *c*: *ein ho**h**er Berg*.
+**The comparative without a comparison.** *eine ältere Dame* is not older than somebody else. She is “elderly”, so more polite than *alt*. In the same way: *ein größerer Betrag* (a fairly large sum), *seit längerer Zeit* (for quite a while).
+**Useful in texts about your country or city:** *Wien ist die **größte** Stadt Österreichs. Es ist eine der **teuersten** Städte. Der **nächste** Bahnhof ist zehn Minuten entfernt. Die **meisten** Leute fahren mit der U-Bahn.*
+
+# gern
+***gern* has no English twin.** English uses the verb “like”. German keeps the real activity as the verb and adds *gern*: “I like cooking” → *I cook + gladly* → *Ich koche **gern**.*
+**Three steps on one ladder**
+| step | example | meaning |
+| gern | Ich trinke **gern** Kaffee. | I like it. |
+| lieber | Ich trinke **lieber** Tee. | I prefer it. |
+| am liebsten | **Am liebsten** trinke ich Kakao. | my favourite |
+**Where does it stand?** After the verb, and after pronouns: *Ich sehe **dich gern**.* Before the object if that is a noun: *Ich spiele **gern** Gitarre.* *am liebsten* often opens the sentence.
+**mögen or gern?** People, food, colours, cities: *Ich **mag** Wien. Ich **mag** deine Schwester.* Anything you do: *gern*. With food both work: *Ich mag Fisch. Ich esse gern Fisch.*
+**Saying no.** *Ich tanze **nicht gern**. Ich mag **keinen** Fisch.* So *nicht* with *gern*, *kein* with a noun after *mögen*.
+**möchte is another word.** *Ich **mag** Kaffee* is about your taste in general. *Ich **möchte** einen Kaffee* is an order for now.
+**A small conversation**
+- *Was machst du **gern** am Wochenende?*
+- *Ich gehe **gern** wandern. Und du?*
+- *Ich bleibe **lieber** zu Hause. **Am liebsten** lese ich.*
+Ask three people these questions, or ask yourself in the mirror. They come up in every first conversation.
+
+# konnektoren-a1
+**These five words join two complete sentences.** They stand between them and take no seat of their own. After them the sentence starts from zero: subject, verb, rest.
+| sentence 1 | link | sentence 2 |
+| Ich lerne Deutsch, | **denn** | ich arbeite in Linz. |
+| Mein Bruder lernt nicht, | **aber** | er versteht alles. |
+**Leave out what repeats.** If the subject is the same, you say it once: *Ich gehe nach Hause **und** koche.* If the verb is the same too: *Ich esse Brot **und** Käse.*
+**aber or sondern?** Both are “but”. Use *sondern* only when the first half says no and the second half puts it right: *Ich heiße **nicht** Maria, **sondern** Marina.* If both halves are true at the same time, it's *aber*: *Er ist nicht reich, **aber** er ist glücklich.* A pair for later: *nicht nur …, sondern auch …*
+**denn or weil?** The meaning is the same. *denn* is easier, because the word order stays normal: *…, denn ich **habe** keine Zeit.* *weil* sends the verb to the end: *…, weil ich keine Zeit **habe**.* In speech *weil* is more common. You learn it in A2.
+**denn in questions** is not “because”. It only makes the question friendly: *Wie heißt du **denn**? Was ist **denn** los?*
+**The other group.** *dann, danach, später, zuerst, deshalb* do take seat 1. Then the verb comes at once: *Zuerst **dusche** ich, dann **frühstücke** ich.*
+**Try it.** Write three things you did this morning. First with full stops, then with *und, dann, aber*. It's the same text, but now it sounds like a person talking.
+
+# adj-nomen
+**The noun is missing, the ending stays.** *der kranke Mann* → *der Kranke*. The adjective now stands alone and gets a capital letter. It still changes like an adjective, with every article and in every case.
+| case | der Bekannte | die Bekannte | plural |
+| Nom. | der Bekannte / ein Bekannt**er** | die / eine Bekannte | die Bekannten / Bekannte |
+| Acc. | den / einen Bekannten | die / eine Bekannte | die Bekannten / Bekannte |
+| Dat. | dem / einem Bekannten | der / einer Bekannten | den Bekannten |
+| Gen. | des / eines Bekannten | der / einer Bekannten | der Bekannten |
+**One trick for all of it.** Put the noun back in your head. *Ich helfe ein__ alt__ (Mann)* → *einem alten Mann* → *Ich helfe einem **Alten***.
+**Words you really need**
+| group | words |
+| people around you | der/die Verwandte, Bekannte, Verlobte |
+| work | der/die Angestellte, Selbstständige, Arbeitslose, Vorgesetzte |
+| age | der/die Erwachsene, Jugendliche |
+| travel, study | der/die Reisende, Studierende |
+| health | der/die Kranke, Verletzte |
+**Things are neuter.** *das Neue* (what is new), *das Gute daran* (the good thing about it), *im Allgemeinen* (in general), *das Schlimmste*. With *etwas, nichts, viel, wenig* the ending is *-es*: *etwas Warm**es**, nichts Wichtig**es***.
+**Not every capital is needed.** If the noun is only left out because it was just mentioned, the adjective stays small: *Welches Hemd nimmst du? – Das **blaue**.*
+**For discussions** these words help you talk about groups: *Viele **Jugendliche** …, Die meisten **Erwachsenen** …, **Ältere** haben oft …*
+
+# genitiv
+**The genitive links two nouns:** “the X of the Y”. The owner comes second: *die Tür **des Hauses***, the door of the house.
+**Worked example.** *das Büro + mein Chef*
+- *Chef* is a *der* word: the article becomes *mein**es***.
+- *der* and *das* words take *-s* or *-es* themselves: *Chef**s***.
+- *das Büro **meines Chefs***
+And with a *die* word: *das Büro + meine Chefin* → *das Büro mein**er** Chefin*. No *-s* on the noun.
+**-s or -es?**
+| noun | ending | example |
+| ends in -s, -ß, -x, -z, -tz | always -es | des Hauses, des Platzes, des Prozesses |
+| short, one syllable | often -es, -s is fine too | des Tages, des Kindes, des Jahres |
+| longer | -s | des Computers, des Bahnhofs, des Mädchens |
+| foreign words, names of days | -s | des Hotels, des Montags |
+**Names go first and take *-s*:** *Marias Wohnung, Österreichs Hauptstadt*. That's the only case in which the owner stands in front.
+**No article, no genitive.** *der Geschmack **von** Kaffee, die Mutter **von** drei Kindern*. Without a word that shows the case you need *von*.
+**Where you see it at B1:** in fixed time phrases (*Anfang des Monats, Mitte der Woche, Ende des Jahres*), after *wegen, trotz, während*, and in titles: *Vor- und Nachteile **des Internets***.
+**Speaking and writing.** In conversation *von* is normal and nobody corrects you. In the letter and the *Stellungnahme* use the genitive once or twice. It shows range.
+
+# infinitiv-zu
+**An infinitive clause is a clause without a subject.** Its subject is already known from the main part. *Ich hoffe. Ich finde bald eine Wohnung.* → *Ich hoffe, bald eine Wohnung **zu finden**.*
+**Which words open it?** Three groups cover nearly everything.
+| group | words | example |
+| plan, attempt, decision | planen, versuchen, beschließen, vorhaben, vergessen | Ich versuche, jeden Tag **zu üben**. |
+| start, continue, stop | anfangen, beginnen, aufhören | Hör auf **zu rauchen**! |
+| opinion, feeling, chance | es ist schön, wichtig, schwer; Lust, Zeit, Angst, die Möglichkeit haben | Es ist schwer, hier **zu parken**. |
+**Whose infinitive is it?** After *bitten, erlauben, verbieten, empfehlen, helfen, raten* the infinitive belongs to the person in the dative or accusative: *Ich rate **dir**, früh **zu kommen*** (you come). *Ich bitte **Sie**, mir **zu antworten*** (you answer).
+**zu or dass?** Same person: both are possible, but the infinitive is lighter: *Ich hoffe, dich bald **zu sehen**.* Different persons: only *dass*: *Ich hoffe, **dass er** bald kommt.*
+**In the past.** If the infinitive happened earlier, use *participle + zu haben/sein*: *Ich freue mich, Sie **kennengelernt zu haben**.*
+**The comma.** Write it whenever more words belong to the infinitive: *Ich hoffe, **dich bald** zu sehen.* The official spelling rules have asked for it again since 2024. Only a bare *zu* + infinitive can do without: *Hör auf zu rauchen!*
+**Email phrases that contain it:** *Ich würde mich freuen, bald von Ihnen **zu hören**. Wäre es möglich, den Termin **zu verschieben**?* Learn both as they are.
+
+# partizipialattribut
+**A relative clause packed into a suitcase.** German can put everything that belongs to a participle in front of it. The result is a long block between the article and its noun.
+**Unpacking, step by step.** *die gestern von der Polizei nach langer Suche gefundenen Bilder*
+- Article: *die*. Now jump: which noun belongs to it? *Bilder*.
+- What about the pictures? The word just before the noun: *gefunden*.
+- Who, when, how? The rest: *gestern, von der Polizei, nach langer Suche*.
+- As a clause: *die Bilder, die gestern von der Polizei nach langer Suche gefunden wurden*
+**Which participle?**
+| block | meaning |
+| die **wartenden** Gäste | the guests who are waiting (active, at the same time) |
+| die **eingeladenen** Gäste | the guests who were invited (passive) |
+| die **angekommenen** Gäste | the guests who have arrived (verbs with *sein*: active, finished) |
+| die **einzuladenden** Gäste | the guests who must or can be invited |
+**Building one yourself.** *der Zug, der aus Graz kommt* → cut *der* and the ending → *aus Graz kommend* → adjective ending → *der **aus Graz kommende** Zug*. The order of the words inside doesn't change.
+**Reading trick for the exam.** When an article is followed by a preposition or a time (*die **in** …, der **seit** …, das **von** …*), a block has started. Look for the noun first and read the middle afterwards.
+**Where you'll meet them:** newspapers, contracts, science, official letters. In conversation nobody talks like this, and in your own texts a relative clause is almost always the better choice.
+
+# zeit
+**Small to big: *um, am, im*.** An exact point takes *um*, a day takes *am*, anything longer takes *im*.
+| how long? | word | examples |
+| a point | **um** | um sieben Uhr, um Mitternacht |
+| a day or part of it | **am** | am Dienstag, am Nachmittag, am 24. Dezember, am Wochenende |
+| month, season, year | **im** | im März, im Frühling, im Jahr 2027 |
+**Exceptions you need at once:** *in der Nacht*, *zu Mittag* (Austria), *zu Weihnachten, zu Ostern*.
+**Two ways to say the time.** In conversation: *halb neun, Viertel nach drei, fünf vor zwölf*. At the station and on the radio: *20 Uhr 30, 15 Uhr 15, 11 Uhr 55*. In the listening test you hear both, so practise them in pairs.
+**From, until, since, in**
+| word | example |
+| ab | **Ab** Montag habe ich frei. (from then on) |
+| bis | Ich arbeite **bis** sechs. |
+| von … bis | **von** Montag **bis** Freitag |
+| seit | Ich wohne **seit** zwei Jahren hier. (and still do: present tense!) |
+| vor | **vor** zwei Tagen (two days ago) |
+| in | **in** zwei Tagen (two days from now) |
+***am Morgen* or *morgen*?** *morgen* with a small letter at the start of a phrase is “tomorrow”. *am Morgen* is “in the morning”. “Tomorrow morning” is *morgen früh*.
+**Dates.** *Heute ist **der** dritte Mai. Der Kurs beginnt **am** dritten Mai.* In writing: *3. Mai* or *3.5.*, day first, then the month.
+**Order.** Bigger before smaller: *am Montag um neun Uhr*.
+
+# ein-kein
+**ein introduces, der refers back.** The first time, your listener doesn't know the thing: ***ein***. From then on you both know it: ***der, die, das***. *Dort ist **ein** Café. **Das** Café ist neu.* English “a” and “the” work in the same way.
+**No article at all** with jobs, nationalities, languages, materials and in the plural of *ein*: *Ich bin Lehrerin. Er spricht Deutsch. Ich trinke Wasser. Wir haben Kinder.*
+**kein is *k + ein*.** It has the same endings, and in addition a plural: *kein**e** Kinder*. Ask yourself what the positive sentence looks like:
+| yes | no |
+| Ich habe **ein** Auto. | Ich habe **kein** Auto. |
+| Ich habe Zeit. (nothing) | Ich habe **keine** Zeit. |
+| Das ist **mein** Auto. | Das ist **nicht** mein Auto. |
+| Ich kenne **den** Mann. | Ich kenne den Mann **nicht**. |
+| Ich arbeite. | Ich arbeite **nicht**. |
+| Das ist teuer. | Das ist **nicht** teuer. |
+**Where does *nicht* stand?** If you deny the whole sentence, it goes as far to the end as possible: *Ich verstehe das **nicht**.* It stops before three things: an adjective (*nicht kalt*), a place or direction (*nicht zu Hause, nicht nach Wien*), and the second verb (*Ich kann heute **nicht** kommen*).
+**Denying one word only?** Then *nicht* stands directly in front of it: *Ich komme **nicht heute**, sondern morgen.*
+**Yes, no, doch.** To a negative question you answer *doch* if it isn't so: *Hast du **kein** Auto? – **Doch**, ich habe eins.*
+**More:** *noch nicht* (not yet), *nicht mehr* (no longer), *noch kein, kein … mehr*: *Ich habe **kein** Geld **mehr**.*
+
+# pronomen-nom
+**Three words sound the same: *sie, sie* and *Sie*.** The verb and the capital letter help you.
+| word | meaning | verb |
+| sie | she | sie komm**t** |
+| sie | they | sie komm**en** |
+| Sie | you (polite) | Sie komm**en** |
+When you listen, *sie kommt* is always one woman (or one *die* word). *sie kommen* can be “they” or “you”, and the situation decides.
+**du or Sie?** Adults who don't know each other say *Sie*, and *Sie* goes with the family name: *Frau Huber, kommen **Sie** bitte.* Say *du* to family, friends, children, and usually to other students. Colleagues often change to *du* quickly in Austria, but the older person or the boss offers it: *Wir können uns gern duzen.* If you aren't sure, start with *Sie*. That is never rude.
+**ihr is the plural of *du*.** Two friends: *Kommt **ihr** mit?* Learners often use *du* or *Sie* here by mistake.
+**Things are *er, sie* or *es*.** English has only “it” for things. In German the article decides:
+- *Der Computer ist kaputt. **Er** ist kaputt.*
+- *Die Suppe ist heiß. **Sie** ist heiß.*
+- *Das Zimmer ist klein. **Es** ist klein.*
+***es* without a noun.** Weather, time and state have an empty *es*: ***Es** regnet. **Es** ist acht Uhr. Wie geht **es** dir?*
+**You can't leave the pronoun out.** Spanish or Turkish hide it in the verb. German always says it: *Ich komme aus Izmir*, not *Komme aus Izmir*.
+
+# adjektiv2
+**One of the two must show the case.** Either the article or the adjective carries the strong ending (*-er, -e, -es, -en, -em*). If there is no article, the adjective has to do it. That's why these endings look like *der, die, das, den, dem*.
+| article shows it | no article: the adjective shows it |
+| d**er** kalte Wein | kalt**er** Wein |
+| d**as** frische Brot | frisch**es** Brot |
+| mit d**em** kalten Wein | mit kalt**em** Wein |
+| mit d**er** warmen Milch | mit warm**er** Milch |
+| d**ie** neuen Schuhe | neu**e** Schuhe |
+**Where is there no article?** With food and materials (*Ich trinke schwarz**en** Tee*), in the plural (*Ich mag alt**e** Filme*), in advertisements (*Suche gebraucht**es** Fahrrad*), in greetings (*Lieb**er** Paul, Schön**e** Grüße, Gut**en** Abend, Herzlich**en** Dank*). You've known these endings since the first lesson.
+**The plural words, two groups**
+| as without an article: -e, -e, -en | as after die: always -en |
+| viele nett**e** Leute | alle nett**en** Leute |
+| einige nett**e** Leute | keine nett**en** Leute |
+| zwei nett**e** Leute | diese nett**en** Leute |
+| mehrere nett**e** Leute | meine nett**en** Nachbarn |
+**Two adjectives, one ending.** Both get the same: *mit frisch**em**, warm**em** Brot*.
+**Genitive.** Without an article it is *-en* for *der* and *das* words (*trotz schlecht**en** Wetters*) and *-er* for the rest (*wegen hoh**er** Kosten*). You need this only from B2 on.
+**Practise with adverts.** Write one for your flat: *Hell**e** Wohnung mit groß**er** Küche, klein**em** Balkon und schön**em** Blick*. Three genders, two cases, one line.
+
+# passiv
+**A change of view.** Active: who does something? Passive: what happens to the thing? You use it when the person isn't known (*Mein Rad **wurde gestohlen***), isn't important (*Die Straße **wird repariert***) or shouldn't be named (*Es **wurden** Fehler **gemacht***).
+**Transforming one sentence completely.** *Der Chef hat den Vertrag gestern unterschrieben.*
+- Object → subject: *den Vertrag* → ***Der** Vertrag*
+- Tense? Perfekt. So *werden* in the Perfekt: *ist … worden*
+- Participle in front of *worden*: *unterschrieben worden*
+- Who? With *von*: *vom Chef*
+- Result: *Der Vertrag **ist** gestern vom Chef **unterschrieben worden**.*
+**von or durch?** People and institutions who act: *von*. The means or the cause: *durch*. *Das Haus wurde **von** einer Firma renoviert. Das Haus wurde **durch** ein Feuer zerstört.*
+**No object, still a passive.** Verbs without an accusative can form one with an empty *es*: ***Es wird** heute nicht **gearbeitet**.* The *es* disappears when something else stands first: *Heute wird nicht gearbeitet. Hier wird viel gelacht.*
+**Two passives.** Process: *Die Tür **wird** geschlossen* (somebody is closing it). State: *Die Tür **ist** geschlossen* (it's closed now). Shop signs use the state: *Montags geschlossen*.
+**Which past?** In reports and news it's *wurde*: *Der Park **wurde** 1890 **angelegt***. In conversation it's *ist … worden*. Both are correct everywhere.
+**In the B1 exam** you'll read it in newspaper texts and rules: *Hunde **müssen** an der Leine **geführt werden***. Ask yourself: who has to do what? *You* have to keep your dog on a lead.
+
+# possessiv
+**Two questions, two halves of the word.** *ihr-e Mutter*:
+- **Who owns it?** That gives you the first half: *mein, dein, sein, ihr, unser, euer, ihr, Ihr*.
+- **What is owned?** That gives you the ending: *Mutter* is a *die* word, so *-e*.
+**The hard part is *sein* and *ihr*.** Look at the owner, not at the thing. *Paul und **seine** Schwester*: Paul owns, so *sein*. *Schwester* is feminine, so *-e*. *Anna und **ihr** Bruder*: Anna owns, so *ihr*. *Bruder* is masculine, so no ending.
+**The endings are those of *ein*:**
+| case | der Vater | die Mutter | das Kind | die Eltern |
+| Nom. | mein | mein**e** | mein | mein**e** |
+| Acc. | mein**en** | mein**e** | mein | mein**e** |
+| Dat. | mein**em** | mein**er** | mein**em** | mein**en** |
+If you know *ein, eine, einen, einem, einer*, you know all of them.
+**ihr has many jobs.** *ihr Auto* can be her car or their car. *Ihr Auto* is your car (polite). *Ihr kommt* is “you come”. In writing the capital letter helps, in speech the situation.
+**unser and euer.** Their *-er* belongs to the word, it's no ending: *unser Vater, unser**e** Mutter*. *euer* drops an *e* before an ending: *eu**re** Mutter, eu**ren** Vater*.
+**Without a noun** the masculine and neuter forms need an ending: *Ist das dein Schlüssel? – Ja, das ist **meiner**. Ist das Ihr Buch? – Ja, das ist **mein(e)s**.*
+**Introduce your family.** Five sentences with *mein, meine, sein, ihr* prepare you for part 1 of the A1 speaking exam: *Das ist **meine** Schwester. **Ihr** Mann heißt Karim. **Seine** Eltern leben in Tunis.*

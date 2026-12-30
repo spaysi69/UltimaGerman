@@ -24,6 +24,7 @@ export function md(src) {
   for (const l of String(src).split('\n')) {
     if (/^\s*- /.test(l)) { if (tab.length) fl(); list.push(l.replace(/^\s*- /, '')); }
     else if (/^\|.*\|\s*$/.test(l)) { if (list.length) fl(); const c = l.trim().slice(1, -1).split('|').map(x => x.trim()); if (!c.every(x => /^:?-+:?$/.test(x))) tab.push(c); }
+    else if (l.startsWith('### ')) { fl(); out.push(`<h3>${inl(l.slice(4))}</h3>`); }
     else { fl(); if (l.trim()) out.push(`<p>${inl(l)}</p>`); }
   }
   fl(); return raw(out.join(''));

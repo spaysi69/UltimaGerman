@@ -8,7 +8,7 @@
 @font-face{font-family:Gabarito;font-weight:400 900;font-display:swap;src:url(../fonts/gabarito-ext.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF}
 :root{
   color-scheme:light dark;
-  --bg:light-dark(#f2f5fa,#0f141c);--card:light-dark(#fff,#1a212c);--panel:light-dark(#e8edf5,#252e3c);--raise:light-dark(#fff,#232c39);
+  --pen:light-dark(#ffdf80,#6a5512);--bg:light-dark(#f2f5fa,#0f141c);--card:light-dark(#fff,#1a212c);--panel:light-dark(#e8edf5,#252e3c);--raise:light-dark(#fff,#232c39);
   --ink:light-dark(#131b2c,#eef2f8);--mute:light-dark(#525d72,#a7b2c4);--rule:light-dark(#dce2ec,#303a4a);--edge:light-dark(#8390a6,#64728a);
   --go:light-dark(#0b56b3,#8fc0ff);--ongo:light-dark(#fff,#08203f);--gosoft:light-dark(#e2edfb,#1c3252);
   --ok:light-dark(#0a6e3a,#63d693);--okbg:light-dark(#dcf4e6,#15382b);--bad:light-dark(#b3152a,#ff9c9c);--badbg:light-dark(#fde6e7,#452226);
@@ -30,7 +30,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 var(--sans
 h1,h2,h3{font-family:var(--sign);font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
 h1{font-size:clamp(32px,4.8vw,44px);margin-bottom:12px}h2{font-size:26px;margin:44px 0 14px}h3{font-size:20px;margin:24px 0 8px}
 p{margin:0 0 12px;max-width:66ch;text-wrap:pretty}ul,ol{margin:0 0 12px;padding-left:22px}li{margin:4px 0;max-width:66ch}
-a{color:inherit;text-underline-offset:3px}b{font-weight:600}i[lang]{font-style:normal;font-weight:600}
+a{color:inherit;text-underline-offset:3px}b{font-weight:600}i[lang]{font-style:normal;font-weight:600}i[lang]:has(b){font-weight:500}
+i[lang] b{font-weight:600;background:linear-gradient(transparent 60%,var(--pen) 60% 94%,transparent 94%)}
 small,.small{font-size:15px}.mute{color:var(--mute)}.num{font-variant-numeric:tabular-nums}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
