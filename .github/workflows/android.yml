@@ -57,7 +57,18 @@ jobs:
           done
           tail -5 "$RUNNER_TEMP/phone.log"; sleep 15
       - name: Use the app
-        run: node tools/test_apk.mjs "$ANDROID_HOME/platform-tools/adb" "$RUNNER_TEMP/app.apk" "$RUNNER_TEMP/shots"
+        timeout-minutes: 12
+        run: node tools/test_apk.mjs "$ANDROID_HOME/platform-tools/adb" "$RUNNER_TEMP/app.apk" "$RUNNER_TEMP/shots" || { tail -15 "$RUNNER_TEMP/phone.log"; free -m; exit 1; }
+      - name: Pictures in the log
+        if: always()
+        run: |
+          pip install -q pillow
+          python3 -c "
+          import base64,glob,io,os
+          from PIL import Image
+          for f in sorted(glob.glob(os.environ['RUNNER_TEMP']+'/shots/*.png')):
+              i=Image.open(f).convert('RGB'); i.thumbnail((900,900)); b=io.BytesIO(); i.save(b,'JPEG',quality=72)
+              print('PIC',os.path.basename(f)[:-4],base64.b64encode(b.getvalue()).decode())"
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: 'pictures-android-${{ matrix.android }}', path: '${{ runner.temp }}/shots', retention-days: 14 }

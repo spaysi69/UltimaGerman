@@ -38,7 +38,7 @@ const touch = async q => { const web = nodes().find(n => n.cls === 'android.webk
 const back = async () => { sh('input keyevent 4'); await wait(1300); };
 
 const step = async (name, f) => { console.log(`\n${name}`); try { await f(); } catch (e) { ok(false, name, e.message); shot('fail-' + name.replace(/\W+/g, '-')); } };
-const api = +sh('getprop ro.build.version.sdk'), wv = +sh('dumpsys webviewupdate').match(/Current WebView package[^(]*\([^,]*, (\d+)/)?.[1]; console.log(`Android API ${api}, WebView ${wv}, screen ${sh('wm size')}`);
+const api = +sh('getprop ro.build.version.sdk'), wv = +sh('dumpsys webviewupdate').match(/Current WebView package.*?\((?:[a-z]\w*\.)+\w+, (\d+)/)?.[1]; console.log(`Android API ${api}, WebView ${wv}, screen ${sh('wm size')}`);
 console.log(run(['install', '-r', APK]).toString().trim()); sh('logcat -c'); sh('settings put secure show_ime_with_hard_keyboard 1'); sh(`am start -W -n ${APP}/.MainActivity`); await wait(6000);
 
 if (wv < 123) {
@@ -68,13 +68,13 @@ if (wv < 123) {
   await step('Turned phone', async () => { sh('settings put system accelerometer_rotation 0'); sh('settings put system user_rotation 1'); await wait(3000); ok(await js(() => innerWidth > innerHeight), 'landscape'); shot('10-landscape'); sh('settings put system user_rotation 0'); await wait(2500); ok(await js(() => innerWidth < innerHeight), 'portrait'); });
   await step('Backup', async () => {
     await js(() => localStorage.setItem('ug.test', '1')); await go('setup'); await click('[data-exp]'); shot('11-save'); ok(await press(/^save$/i), 'save dialog'); await wait(1500); const f = sh('ls /sdcard/Download /sdcard/Documents 2>/dev/null').match(/ultimagerman\S*json/)?.[0]; ok(!!f, 'file is saved', f); ok(front().includes(APP), 'returns to the app');
-    await click('[data-imp]'); shot('12-open'); ok(f && await press(new RegExp(f.slice(0, 20))), 'file can be chosen'); ok(await until(() => js(() => /Restored/.test(document.body.innerText)), 12e3), 'restored');
+    await js(() => { document.querySelector('#toast').textContent = ''; }); await click('[data-imp]'); shot('12-open'); ok(f && await press(new RegExp(f.slice(0, 20))), 'file can be chosen'); const msg = await until(() => js(() => document.querySelector('#toast').textContent), 12e3); ok(/Restored/.test(msg), 'restored', msg || nodes().map(n => n.text).filter(Boolean).join(' | ')); shot('12b-restored');
   });
-  await step('Links and sharing', async () => { await js(() => UG.share('Hallo')); await wait(2500); shot('13-share'); ok(!!nodes().find(n => /Hallo/.test(n.text)), 'share window'); await back(); if (!front().includes('MainActivity')) await back(); sh(`am start -n ${APP}/.MainActivity`); await wait(1500); await js(() => { location.href = 'https://osd.at/'; }); await wait(3500); ok(!front().includes(APP), 'links open in the browser', front()); sh(`am start -n ${APP}/.MainActivity`); await wait(2000); ok(await js(() => location.host) === 'appassets.androidplatform.net', 'the app stays on its page'); });
   await step('Leaving and coming back', async () => {
     await go('station-2-lesson-1'); await wait(1500); sh('input keyevent 3'); await wait(2500); ws.close(); sh(`am kill ${APP}`); await wait(1500); ok(!/^\d/.test(sh(`pidof ${APP}`)), 'app is closed by the system'); sh(`am start -W -n ${APP}/.MainActivity`); await wait(4000); await attach(); await wait(2500); ok(await js(() => JSON.parse(localStorage['ug.state']).set.ready) === true, 'progress is still there'); console.log('     opens at', await js(() => location.hash)); shot('14-reopened');
     for (let i = 0; i < 60 && front().includes(APP); i++) await back(); ok(!front().includes(APP), 'back leaves the app at the end', front());
   });
+  await step('Links and sharing', async () => { await js(() => UG.share('Hallo')); await wait(2500); shot('13-share'); ok(!!nodes().find(n => /Hallo/.test(n.text)), 'share window'); await back(); if (!front().includes('MainActivity')) await back(); sh(`am start -n ${APP}/.MainActivity`); await wait(1500); await js(() => { location.href = 'https://osd.at/'; }); await wait(3500); ok(!front().includes(APP), 'links open in the browser', front()); sh(`am start -n ${APP}/.MainActivity`); await wait(2000); ok(await js(() => location.host) === 'appassets.androidplatform.net', 'the app stays on its page'); });
   const e = [...new Set(errors)]; ok(!e.length, 'no errors in the page', e.join(' | '));
 }
 const crash = sh(`logcat -d -b crash | grep -A12 ${APP} | head -40`); ok(!crash || crash.startsWith('ERR'), 'no crash', crash); console.log(bad ? `\n${bad} failed` : '\nall ok'); process.exit(bad ? 1 : 0);
