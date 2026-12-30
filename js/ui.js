@@ -18,7 +18,7 @@ export function md(src) {
     if (list.length) { out.push('<ul>' + list.map(x => `<li>${inl(x)}</li>`).join('') + '</ul>'); list = []; }
     if (tab.length) {
       const grid = tab[0][0] === '~~', bare = tab[0].length === 1 && tab[0][0] === '~', [head, ...rest] = bare || grid ? [null, ...tab.slice(1)] : tab, G = { der: 'g-m', die: 'g-f', das: 'g-n' };
-      out.push(`<div class="scroll"><table${bare && rest.every(r => r.length === 2) ? ' class="pairs"' : ''}>${head ? `<thead><tr>${head.map(c => `<th${G[c] ? ` class="${G[c]}" lang="de"` : ''}>${inl(c)}</th>`).join('')}</tr></thead>` : ''}<tbody>${rest.map(r => `<tr>${r.map((c, i) => bare && !i ? `<th scope="row">${inl(c)}</th>` : `<td>${inl(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`); tab = [];
+      out.push(`<div class="scroll"><table${bare && rest.every(r => r.length === 2) ? ' class="pairs"' : ''}>${head ? `<thead><tr>${head.map(c => !c ? '<td></td>' : `<th${G[c] ? ` class="${G[c]}" lang="de"` : ''}>${inl(c)}</th>`).join('')}</tr></thead>` : ''}<tbody>${rest.map(r => `<tr>${r.map((c, i) => bare && !i ? `<th scope="row">${inl(c)}</th>` : `<td>${inl(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`); tab = [];
     }
   };
   for (const l of String(src).split('\n')) {

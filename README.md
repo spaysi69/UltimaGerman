@@ -30,7 +30,7 @@ The heart of each unit is a taught lesson, like an hour with a private teacher: 
 
 | Part | Content |
 |---|---|
-| Lessons | 42 units with 42 taught lessons, 11 to 12 steps and 50 to 80 minutes each. Units 1–30 follow DaF kompakt neu, 31–42 are the B2 track |
+| Lessons | 42 units with 42 taught lessons, 11 or 12 steps and 55 to 90 minutes each. Units 1–30 follow DaF kompakt neu, 31–42 are the B2 track |
 | Exam workshops | 31 steps, each on one exam task: how it works, a plan for the minutes, a worked example, the traps |
 | Real life | 73 more dialogues and texts from everyday life, one page for each unit: bank, police, flat viewing, package leaflet, booking, contracts, festivals, dialects |
 | Words | 7,356 entries with gender, plural, principal parts, IPA, example and audio, 791 of them with a picture; FSRS spaced repetition. Rare words are marked as extra, so the core stays manageable |

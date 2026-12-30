@@ -77,7 +77,8 @@ Reading texts from Klexikon and everything derived from them stay under CC BY-SA
 ## Checks
 
 - **Verb forms.** The verb dictionary had wrong forms for 117 of the first 1,028 course verbs: old spelling (*muß*), split prefixes (*holt über*), wrong strong forms (*geloschen*). `tools/verbforms.py` now makes every form from a hand-checked table. 19,532 forms were compared with LanguageTool's dictionary. The remaining differences were gaps in that dictionary or accepted variants.
-- **German texts.** Lessons, exams and model answers were proofread with LanguageTool.
+- **German texts.** Lessons, exams and model answers were proofread with LanguageTool. The 42 taught lessons were written for this course: about 89,000 words, with 2,170 German sentences checked the same way. Every exercise in them accepts its own solution, which a script tests on every page.
 - **Offline checker.** It finds 29 of 30 planted learner mistakes and raises 13 false alarms in 22,440 words of correct German. It still misses many mistakes in real texts.
 - **Recordings.** The clips were played to a speech recogniser ([Whisper small](https://github.com/k2-fsa/sherpa-onnx)) and compared with their text. Dialogues and exam recordings differ by 0.2 to 1.7 percent of letters; lines the recogniser skipped were played again alone and were right. Every word clip and every sound-pair clip was checked on its own, and unclear ones were recorded again. Sound pairs that stayed unclear were removed.
+- **Lesson clips.** 1,026 sentences of the taught lessons were recorded and heard by the recogniser. Eleven were recorded again.
 - **Word clips.** All 4,577 were checked this way. About 130 were recorded again: 42 because dictionary notation such as "pl." was read aloud, the rest because the recogniser heard something else. A few short or dialect words ("irren", "ehren", "Hendl") still sound a little unclear.
