@@ -30,6 +30,8 @@ Lesson titles and section headings of *DaF kompakt neu* are taken from the publi
 | Choice | Evidence |
 |---|---|
 | Spaced repetition with [FSRS](https://github.com/open-spaced-repetition/ts-fsrs) | Spaced practice in second-language learning: medium to large gains across 48 experiments |
+| Every unit is taught: rule explained first, then examples, then exercises that go from guided to free | Norris and Ortega 2000, 49 studies: explicit teaching d = 1.13, implicit teaching d = 0.54 |
+| Exam tasks are first shown solved, step by step | Worked-example effect: beginners learn more from a solved example than from solving alone |
 | Ear training with several voices, then speaking | Pronunciation teaching d ≈ 0.8 (65 studies); high-variability training g ≈ 0.6 to 0.9 |
 | Equal time for input, output, language study and fluency | Paul Nation's four strands |
 | Articles: hear the article first, then choose the noun | [Henry 2022](https://sites.utexas.edu/slab-lab/files/2022/06/Henry-2022-LTR-PI-and-German-Gender-Preprint-1.pdf): learners who had to use the article to understand did better than learners with colour-coded word lists. Part of the gain was gone after four weeks, so missed nouns return in the daily reviews |
@@ -80,5 +82,5 @@ Reading texts from Klexikon and everything derived from them stay under CC BY-SA
 - **German texts.** Lessons, exams and model answers were proofread with LanguageTool. The 42 taught lessons were written for this course: about 89,000 words, with 2,170 German sentences checked the same way. Every exercise in them accepts its own solution, which a script tests on every page.
 - **Offline checker.** It finds 29 of 30 planted learner mistakes and raises 13 false alarms in 22,440 words of correct German. It still misses many mistakes in real texts.
 - **Recordings.** The clips were played to a speech recogniser ([Whisper small](https://github.com/k2-fsa/sherpa-onnx)) and compared with their text. Dialogues and exam recordings differ by 0.2 to 1.7 percent of letters; lines the recogniser skipped were played again alone and were right. Every word clip and every sound-pair clip was checked on its own, and unclear ones were recorded again. Sound pairs that stayed unclear were removed.
-- **Lesson clips.** 1,026 sentences of the taught lessons were recorded and heard by the recogniser. Eleven were recorded again.
+- **Lesson clips.** 1,026 sentences of the taught lessons were recorded and heard by the recogniser. Twelve were recorded again.
 - **Word clips.** All 4,577 were checked this way. About 130 were recorded again: 42 because dictionary notation such as "pl." was read aloud, the rest because the recogniser heard something else. A few short or dialect words ("irren", "ehren", "Hendl") still sound a little unclear.

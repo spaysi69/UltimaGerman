@@ -1,10 +1,12 @@
 # UltimaGerman
 
-A complete German course from A1 to B2 for the ÖSD exams (ZA1, ZA2, ZB1, ZB2). It teaches every unit step by step, like a private lesson, and follows the lessons of *DaF kompakt neu* up to B1 and adds its own B2 track. Everything runs in the browser. There is no account and no server.
+A complete German course from A1 to B2 for the ÖSD exams (ZA1, ZA2, ZB1, ZB2). It teaches every unit step by step, like a private lesson, and follows the lessons of *DaF kompakt neu* up to B1 and adds its own B2 track. It runs as an Android app or in the browser. There is no account and no server.
 
 ## Run it
 
-**Without a server:** build a copy that opens with a double-click, on any computer and without internet.
+**On an Android phone:** open [Releases](../../releases) on the phone, download `UltimaGerman.apk` (about 90 MB) and open it. Android asks once whether your browser may install apps; allow it. The app needs Android 8 or later and holds the whole course, so it works without internet. It has no permission to go online. It asks for the microphone only when you record yourself.
+
+**On a computer, without a server:** build a copy that opens with a double-click, on any computer and without internet.
 
 ```bash
 npm i esbuild && node tools/build_offline.mjs UltimaGerman-offline
@@ -18,7 +20,7 @@ python3 -m http.server 8000
 
 Then open <http://localhost:8000>. Any static web host works too. On `https://` or `localhost` the course can be installed as an app, and everything you have opened once also works offline.
 
-Your progress stays in your browser. Use **Settings → Download backup** to back it up or move it to another device. When the course runs as a claude.ai artifact, progress syncs to your account.
+Your progress stays in your browser. Use the backup in **Settings** to keep a copy or to move it to another device, for example from the browser to the app. When the course runs as a claude.ai artifact, progress syncs to your account.
 
 ## How a day works
 
@@ -64,6 +66,7 @@ All content is in `content/` as plain text. The scripts in `tools/` turn it into
 | `build_pics.py` | pictures for words and menus, from `content/vocab/pics.txt` |
 | `check_vocab.py` | checks the word lists |
 | `build_offline.mjs` | a copy of the course that opens from your disk |
+| `build_apk.sh` | the Android app from the course files and `android/`. It needs a JDK and Google's Android build tools, no Gradle |
 | `checker/` | the offline grammar checker (Rust): `cargo build --release --target wasm32-unknown-unknown`, then `wasm-bindgen --target web` into `vendor/nlprule/` |
 
 If you change files in `audio/`, `img/`, `fonts/` or `vendor/`, raise the version in `sw.js`.

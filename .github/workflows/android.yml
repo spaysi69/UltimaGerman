@@ -1,0 +1,55 @@
+# Builds the Android app, installs it on virtual phones and uses it (tools/test_apk.mjs).
+# The APK made here is signed with a throwaway key. The one for download is under Releases.
+name: Android app
+on:
+  workflow_dispatch:
+  push:
+    paths: ['android/**', 'tools/build_apk.sh', 'tools/test_apk.mjs', '.github/workflows/android.yml']
+permissions:
+  contents: read
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  phone:
+    name: Android ${{ matrix.android }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { api: 36, android: 16 }
+          - { api: 29, android: 10 }
+    env:
+      IMG: system-images;android-${{ matrix.api }};google_apis;x86_64
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Tools
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
+          yes | sdkmanager --licenses > /dev/null || true
+          sdkmanager 'build-tools;36.1.0' 'platforms;android-36' platform-tools emulator "$IMG" > /dev/null
+          echo no | avdmanager create avd -n phone -k "$IMG" -d pixel_6
+      - name: Build the app
+        run: |
+          export KEY_PASS=throwaway
+          keytool -genkeypair -keystore "$RUNNER_TEMP/test.p12" -alias ug -keyalg RSA -keysize 3072 -validity 30 -dname CN=test -storepass "$KEY_PASS"
+          tools/build_apk.sh "$ANDROID_HOME/build-tools/36.1.0" "$ANDROID_HOME/platforms/android-36/android.jar" "$RUNNER_TEMP/test.p12" "$RUNNER_TEMP/app.apk"
+      - name: Start the phone
+        run: |
+          nohup "$ANDROID_HOME/emulator/emulator" -avd phone -no-window -no-audio -no-boot-anim -no-snapshot -no-metrics -gpu swiftshader_indirect -memory 4096 -camera-back none > "$RUNNER_TEMP/phone.log" 2>&1 &
+          ADB="$ANDROID_HOME/platform-tools/adb"
+          timeout 600 bash -c "until [ \"\$($ADB shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')\" = 1 ]; do sleep 3; done" || { tail -40 "$RUNNER_TEMP/phone.log"; exit 1; }
+          sleep 15
+      - name: Use the app
+        run: node tools/test_apk.mjs "$ANDROID_HOME/platform-tools/adb" "$RUNNER_TEMP/app.apk" "$RUNNER_TEMP/shots"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'pictures-android-${{ matrix.android }}', path: '${{ runner.temp }}/shots', retention-days: 14 }
